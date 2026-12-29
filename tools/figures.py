@@ -46,6 +46,19 @@ def _edge_ink(binary: np.ndarray, x0: int, y0: int, x1: int, y1: int, band: int)
     return min(float(e.mean()) for e in edges)
 
 
+def _snap(mask: np.ndarray, x: int, y: int, reach: int) -> tuple[int, int, int, int]:
+    """Shrink a component's box to the outermost rows and columns that hold a full-length line."""
+    spans = []
+    for axis in (1, 0):
+        full = np.flatnonzero(mask.mean(axis=axis) > 0.5)
+        if full.size == 0:
+            return x, y, 0, 0
+        lo, hi = int(full[0]) - reach // 2, int(full[-1]) + reach // 2 + 1
+        spans.append((max(0, lo), min(mask.shape[1 - axis], hi)))
+    (r0, r1), (c0, c1) = spans
+    return x + c0, y + r0, c1 - c0, r1 - r0
+
+
 def _ruling_lines(binary: np.ndarray, x0: int, y0: int, x1: int, y1: int) -> tuple[int, int]:
     """Count interior rules spanning the box, horizontal then vertical. Figures have none."""
     inner = binary[y0 + 8 : y1 - 8, x0 + 8 : x1 - 8]
@@ -81,8 +94,15 @@ def find_frames(page: np.ndarray, dpi: int) -> list[tuple[int, int, int, int, st
             continue
         if w > page.shape[1] * 0.97 and h > page.shape[0] * 0.97:
             continue
-        if _edge_ink(binary, x, y, x + w, y + h, band) < EDGE_INK_MIN:
-            continue
+        # A tilted frame drifts off its bounding box in proportion to its size.
+        reach = max(band, int(0.012 * max(w, h)))
+        if _edge_ink(binary, x, y, x + w, y + h, reach) < EDGE_INK_MIN:
+            # Ink touching the frame from outside inflates the bounding box.
+            x, y, w, h = _snap(labels[y : y + h, x : x + w] == i, x, y, reach)
+            if w < 300 * scale or h < 150 * scale:
+                continue
+            if _edge_ink(binary, x, y, x + w, y + h, reach) < EDGE_INK_MIN:
+                continue
         across, down = _ruling_lines(binary, x, y, x + w, y + h)
         kind = "table" if across >= 2 or (across >= 1 and down >= 1) else "figure"
         angle = _frame_angle(labels, i, x, y, w, h)
