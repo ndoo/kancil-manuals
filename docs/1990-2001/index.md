@@ -16,8 +16,13 @@ The base service manual for the L200, in 19 sections.
 |---|---|
 | GI | [General Information](l200/gi.md) |
 | MA | [Maintenance](l200/ma.md) |
+| EC | [Emission Control Systems](l200/ec.md) |
+| CO | [Cooling System](l200/co.md) |
 | LU | [Lubrication System](l200/lu.md) |
+| IG | [Ignition System](l200/ig.md) |
+| ST | [Starting System](l200/st.md) |
 | CH | [Charging System](l200/ch.md) |
+| CL | [Clutch](l200/cl.md) |
 | HW | [Harness & Wiring Diagram](l200/hw.md) |
 
-The remaining sections (EM, EC, FU, CO, IG, ST, CL, MT, FS, RS, BR, SR, BO and BE) are added as they are transcribed.
+The remaining sections (EM, FU, MT, FS, RS, BR, SR, BO and BE) are added as they are transcribed.
