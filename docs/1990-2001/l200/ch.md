@@ -20,17 +20,17 @@ description: "Components of Alternator, Charging System Circuit, Trouble Shootin
 
 <a id="ch-2"></a>
 
-## 1. Components of Alternator
+## Components of Alternator
 
 ![CH00002-99999](../../figures/l200/ch/ch00002-99999.png)
 
 <a id="ch-3"></a>
 
-## 2. Charging System Circuit
+## Charging System Circuit
 
 ![CH00003-99999](../../figures/l200/ch/ch00003-99999.png)
 
-## 3. Trouble Shooting
+## Trouble Shooting
 
 <a id="ch00004-00000"></a>
 
@@ -55,7 +55,7 @@ description: "Components of Alternator, Charging System Circuit, Trouble Shootin
 
 <a id="ch-4"></a>
 
-## 4. Description
+## Description
 
 ![CH00005-99999](../../figures/l200/ch/ch00005-99999.png)
 
@@ -132,7 +132,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
 ![CH00013-99999](../../figures/l200/ch/ch00013-99999.png)
 
-## 5. Tools Required for Alternator Repair
+## Tools Required for Alternator Repair
 
 1. Prior to the inspection, make sure that the battery cables are connected securely.
 2. When a quick charging operation is carried out, first be sure to disconnect the battery cables.
@@ -160,7 +160,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
 <a id="ch-7"></a>
 
-## 6. In-Vehicle Inspection
+## In-Vehicle Inspection
 
 ![CH00015-99999](../../figures/l200/ch/ch00015-99999.png)
 
@@ -224,7 +224,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
 <a id="ch-8"></a>
 
-## 7. Removal
+## Removal
 
 ![CH00020-99999](../../figures/l200/ch/ch00020-99999.png)
 
@@ -233,7 +233,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 3. Remove the alternator attaching bolts.
 4. Remove the V-belt.
 
-## 8. Disassembly
+## Disassembly
 
 ![CH00021-99999](../../figures/l200/ch/ch00021-99999.png)
 
@@ -288,11 +288,11 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
    ![CH00028-99999](../../figures/l200/ch/ch00028-99999.png)
 
-## 9. Inspection
+## Inspection
 
 ![CH00029-99999](../../figures/l200/ch/ch00029-99999.png)
 
-### (1) Rotor
+### Rotor
 
 1. Inspection of rotor for open circuit.<br />
    Using an ohmmeter, check to see if specified resistance exists between the rotor slip rings.<br />
@@ -327,7 +327,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
       If the slip ring diameter is less than the minimum diameter, replace the rotor assembly.
 
-### (2) Stator
+### Stator
 
 ![CH00033-99999](../../figures/l200/ch/ch00033-99999.png)
 
@@ -349,7 +349,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
 <a id="ch-11"></a>
 
-### (3) Brush and Brush Holder
+### Brush and Brush Holder
 
 ![CH00035-99999](../../figures/l200/ch/ch00035-99999.png)
 
@@ -410,7 +410,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
       ![CH00040-99999](../../figures/l200/ch/ch00040-99999.png)
 
-### (4) Rectifier
+### Rectifier
 
 :::note[NOTE]
 
@@ -451,7 +451,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
 <a id="ch-13"></a>
 
-### (5) Bearings
+### Bearings
 
 ![CH00045-99999](../../figures/l200/ch/ch00045-99999.png)
 
@@ -507,7 +507,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
    c. Press a new bearing cover, using a suitable steel pipe.
 
-## 10. Assembly
+## Assembly
 
 ![CH00053-99999](../../figures/l200/ch/ch00053-99999.png)
 
@@ -576,7 +576,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
     ![CH00063-99999](../../figures/l200/ch/ch00063-99999.png)
 
-## 11. Installation
+## Installation
 
 ![CH00064-99999](../../figures/l200/ch/ch00064-99999.png)
 
