@@ -16,6 +16,7 @@ These rules apply to every section file under `docs/`. The aim is the printed ma
 - Write headings in title case ("Lubrication System Outline"), whatever the printed capitalisation. Abbreviations stay in capitals (SST, EFI, A/T). Body text keeps its printed capitalisation.
 - The section's first page is a title page with a contents list and no printed page code. Give it the anchor `<section>-1` (for example `lu-1`), omit the title lines, and transcribe the contents as a bulleted list of links to the page anchors.
 - Numbered procedures are ordered lists. Keep the printed numbering style by nesting: `1.` for `1.`, an indented ordered list for `(1)`, and bullets for bullets. Use the printed number as the list number.
+- Steps printed with letters (`a.`, `b.`) are separate paragraphs that start with the printed letter, indented to sit inside the step they belong to, because Markdown lists cannot carry letters. Their figures and notes follow at the same indent.
 - `NOTE:`, `CAUTION:` and `WARNING:` blocks become admonitions:
 
   ```
