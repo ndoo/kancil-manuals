@@ -11,7 +11,7 @@ import render
 import yaml
 from PIL import Image
 
-CODE_RE = re.compile(r"\b([A-Z]{2})\s*[-–—]\s*(\d{1,3})\b")
+CODE_RE = re.compile(r"\b([A-Z]{2})\s*[-\u2013\u2014]\s*(\d{1,3})\b")
 SECTIONS = [
     "GI",
     "MA",

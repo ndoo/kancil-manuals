@@ -20,7 +20,8 @@ section{background:#fff;padding:16px;margin:0 0 24px;border-radius:6px}
 h2{margin:0 0 8px} .row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start}
 figure{margin:0} figcaption{font-size:12px;color:#444;padding:2px 0 8px}
 img{border:1px solid #bbb;max-width:100%;image-rendering:auto;background:#fff}
-img.px{image-rendering:pixelated;max-width:none} .crops{flex:1;min-width:600px} h3{margin:18px 0 4px} table{border-collapse:collapse} td,th{border:1px solid #ccc;padding:3px 8px}
+img.px{image-rendering:pixelated;max-width:none} .crops{flex:1;min-width:600px} h3{margin:18px 0 4px}
+table{border-collapse:collapse} td,th{border:1px solid #ccc;padding:3px 8px}
 """
 
 
@@ -104,7 +105,8 @@ INTRO = """
 published, at 100%. Each crop is rotated square to its own frame and trimmed at the frame's outer
 edge. The printed figure number is shown beside the number that was read.</li>
 <li><b>Image format.</b> The first page shows each figure as 1-bit black and white,
-then 3, 4, 5, 8 and 16 grey levels (3 and 5 include an exact 50% grey), with file sizes. Which level count should be the default?</li>
+then 3, 4, 5, 8 and 16 grey levels (3 and 5 include an exact 50% grey), with file sizes.
+Which level count should be the default?</li>
 </ol></section>
 """
 
@@ -123,7 +125,8 @@ def main() -> None:
         body.append(page_section(book, int(page), rest[0] if rest else None, out, formats=not body))
         print("done", spec)
     (out / "index.html").write_text(
-        f"<!doctype html><meta charset=utf-8><title>{args.name}</title><style>{CSS}</style>{INTRO}{''.join(body)}"
+        f"<!doctype html><meta charset=utf-8><title>{args.name}</title>"
+        f"<style>{CSS}</style>{INTRO}{''.join(body)}"
     )
     print(out / "index.html")
 
