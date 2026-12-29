@@ -586,7 +586,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 </tbody>
 </table>
 
-### Ssts
+### SSTs
 
 <a id="cl00051-00000"></a>
 

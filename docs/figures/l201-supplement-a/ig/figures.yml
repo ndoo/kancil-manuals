@@ -1,0 +1,264 @@
+- id: IG-P0070-F1
+  kind: figure
+  page: 70
+  box: [105, 443, 1595, 2228]
+  synthetic: true
+  mode: 1bit
+  angle: 0.121
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0070-f1.png
+- id: IG-P0072-F1
+  kind: figure
+  page: 72
+  box: [1033, 640, 1596, 1012]
+  synthetic: true
+  mode: 1bit
+  angle: 0.129
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0072-f1.png
+- id: IG-P0072-F2
+  kind: figure
+  page: 72
+  box: [1036, 1445, 1595, 1816]
+  synthetic: true
+  mode: 1bit
+  angle: 0.078
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0072-f2.png
+- id: IG-P0072-F3
+  kind: figure
+  page: 72
+  box: [1037, 1849, 1595, 2225]
+  synthetic: true
+  mode: 1bit
+  angle: 0.127
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0072-f3.png
+- id: IG-P0073-F1
+  kind: figure
+  page: 73
+  box: [1110, 232, 1674, 608]
+  synthetic: true
+  mode: 1bit
+  angle: 0.08
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0073-f1.png
+- id: IG-P0073-F2
+  kind: figure
+  page: 73
+  box: [1112, 634, 1675, 1006]
+  synthetic: true
+  mode: 1bit
+  angle: 0.023
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0073-f2.png
+- id: IG-P0073-F3
+  kind: figure
+  page: 73
+  box: [1115, 1039, 1675, 1407]
+  synthetic: true
+  mode: 1bit
+  angle: -0.014
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0073-f3.png
+- id: IG-P0073-F4
+  kind: figure
+  page: 73
+  box: [1118, 1437, 1675, 1807]
+  synthetic: true
+  mode: 1bit
+  angle: -0.022
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0073-f4.png
+- id: IG-P0074-F1
+  kind: figure
+  page: 74
+  box: [1033, 644, 1596, 1015]
+  synthetic: true
+  mode: 1bit
+  angle: 0.014
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0074-f1.png
+- id: IG-P0075-F1
+  kind: figure
+  page: 75
+  box: [1117, 1036, 1677, 1404]
+  synthetic: true
+  mode: 1bit
+  angle: -0.11
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0075-f1.png
+- id: IG-P0075-F2
+  kind: figure
+  page: 75
+  box: [1119, 1435, 1677, 1806]
+  synthetic: true
+  mode: 1bit
+  angle: -0.095
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0075-f2.png
+- id: IG-P0076-F1
+  kind: figure
+  page: 76
+  box: [1030, 236, 1598, 611]
+  synthetic: true
+  mode: 1bit
+  angle: 0.058
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0076-f1.png
+- id: IG-P0076-F2
+  kind: figure
+  page: 76
+  box: [1031, 641, 1596, 1012]
+  synthetic: true
+  mode: 1bit
+  angle: -0.001
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0076-f2.png
+- id: IG-P0076-F3
+  kind: figure
+  page: 76
+  box: [1034, 1043, 1595, 1414]
+  synthetic: true
+  mode: 1bit
+  angle: 0.055
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0076-f3.png
+- id: IG-P0076-F4
+  kind: figure
+  page: 76
+  box: [1035, 1447, 1595, 1818]
+  synthetic: true
+  mode: 1bit
+  angle: 0.036
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0076-f4.png
+- id: IG-P0076-F5
+  kind: figure
+  page: 76
+  box: [1037, 1850, 1595, 2226]
+  synthetic: true
+  mode: 1bit
+  angle: 0.056
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0076-f5.png
+- id: IG-P0077-F1
+  kind: table
+  page: 77
+  box: [261, 260, 1053, 507]
+  synthetic: true
+  angle: 0.057
+  notes: [figure number not read; verify against the page]
+- id: IG-P0077-F2
+  kind: figure
+  page: 77
+  box: [1115, 635, 1676, 1003]
+  synthetic: true
+  mode: 1bit
+  angle: 0.018
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0077-f2.png
+- id: IG-P0077-F3
+  kind: figure
+  page: 77
+  box: [1116, 1035, 1676, 1403]
+  synthetic: true
+  mode: 1bit
+  angle: 0.031
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0077-f3.png
+- id: IG-P0077-F4
+  kind: figure
+  page: 77
+  box: [1117, 1434, 1676, 1804]
+  synthetic: true
+  mode: 1bit
+  angle: 0.045
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0077-f4.png
+- id: IG-P0077-F5
+  kind: figure
+  page: 77
+  box: [1119, 1835, 1674, 2210]
+  synthetic: true
+  mode: 1bit
+  angle: 0.065
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0077-f5.png
+- id: IG-P0078-F1
+  kind: figure
+  page: 78
+  box: [1030, 235, 1595, 611]
+  synthetic: true
+  mode: 1bit
+  angle: 0.125
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0078-f1.png
+- id: IG-P0078-F2
+  kind: figure
+  page: 78
+  box: [1030, 641, 1593, 1012]
+  synthetic: true
+  mode: 1bit
+  angle: 0.08
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0078-f2.png
+- id: IG-P0078-F3
+  kind: figure
+  page: 78
+  box: [1033, 1044, 1591, 1413]
+  synthetic: true
+  mode: 1bit
+  angle: 0.079
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0078-f3.png
+- id: IG-P0078-F4
+  kind: figure
+  page: 78
+  box: [1034, 1446, 1591, 1817]
+  synthetic: true
+  mode: 1bit
+  angle: 0.114
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0078-f4.png
+- id: IG-P0078-F5
+  kind: figure
+  page: 78
+  box: [1036, 1850, 1591, 2226]
+  synthetic: true
+  mode: 1bit
+  angle: 0.107
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/ig/ig-p0078-f5.png
+- id: IG-P0079-F1
+  kind: table
+  page: 79
+  box: [195, 286, 1674, 585]
+  synthetic: true
+  angle: 0.035
+  notes: [figure number not read; verify against the page]
+- id: IG-P0079-F2
+  kind: table
+  page: 79
+  box: [195, 698, 1675, 938]
+  synthetic: true
+  angle: -0.024
+  notes: [figure number not read; verify against the page]
+- id: IG-P0079-F3
+  kind: table
+  page: 79
+  box: [196, 1094, 1673, 1738]
+  synthetic: true
+  mode: 1bit
+  angle: -0.012
+  notes: [figure number not read; verify against the page]
+  cells:
+  - {id: IG-P0079-F3-R3C1, row: 3, col: 1, file: figures/l201-supplement-a/ig/ig-p0079-f3-r3c1.png}
+  - {id: IG-P0079-F3-R4C1, row: 4, col: 1, file: figures/l201-supplement-a/ig/ig-p0079-f3-r4c1.png}
+- id: IG-P0079-M1
+  kind: figure
+  page: 79
+  box: [295, 1188, 478, 1300]
+  mode: 1bit
+  angle: 0.0
+  file: figures/l201-supplement-a/ig/ig-p0079-m1.png

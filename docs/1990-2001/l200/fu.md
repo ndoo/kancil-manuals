@@ -1,7 +1,7 @@
 ---
 title: "Fuel System"
 sidebar_position: 5
-description: "Fuel System Outline, Precautions, In-Vehicle Inspection, Carburetor Schematic Diagram, Carburetor Specifications, Air Horn Related Parts, Body Related Parts, Flange Related Parts, Fuel Pump, Ssts, Tightening Torques"
+description: "Fuel System Outline, Precautions, In-Vehicle Inspection, Carburetor Schematic Diagram, Carburetor Specifications, Air Horn Related Parts, Body Related Parts, Flange Related Parts, Fuel Pump, SSTs, Tightening Torques"
 ---
 
 <a id="fu-2"></a>
@@ -925,7 +925,7 @@ Throttle Positioner Touch Revolution Speed:<br />
 
 <a id="fu-33"></a>
 
-## Ssts
+## SSTs
 
 <a id="fu00118-00000"></a>
 

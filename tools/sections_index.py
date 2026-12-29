@@ -18,12 +18,12 @@ def rows(book_dir: Path) -> list[tuple[int, str, str]]:
     return sorted(found)
 
 
-def update(year: str, book: str) -> None:
+def update(year: str, folder: str, book: str) -> None:
     page = DOCS / year / "index.md"
     order = [s["section"] for s in yaml.safe_load((ROOT / "data/chapters.yml").read_text())[book]["sections"]]
-    done = rows(DOCS / year / book)
+    done = rows(DOCS / year / folder)
     table = "| Code | Section |\n|---|---|\n" + "".join(
-        f"| {code} | [{title}]({book}/{code.lower()}.md) |\n" for _, code, title in done
+        f"| {code} | [{title}]({folder}/{code.lower()}.md) |\n" for _, code, title in done
     )
     left = [c for c in order if c not in {code for _, code, _ in done}]
     if left:
@@ -32,11 +32,12 @@ def update(year: str, book: str) -> None:
     else:
         tail = "All of its sections are transcribed.\n"
     text = page.read_text()
-    start = text.index(f"]({book}/")
+    start = text.index(f"]({folder}/")
     start = text.rindex("| Code | Section |", 0, start)
     m = TABLE_RE.match(text, start)
     page.write_text(text[:start] + table + "\n" + tail + text[m.end() :])
 
 
 if __name__ == "__main__":
-    update("1990-2001", "l200")
+    update("1990-2001", "l200", "l200")
+    update("1990-2001", "l201-supplement", "l201-supplement-a")

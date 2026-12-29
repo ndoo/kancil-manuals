@@ -1,7 +1,7 @@
 ---
 title: "Ignition System"
 sidebar_position: 8
-description: "Outline of Ignition System, In-Vehicle Inspections, Distributor, Service Specifications, Tightening Torque, Ssts"
+description: "Outline of Ignition System, In-Vehicle Inspections, Distributor, Service Specifications, Tightening Torque, SSTs"
 ---
 
 <a id="ig-2"></a>
@@ -915,7 +915,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 </tbody>
 </table>
 
-## Ssts
+## SSTs
 
 <a id="ig000102-00000"></a>
 

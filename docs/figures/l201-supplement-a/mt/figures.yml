@@ -1,0 +1,44 @@
+- id: MT-P0086-F1
+  kind: figure
+  page: 86
+  box: [106, 296, 1597, 2221]
+  synthetic: true
+  mode: 1bit
+  angle: 0.139
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/mt/mt-p0086-f1.png
+- id: MT-P0087-F1
+  kind: table
+  page: 87
+  box: [197, 285, 1676, 1052]
+  synthetic: true
+  angle: -0.031
+  notes: [figure number not read; verify against the page]
+- id: MT-P0089-F1
+  kind: table
+  page: 89
+  box: [195, 295, 1674, 1983]
+  synthetic: true
+  angle: -0.022
+  notes: [figure number not read; verify against the page]
+- id: MT-P0090-F1
+  kind: table
+  page: 90
+  box: [107, 264, 1599, 1673]
+  synthetic: true
+  angle: 0.127
+  notes: [figure number not read; verify against the page]
+- id: MT-P0091-F1
+  kind: table
+  page: 91
+  box: [195, 261, 1677, 679]
+  synthetic: true
+  angle: -0.014
+  notes: [figure number not read; verify against the page]
+- id: MT-P0092-F1
+  kind: table
+  page: 92
+  box: [103, 292, 1598, 1258]
+  synthetic: true
+  angle: 0.198
+  notes: [figure number not read; verify against the page]

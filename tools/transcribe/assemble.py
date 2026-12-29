@@ -38,6 +38,8 @@ def _cap(part: str, small_ok: bool) -> str:
     core = part.strip("()[],:;")
     if core.upper() in KEEP or DOTTED_RE.match(core):
         return part.upper()
+    if core.upper().endswith("S") and core.upper()[:-1] in KEEP:
+        return part.upper().replace(core.upper(), core.upper()[:-1] + "s")
     if not core or any(ch.isdigit() for ch in core):
         return part
     low = part.lower()
@@ -139,10 +141,8 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
             if path is None:
                 # Detected as a table, found to be a figure: bring in the whole-frame crop.
                 frame = unit / "frames" / f"{old.lower()}.png"
-                fig_dir = next(DOCS.glob(f"figures/*/{unit.name.split('-')[-3]}"), None)
-                fig_dir = fig_dir or (
-                    DOCS / "figures" / unit.name.rsplit("-", 3)[0] / unit.name.split("-")[-3]
-                )
+                book, section = unit.name.rsplit("-", 3)[:2]
+                fig_dir = DOCS / "figures" / book / section
                 path = fig_dir / frame.name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes(frame.read_bytes())

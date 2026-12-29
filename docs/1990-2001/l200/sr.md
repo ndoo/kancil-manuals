@@ -1,7 +1,7 @@
 ---
 title: "Steering"
 sidebar_position: 16
-description: "Specifications, Service Instructions, Trouble Shooting, In-Vehicle Inspection, Steering Wheel, Steering Column, Steering Gear Assembly, Steering Gear, Inspection, Ssts, Service Specifications, Tightening Torques"
+description: "Specifications, Service Instructions, Trouble Shooting, In-Vehicle Inspection, Steering Wheel, Steering Column, Steering Gear Assembly, Steering Gear, Inspection, SSTs, Service Specifications, Tightening Torques"
 ---
 
 <a id="sr-2"></a>
@@ -709,7 +709,7 @@ Check the following sections and replace ant<!-- sic --> defective part.
 
 <a id="sr-23"></a>
 
-## Ssts
+## SSTs
 
 <a id="sr00070-00000"></a>
 

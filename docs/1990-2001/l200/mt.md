@@ -1750,7 +1750,7 @@ Check each component for wear, damage, deformation or flattened condition.
 
 ## Appendix
 
-### Ssts
+### SSTs
 
 <a id="mt00163-00000"></a>
 

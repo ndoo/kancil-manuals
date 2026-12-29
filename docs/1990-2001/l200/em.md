@@ -1,7 +1,7 @@
 ---
 title: "Engine Mechanicals"
 sidebar_position: 3
-description: "Abbreviation Codes, Engine Specifications, Engine Tune-Up, Inspection of Ignition Timing, Timing Belt, Cylinder Head, Cylinder Block, Tightening Torque for Main Components, Method Identify Strength Division of Bolts, Tightening Torque Table for General Standard Bolts & Nuts, Tightening Torque, Service Specifications, Ssts"
+description: "Abbreviation Codes, Engine Specifications, Engine Tune-Up, Inspection of Ignition Timing, Timing Belt, Cylinder Head, Cylinder Block, Tightening Torque for Main Components, Method Identify Strength Division of Bolts, Tightening Torque Table for General Standard Bolts & Nuts, Tightening Torque, Service Specifications, SSTs"
 ---
 
 <a id="em-2"></a>
@@ -5107,7 +5107,7 @@ The asterisked mark (\*) represents pitch conversion value.
 
 <a id="em-128"></a>
 
-## Ssts
+## SSTs
 
 <a id="em00513-00000"></a>
 

@@ -1,7 +1,7 @@
 ---
 title: "Brakes"
 sidebar_position: 15
-description: "Specifications, Service Instructions, Trouble Shooting, Trouble Shooting (Continued), Check and Adjustments, Air Bleeding of Brake System, Check and Adjustment of Parking Brake, Brake Pedal, Brake Booster & Master Cylinder, Brake Booster, Master Cylinder, Front Brake, Rear Brake, Parking Brake, Ssts, Service Specifications, Tightening Torques"
+description: "Specifications, Service Instructions, Trouble Shooting, Trouble Shooting (Continued), Check and Adjustments, Air Bleeding of Brake System, Check and Adjustment of Parking Brake, Brake Pedal, Brake Booster & Master Cylinder, Brake Booster, Master Cylinder, Front Brake, Rear Brake, Parking Brake, SSTs, Service Specifications, Tightening Torques"
 ---
 
 <a id="br-2"></a>
@@ -1369,7 +1369,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
 
 <a id="br-47"></a>
 
-## Ssts
+## SSTs
 
 <a id="br00140-00000"></a>
 
