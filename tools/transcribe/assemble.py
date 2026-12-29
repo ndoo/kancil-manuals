@@ -72,14 +72,40 @@ def describe(text: str) -> str:
     )
 
 
+REF_RE = re.compile(r"\[([^\]]+)\]\((?:\./)?([a-z0-9-]+\.md)?#([a-z0-9-]+)\)")
+
+
+def defer_links(text: str, target: Path) -> str:
+    """Turn a page reference whose target does not exist yet into text with a marker for relink.py."""
+
+    def check(m: re.Match) -> str:
+        label, file, anchor = m.groups()
+        other = target.parent / file if file else None
+        body = text if other is None else (other.read_text() if other.exists() else "")
+        if f'<a id="{anchor}"></a>' in body:
+            return m.group(0)
+        return f"{label}<!-- ref:{file or target.name}#{anchor} -->"
+
+    return REF_RE.sub(check, text)
+
+
 def assemble(unit: Path, target: Path, corrections: dict) -> None:
     manifest = yaml.safe_load((unit / "figures.yml").read_text())
-    text = "\n\n".join(p.read_text().strip() for p in sorted(unit.glob("part*.md"))) + "\n"
+    text = "\n\n".join(p.read_text().strip("\n").rstrip() for p in sorted(unit.glob("part*.md"))) + "\n"
     text = HEADING_RE.sub(lambda m: m.group(1) + title_case(HEADING_NO_RE.sub("", m.group(2))), text)
     ids = corrections.get("ids", {})
     kinds = corrections.get("kinds", {})
     drop = set(corrections.get("drop_cells", []))
     turns = corrections.get("rotate", {})
+
+    # Renames can chain (A takes the number B was misread as), so every file first moves aside.
+    for n, entry in enumerate(manifest):
+        if "file" in entry and ids.get(entry["id"], entry["id"]) != entry["id"]:
+            src = DOCS / entry["file"]
+            aside = src.with_name(f"renaming-{n}.png")
+            src.rename(aside)
+            text = text.replace(f"/{src.name})", f"/{aside.name})")
+            entry["file"] = str(aside.relative_to(DOCS))
 
     kept = []
     for entry in manifest:
@@ -147,8 +173,20 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
         entry.pop("book", None)
         kept.append(entry)
 
+    # An image no part refers to came from a page that is left out (cover, index) or a text-only cell.
+    for entry in list(kept):
+        for cell in [c for c in entry.get("cells", []) if f"/{Path(c['file']).name})" not in text]:
+            (DOCS / cell["file"]).unlink(missing_ok=True)
+            entry["cells"].remove(cell)
+            print("dropped unreferenced cell", cell["id"])
+        if "cells" in entry and not entry["cells"]:
+            del entry["cells"]
+        if "file" in entry and f"/{Path(entry['file']).name})" not in text:
+            (DOCS / entry["file"]).unlink(missing_ok=True)
+            kept.remove(entry)
+            print("dropped unreferenced figure", entry["id"], "page", entry["page"])
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(describe(text))
+    target.write_text(describe(defer_links(text, target)))
     files = [e["file"] for e in kept if "file" in e] + [c["file"] for e in kept for c in e.get("cells", [])]
     if files:
         fig_dir = (DOCS / files[0]).parent
@@ -166,13 +204,12 @@ if __name__ == "__main__":
     ap.add_argument("target", type=Path, help="section file under docs/")
     ap.add_argument("corrections", nargs="*", type=Path, help="JSON files from the reports")
     a = ap.parse_args()
-    merged: dict = {"ids": {}, "kinds": {}, "rotate": {}, "drop_cells": [], "missing": []}
-    for f in a.corrections:
+    merged: dict = {"ids": {}, "kinds": {}, "rotate": {}, "drop_cells": []}
+    for f in a.corrections or sorted(a.unit.glob("corr*.json")):
         data = json.loads(f.read_text())
         merged["ids"].update(data.get("ids", {}))
         merged["kinds"].update(data.get("kinds", {}))
         merged["rotate"].update(data.get("rotate", {}))
-        merged["missing"] += data.get("missing", [])
         merged["drop_cells"] += data.get("drop_cells", [])
     assemble(a.unit, a.target, merged)
-    print(a.target, "missing from manifest:", merged["missing"])
+    print(a.target)

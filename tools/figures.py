@@ -84,7 +84,9 @@ def _frame_angle(labels: np.ndarray, label: int, x: int, y: int, w: int, h: int)
     return float(np.degrees(np.arctan(np.mean(slopes))))
 
 
-def find_frames(page: np.ndarray, dpi: int) -> list[tuple[int, int, int, int, str, float]]:
+def find_frames(
+    page: np.ndarray, dpi: int, edge_min: float = EDGE_INK_MIN
+) -> list[tuple[int, int, int, int, str, float]]:
     scale = dpi / 316.0
     binary = (page < FRAME_INK).astype(np.uint8)
     count, labels, stats, _ = cv2.connectedComponentsWithStats(binary, connectivity=8)
@@ -98,12 +100,12 @@ def find_frames(page: np.ndarray, dpi: int) -> list[tuple[int, int, int, int, st
             continue
         # A tilted frame drifts off its bounding box in proportion to its size.
         reach = max(band, int(0.012 * max(w, h)))
-        if _edge_ink(binary, x, y, x + w, y + h, reach) < EDGE_INK_MIN:
+        if _edge_ink(binary, x, y, x + w, y + h, reach) < edge_min:
             # Ink touching the frame from outside inflates the bounding box.
             x, y, w, h = _snap(labels[y : y + h, x : x + w] == i, x, y, reach)
             if w < 300 * scale or h < 150 * scale:
                 continue
-            if _edge_ink(binary, x, y, x + w, y + h, reach) < EDGE_INK_MIN:
+            if _edge_ink(binary, x, y, x + w, y + h, reach) < edge_min:
                 continue
         across, down = _ruling_lines(binary, x, y, x + w, y + h)
         kind = "table" if across >= 2 or (across >= 1 and down >= 1) else "figure"
