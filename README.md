@@ -14,7 +14,7 @@ A section that is identical in both year ranges is published once, and the other
 The source manuals are page scans. Each page is cleaned, its diagrams are cut out, and its text is transcribed into Markdown, section by section.
 
 - Text, values, units and part numbers follow the printed manual, including its mistakes.
-- Page layout and pagination are dropped. The printed page codes (for example `EM-55`) remain as anchors, so page references inside the manual still work.
+- Page layout and pagination are dropped. Each printed page start keeps a hidden anchor named after its page code (for example `em-55`), so page references inside the manual still link to the right place.
 - Each diagram is cropped to its frame and saved as a greyscale PNG. Its printed figure number (for example `EM00218-99999`) is the file name and the image's alternative text, and is listed in the section's `figures.yml`.
 - A diagram is placed directly after the step it sat beside on the printed page.
 

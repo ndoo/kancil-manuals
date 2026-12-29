@@ -4,20 +4,6 @@ sidebar_position: 10
 description: "Components of Alternator, Charging System Circuit, Trouble Shooting, Description, Tools Required for Alternator Repair, In-Vehicle Inspection, Removal, Disassembly, Inspection, Assembly, Installation"
 ---
 
-<a id="ch-1"></a>
-
-- [Components of Alternator](#ch-2)
-- [Charging System Circuit](#ch-3)
-- [Trouble Shooting](#ch-3)
-- [Description](#ch-4)
-- [Tools Required for Alternator Repair](#ch-6)
-- [In-Vehicle Inspection](#ch-7)
-- [Removal](#ch-8)
-- [Disassembly](#ch-8)
-- [Inspection](#ch-9)
-- [Assembly](#ch-14)
-- [Installation](#ch-16)
-
 <a id="ch-2"></a>
 
 ## Components of Alternator
