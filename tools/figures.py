@@ -207,7 +207,8 @@ def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None
 
 # Frame stroke in pixels at each scan resolution, measured from the printed frames.
 BORDER_PX = {316: 6, 212: 5, 200: 5}
-FRINGE_PX = 2
+FRINGE_PX = 3
+FRINGE_KEEP_BELOW = 110
 
 
 def _run(profile: np.ndarray) -> int:
@@ -236,8 +237,13 @@ def frame_interior(page: np.ndarray, fig: Figure) -> tuple[np.ndarray, list[int]
     if r.size < 2 or c.size < 2:
         return page[y0:y1, x0:x1], []
     strokes = [_run(rows[r[0] :]), _run(rows[r[-1] :: -1]), _run(cols[c[0] :]), _run(cols[c[-1] :: -1])]
-    top, bottom, left, right = (t + FRINGE_PX for t in strokes)
-    return patch[r[0] + top : r[-1] + 1 - bottom, c[0] + left : c[-1] + 1 - right], strokes
+    top, bottom, left, right = strokes
+    inner = patch[r[0] + top : r[-1] + 1 - bottom, c[0] + left : c[-1] + 1 - right].copy()
+    # Clear the scanned frame's soft edge, but keep drawing ink that runs into the frame.
+    rim = np.ones(inner.shape, dtype=bool)
+    rim[FRINGE_PX:-FRINGE_PX, FRINGE_PX:-FRINGE_PX] = False
+    inner[rim & (inner > FRINGE_KEEP_BELOW)] = 255
+    return inner, strokes
 
 
 def crop(page: np.ndarray, fig: Figure) -> np.ndarray:
@@ -246,8 +252,7 @@ def crop(page: np.ndarray, fig: Figure) -> np.ndarray:
     if not strokes:
         return inner
     stroke = BORDER_PX[render.books()[fig.book]["dpi"]] if fig.book else round(float(np.median(strokes)))
-    white = cv2.copyMakeBorder(inner, *(FRINGE_PX,) * 4, cv2.BORDER_CONSTANT, value=255)
-    return cv2.copyMakeBorder(white, *(stroke,) * 4, cv2.BORDER_CONSTANT, value=0)
+    return cv2.copyMakeBorder(inner, *(stroke,) * 4, cv2.BORDER_CONSTANT, value=0)
 
 
 def as_dict(fig: Figure) -> dict:

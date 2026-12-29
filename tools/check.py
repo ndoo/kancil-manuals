@@ -62,7 +62,9 @@ def main() -> int:
         if not ((DOCS / f"{target}.md").exists() or (DOCS / target / "index.md").exists()):
             errors.append(f"redirects.json: target {r['to']} does not exist")
 
-    tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.split("\n")
+    tracked = subprocess.run(
+        ["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True
+    ).stdout.split("\n")
     for name in tracked:
         if name.lower().endswith(FORBIDDEN) or name.startswith(("work/", "review/")):
             errors.append(f"{name}: must not be tracked")
