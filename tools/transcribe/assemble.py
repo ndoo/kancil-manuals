@@ -56,6 +56,17 @@ def title_case(text: str) -> str:
     return " ".join(out)
 
 
+def describe(text: str) -> str:
+    """Put the printed contents list into the front matter, as the summary shown on index cards."""
+    if not text.startswith("---\n") or "\ndescription:" in text.split("\n---\n", 1)[0]:
+        return text
+    head, body = text.split("\n---\n", 1)
+    topics = [m.group(2) for m in LINK_ITEM_RE.finditer(body.split("\n#", 1)[0])]
+    if not topics:
+        return text
+    return f"{head}\ndescription: {json.dumps(', '.join(topics))}\n---\n{body}"
+
+
 def assemble(unit: Path, target: Path, corrections: dict) -> None:
     manifest = yaml.safe_load((unit / "figures.yml").read_text())
     text = "\n\n".join(p.read_text().strip() for p in sorted(unit.glob("part*.md"))) + "\n"
@@ -123,7 +134,7 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
         kept.append(entry)
 
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(text)
+    target.write_text(describe(text))
     files = [e["file"] for e in kept if "file" in e] + [c["file"] for e in kept for c in e.get("cells", [])]
     if files:
         fig_dir = (DOCS / files[0]).parent
