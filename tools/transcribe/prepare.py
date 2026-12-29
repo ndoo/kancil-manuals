@@ -62,7 +62,50 @@ def prepare(book: str, section: str, first: int, last: int) -> Path:
                     entry["cells"] = cells
             manifest.append(entry)
     (unit / "figures.yml").write_text(yaml.safe_dump(manifest, sort_keys=False, default_flow_style=None))
+    dedupe(unit)
     return unit
+
+
+def dedupe(unit: Path, remove_later: bool = False) -> list[str]:
+    """Give later figures that share a misread id a synthetic one, and crop each of them again.
+
+    With remove_later, the later entries are removed instead, for a unit whose transcribers already
+    reported them as missing.
+    """
+    book, section = unit.name.rsplit("-", 3)[:2]
+    path = unit / "figures.yml"
+    manifest = yaml.safe_load(path.read_text()) or []
+    seen: dict[str, int] = {}
+    changed = []
+    for entry in manifest:
+        seen[entry["id"]] = seen.get(entry["id"], 0) + 1
+    again = {i for i, n in seen.items() if n > 1}
+    first = set()
+    for n, entry in enumerate(list(manifest)):
+        if entry["id"] not in again:
+            continue
+        if entry["id"] in first and remove_later:
+            manifest.remove(entry)
+            changed.append(f"removed {entry['id']} p{entry['page']}")
+            continue
+        if entry["id"] in first:
+            entry["id"] = f"{section.upper()}-P{entry['page']:04d}-D{n}"
+            entry["synthetic"] = True
+            entry["notes"] = ["figure number read the same as another figure's; verify against the page"]
+        first.add(entry["id"]) if not entry.get("synthetic") else None
+        if entry["kind"] == "figure":
+            page = np.array(Image.open(clean.clean_to_file(book, entry["page"])))
+            fig = figures.Figure(
+                id=entry["id"], kind="figure", page=entry["page"], book=book, box=entry["box"],
+                id_text="", mode=entry["mode"], angle=entry["angle"],
+            )  # fmt: skip
+            out = render.ROOT / "docs" / "figures" / book / section / f"{entry['id'].lower()}.png"
+            figures.save_png(figures.render_figure(figures.crop(page, fig), fig.mode), out)
+            entry["file"] = str(out.relative_to(render.ROOT / "docs"))
+        changed.append(entry["id"])
+    if changed:
+        path.write_text(yaml.safe_dump(manifest, sort_keys=False, default_flow_style=None))
+    return changed
 
 
 if __name__ == "__main__":
