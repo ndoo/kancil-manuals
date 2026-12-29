@@ -76,14 +76,14 @@ The electromotive force generated in a coil is generally expressed by the follow
 
 ![CH00007-99999](../../figures/l200/ch/ch00007-99999.png)
 
-e = —N\*ΔΦ
+e = -N\*ΔΦ
 
 where,
 
 e : Induced electromotive force in coil (V)<br />
 N : Number of turns of wire in coil<br />
 ΔΦ : Rate of change in magnetic flux (Φ) per unit time<br />
-— : This means voltage is generated in such a direction<br />
+\- : This means voltage is generated in such a direction<br />
 : That the change is<!-- sic --> magnetic flux is prevented
 
 The magnetic flux increases in proportion to the current of the rotor coil. However, as the magnetic flux is reaching a saturation point, the increase of the magnetic flux is no longer proportional to the current.
@@ -214,7 +214,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
 ![CH00020-99999](../../figures/l200/ch/ch00020-99999.png)
 
-1. Disconnect the negative (—) terminal of the battery.
+1. Disconnect the negative (-) terminal of the battery.
 2. Remove the couplers for the : B, IG an<!-- sic --> L terminals of the alternator.
 3. Remove the alternator attaching bolts.
 4. Remove the V-belt.
@@ -588,4 +588,4 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
    ![CH00066-99999](../../figures/l200/ch/ch00066-99999.png)
 
 4. Install the : B wire and connector to the alternator.
-5. Reconnect the ground cable terminal to the negative (—) terminal of the battery.
+5. Reconnect the ground cable terminal to the negative (-) terminal of the battery.
