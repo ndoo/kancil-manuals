@@ -1,6 +1,7 @@
 ---
 title: "Lubrication System"
 sidebar_position: 7
+description: "Lubrication System Outline, SST, Service Specifications, Tightening Torques for Main Components"
 ---
 
 <a id="lu-1"></a>
