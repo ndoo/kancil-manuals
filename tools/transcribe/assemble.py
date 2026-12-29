@@ -29,7 +29,6 @@ KEEP = {
 HEADING_RE = re.compile(r"^(#{2,6} )(.+)$", re.MULTILINE)
 # Only some sections print numbers on their headings, so headings are stored without them.
 HEADING_NO_RE = re.compile(r"^(?:\d+\.|\(\d+\))\s+")
-LINK_ITEM_RE = re.compile(r"^(\s*- \[)([^\]]+)(\]\(#[^)]+\))$", re.MULTILINE)
 
 
 def _cap(part: str, small_ok: bool) -> str:
@@ -59,21 +58,17 @@ def title_case(text: str) -> str:
 
 
 def describe(text: str) -> str:
-    """Put the printed contents list into the front matter, as the summary shown on index cards."""
-    if not text.startswith("---\n") or "\ndescription:" in text.split("\n---\n", 1)[0]:
-        return text
+    """Put the section's main headings into the front matter, as the summary shown on index cards."""
     head, body = text.split("\n---\n", 1)
-    topics = [m.group(2) for m in LINK_ITEM_RE.finditer(body.split("\n#", 1)[0])]
-    if not topics:
-        return text
-    return f"{head}\ndescription: {json.dumps(', '.join(topics))}\n---\n{body}"
+    topics = re.findall(r"^## (.+)$", body, re.MULTILINE)
+    head = re.sub(r"\ndescription:.*", "", head)
+    return f"{head}\ndescription: {json.dumps(', '.join(topics))}\n---\n{body}" if topics else text
 
 
 def assemble(unit: Path, target: Path, corrections: dict) -> None:
     manifest = yaml.safe_load((unit / "figures.yml").read_text())
     text = "\n\n".join(p.read_text().strip() for p in sorted(unit.glob("part*.md"))) + "\n"
     text = HEADING_RE.sub(lambda m: m.group(1) + title_case(HEADING_NO_RE.sub("", m.group(2))), text)
-    text = LINK_ITEM_RE.sub(lambda m: m.group(1) + title_case(m.group(2)) + m.group(3), text)
     ids = corrections.get("ids", {})
     kinds = corrections.get("kinds", {})
     drop = set(corrections.get("drop_cells", []))

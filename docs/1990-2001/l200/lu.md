@@ -1,15 +1,8 @@
 ---
 title: "Lubrication System"
 sidebar_position: 7
-description: "Lubrication System Outline, SST, Service Specifications, Tightening Torques for Main Components"
+description: "Lubrication System Outline, Oil Strainer, Oil Level Gauge Guide & Gauge, Oil Pan, Engine Oil Pressure Switch, In-Vehicle Inspection, Engine Oil Change & Oil Filter Replacement, Replacement of Oil Pressure Switch, SST, Service Specifications, Tightening Torque for Main Components"
 ---
-
-<a id="lu-1"></a>
-
-- [Lubrication System Outline](#lu-2)
-- [SST](#lu-15)
-- [Service Specifications](#lu-15)
-- [Tightening Torques for Main Components](#lu-15)
 
 <a id="lu-2"></a>
 
