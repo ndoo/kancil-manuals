@@ -46,11 +46,12 @@ def _edge_ink(binary: np.ndarray, x0: int, y0: int, x1: int, y1: int, band: int)
     return min(float(e.mean()) for e in edges)
 
 
-def _ruling_lines(binary: np.ndarray, x0: int, y0: int, x1: int, y1: int) -> int:
-    """Count interior horizontal rules spanning the box: tables have several, figures none."""
-    inner = binary[y0 + 8 : y1 - 8, x0:x1]
+def _ruling_lines(binary: np.ndarray, x0: int, y0: int, x1: int, y1: int) -> tuple[int, int]:
+    """Count interior rules spanning the box, horizontal then vertical. Figures have none."""
+    inner = binary[y0 + 8 : y1 - 8, x0 + 8 : x1 - 8]
     rows = inner.mean(axis=1) > 0.9
-    return int(np.count_nonzero(np.diff(rows.astype(np.int8)) == 1))
+    cols = inner.mean(axis=0) > 0.9
+    return tuple(int(np.count_nonzero(np.diff(v.astype(np.int8)) == 1)) for v in (rows, cols))
 
 
 def _frame_angle(labels: np.ndarray, label: int, x: int, y: int, w: int, h: int) -> float:
@@ -82,7 +83,8 @@ def find_frames(page: np.ndarray, dpi: int) -> list[tuple[int, int, int, int, st
             continue
         if _edge_ink(binary, x, y, x + w, y + h, band) < EDGE_INK_MIN:
             continue
-        kind = "table" if _ruling_lines(binary, x, y, x + w, y + h) >= 2 else "figure"
+        across, down = _ruling_lines(binary, x, y, x + w, y + h)
+        kind = "table" if across >= 2 or (across >= 1 and down >= 1) else "figure"
         angle = _frame_angle(labels, i, x, y, w, h)
         frames.append((int(x), int(y), int(x + w), int(y + h), kind, angle))
     outer = []
@@ -207,7 +209,8 @@ def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None
 
 # Frame stroke in pixels at each scan resolution, measured from the printed frames.
 BORDER_PX = {316: 6, 212: 5, 200: 5}
-FRINGE_PX = 2
+FRINGE_PX = 3
+FRINGE_KEEP_BELOW = 110
 
 
 def _run(profile: np.ndarray) -> int:
@@ -236,8 +239,13 @@ def frame_interior(page: np.ndarray, fig: Figure) -> tuple[np.ndarray, list[int]
     if r.size < 2 or c.size < 2:
         return page[y0:y1, x0:x1], []
     strokes = [_run(rows[r[0] :]), _run(rows[r[-1] :: -1]), _run(cols[c[0] :]), _run(cols[c[-1] :: -1])]
-    top, bottom, left, right = (t + FRINGE_PX for t in strokes)
-    return patch[r[0] + top : r[-1] + 1 - bottom, c[0] + left : c[-1] + 1 - right], strokes
+    top, bottom, left, right = strokes
+    inner = patch[r[0] + top : r[-1] + 1 - bottom, c[0] + left : c[-1] + 1 - right].copy()
+    # Clear the scanned frame's soft edge, but keep drawing ink that runs into the frame.
+    rim = np.ones(inner.shape, dtype=bool)
+    rim[FRINGE_PX:-FRINGE_PX, FRINGE_PX:-FRINGE_PX] = False
+    inner[rim & (inner > FRINGE_KEEP_BELOW)] = 255
+    return inner, strokes
 
 
 def crop(page: np.ndarray, fig: Figure) -> np.ndarray:
@@ -246,8 +254,67 @@ def crop(page: np.ndarray, fig: Figure) -> np.ndarray:
     if not strokes:
         return inner
     stroke = BORDER_PX[render.books()[fig.book]["dpi"]] if fig.book else round(float(np.median(strokes)))
-    white = cv2.copyMakeBorder(inner, *(FRINGE_PX,) * 4, cv2.BORDER_CONSTANT, value=255)
-    return cv2.copyMakeBorder(white, *(stroke,) * 4, cv2.BORDER_CONSTANT, value=0)
+    return cv2.copyMakeBorder(inner, *(stroke,) * 4, cv2.BORDER_CONSTANT, value=0)
+
+
+def _bands(lines: np.ndarray) -> list[tuple[int, int]]:
+    """Spans between ruling lines along one axis, given a boolean is-rule profile."""
+    spans, start = [], 0
+    for i, rule in enumerate(lines):
+        if rule:
+            if i > start:
+                spans.append((start, i))
+            start = i + 1
+    if len(lines) > start:
+        spans.append((start, len(lines)))
+    return [s for s in spans if s[1] - s[0] > 12]
+
+
+def image_cells(page: np.ndarray, fig: Figure) -> list[tuple[int, int, np.ndarray]]:
+    """Cells of a ruled table that hold a drawing: (row, column, crop), numbered from 1.
+
+    Text glyphs are small connected shapes; a drawing has at least one shape far larger than a
+    line of text.
+    """
+    inner, strokes = frame_interior(page, fig)
+    if not strokes:
+        return []
+    scale = render.books()[fig.book]["dpi"] / 316.0
+    ink = inner < FRAME_INK
+    rows = _bands(ink.mean(axis=1) > 0.9)
+    found = []
+    for r, (y0, y1) in enumerate(rows, start=1):
+        cols = _bands(ink[y0:y1].mean(axis=0) > 0.9)
+        for c, (x0, x1) in enumerate(cols, start=1):
+            cell = inner[y0 + 3 : y1 - 3, x0 + 3 : x1 - 3]
+            mask = (cell < 200).astype(np.uint8)
+            # Thin drawing lines scan faint and broken; closing joins them, text lines stay apart.
+            joined = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
+            count, _, stats, _ = cv2.connectedComponentsWithStats(joined, connectivity=8)
+            big = [
+                i
+                for i in range(1, count)
+                if stats[i, cv2.CC_STAT_WIDTH] > 80 * scale and stats[i, cv2.CC_STAT_HEIGHT] > 125 * scale
+            ]
+            if not big:
+                continue
+            ys, xs = np.nonzero(mask)
+            pad = int(12 * scale)
+            found.append(
+                (
+                    r,
+                    c,
+                    cell[
+                        max(0, ys.min() - pad) : ys.max() + 1 + pad,
+                        max(0, xs.min() - pad) : xs.max() + 1 + pad,
+                    ],
+                )
+            )
+    return found
+
+
+def cell_id(fig_id: str, row: int, col: int) -> str:
+    return f"{fig_id}-R{row}C{col}"
 
 
 def as_dict(fig: Figure) -> dict:

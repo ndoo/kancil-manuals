@@ -37,12 +37,29 @@ def prepare(book: str, section: str, first: int, last: int) -> Path:
         )
         for fig in figures.detect(book, page_no, page, section):
             entry = figures.as_dict(fig)
+            whole = figures.render_figure(figures.crop(page, fig), fig.mode)
             if fig.kind == "figure":
-                crop = figures.crop(page, fig)
-                img = figures.render_figure(crop, fig.mode)
                 path = fig_dir / f"{fig.id.lower()}.png"
-                figures.save_png(img, path)
+                figures.save_png(whole, path)
                 entry["file"] = str(path.relative_to(render.ROOT / "docs"))
+            else:
+                # Kept outside docs/ in case the transcriber finds this is a figure after all.
+                figures.save_png(whole, unit / "frames" / f"{fig.id.lower()}.png")
+                cells = []
+                for row, col, cell in figures.image_cells(page, fig):
+                    cid = figures.cell_id(fig.id, row, col)
+                    path = fig_dir / f"{cid.lower()}.png"
+                    figures.save_png(figures.render_figure(cell, fig.mode), path)
+                    cells.append(
+                        {
+                            "id": cid,
+                            "row": row,
+                            "col": col,
+                            "file": str(path.relative_to(render.ROOT / "docs")),
+                        }
+                    )
+                if cells:
+                    entry["cells"] = cells
             manifest.append(entry)
     (unit / "figures.yml").write_text(yaml.safe_dump(manifest, sort_keys=False, default_flow_style=None))
     return unit
