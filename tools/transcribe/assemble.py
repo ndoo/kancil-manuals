@@ -72,6 +72,23 @@ def describe(text: str) -> str:
     )
 
 
+REF_RE = re.compile(r"\[([^\]]+)\]\((?:\./)?([a-z0-9-]+\.md)?#([a-z0-9-]+)\)")
+
+
+def defer_links(text: str, target: Path) -> str:
+    """Turn a page reference whose target does not exist yet into text with a marker for relink.py."""
+
+    def check(m: re.Match) -> str:
+        label, file, anchor = m.groups()
+        other = target.parent / file if file else None
+        body = text if other is None else (other.read_text() if other.exists() else "")
+        if f'<a id="{anchor}"></a>' in body:
+            return m.group(0)
+        return f"{label}<!-- ref:{file or target.name}#{anchor} -->"
+
+    return REF_RE.sub(check, text)
+
+
 def assemble(unit: Path, target: Path, corrections: dict) -> None:
     manifest = yaml.safe_load((unit / "figures.yml").read_text())
     text = "\n\n".join(p.read_text().strip() for p in sorted(unit.glob("part*.md"))) + "\n"
@@ -148,7 +165,7 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
         kept.append(entry)
 
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(describe(text))
+    target.write_text(describe(defer_links(text, target)))
     files = [e["file"] for e in kept if "file" in e] + [c["file"] for e in kept for c in e.get("cells", [])]
     if files:
         fig_dir = (DOCS / files[0]).parent
@@ -166,13 +183,12 @@ if __name__ == "__main__":
     ap.add_argument("target", type=Path, help="section file under docs/")
     ap.add_argument("corrections", nargs="*", type=Path, help="JSON files from the reports")
     a = ap.parse_args()
-    merged: dict = {"ids": {}, "kinds": {}, "rotate": {}, "drop_cells": [], "missing": []}
-    for f in a.corrections:
+    merged: dict = {"ids": {}, "kinds": {}, "rotate": {}, "drop_cells": []}
+    for f in a.corrections or sorted(a.unit.glob("corr*.json")):
         data = json.loads(f.read_text())
         merged["ids"].update(data.get("ids", {}))
         merged["kinds"].update(data.get("kinds", {}))
         merged["rotate"].update(data.get("rotate", {}))
-        merged["missing"] += data.get("missing", [])
         merged["drop_cells"] += data.get("drop_cells", [])
     assemble(a.unit, a.target, merged)
-    print(a.target, "missing from manifest:", merged["missing"])
+    print(a.target)

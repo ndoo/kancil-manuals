@@ -73,12 +73,6 @@ References in the text such as "See page EM-55" become links: `[EM-55](#em-55)`,
 
 ## Report
 
-Reply with a short report: pages covered, figures placed, uncertain readings (page code, location, what you see), values that are legible but look wrong in the print, and anything on the pages that the conventions do not cover.
+`tools/transcribe/PROMPT.md` says which files to write and how to report: the part, a corrections file and a short report.
 
-Finish with one fenced `json` block listing manifest corrections, empty lists when there are none:
-
-```json
-{"ids": {"LU06002-99999": "LU00002-99999"}, "kinds": {"LU-P0276-F1": "table"}, "missing": []}
-```
-
-Add `"rotate": {"HW00009-99999": 90}` for a figure whose labels are printed sideways (read from the bottom of the page upwards), so it is turned upright. `ids` maps a manifest id to the number printed on the page (use `null` when nothing is printed). `kinds` maps a manifest id to its correct kind. Add `"drop_cells": ["LU00048-00000-R1C2"]` for any listed cell image that turns out to hold only text; transcribe that text and leave the image unreferenced.
+`ids` maps a manifest id to the number printed on the page (use `null` when nothing is printed). `kinds` maps a manifest id to its correct kind. `drop_cells` lists any cell image that turns out to hold only text; transcribe that text and leave the image unreferenced. `rotate` names a figure whose labels are printed sideways (read from the bottom of the page upwards) with the value `90`, so it is turned upright.
