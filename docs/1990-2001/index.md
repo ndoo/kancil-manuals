@@ -35,3 +35,21 @@ The base service manual for the L200, in 19 sections.
 | HW | [Harness & Wiring Diagram](l200/hw.md) |
 
 All of its sections are transcribed.
+
+## Service Manual Supplement L201
+
+The supplement for L201 models with the ED-10 engine, published in July 2001, in 9 sections. It gives the specifications and procedures that differ from the L200 manual, so each section is read together with the L200 section of the same code.
+
+| Code | Section |
+|---|---|
+| GI | [General Information](l201-supplement/gi.md) |
+| EM | [Engine Mechanical](l201-supplement/em.md) |
+| EC | [Emission Control System](l201-supplement/ec.md) |
+| FU | [Fuel System](l201-supplement/fu.md) |
+| IG | [Ignition System](l201-supplement/ig.md) |
+| CL | [Clutch](l201-supplement/cl.md) |
+| MT | [Manual Transmission](l201-supplement/mt.md) |
+| FS | [Front Axle & Suspension](l201-supplement/fs.md) |
+| HW | [Harness Wiring](l201-supplement/hw.md) |
+
+All of its sections are transcribed.

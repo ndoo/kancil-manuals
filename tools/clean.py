@@ -31,6 +31,7 @@ BLACK_GAMMA = 2.5
 BLACK_IN = 40
 
 DITHER_THRESHOLD = 150
+SPECKLE_AREA = 2
 
 
 def _template_path(book: str) -> Path:
@@ -158,6 +159,19 @@ def levels(page: np.ndarray) -> np.ndarray:
     return np.clip(out, 0, 255).astype(np.uint8)
 
 
+def despeckle(page: np.ndarray, largest: int = SPECKLE_AREA) -> np.ndarray:
+    """Flip ink and paper specks of up to `largest` pixels in a bilevel page."""
+    out = page.copy()
+    for value in (0, 255):
+        _, labels, stats, _ = cv2.connectedComponentsWithStats(
+            (out == value).astype(np.uint8), connectivity=8
+        )
+        small = stats[:, cv2.CC_STAT_AREA] <= largest
+        small[0] = False
+        out[small[labels]] = 255 - value
+    return out
+
+
 def clean(book: str, page_no: int) -> np.ndarray:
     """Return the cleaned greyscale page (white 255, ink 0)."""
     scan = render.books()[book]["scan"]
@@ -165,7 +179,7 @@ def clean(book: str, page_no: int) -> np.ndarray:
     if scan == "ccitt200":
         return rotate(page, deskew_angle(page))
     if scan == "dither212":
-        page = np.where(page < DITHER_THRESHOLD, 0, 255).astype(np.uint8)
+        page = despeckle(np.where(page < DITHER_THRESHOLD, 0, 255).astype(np.uint8))
         return rotate(page, deskew_angle(page))
     page = remove_watermark(page, watermark_gain(book))
     page = rotate(page, deskew_angle(page))

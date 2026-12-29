@@ -1,0 +1,49 @@
+- id: CL-P0082-F1
+  kind: figure
+  page: 82
+  box: [111, 344, 1603, 1415]
+  synthetic: true
+  mode: 1bit
+  angle: 0.148
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/cl/cl-p0082-f1.png
+- id: CL-P0082-F2
+  kind: table
+  page: 82
+  box: [111, 1497, 1601, 2230]
+  synthetic: true
+  angle: 0.112
+  notes: [figure number not read; verify against the page]
+- id: CL-P0083-F1
+  kind: table
+  page: 83
+  box: [194, 287, 1678, 1151]
+  synthetic: true
+  angle: 0.014
+  notes: [figure number not read; verify against the page]
+- id: CL-P0083-F2
+  kind: table
+  page: 83
+  box: [194, 1212, 1678, 1671]
+  synthetic: true
+  mode: 1bit
+  angle: -0.026
+  notes: [figure number not read; verify against the page]
+  cells:
+  - {id: CL-P0083-F2-R2C1, row: 2, col: 1, file: figures/l201-supplement-a/cl/cl-p0083-f2-r2c1.png}
+  - {id: CL-P0083-F2-R3C1, row: 3, col: 1, file: figures/l201-supplement-a/cl/cl-p0083-f2-r3c1.png}
+  - {id: CL-P0083-F2-R4C1, row: 4, col: 1, file: figures/l201-supplement-a/cl/cl-p0083-f2-r4c1.png}
+- id: CL-P0083-F3
+  kind: table
+  page: 83
+  box: [198, 1733, 1677, 2218]
+  synthetic: true
+  angle: -0.012
+  notes: [figure number not read; verify against the page]
+- id: CL-P0084-F1
+  kind: table
+  page: 84
+  box: [96, 288, 1599, 749]
+  synthetic: true
+  angle: -0.045
+  notes: [figure number not read; verify against the page]

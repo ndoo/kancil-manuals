@@ -1,0 +1,114 @@
+- id: FU-P0062-F1
+  kind: figure
+  page: 62
+  box: [103, 295, 1598, 2222]
+  synthetic: true
+  mode: 1bit
+  angle: 0.062
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0062-f1.png
+- id: FU-P0063-F1
+  kind: table
+  page: 63
+  box: [201, 295, 1682, 880]
+  synthetic: true
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+- id: FU-P0064-F1
+  kind: figure
+  page: 64
+  box: [1036, 230, 1600, 606]
+  synthetic: true
+  mode: 1bit
+  angle: 0.143
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0064-f1.png
+- id: FU-P0064-F2
+  kind: figure
+  page: 64
+  box: [1040, 1441, 1597, 1812]
+  synthetic: true
+  mode: 1bit
+  angle: 0.072
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0064-f2.png
+- id: FU-P0064-F3
+  kind: figure
+  page: 64
+  box: [1041, 1844, 1598, 2220]
+  synthetic: true
+  mode: 1bit
+  angle: 0.106
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0064-f3.png
+- id: FU-P0065-F1
+  kind: figure
+  page: 65
+  box: [1111, 228, 1674, 605]
+  synthetic: true
+  mode: 1bit
+  angle: 0.079
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0065-f1.png
+- id: FU-P0065-F2
+  kind: figure
+  page: 65
+  box: [1114, 634, 1674, 1003]
+  synthetic: true
+  mode: 1bit
+  angle: 0.013
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0065-f2.png
+- id: FU-P0066-F1
+  kind: figure
+  page: 66
+  box: [103, 290, 1595, 1010]
+  synthetic: true
+  mode: 1bit
+  angle: 0.134
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0066-f1.png
+- id: FU-P0066-F2
+  kind: figure
+  page: 66
+  box: [1033, 1043, 1592, 1412]
+  synthetic: true
+  mode: 1bit
+  angle: 0.065
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0066-f2.png
+- id: FU-P0066-F3
+  kind: figure
+  page: 66
+  box: [1035, 1445, 1592, 1816]
+  synthetic: true
+  mode: 1bit
+  angle: 0.021
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0066-f3.png
+- id: FU-P0066-F4
+  kind: figure
+  page: 66
+  box: [1036, 1848, 1593, 2224]
+  synthetic: true
+  mode: 1bit
+  angle: 0.023
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-a/fu/fu-p0066-f4.png
+- id: FU-P0067-F1
+  kind: table
+  page: 67
+  box: [195, 288, 1675, 842]
+  synthetic: true
+  mode: 1bit
+  angle: 0.032
+  notes: [figure number not read; verify against the page]
+  cells:
+  - {id: FU-P0067-F1-R2C1, row: 2, col: 1, file: figures/l201-supplement-a/fu/fu-p0067-f1-r2c1.png}
+  - {id: FU-P0067-F1-R3C1, row: 3, col: 1, file: figures/l201-supplement-a/fu/fu-p0067-f1-r3c1.png}
+- id: FU-P0067-F2
+  kind: table
+  page: 67
+  box: [199, 1111, 1675, 2003]
+  synthetic: true
+  angle: -0.016

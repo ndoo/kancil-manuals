@@ -180,7 +180,7 @@ In this way, the throttle valve closes gradually and the engine revolution speed
 
 ## Appendix
 
-### Ssts
+### SSTs
 
 <a id="ec00023-99999"></a>
 

@@ -22,7 +22,7 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 ## Figures
 
 - A figure is cropped inside its printed frame, rotated square to that frame, and given a redrawn black border of fixed width. The printed figure number stays out of the image.
-- The printed figure number must survive in three places: the file name (lower case), the image's alt text, and the section's `figures.yml`. Never drop or invent one. A figure with no readable number gets a synthetic id and a note, and a person or transcriber then reads the number from the page.
+- The printed figure number must survive in three places: the file name (lower case), the image's alt text, and the section's `figures.yml`. Never drop or invent one. A figure with no readable number gets a synthetic id and a note, and a person or transcriber then reads the number from the page. Where the book prints no number under a frame, as in the L201 supplement, the synthetic id stays as the figure's id (`EM-P0030-F1`, or `EM-P0044-M1` for a drawing added by hand).
 - A diagram printed sideways is turned 90° clockwise so its labels read upright, and its `figures.yml` entry records `rotate: 90`.
 - A frame the detector cannot find is placed by hand in `data/frames.yml`. Use it for single pages, and fix the detector when a whole class of frame is missed.
 - Figure numbers have the form `EM00218-99999`: two section letters, five digits, a dash, five digits.
