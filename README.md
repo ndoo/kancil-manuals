@@ -25,7 +25,7 @@ Sections are added as they are transcribed and checked, so the site is incomplet
 | Path | Contents |
 |---|---|
 | `docs/` | The manual: Markdown sections and `figures/` |
-| `data/` | Book list, chapter map and redirects |
+| `data/` | Book list, chapter map, hand-placed frames and redirects |
 | `tools/` | Python pipeline that renders, cleans, crops and prepares pages for transcription |
 | `src/`, `docusaurus.config.js`, `sidebars.js` | Docusaurus site |
 

@@ -12,9 +12,11 @@ import sys
 from pathlib import Path
 
 import yaml
+from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+import figures
 import render
 
 DOCS = render.ROOT / "docs"
@@ -26,6 +28,7 @@ KEEP = {
     "RH", "FR", "RR", "ABS", "SRS", "DTC", "MIL", "A/C", "LLC", "ATF", "EF", "ED", "DE", "L200", "L201",
     "D18A", "RHD", "LHD", "CL", "EL", "DL",
 }  # fmt: skip
+DOTTED_RE = re.compile(r"^(?:[A-Za-z]\.){2,}$")
 HEADING_RE = re.compile(r"^(#{2,6} )(.+)$", re.MULTILINE)
 # Only some sections print numbers on their headings, so headings are stored without them.
 HEADING_NO_RE = re.compile(r"^(?:\d+\.|\(\d+\))\s+")
@@ -33,7 +36,7 @@ HEADING_NO_RE = re.compile(r"^(?:\d+\.|\(\d+\))\s+")
 
 def _cap(part: str, small_ok: bool) -> str:
     core = part.strip("()[],:;")
-    if core.upper() in KEEP:
+    if core.upper() in KEEP or DOTTED_RE.match(core):
         return part.upper()
     if not core or any(ch.isdigit() for ch in core):
         return part
@@ -62,7 +65,11 @@ def describe(text: str) -> str:
     head, body = text.split("\n---\n", 1)
     topics = re.findall(r"^## (.+)$", body, re.MULTILINE)
     head = re.sub(r"\ndescription:.*", "", head)
-    return f"{head}\ndescription: {json.dumps(', '.join(topics))}\n---\n{body}" if topics else text
+    return (
+        f"{head}\ndescription: {json.dumps(', '.join(topics), ensure_ascii=False)}\n---\n{body}"
+        if topics
+        else text
+    )
 
 
 def assemble(unit: Path, target: Path, corrections: dict) -> None:
@@ -72,6 +79,7 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
     ids = corrections.get("ids", {})
     kinds = corrections.get("kinds", {})
     drop = set(corrections.get("drop_cells", []))
+    turns = corrections.get("rotate", {})
 
     kept = []
     for entry in manifest:
@@ -120,6 +128,15 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
                 path.rename(renamed)
                 text = text.replace(f"/{path.name})", f"/{renamed.name})")
                 entry["file"] = str(renamed.relative_to(DOCS))
+            turn = turns.get(old) or turns.get(new)
+            if turn:
+                # Clockwise, so a diagram printed sideways reads upright.
+                upright = Image.open(DOCS / entry["file"]).rotate(-turn, expand=True)
+                figures.save_png(upright, DOCS / entry["file"])
+                entry["rotate"] = turn
+        if new is None and "file" not in entry and "cells" not in entry:
+            # A second block of a table already listed under its printed number.
+            continue
         entry["kind"] = kind
         if new:
             entry["id"] = new
@@ -149,11 +166,12 @@ if __name__ == "__main__":
     ap.add_argument("target", type=Path, help="section file under docs/")
     ap.add_argument("corrections", nargs="*", type=Path, help="JSON files from the reports")
     a = ap.parse_args()
-    merged: dict = {"ids": {}, "kinds": {}, "drop_cells": [], "missing": []}
+    merged: dict = {"ids": {}, "kinds": {}, "rotate": {}, "drop_cells": [], "missing": []}
     for f in a.corrections:
         data = json.loads(f.read_text())
         merged["ids"].update(data.get("ids", {}))
         merged["kinds"].update(data.get("kinds", {}))
+        merged["rotate"].update(data.get("rotate", {}))
         merged["missing"] += data.get("missing", [])
         merged["drop_cells"] += data.get("drop_cells", [])
     assemble(a.unit, a.target, merged)

@@ -7,11 +7,13 @@ raster and recorded as the figure id (filename, alt text, manifest entry).
 import re
 import subprocess
 from dataclasses import asdict, dataclass, field
+from functools import cache
 
 import cv2
 import numpy as np
 import pytesseract
 import render
+import yaml
 from PIL import Image
 
 ID_RE = re.compile(r"^[A-Z]{2}\d{5}-\d{5}$")
@@ -195,6 +197,32 @@ def save_png(img: Image.Image, path) -> int:
 SUFFIXES = ("99999", "00000")
 
 
+@cache
+def manual_frames() -> dict:
+    path = render.ROOT / "data" / "frames.yml"
+    return yaml.safe_load(path.read_text()) if path.exists() else {}
+
+
+def _overlaps(a: tuple, b: tuple) -> bool:
+    w = min(a[2], b[2]) - max(a[0], b[0])
+    h = min(a[3], b[3]) - max(a[1], b[1])
+    return w > 0 and h > 0 and w * h > 0.5 * (a[2] - a[0]) * (a[3] - a[1])
+
+
+def _tilt(page: np.ndarray, box: tuple) -> float:
+    """Angle at which the frame's lines are sharpest, for a frame placed by hand."""
+    x0, y0, x1, y1 = box
+    patch = (page[max(0, y0 - 24) : y1 + 24, max(0, x0 - 24) : x1 + 24] < FRAME_INK).astype(np.uint8) * 255
+    h, w = patch.shape
+
+    def sharpness(angle: float) -> float:
+        m = cv2.getRotationMatrix2D((w / 2, h / 2), angle, 1.0)
+        ink = cv2.warpAffine(patch, m, (w, h), flags=cv2.INTER_LINEAR) > 127
+        return float(ink.mean(axis=0).max() + ink.mean(axis=1).max())
+
+    return round(float(max(np.arange(-0.6, 0.61, 0.02), key=sharpness)), 3)
+
+
 def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None) -> list[Figure]:
     cfg = render.books()[book]
     dpi = cfg["dpi"]
@@ -202,7 +230,12 @@ def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None
     mode = "grey9" if cfg["scan"] == "grey316" else "1bit"
     out = []
     n = 0
-    for x0, y0, x1, y1, kind, angle in find_frames(page, dpi):
+    frames = find_frames(page, dpi)
+    for extra in manual_frames().get(book, {}).get(page_no, []):
+        box = tuple(extra["box"])
+        frames = [f for f in frames if not _overlaps(f[:4], box)]
+        frames.append((*box, extra["kind"], _tilt(page, box)))
+    for x0, y0, x1, y1, kind, angle in sorted(frames, key=lambda f: (f[1], f[0])):
         fig_id, raw, exact = read_id(page, (x0, y0, x1, y1), dpi, section)
         fig = Figure(
             id=fig_id,
