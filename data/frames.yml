@@ -1,0 +1,4 @@
+# Frames the detector cannot find, as [left, top, right, bottom] in page pixels, frame lines included.
+l200:
+  661: [{box: [240, 451, 2368, 3323], kind: figure}]
+  671: [{box: [339, 235, 2478, 3379], kind: figure}]

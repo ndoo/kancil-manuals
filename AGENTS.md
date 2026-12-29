@@ -5,6 +5,7 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 ## Content
 
 - Text, values, units and part numbers follow the printed manual, including its mistakes. A misspelling keeps a hidden `<!-- sic -->` comment after the word. Dated spellings the manual uses on purpose, such as "Trouble Shooting", carry no marker.
+- Part numbers are the exception to exact punctuation: they are written with plain hyphens and no spaces (`82141-87206-000`), so they can be searched and copied.
 - When a reading looks wrong, check it against the original page scan before changing anything. The scan decides.
 - Page layout and pagination are dropped. One file holds one section, filed as `docs/<year range>/<book>/<section code>.md`.
 - The year ranges are `1990-2001` and `2002-2009`. A section that is identical in both is published once under 1990-2001 with a redirect from the other. A section with any difference, however small, is published in full under both.
@@ -22,6 +23,8 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 
 - A figure is cropped inside its printed frame, rotated square to that frame, and given a redrawn black border of fixed width. The printed figure number stays out of the image.
 - The printed figure number must survive in three places: the file name (lower case), the image's alt text, and the section's `figures.yml`. Never drop or invent one. A figure with no readable number gets a synthetic id and a note, and a person or transcriber then reads the number from the page.
+- A diagram printed sideways is turned 90° clockwise so its labels read upright, and its `figures.yml` entry records `rotate: 90`.
+- A frame the detector cannot find is placed by hand in `data/frames.yml`. Use it for single pages, and fix the detector when a whole class of frame is missed.
 - Figure numbers have the form `EM00218-99999`: two section letters, five digits, a dash, five digits.
 - A figure sits directly after the step it was printed beside, inside that step's list item.
 - Greyscale scans are saved as 9-level greyscale PNG, which holds an exact 50% grey. Bilevel sources are saved as 1-bit PNG. All PNGs go through `oxipng`.

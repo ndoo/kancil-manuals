@@ -30,7 +30,15 @@ These rules apply to every section file under `docs/`. The aim is the printed ma
 
   Use `:::note[NOTE]`, `:::caution[CAUTION]`, `:::warning[WARNING]`.
 - A minus or polarity sign is a plain hyphen (`(-)`, `-N`), whatever length of dash the print uses.
+- Part numbers are written with plain hyphens and no spaces (`82141-87206-000`), even where the print spaces them out or uses a longer dash.
 - Special tool lines stay as printed, for example `SST: 09202-87002-000`, each number on its own line.
+
+## Wiring pages
+
+- A full-page diagram is one figure. Transcribe the title printed with it as the heading, and leave the labels inside the drawing to the image.
+- A connection table that continues in a second block beside or below the first, with the same column headings, is one table: join the blocks in reading order.
+- Keep terminal codes, wire sizes and wire colours character for character (`0.5`, `W-B`, `Z61`). These are the values readers search for.
+- Keep a table's two-level column headings (`From` / `To` over `Location` / `Terminal`) by writing the table in HTML with `colspan`.
 
 ## Page codes
 
@@ -73,4 +81,4 @@ Finish with one fenced `json` block listing manifest corrections, empty lists wh
 {"ids": {"LU06002-99999": "LU00002-99999"}, "kinds": {"LU-P0276-F1": "table"}, "missing": []}
 ```
 
-`ids` maps a manifest id to the number printed on the page (use `null` when nothing is printed). `kinds` maps a manifest id to its correct kind. Add `"drop_cells": ["LU00048-00000-R1C2"]` for any listed cell image that turns out to hold only text; transcribe that text and leave the image unreferenced.
+Add `"rotate": {"HW00009-99999": 90}` for a figure whose labels are printed sideways (read from the bottom of the page upwards), so it is turned upright. `ids` maps a manifest id to the number printed on the page (use `null` when nothing is printed). `kinds` maps a manifest id to its correct kind. Add `"drop_cells": ["LU00048-00000-R1C2"]` for any listed cell image that turns out to hold only text; transcribe that text and leave the image unreferenced.
