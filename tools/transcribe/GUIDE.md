@@ -29,6 +29,7 @@ These rules apply to every section file under `docs/`. The aim is the printed ma
   ```
 
   Use `:::note[NOTE]`, `:::caution[CAUTION]`, `:::warning[WARNING]`.
+- A minus or polarity sign is a plain hyphen (`(-)`, `-N`), whatever length of dash the print uses.
 - Special tool lines stay as printed, for example `SST: 09202-87002-000`, each number on its own line.
 
 ## Page codes
