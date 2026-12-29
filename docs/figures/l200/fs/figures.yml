@@ -1,0 +1,933 @@
+- id: FS00002-99999
+  kind: figure
+  page: 414
+  box: [205, 522, 2372, 2105]
+  mode: grey9
+  angle: 0.026
+  file: figures/l200/fs/fs00002-99999.png
+- id: FS00003-99999
+  kind: figure
+  page: 414
+  box: [1528, 2152, 2366, 2704]
+  mode: grey9
+  angle: 0.137
+  file: figures/l200/fs/fs00003-99999.png
+- id: FS00004-99999
+  kind: figure
+  page: 414
+  box: [1528, 2746, 2366, 3292]
+  mode: grey9
+  angle: 0.078
+  file: figures/l200/fs/fs00004-99999.png
+- id: FS00005-99999
+  kind: figure
+  page: 415
+  box: [1680, 325, 2520, 879]
+  mode: grey9
+  angle: -0.114
+  file: figures/l200/fs/fs00005-99999.png
+- id: FS00006-99999
+  kind: figure
+  page: 415
+  box: [1679, 926, 2520, 1480]
+  mode: grey9
+  angle: -0.12
+  file: figures/l200/fs/fs00006-99999.png
+- id: FS00007-99999
+  kind: figure
+  page: 415
+  box: [1679, 1529, 2520, 2082]
+  mode: grey9
+  angle: 0.053
+  file: figures/l200/fs/fs00007-99999.png
+- id: FS00008-99999
+  kind: figure
+  page: 415
+  box: [1680, 2129, 2521, 2676]
+  mode: grey9
+  angle: -0.011
+  file: figures/l200/fs/fs00008-99999.png
+- id: FS00009-99999
+  kind: figure
+  page: 415
+  box: [1680, 2718, 2522, 3269]
+  mode: grey9
+  angle: -0.058
+  file: figures/l200/fs/fs00009-99999.png
+- id: FS00010-99999
+  kind: figure
+  page: 416
+  box: [1523, 321, 2369, 883]
+  mode: grey9
+  angle: -0.223
+  file: figures/l200/fs/fs00010-99999.png
+- id: FS00011-99999
+  kind: figure
+  page: 416
+  box: [195, 1219, 2365, 3280]
+  mode: grey9
+  angle: 0.043
+  file: figures/l200/fs/fs00011-99999.png
+- id: FS00012-99999
+  kind: figure
+  page: 417
+  box: [1678, 330, 2519, 884]
+  mode: grey9
+  angle: -0.103
+  file: figures/l200/fs/fs00012-99999.png
+- id: FS00013-99999
+  kind: figure
+  page: 417
+  box: [1678, 932, 2518, 1486]
+  mode: grey9
+  angle: -0.138
+  file: figures/l200/fs/fs00013-99999.png
+- id: FS00014-99999
+  kind: figure
+  page: 417
+  box: [1678, 1533, 2519, 2085]
+  mode: grey9
+  angle: -0.077
+  file: figures/l200/fs/fs00014-99999.png
+- id: FS00015-99999
+  kind: figure
+  page: 418
+  box: [193, 474, 2370, 2099]
+  mode: grey9
+  angle: 0.106
+  file: figures/l200/fs/fs00015-99999.png
+- id: FS00016-99999
+  kind: figure
+  page: 418
+  box: [1524, 2142, 2362, 2698]
+  mode: grey9
+  angle: 0.41
+  file: figures/l200/fs/fs00016-99999.png
+- id: FS00017-99999
+  kind: figure
+  page: 418
+  box: [1522, 2737, 2360, 3289]
+  mode: grey9
+  angle: 0.373
+  file: figures/l200/fs/fs00017-99999.png
+- id: FS00018-99999
+  kind: figure
+  page: 419
+  box: [1680, 323, 2518, 878]
+  mode: grey9
+  angle: -0.132
+  file: figures/l200/fs/fs00018-99999.png
+- id: FS00019-99999
+  kind: figure
+  page: 419
+  box: [1680, 925, 2519, 1480]
+  mode: grey9
+  angle: -0.27
+  file: figures/l200/fs/fs00019-99999.png
+- id: FS00020-99999
+  kind: figure
+  page: 419
+  box: [1681, 1526, 2520, 2079]
+  mode: grey9
+  angle: -0.155
+  file: figures/l200/fs/fs00020-99999.png
+- id: FS00021-99999
+  kind: figure
+  page: 419
+  box: [1684, 2127, 2524, 2676]
+  mode: grey9
+  angle: -0.108
+  file: figures/l200/fs/fs00021-99999.png
+- id: FS00022-99999
+  kind: figure
+  page: 419
+  box: [1686, 2717, 2526, 3270]
+  mode: grey9
+  angle: -0.168
+  file: figures/l200/fs/fs00022-99999.png
+- id: FS00023-99999
+  kind: figure
+  page: 420
+  box: [1530, 322, 2374, 886]
+  mode: grey9
+  angle: -0.044
+  file: figures/l200/fs/fs00023-99999.png
+- id: FS00024-99999
+  kind: figure
+  page: 420
+  box: [1529, 934, 2374, 1493]
+  mode: grey9
+  angle: 0.215
+  file: figures/l200/fs/fs00024-99999.png
+- id: FS00025-99999
+  kind: figure
+  page: 420
+  box: [1525, 1538, 2370, 2098]
+  mode: grey9
+  angle: 0.485
+  file: figures/l200/fs/fs00025-99999.png
+- id: FS00026-99999
+  kind: figure
+  page: 420
+  box: [1521, 2141, 2366, 2699]
+  mode: grey9
+  angle: 0.554
+  file: figures/l200/fs/fs00026-99999.png
+- id: FS00027-99999
+  kind: figure
+  page: 421
+  box: [354, 502, 2518, 2083]
+  mode: grey9
+  angle: -0.053
+  file: figures/l200/fs/fs00027-99999.png
+- id: FS00028-99999
+  kind: figure
+  page: 421
+  box: [1679, 2127, 2520, 2676]
+  mode: grey9
+  angle: 0.039
+  file: figures/l200/fs/fs00028-99999.png
+- id: FS00029-99999
+  kind: figure
+  page: 421
+  box: [1680, 2717, 2521, 3269]
+  mode: grey9
+  angle: -0.032
+  file: figures/l200/fs/fs00029-99999.png
+- id: FS00030-99999
+  kind: figure
+  page: 422
+  box: [1533, 323, 2373, 885]
+  mode: grey9
+  angle: -0.149
+  file: figures/l200/fs/fs00030-99999.png
+- id: FS00031-99999
+  kind: figure
+  page: 422
+  box: [1531, 934, 2371, 1489]
+  mode: grey9
+  angle: 0.026
+  file: figures/l200/fs/fs00031-99999.png
+- id: FS00032-99999
+  kind: figure
+  page: 422
+  box: [1528, 1536, 2367, 2092]
+  mode: grey9
+  angle: 0.266
+  file: figures/l200/fs/fs00032-99999.png
+- id: FS00033-99999
+  kind: figure
+  page: 422
+  box: [1525, 2138, 2365, 2694]
+  mode: grey9
+  angle: 0.29
+  file: figures/l200/fs/fs00033-99999.png
+- id: FS00034-99999
+  kind: figure
+  page: 422
+  box: [1524, 2734, 2361, 3284]
+  mode: grey9
+  angle: 0.279
+  file: figures/l200/fs/fs00034-99999.png
+- id: FS00035-99999
+  kind: figure
+  page: 423
+  box: [1683, 331, 2517, 885]
+  mode: grey9
+  angle: -0.193
+  file: figures/l200/fs/fs00035-99999.png
+- id: FS00036-99999
+  kind: figure
+  page: 424
+  box: [198, 503, 2375, 2099]
+  mode: grey9
+  angle: -0.029
+  file: figures/l200/fs/fs00036-99999.png
+- id: FS00037-99999
+  kind: figure
+  page: 424
+  box: [198, 2219, 2365, 3288]
+  mode: grey9
+  angle: 0.173
+  file: figures/l200/fs/fs00037-99999.png
+- id: FS00038-99999
+  kind: figure
+  page: 425
+  box: [1678, 322, 2519, 876]
+  mode: grey9
+  angle: -0.093
+  file: figures/l200/fs/fs00038-99999.png
+- id: FS00039-99999
+  kind: figure
+  page: 425
+  box: [1677, 924, 2518, 1478]
+  mode: grey9
+  angle: -0.175
+  file: figures/l200/fs/fs00039-99999.png
+- id: FS00040-99999
+  kind: figure
+  page: 425
+  box: [1677, 1526, 2518, 2079]
+  mode: grey9
+  angle: -0.042
+  file: figures/l200/fs/fs00040-99999.png
+- id: FS00041-99999
+  kind: figure
+  page: 425
+  box: [1678, 2128, 2519, 2679]
+  mode: grey9
+  angle: -0.03
+  file: figures/l200/fs/fs00041-99999.png
+- id: FS00042-99999
+  kind: figure
+  page: 425
+  box: [1678, 2716, 2519, 3268]
+  mode: grey9
+  angle: -0.027
+  file: figures/l200/fs/fs00042-99999.png
+- id: FS00043-99999
+  kind: figure
+  page: 426
+  box: [1524, 330, 2365, 889]
+  mode: grey9
+  angle: 0.059
+  file: figures/l200/fs/fs00043-99999.png
+- id: FS00044-99999
+  kind: figure
+  page: 426
+  box: [1522, 937, 2359, 1492]
+  mode: grey9
+  angle: 0.155
+  file: figures/l200/fs/fs00044-99999.png
+- id: FS00045-99999
+  kind: figure
+  page: 426
+  box: [1520, 1540, 2357, 2093]
+  mode: grey9
+  angle: 0.375
+  file: figures/l200/fs/fs00045-99999.png
+- id: FS00046-99999
+  kind: figure
+  page: 426
+  box: [1518, 2137, 2357, 2692]
+  mode: grey9
+  angle: 0.377
+  file: figures/l200/fs/fs00046-99999.png
+- id: FS00047-99999
+  kind: figure
+  page: 427
+  box: [354, 501, 2518, 2089]
+  mode: grey9
+  angle: 0.01
+  file: figures/l200/fs/fs00047-99999.png
+- id: FS00048-99999
+  kind: figure
+  page: 427
+  box: [1679, 2136, 2514, 2684]
+  mode: grey9
+  angle: 0.116
+  file: figures/l200/fs/fs00048-99999.png
+- id: FS00049-99999
+  kind: figure
+  page: 427
+  box: [1678, 2726, 2514, 3278]
+  mode: grey9
+  angle: 0.11
+  file: figures/l200/fs/fs00049-99999.png
+- id: FS00050-99999
+  kind: figure
+  page: 428
+  box: [1534, 344, 2379, 899]
+  mode: grey9
+  angle: 0.186
+  file: figures/l200/fs/fs00050-99999.png
+- id: FS00051-99999
+  kind: figure
+  page: 428
+  box: [1532, 947, 2373, 1499]
+  mode: grey9
+  angle: 0.165
+  file: figures/l200/fs/fs00051-99999.png
+- id: FS00052-99999
+  kind: figure
+  page: 428
+  box: [205, 1682, 2371, 3131]
+  mode: grey9
+  angle: 0.162
+  file: figures/l200/fs/fs00052-99999.png
+- id: FS00053-99999
+  kind: figure
+  page: 429
+  box: [1684, 315, 2523, 870]
+  mode: grey9
+  angle: -0.058
+  file: figures/l200/fs/fs00053-99999.png
+- id: FS00054-99999
+  kind: figure
+  page: 429
+  box: [1683, 918, 2523, 1472]
+  mode: grey9
+  angle: -0.022
+  file: figures/l200/fs/fs00054-99999.png
+- id: FS00055-99999
+  kind: figure
+  page: 429
+  box: [1683, 1520, 2522, 2073]
+  mode: grey9
+  angle: 0.166
+  file: figures/l200/fs/fs00055-99999.png
+- id: FS00056-99999
+  kind: figure
+  page: 429
+  box: [1683, 2120, 2522, 2668]
+  mode: grey9
+  angle: 0.13
+  file: figures/l200/fs/fs00056-99999.png
+- id: FS00057-99999
+  kind: figure
+  page: 429
+  box: [1683, 2710, 2523, 3262]
+  mode: grey9
+  angle: 0.047
+  file: figures/l200/fs/fs00057-99999.png
+- id: FS00058-99999
+  kind: figure
+  page: 430
+  box: [195, 488, 2368, 1481]
+  mode: grey9
+  angle: -0.065
+  file: figures/l200/fs/fs00058-99999.png
+- id: FS00059-99999
+  kind: figure
+  page: 430
+  box: [1523, 1529, 2368, 2082]
+  mode: grey9
+  angle: 0.124
+  file: figures/l200/fs/fs00059-99999.png
+- id: FS00060-99999
+  kind: figure
+  page: 430
+  box: [1523, 2130, 2369, 2681]
+  mode: grey9
+  angle: 0.065
+  file: figures/l200/fs/fs00060-99999.png
+- id: FS00061-99999
+  kind: figure
+  page: 430
+  box: [1523, 2724, 2366, 3272]
+  mode: grey9
+  angle: 0.026
+  file: figures/l200/fs/fs00061-99999.png
+- id: FS00062-99999
+  kind: figure
+  page: 431
+  box: [353, 484, 2519, 2093]
+  mode: grey9
+  angle: -0.02
+  file: figures/l200/fs/fs00062-99999.png
+- id: FS00063-99999
+  kind: figure
+  page: 431
+  box: [1678, 2139, 2519, 2687]
+  mode: grey9
+  angle: 0.135
+  file: figures/l200/fs/fs00063-99999.png
+- id: FS00064-99999
+  kind: figure
+  page: 431
+  box: [1678, 2729, 2520, 3282]
+  mode: grey9
+  angle: 0.118
+  file: figures/l200/fs/fs00064-99999.png
+- id: FS00065-99999
+  kind: figure
+  page: 432
+  box: [1532, 333, 2373, 895]
+  mode: grey9
+  angle: -0.151
+  file: figures/l200/fs/fs00065-99999.png
+- id: FS00066-99999
+  kind: figure
+  page: 432
+  box: [1530, 944, 2369, 1500]
+  mode: grey9
+  angle: 0.123
+  file: figures/l200/fs/fs00066-99999.png
+- id: FS00067-99999
+  kind: figure
+  page: 432
+  box: [1526, 1546, 2365, 2101]
+  mode: grey9
+  angle: 0.29
+  file: figures/l200/fs/fs00067-99999.png
+- id: FS00068-99999
+  kind: figure
+  page: 432
+  box: [1524, 2147, 2363, 2701]
+  mode: grey9
+  angle: 0.25
+  file: figures/l200/fs/fs00068-99999.png
+- id: FS00069-99999
+  kind: figure
+  page: 432
+  box: [1522, 2742, 2359, 3292]
+  mode: grey9
+  angle: 0.225
+  file: figures/l200/fs/fs00069-99999.png
+- id: FS00070-99999
+  kind: figure
+  page: 433
+  box: [359, 502, 2519, 2684]
+  mode: grey9
+  angle: 0.009
+  file: figures/l200/fs/fs00070-99999.png
+- id: FS00071-99999
+  kind: figure
+  page: 433
+  box: [1683, 2727, 2519, 3277]
+  mode: grey9
+  angle: 0.096
+  file: figures/l200/fs/fs00071-99999.png
+- id: FS00072-99999
+  kind: figure
+  page: 434
+  box: [1529, 328, 2375, 889]
+  mode: grey9
+  angle: -0.081
+  file: figures/l200/fs/fs00072-99999.png
+- id: FS00073-99999
+  kind: figure
+  page: 434
+  box: [1527, 938, 2374, 1493]
+  mode: grey9
+  angle: 0.121
+  file: figures/l200/fs/fs00073-99999.png
+- id: FS00074-99999
+  kind: figure
+  page: 434
+  box: [1525, 1539, 2371, 2092]
+  mode: grey9
+  angle: 0.272
+  file: figures/l200/fs/fs00074-99999.png
+- id: FS00075-99999
+  kind: figure
+  page: 434
+  box: [1523, 2139, 2372, 2693]
+  mode: grey9
+  angle: 0.31
+  file: figures/l200/fs/fs00075-99999.png
+- id: FS00076-99999
+  kind: figure
+  page: 434
+  box: [1522, 2733, 2367, 3282]
+  mode: grey9
+  angle: 0.284
+  file: figures/l200/fs/fs00076-99999.png
+- id: FS00077-99999
+  kind: figure
+  page: 435
+  box: [1682, 332, 2521, 887]
+  mode: grey9
+  angle: -0.135
+  file: figures/l200/fs/fs00077-99999.png
+- id: FS00078-99999
+  kind: figure
+  page: 435
+  box: [359, 1074, 2523, 3279]
+  mode: grey9
+  angle: -0.099
+  file: figures/l200/fs/fs00078-99999.png
+- id: FS00079-99999
+  kind: figure
+  page: 436
+  box: [200, 426, 2382, 2703]
+  mode: grey9
+  angle: 0.28
+  file: figures/l200/fs/fs00079-99999.png
+- id: FS00080-99999
+  kind: figure
+  page: 436
+  box: [1521, 2739, 2366, 3294]
+  mode: grey9
+  angle: 0.573
+  file: figures/l200/fs/fs00080-99999.png
+- id: FS00081-99999
+  kind: figure
+  page: 437
+  box: [1684, 331, 2523, 885]
+  mode: grey9
+  angle: -0.062
+  file: figures/l200/fs/fs00081-99999.png
+- id: FS00083-99999
+  kind: figure
+  page: 437
+  box: [1682, 1535, 2521, 2086]
+  mode: grey9
+  angle: 0.03
+  file: figures/l200/fs/fs00083-99999.png
+- id: FS00084-99999
+  kind: figure
+  page: 437
+  box: [1682, 2134, 2521, 2681]
+  mode: grey9
+  angle: 0.058
+  file: figures/l200/fs/fs00084-99999.png
+- id: FS00085-99999
+  kind: figure
+  page: 437
+  box: [1683, 2724, 2522, 3273]
+  mode: grey9
+  angle: -0.004
+  file: figures/l200/fs/fs00085-99999.png
+- id: FS00086-99999
+  kind: figure
+  page: 438
+  box: [1532, 327, 2371, 889]
+  mode: grey9
+  angle: -0.055
+  file: figures/l200/fs/fs00086-99999.png
+- id: FS00087-99999
+  kind: figure
+  page: 438
+  box: [1530, 937, 2371, 1493]
+  mode: grey9
+  angle: 0.173
+  file: figures/l200/fs/fs00087-99999.png
+- id: FS00088-99999
+  kind: figure
+  page: 438
+  box: [1527, 1540, 2367, 2095]
+  mode: grey9
+  angle: 0.262
+  file: figures/l200/fs/fs00088-99999.png
+- id: FS00089-99999
+  kind: figure
+  page: 438
+  box: [1524, 2141, 2367, 2695]
+  mode: grey9
+  angle: 0.337
+  file: figures/l200/fs/fs00089-99999.png
+- id: FS00090-99999
+  kind: figure
+  page: 438
+  box: [1522, 2735, 2361, 3286]
+  mode: grey9
+  angle: 0.324
+  file: figures/l200/fs/fs00090-99999.png
+- id: FS00091-99999
+  kind: figure
+  page: 439
+  box: [1681, 327, 2524, 882]
+  mode: grey9
+  angle: -0.009
+  file: figures/l200/fs/fs00091-99999.png
+- id: FS00092-99999
+  kind: figure
+  page: 439
+  box: [1679, 930, 2524, 1484]
+  mode: grey9
+  angle: -0.017
+  file: figures/l200/fs/fs00092-99999.png
+- id: FS00093-99999
+  kind: figure
+  page: 439
+  box: [1679, 1533, 2523, 2086]
+  mode: grey9
+  angle: 0.171
+  file: figures/l200/fs/fs00093-99999.png
+- id: FS00094-99999
+  kind: figure
+  page: 439
+  box: [1679, 2133, 2522, 2682]
+  mode: grey9
+  angle: 0.149
+  file: figures/l200/fs/fs00094-99999.png
+- id: FS00095-99999
+  kind: figure
+  page: 439
+  box: [1678, 2725, 2522, 3277]
+  mode: grey9
+  angle: 0.126
+  file: figures/l200/fs/fs00095-99999.png
+- id: FS00096-99999
+  kind: figure
+  page: 440
+  box: [1527, 329, 2371, 891]
+  mode: grey9
+  angle: -0.057
+  file: figures/l200/fs/fs00096-99999.png
+- id: FS00097-99999
+  kind: figure
+  page: 440
+  box: [1524, 939, 2369, 1493]
+  mode: grey9
+  angle: 0.149
+  file: figures/l200/fs/fs00097-99999.png
+- id: FS00098-99999
+  kind: figure
+  page: 440
+  box: [1521, 1540, 2367, 2096]
+  mode: grey9
+  angle: 0.242
+  file: figures/l200/fs/fs00098-99999.png
+- id: FS00099-99999
+  kind: figure
+  page: 440
+  box: [1519, 2141, 2365, 2696]
+  mode: grey9
+  angle: 0.249
+  file: figures/l200/fs/fs00099-99999.png
+- id: FS00100-99999
+  kind: figure
+  page: 440
+  box: [1517, 2737, 2361, 3287]
+  mode: grey9
+  angle: 0.221
+  file: figures/l200/fs/fs00100-99999.png
+- id: FS00101-99999
+  kind: figure
+  page: 441
+  box: [1681, 315, 2519, 872]
+  mode: grey9
+  angle: 0.04
+  file: figures/l200/fs/fs00101-99999.png
+- id: FS00102-00000
+  kind: table
+  page: 442
+  box: [214, 511, 2375, 925]
+  mode: grey9
+  angle: 0.108
+  cells:
+  - {id: FS00102-00000-R2C2, row: 2, col: 2, file: figures/l200/fs/fs00102-00000-r2c2.png}
+- id: FS00103-99999
+  kind: figure
+  page: 442
+  box: [1529, 1535, 2375, 2089]
+  mode: grey9
+  angle: 0.237
+  file: figures/l200/fs/fs00103-99999.png
+- id: FS00104-99999
+  kind: figure
+  page: 442
+  box: [1527, 2134, 2373, 2689]
+  mode: grey9
+  angle: 0.215
+  file: figures/l200/fs/fs00104-99999.png
+- id: FS00105-99999
+  kind: figure
+  page: 442
+  box: [1526, 2729, 2368, 3280]
+  mode: grey9
+  angle: 0.201
+  file: figures/l200/fs/fs00105-99999.png
+- id: FS00106-99999
+  kind: figure
+  page: 443
+  box: [1683, 323, 2525, 877]
+  mode: grey9
+  angle: -0.026
+  file: figures/l200/fs/fs00106-99999.png
+- id: FS00107-99999
+  kind: table
+  page: 443
+  box: [360, 1011, 2522, 1764]
+  angle: -0.019
+- id: FS00108-99999
+  kind: figure
+  page: 443
+  box: [1682, 2131, 2524, 2679]
+  mode: grey9
+  angle: 0.147
+  file: figures/l200/fs/fs00108-99999.png
+- id: FS00109-99999
+  kind: figure
+  page: 443
+  box: [1682, 2722, 2525, 3273]
+  mode: grey9
+  angle: 0.124
+  file: figures/l200/fs/fs00109-99999.png
+- id: FS00110-99999
+  kind: figure
+  page: 444
+  box: [1535, 331, 2379, 888]
+  mode: grey9
+  angle: 0.089
+  file: figures/l200/fs/fs00110-99999.png
+- id: FS00111-99999
+  kind: figure
+  page: 444
+  box: [1532, 936, 2378, 1490]
+  mode: grey9
+  angle: 0.137
+  file: figures/l200/fs/fs00111-99999.png
+- id: FS00112-99999
+  kind: figure
+  page: 444
+  box: [1530, 1537, 2375, 2091]
+  mode: grey9
+  angle: 0.237
+  file: figures/l200/fs/fs00112-99999.png
+- id: FS00113-99999
+  kind: figure
+  page: 444
+  box: [1528, 2136, 2373, 2689]
+  mode: grey9
+  angle: 0.296
+  file: figures/l200/fs/fs00113-99999.png
+- id: FS00114-99999
+  kind: figure
+  page: 444
+  box: [1527, 2730, 2369, 3280]
+  mode: grey9
+  angle: 0.271
+  file: figures/l200/fs/fs00114-99999.png
+- id: FS00115-99999
+  kind: figure
+  page: 445
+  box: [1683, 323, 2525, 878]
+  mode: grey9
+  angle: -0.078
+  file: figures/l200/fs/fs00115-99999.png
+- id: FS00116-99999
+  kind: figure
+  page: 445
+  box: [1683, 926, 2524, 1480]
+  mode: grey9
+  angle: -0.101
+  file: figures/l200/fs/fs00116-99999.png
+- id: FS00117-99999
+  kind: figure
+  page: 445
+  box: [1682, 1530, 2524, 2082]
+  mode: grey9
+  angle: 0.107
+  file: figures/l200/fs/fs00117-99999.png
+- id: FS00118-99999
+  kind: figure
+  page: 445
+  box: [1682, 2130, 2523, 2679]
+  mode: grey9
+  angle: 0.105
+  file: figures/l200/fs/fs00118-99999.png
+- id: FS00119-99999
+  kind: figure
+  page: 445
+  box: [1683, 2721, 2524, 3273]
+  mode: grey9
+  angle: 0.001
+  file: figures/l200/fs/fs00119-99999.png
+- id: FS00120-99999
+  kind: figure
+  page: 446
+  box: [1525, 331, 2371, 892]
+  mode: grey9
+  angle: 0.258
+  file: figures/l200/fs/fs00120-99999.png
+- id: FS00121-99999
+  kind: figure
+  page: 446
+  box: [1520, 938, 2369, 1495]
+  mode: grey9
+  angle: 0.409
+  file: figures/l200/fs/fs00121-99999.png
+- id: FS00122-99999
+  kind: figure
+  page: 446
+  box: [1516, 1539, 2365, 2096]
+  mode: grey9
+  angle: 0.524
+  file: figures/l200/fs/fs00122-99999.png
+- id: FS00124-99999
+  kind: figure
+  page: 447
+  box: [354, 1173, 2520, 3277]
+  mode: grey9
+  angle: -0.071
+  file: figures/l200/fs/fs00124-99999.png
+- id: FS00125-99999
+  kind: figure
+  page: 448
+  box: [1533, 335, 2374, 893]
+  mode: grey9
+  angle: -0.057
+  file: figures/l200/fs/fs00125-99999.png
+- id: FS00126-99999
+  kind: figure
+  page: 448
+  box: [1531, 942, 2373, 1495]
+  mode: grey9
+  angle: 0.048
+  file: figures/l200/fs/fs00126-99999.png
+- id: FS00127-99999
+  kind: figure
+  page: 448
+  box: [1529, 1541, 2370, 2096]
+  mode: grey9
+  angle: 0.222
+  file: figures/l200/fs/fs00127-99999.png
+- id: FS00128-99999
+  kind: figure
+  page: 448
+  box: [1528, 2142, 2367, 2695]
+  mode: grey9
+  angle: 0.185
+  file: figures/l200/fs/fs00128-99999.png
+- id: FS00129-99999
+  kind: figure
+  page: 449
+  box: [1685, 318, 2525, 873]
+  mode: grey9
+  angle: 0.059
+  file: figures/l200/fs/fs00129-99999.png
+- id: FS00130-99999
+  kind: figure
+  page: 449
+  box: [1684, 921, 2523, 1474]
+  mode: grey9
+  angle: 0.047
+  file: figures/l200/fs/fs00130-99999.png
+- id: FS00131-99999
+  kind: figure
+  page: 449
+  box: [1683, 1524, 2523, 2076]
+  mode: grey9
+  angle: 0.189
+  file: figures/l200/fs/fs00131-99999.png
+- id: FS00132-99999
+  kind: figure
+  page: 449
+  box: [1683, 2123, 2522, 2672]
+  mode: grey9
+  angle: 0.183
+  file: figures/l200/fs/fs00132-99999.png
+- id: FS00133-99999
+  kind: figure
+  page: 449
+  box: [1684, 2713, 2522, 3265]
+  mode: grey9
+  angle: 0.135
+  file: figures/l200/fs/fs00133-99999.png
+- id: FS00134-00000
+  kind: table
+  page: 450
+  box: [204, 420, 2366, 2792]
+  mode: grey9
+  angle: -0.042
+  cells:
+  - {id: FS00134-00000-R2C1, row: 2, col: 1, file: figures/l200/fs/fs00134-00000-r2c1.png}
+  - {id: FS00134-00000-R3C1, row: 3, col: 1, file: figures/l200/fs/fs00134-00000-r3c1.png}
+  - {id: FS00134-00000-R4C1, row: 4, col: 1, file: figures/l200/fs/fs00134-00000-r4c1.png}
+  - {id: FS00134-00000-R5C1, row: 5, col: 1, file: figures/l200/fs/fs00134-00000-r5c1.png}
+  - {id: FS00134-00000-R6C1, row: 6, col: 1, file: figures/l200/fs/fs00134-00000-r6c1.png}
+  - {id: FS00134-00000-R7C1, row: 7, col: 1, file: figures/l200/fs/fs00134-00000-r7c1.png}
+  - {id: FS00134-00000-R8C1, row: 8, col: 1, file: figures/l200/fs/fs00134-00000-r8c1.png}
+  - {id: FS00134-00000-R9C1, row: 9, col: 1, file: figures/l200/fs/fs00134-00000-r9c1.png}
+  - {id: FS00134-00000-R10C1, row: 10, col: 1, file: figures/l200/fs/fs00134-00000-r10c1.png}
+  - {id: FS00134-00000-R11C1, row: 11, col: 1, file: figures/l200/fs/fs00134-00000-r11c1.png}
+  - {id: FS00134-00000-R12C1, row: 12, col: 1, file: figures/l200/fs/fs00134-00000-r12c1.png}
+  - {id: FS00134-00000-R13C1, row: 13, col: 1, file: figures/l200/fs/fs00134-00000-r13c1.png}
+- id: FS00135-00000
+  kind: table
+  page: 451
+  box: [359, 417, 2515, 1071]
+  angle: 0.039
