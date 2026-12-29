@@ -100,7 +100,7 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
 
     # Renames can chain (A takes the number B was misread as), so every file first moves aside.
     for n, entry in enumerate(manifest):
-        if "file" in entry and ids.get(entry["id"], entry["id"]) != entry["id"]:
+        if "file" in entry and (ids.get(entry["id"]) or entry["id"]) != entry["id"]:
             src = DOCS / entry["file"]
             aside = src.with_name(f"renaming-{n}.png")
             src.rename(aside)
@@ -126,7 +126,9 @@ def assemble(unit: Path, target: Path, corrections: dict) -> None:
             for cell in entry.get("cells", []):
                 if new and new != old:
                     src = DOCS / cell["file"]
-                    cell["id"] = cell["id"].replace(old, new, 1)
+                    renamed = cell["id"].replace(old, new, 1)
+                    text = text.replace(f"![{cell['id']}]", f"![{renamed}]")
+                    cell["id"] = renamed
                     dst = src.with_name(f"{cell['id'].lower()}.png")
                     src.rename(dst)
                     text = text.replace(f"/{src.name})", f"/{dst.name})")
