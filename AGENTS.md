@@ -1,0 +1,53 @@
+# Guidance for agents
+
+This repository turns page scans of the Perodua Kancil service manuals into a Docusaurus site. The decisions below were made by the maintainer and apply to every change. The transcription rules themselves are in [tools/transcribe/GUIDE.md](tools/transcribe/GUIDE.md), which every transcriber reads in full.
+
+## Content
+
+- Text, values, units and part numbers follow the printed manual, including its mistakes. A misspelling keeps a hidden `<!-- sic -->` comment after the word. Dated spellings the manual uses on purpose, such as "Trouble Shooting", carry no marker.
+- When a reading looks wrong, check it against the original page scan before changing anything. The scan decides.
+- Page layout and pagination are dropped. One file holds one section, filed as `docs/<year range>/<book>/<section code>.md`.
+- The year ranges are `1990-2001` and `2002-2009`. A section that is identical in both is published once under 1990-2001 with a redirect from the other. A section with any difference, however small, is published in full under both.
+
+## Headings and navigation
+
+- Headings are in title case, whatever the printed capitalisation. Abbreviations such as SST and EFI stay in capitals.
+- Headings carry no printed number: `3. TROUBLE SHOOTING` becomes `## Trouble Shooting`. Step numbers inside procedures stay as printed.
+- The printed title page and its contents list are left out. The sidebar and the on-page table of contents take their place.
+- Each printed page start keeps one hidden anchor named after its page code (`<a id="em-55"></a>`), so a printed reference such as "See page EM-55" can link to it. Add no other hand-made anchors or link resolvers for navigation.
+- Steps printed with letters (`a.`, `b.`) are paragraphs that keep the printed letter.
+- The `description` in a section's front matter is written by `tools/transcribe/assemble.py` from the section's `##` headings.
+
+## Figures
+
+- A figure is cropped inside its printed frame, rotated square to that frame, and given a redrawn black border of fixed width. The printed figure number stays out of the image.
+- The printed figure number must survive in three places: the file name (lower case), the image's alt text, and the section's `figures.yml`. Never drop or invent one. A figure with no readable number gets a synthetic id and a note, and a person or transcriber then reads the number from the page.
+- Figure numbers have the form `EM00218-99999`: two section letters, five digits, a dash, five digits.
+- A figure sits directly after the step it was printed beside, inside that step's list item.
+- Greyscale scans are saved as 9-level greyscale PNG, which holds an exact 50% grey. Bilevel sources are saved as 1-bit PNG. All PNGs go through `oxipng`.
+- A table is transcribed as text. A drawing inside a table cell is the only part saved as an image, with the id `<table number>-R<row>C<column>`.
+- The reseller watermark is removed from the page before anything is cropped.
+
+## Workflow
+
+- The main session runs the scripts and assembles the result. Transcription of page images is delegated to subagents, about eight pages each, with Sonnet for prose and steps and Opus for dense tables and wiring pages.
+- Each section goes through `tools/transcribe/prepare.py`, the transcribers, then `tools/transcribe/assemble.py`. Fix a recurring problem in the scripts or the guide, so later sections inherit the fix.
+- A decision that changes how sections look or link is applied to the existing sections and merged in its own pull request before the next section is added.
+- The source PDFs, `work/` and `review/` stay out of the repository. The source directory is passed in the `KANCIL_SRC` environment variable, and no local path is written into a tracked file.
+- Python runs from the maintainer's virtual environment with `pymupdf`, `opencv`, `pytesseract`, `pyyaml` and `ruff`.
+
+## Checks before a pull request
+
+```sh
+ruff check tools && ruff format --check tools
+python tools/check.py
+npm run build
+```
+
+`tools/check.py` verifies that every image has a manifest entry and is referenced exactly once with its id as alt text. `npm run build` fails on a broken link or anchor. CI runs the same checks plus `actionlint`, and all four jobs are required on `main`.
+
+## Repository rules
+
+- `main` is protected: changes arrive by pull request, merges are squash merges, and history is linear.
+- One pull request holds one section, or one tooling or convention change.
+- The tooling and site configuration are MIT licensed. The manual content under `docs/` carries no licence.
