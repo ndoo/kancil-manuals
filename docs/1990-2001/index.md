@@ -31,6 +31,7 @@ The base service manual for the L200, in 19 sections.
 | BR | [Brakes](l200/br.md) |
 | SR | [Steering](l200/sr.md) |
 | BO | [Body](l200/bo.md) |
+| BE | [Body Electrical System](l200/be.md) |
 | HW | [Harness & Wiring Diagram](l200/hw.md) |
 
-The remaining sections (BE) are added as they are transcribed.
+All of its sections are transcribed.
