@@ -27,6 +27,7 @@
   max-width: min(100%, 34rem);
   height: auto;
   border: 0;
+  cursor: zoom-in;
 }
 
 .markdown table {
