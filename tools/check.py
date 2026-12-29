@@ -29,27 +29,28 @@ def main() -> int:
     for manifest in DOCS.rglob("figures.yml"):
         entries = yaml.safe_load(manifest.read_text()) or []
         listed = set()
+        rel = manifest.relative_to(ROOT)
         for e in entries:
-            rel = manifest.relative_to(ROOT)
             if not e.get("id"):
                 errors.append(f"{rel}: entry without id on page {e.get('page')}")
                 continue
-            if e["kind"] != "figure":
-                continue
-            key = f"{manifest.parent.relative_to(DOCS)}/{e['id']}"
-            if key in seen_ids:
-                errors.append(f"{rel}: duplicate id {e['id']}")
-            seen_ids[key] = manifest
-            path = (DOCS / e["file"]).resolve()
-            listed.add(path)
-            if path.stem.upper() != e["id"].upper():
-                errors.append(f"{rel}: file {path.name} does not carry id {e['id']}")
-            uses = referenced.get(path, [])
-            if len(uses) != 1:
-                errors.append(f"{rel}: {e['id']} is referenced {len(uses)} times, expected 1")
-            for md, alt in uses:
-                if alt.upper() != e["id"].upper():
-                    errors.append(f"{md.relative_to(ROOT)}: alt text '{alt}' is not the id {e['id']}")
+            # A figure is one image; a table lists an image for each cell that holds a drawing.
+            images = [e] if e["kind"] == "figure" else e.get("cells", [])
+            for img in images:
+                key = f"{manifest.parent.relative_to(DOCS)}/{img['id']}"
+                if key in seen_ids:
+                    errors.append(f"{rel}: duplicate id {img['id']}")
+                seen_ids[key] = manifest
+                path = (DOCS / img["file"]).resolve()
+                listed.add(path)
+                if path.stem.upper() != img["id"].upper():
+                    errors.append(f"{rel}: file {path.name} does not carry id {img['id']}")
+                uses = referenced.get(path, [])
+                if len(uses) != 1:
+                    errors.append(f"{rel}: {img['id']} is referenced {len(uses)} times, expected 1")
+                for md, alt in uses:
+                    if alt.upper() != img["id"].upper():
+                        errors.append(f"{md.relative_to(ROOT)}: alt text '{alt}' is not the id {img['id']}")
         for png in manifest.parent.glob("*.png"):
             if png.resolve() not in listed:
                 errors.append(f"{png.relative_to(ROOT)}: image without a manifest entry")

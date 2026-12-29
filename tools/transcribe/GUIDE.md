@@ -12,7 +12,8 @@ These rules apply to every section file under `docs/`. The aim is the printed ma
 ## Structure
 
 - One file per section. Front matter holds `title` (the section name as printed) and `sidebar_position`.
-- Headings follow the manual's hierarchy. Judge the level by the printed style, the same way on every page: the large bold all-capitals headings are `##`, the smaller bold headings under them are `###`, and run-in or minor sub-headings are `####`. Keep the printed capitalisation.
+- Headings follow the manual's hierarchy. Judge the level by the printed style, the same way on every page: the large bold all-capitals headings are `##`, the smaller bold headings under them are `###`, and run-in or minor sub-headings are `####`.
+- Write headings in title case ("Lubrication System Outline"), whatever the printed capitalisation. Abbreviations stay in capitals (SST, EFI, A/T). Body text keeps its printed capitalisation.
 - The section's first page is a title page with a contents list and no printed page code. Give it the anchor `<section>-1` (for example `lu-1`), omit the title lines, and transcribe the contents as a bulleted list of links to the page anchors.
 - Numbered procedures are ordered lists. Keep the printed numbering style by nesting: `1.` for `1.`, an indented ordered list for `(1)`, and bullets for bullets. Use the printed number as the list number.
 - `NOTE:`, `CAUTION:` and `WARNING:` blocks become admonitions:
@@ -56,6 +57,8 @@ References in the text such as "See page EM-55" become links: `[EM-55](#em-55)`,
 - Entries of kind `table` in the manifest are transcribed as tables, with no image. Put the table's printed number on the line before it as `<a id="fs00135-00000"></a>`.
 - Use Markdown pipe tables when every cell is a single row and column. Use an HTML `<table>` with `rowspan`/`colspan` when cells span.
 - Keep units, ranges and brackets as printed (`49.0 - 68.6`, `5.0 - 7.0`).
+- A table entry with `cells` has drawings in those cells (the special-tool tables with a "Shape" column are the usual case). Transcribe the table as text and put each listed image in its cell, with the cell's id as alt text: `![LU00046-00000-R2C1](../../figures/l200/lu/lu00046-00000-r2c1.png)`. Line breaks inside a cell are `<br />`.
+- If a manifest `figure` is really a ruled table of text (with or without drawings in some cells), transcribe it as a table and report it under `kinds` as `table`; name the cells that hold drawings in the report.
 
 ## Report
 
@@ -67,4 +70,4 @@ Finish with one fenced `json` block listing manifest corrections, empty lists wh
 {"ids": {"LU06002-99999": "LU00002-99999"}, "kinds": {"LU-P0276-F1": "table"}, "missing": []}
 ```
 
-`ids` maps a manifest id to the number printed on the page (use `null` when nothing is printed). `kinds` maps a manifest id to its correct kind.
+`ids` maps a manifest id to the number printed on the page (use `null` when nothing is printed). `kinds` maps a manifest id to its correct kind. Add `"drop_cells": ["LU00048-00000-R1C2"]` for any listed cell image that turns out to hold only text; transcribe that text and leave the image unreferenced.
