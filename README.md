@@ -1,0 +1,57 @@
+# Perodua Kancil Service Manual
+
+The Perodua Kancil factory service manuals as a searchable website, for owners and mechanics working on the car. The site is at <https://ndoo.github.io/kancil-service-manual/>.
+
+The manuals are filed by model year, then by manual, then by section:
+
+- **1990-2001**: the L200 service manual and its L201 supplements.
+- **2002-2009**: the D18A service manual, the ED-DE engine supplements and later supplements.
+
+A section that is identical in both year ranges is published once, and the other year range links to it. A section with any difference is published in full under both.
+
+## How the content is made
+
+The source manuals are page scans. Each page is cleaned, its diagrams are cut out, and its text is transcribed into Markdown, section by section.
+
+- Text, values, units and part numbers follow the printed manual, including its mistakes.
+- Page layout and pagination are dropped. The printed page codes (for example `EM-55`) remain as anchors, so page references inside the manual still work.
+- Each diagram is cropped to its frame and saved as a greyscale PNG. Its printed figure number (for example `EM00218-99999`) is the file name and the image's alternative text, and is listed in the section's `figures.yml`.
+- A diagram is placed directly after the step it sat beside on the printed page.
+
+Sections are added as they are transcribed and checked, so the site is incomplete until every manual is done. If you find a transcription error, please open an issue naming the section and page code.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `docs/` | The manual: Markdown sections and `figures/` |
+| `data/` | Book list, chapter map and redirects |
+| `tools/` | Python pipeline that renders, cleans, crops and prepares pages for transcription |
+| `src/`, `docusaurus.config.js`, `sidebars.js` | Docusaurus site |
+
+## Building the site
+
+```sh
+npm ci
+npm run build
+npm run serve
+```
+
+Search works in the production build served by `npm run serve`; the development server (`npm start`) has no search index.
+
+## Running the pipeline
+
+The pipeline needs the source PDFs, which stay outside this repository. Point `KANCIL_SRC` at the directory that holds them, then:
+
+```sh
+pip install pymupdf opencv-python-headless numpy pillow pytesseract pyyaml
+python tools/inventory.py l200                    # chapter map from page headers
+python tools/transcribe/prepare.py l200 lu 271 285  # clean pages and cut figures for one section
+python tools/review.py sample l200:120:em         # review sheet for a page
+```
+
+It also needs `tesseract` and `oxipng` on the path.
+
+## Licence
+
+The tooling and site configuration are under the MIT licence (see `LICENSE`). The manual content under `docs/` is the work of Perodua and carries no licence from this repository.

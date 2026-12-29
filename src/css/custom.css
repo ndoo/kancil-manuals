@@ -1,0 +1,40 @@
+:root {
+  --ifm-color-primary: #1f4e79;
+  --ifm-color-primary-dark: #1c466d;
+  --ifm-color-primary-darker: #1a4267;
+  --ifm-color-primary-darkest: #153755;
+  --ifm-color-primary-light: #225685;
+  --ifm-color-primary-lighter: #245a8b;
+  --ifm-color-primary-lightest: #29669d;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #8fbfe8;
+}
+
+/* Scanned line art is black on white; keep it legible on the dark theme. */
+.markdown img {
+  background: #fff;
+}
+
+/* A step and its figure sit side by side on wide screens, as in the printed manual. */
+.markdown li > p:has(> img:only-child),
+.markdown p:has(> img:only-child) {
+  margin: 0.5rem 0 1rem;
+}
+
+.markdown img {
+  max-width: min(100%, 34rem);
+  height: auto;
+  border: 0;
+}
+
+.markdown table {
+  font-size: 0.9rem;
+}
+
+.page-code {
+  float: right;
+  font-size: 0.75rem;
+  color: var(--ifm-color-emphasis-600);
+}

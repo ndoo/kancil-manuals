@@ -1,0 +1,259 @@
+"""Find framed figures on a cleaned page, crop them to the frame and read their numbers.
+
+The printed figure number sits under the frame's bottom-right corner. It is kept out of the
+raster and recorded as the figure id (filename, alt text, manifest entry).
+"""
+
+import re
+import subprocess
+from dataclasses import asdict, dataclass, field
+
+import cv2
+import numpy as np
+import pytesseract
+import render
+from PIL import Image
+
+ID_RE = re.compile(r"^[A-Z]{2}\d{5}-\d{5}$")
+TOKEN_RE = re.compile(r"([A-Z0-9]{6,9})-([A-Z0-9]{5})")
+TO_DIGIT = str.maketrans("OQDBSIZGL", "000851261")
+TO_LETTER = str.maketrans("0158", "OISB")
+EDGE_INK_MIN = 0.7
+FRAME_INK = 180
+
+
+@dataclass
+class Figure:
+    id: str | None
+    kind: str  # figure | table
+    page: int
+    book: str
+    box: list[int]  # x0, y0, x1, y1 in cleaned-page pixels
+    id_text: str = ""
+    synthetic: bool = False
+    mode: str = "1bit"  # 1bit | greyN (N evenly spaced levels)
+    angle: float = 0.0  # degrees the frame is rotated on the page
+    notes: list[str] = field(default_factory=list)
+
+
+def _edge_ink(binary: np.ndarray, x0: int, y0: int, x1: int, y1: int, band: int) -> float:
+    edges = [
+        binary[y0 : y0 + band, x0:x1].max(axis=0),
+        binary[y1 - band : y1, x0:x1].max(axis=0),
+        binary[y0:y1, x0 : x0 + band].max(axis=1),
+        binary[y0:y1, x1 - band : x1].max(axis=1),
+    ]
+    return min(float(e.mean()) for e in edges)
+
+
+def _ruling_lines(binary: np.ndarray, x0: int, y0: int, x1: int, y1: int) -> int:
+    """Count interior horizontal rules spanning the box: tables have several, figures none."""
+    inner = binary[y0 + 8 : y1 - 8, x0:x1]
+    rows = inner.mean(axis=1) > 0.9
+    return int(np.count_nonzero(np.diff(rows.astype(np.int8)) == 1))
+
+
+def _frame_angle(labels: np.ndarray, label: int, x: int, y: int, w: int, h: int) -> float:
+    """Angle of the frame from straight-line fits to its top and bottom edges."""
+    mask = labels[y : y + h, x : x + w] == label
+    cols = np.arange(int(w * 0.1), int(w * 0.9))
+    slopes = []
+    for rows in (mask.argmax(axis=0), h - 1 - mask[::-1].argmax(axis=0)):
+        ys = rows[cols].astype(np.float64)
+        keep = np.abs(ys - np.median(ys)) < max(6.0, 0.02 * w)
+        if keep.sum() > w * 0.4:
+            slopes.append(np.polyfit(cols[keep], ys[keep], 1)[0])
+    if not slopes:
+        return 0.0
+    return float(np.degrees(np.arctan(np.mean(slopes))))
+
+
+def find_frames(page: np.ndarray, dpi: int) -> list[tuple[int, int, int, int, str, float]]:
+    scale = dpi / 316.0
+    binary = (page < FRAME_INK).astype(np.uint8)
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(binary, connectivity=8)
+    band = max(3, int(6 * scale))
+    frames = []
+    for i in range(1, count):
+        x, y, w, h, _ = stats[i]
+        if w < 300 * scale or h < 150 * scale:
+            continue
+        if w > page.shape[1] * 0.97 and h > page.shape[0] * 0.97:
+            continue
+        if _edge_ink(binary, x, y, x + w, y + h, band) < EDGE_INK_MIN:
+            continue
+        kind = "table" if _ruling_lines(binary, x, y, x + w, y + h) >= 2 else "figure"
+        angle = _frame_angle(labels, i, x, y, w, h)
+        frames.append((int(x), int(y), int(x + w), int(y + h), kind, angle))
+    outer = []
+    for f in frames:
+        inside = any(
+            g is not f and g[0] <= f[0] and g[1] <= f[1] and g[2] >= f[2] and g[3] >= f[3] for g in frames
+        )
+        if not inside:
+            outer.append(f)
+    return sorted(outer, key=lambda f: (f[1], f[0]))
+
+
+def read_id(
+    page: np.ndarray, box: tuple[int, int, int, int], dpi: int, section: str | None = None
+) -> tuple[str | None, str, bool]:
+    """OCR the number under the frame's bottom-right corner. Returns id, raw text, exact-read flag."""
+    scale = dpi / 316.0
+    x0, _, x1, y1 = box
+    sx0 = max(x0, x1 - int(420 * scale))
+    strip = page[y1 + 2 : y1 + int(46 * scale), sx0 : x1 + int(10 * scale)]
+    if strip.size == 0 or (strip < 128).mean() < 0.005:
+        return None, "", False
+    big = cv2.resize(strip, None, fx=3, fy=3, interpolation=cv2.INTER_CUBIC)
+    big = cv2.copyMakeBorder(big, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=255)
+    # The format is fixed (2 section letters, 5 digits, dash, 5 digits), so only those glyphs are allowed.
+    image = Image.fromarray(big)
+    prefix = section.upper() if section else ""
+
+    def ocr(letters: str) -> str:
+        cfg = f"--psm 7 -c tessedit_char_whitelist={letters}0123456789-"
+        return pytesseract.image_to_string(image, config=cfg).strip()
+
+    # First pass allows only the section's own letters, so O cannot stand in for 0.
+    text = ocr(prefix) if prefix else ""
+    compact = text.replace(" ", "")
+    if prefix and ID_RE.match(compact) and compact.startswith(prefix):
+        return compact, text, True
+    text = ocr("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+    compact = text.replace(" ", "")
+    if ID_RE.match(compact) and compact.startswith(prefix):
+        return compact, text, True
+    fixed = normalise_id(text)
+    if fixed and prefix and not fixed.startswith(prefix):
+        fixed = prefix + fixed[2:]
+    return fixed, text, False
+
+
+def normalise_id(text: str) -> str | None:
+    """Repair letter/digit confusions using the fixed shape: 2 letters, 5 digits, dash, 5 digits."""
+    m = TOKEN_RE.search(text.replace(" ", ""))
+    if not m:
+        return None
+    head, tail = m.groups()
+    fixed = f"{head[:2].translate(TO_LETTER)}{head[-5:].translate(TO_DIGIT)}-{tail.translate(TO_DIGIT)}"
+    return fixed if ID_RE.match(fixed) else None
+
+
+def to_1bit(crop: np.ndarray) -> Image.Image:
+    return Image.fromarray(np.where(crop < 140, 0, 255).astype(np.uint8)).convert("1")
+
+
+def to_grey(crop: np.ndarray, levels: int = 16) -> Image.Image:
+    """Quantise to `levels` evenly spaced greys with exact black and white, as a palette image.
+
+    An odd count puts a step at exactly 50% grey, the tone the manual's shaded fills use.
+    """
+    step = 255.0 / (levels - 1)
+    index = np.round(crop.astype(np.float32) / step).astype(np.uint8)
+    img = Image.fromarray(index, mode="P")
+    img.putpalette([v for i in range(levels) for v in (round(i * step),) * 3])
+    return img
+
+
+def render_figure(crop: np.ndarray, mode: str) -> Image.Image:
+    return to_1bit(crop) if mode == "1bit" else to_grey(crop, int(mode.removeprefix("grey")))
+
+
+def save_png(img: Image.Image, path) -> int:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if img.mode == "P":
+        img.save(path, bits=2 if len(img.getpalette()) <= 12 else 4, optimize=True)
+    else:
+        img.save(path, optimize=True)
+    subprocess.run(["oxipng", "-q", "-o", "4", "--strip", "safe", str(path)], check=True)
+    return path.stat().st_size
+
+
+SUFFIXES = ("99999", "00000")
+
+
+def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None) -> list[Figure]:
+    cfg = render.books()[book]
+    dpi = cfg["dpi"]
+    # Greyscale scans keep their tone; bilevel sources have none to keep.
+    mode = "grey9" if cfg["scan"] == "grey316" else "1bit"
+    out = []
+    n = 0
+    for x0, y0, x1, y1, kind, angle in find_frames(page, dpi):
+        fig_id, raw, exact = read_id(page, (x0, y0, x1, y1), dpi, section)
+        fig = Figure(
+            id=fig_id,
+            kind=kind,
+            page=page_no,
+            book=book,
+            box=[x0, y0, x1, y1],
+            id_text=raw,
+            mode=mode,
+            angle=round(angle, 3),
+        )
+        if fig_id is None:
+            n += 1
+            fig.id = f"{(section or book).upper()}-P{page_no:04d}-F{n}"
+            fig.synthetic = True
+            fig.notes.append("figure number not read; verify against the page")
+        elif not exact:
+            fig.notes.append("figure number repaired from OCR; verify against the page")
+        elif not fig_id.endswith(SUFFIXES):
+            fig.notes.append("unusual suffix; verify against the page")
+        out.append(fig)
+    return out
+
+
+# Frame stroke in pixels at each scan resolution, measured from the printed frames.
+BORDER_PX = {316: 6, 212: 5, 200: 5}
+FRINGE_PX = 2
+
+
+def _run(profile: np.ndarray) -> int:
+    n = 0
+    for v in profile:
+        if not v:
+            break
+        n += 1
+    return n
+
+
+def frame_interior(page: np.ndarray, fig: Figure) -> tuple[np.ndarray, list[int]]:
+    """Rotate the figure square to its frame; return the area inside the frame and the stroke widths."""
+    x0, y0, x1, y1 = fig.box
+    pad = 24
+    px0, py0 = max(0, x0 - pad), max(0, y0 - pad)
+    patch = page[py0 : min(page.shape[0], y1 + pad), px0 : min(page.shape[1], x1 + pad)]
+    if abs(fig.angle) >= 0.02:
+        h, w = patch.shape
+        m = cv2.getRotationMatrix2D((w / 2, h / 2), fig.angle, 1.0)
+        patch = cv2.warpAffine(patch, m, (w, h), flags=cv2.INTER_CUBIC, borderValue=255)
+    ink = patch < FRAME_INK
+    rows = ink.mean(axis=1) > 0.5
+    cols = ink.mean(axis=0) > 0.5
+    r, c = np.flatnonzero(rows), np.flatnonzero(cols)
+    if r.size < 2 or c.size < 2:
+        return page[y0:y1, x0:x1], []
+    strokes = [_run(rows[r[0] :]), _run(rows[r[-1] :: -1]), _run(cols[c[0] :]), _run(cols[c[-1] :: -1])]
+    top, bottom, left, right = (t + FRINGE_PX for t in strokes)
+    return patch[r[0] + top : r[-1] + 1 - bottom, c[0] + left : c[-1] + 1 - right], strokes
+
+
+def crop(page: np.ndarray, fig: Figure) -> np.ndarray:
+    """The figure's content with a clean frame of fixed stroke drawn in place of the scanned one."""
+    inner, strokes = frame_interior(page, fig)
+    if not strokes:
+        return inner
+    stroke = BORDER_PX[render.books()[fig.book]["dpi"]] if fig.book else round(float(np.median(strokes)))
+    white = cv2.copyMakeBorder(inner, *(FRINGE_PX,) * 4, cv2.BORDER_CONSTANT, value=255)
+    return cv2.copyMakeBorder(white, *(stroke,) * 4, cv2.BORDER_CONSTANT, value=0)
+
+
+def as_dict(fig: Figure) -> dict:
+    d = asdict(fig)
+    if not d["notes"]:
+        del d["notes"]
+    if not d["synthetic"]:
+        del d["synthetic"]
+    return d

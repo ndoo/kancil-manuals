@@ -1,0 +1,58 @@
+# Source books. `file` is relative to $KANCIL_SRC.
+# scan: grey316 = tiled greyscale JPEG ~316 dpi, dither212 = tiled dithered ~212 dpi,
+#       ccitt200 = one 1-bit image per page with the watermark as a separate overlay.
+books:
+  l200:
+    title: Service Manual Kancil L200
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/01 - SERVICE MANUAL KANCIL L200.pdf
+    pages: 671
+    scan: grey316
+    dpi: 316
+  l201-supplement-a:
+    title: Service Manual Supplement L201
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/02 - SERVICE MANUAL SUPPLEMENT L201.pdf
+    pages: 98
+    scan: dither212
+    dpi: 212
+  d18a:
+    title: Service Manual Kancil D18A
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/03 - SERVICE MANUAL KANCIL D18A.pdf
+    pages: 202
+    scan: dither212
+    dpi: 212
+  ed-de-a:
+    title: Service Manual Supplement L201 ED-DE Engine
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/04 - SERVICE MANUAL SUPPLEMENT L201 ED-DE ENGINE.pdf
+    pages: 184
+    scan: grey316
+    dpi: 316
+  l200-l201-supplement:
+    title: Service Manual Supplement L200 & L201
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/05 - SERVICE MANUAL SUPPLEMENT L200 & L201.pdf
+    pages: 207
+    scan: grey316
+    dpi: 316
+  l201-supplement-b:
+    title: Service Manual Supplement L201
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/06 - SERVICE MANUAL SUPPLEMENT L201.pdf
+    pages: 93
+    scan: grey316
+    dpi: 316
+  ed-de-b:
+    title: Service Manual Supplement L201 ED-DE Engine
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/07 - SERVICE MANUAL SUPPLEMENT L201 ED-DE ENGINE.pdf
+    pages: 189
+    scan: dither212
+    dpi: 212
+  owner:
+    title: Owner Manual
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/08 - OWNER MANUAL.pdf
+    pages: 308
+    scan: mixed
+    dpi: 300
+  mk1:
+    title: MK1 combined scan (1990-2001)
+    file: Perodua Kancil MK1 Factory Service Manual 1990-2001.pdf
+    pages: 914
+    scan: ccitt200
+    dpi: 200

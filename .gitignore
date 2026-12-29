@@ -1,0 +1,8 @@
+work/
+review/
+node_modules/
+build/
+.docusaurus/
+__pycache__/
+*.pdf
+.DS_Store

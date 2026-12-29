@@ -1,0 +1,70 @@
+# Transcription conventions
+
+These rules apply to every section file under `docs/`. The aim is the printed manual's text and values, exactly, in a layout that reflows.
+
+## Fidelity
+
+- Transcribe wording, numbers, units, part numbers and punctuation as printed. Keep original spelling mistakes; add `<!-- sic -->` after the word.
+- Never complete, correct or paraphrase. Where a character is unreadable, write `[?]` at that spot and list it in the report.
+- Read every number from the page image. The OCR text is a cross-check only: where image and OCR disagree on a digit, look again at the image and report the disagreement.
+- Omit page furniture: running headers, page codes, binder holes, section tabs, watermark remnants.
+
+## Structure
+
+- One file per section. Front matter holds `title` (the section name as printed) and `sidebar_position`.
+- Headings follow the manual's hierarchy. Judge the level by the printed style, the same way on every page: the large bold all-capitals headings are `##`, the smaller bold headings under them are `###`, and run-in or minor sub-headings are `####`. Keep the printed capitalisation.
+- The section's first page is a title page with a contents list and no printed page code. Give it the anchor `<section>-1` (for example `lu-1`), omit the title lines, and transcribe the contents as a bulleted list of links to the page anchors.
+- Numbered procedures are ordered lists. Keep the printed numbering style by nesting: `1.` for `1.`, an indented ordered list for `(1)`, and bullets for bullets. Use the printed number as the list number.
+- `NOTE:`, `CAUTION:` and `WARNING:` blocks become admonitions:
+
+  ```
+  :::warning[WARNING]
+
+  - During this operation ...
+
+  :::
+  ```
+
+  Use `:::note[NOTE]`, `:::caution[CAUTION]`, `:::warning[WARNING]`.
+- Special tool lines stay as printed, for example `SST: 09202-87002-000`, each number on its own line.
+
+## Page codes
+
+At the point where each printed page begins, insert an anchor carrying its code, lower-case:
+
+```
+<a id="em-55"></a>
+```
+
+References in the text such as "See page EM-55" become links: `[EM-55](#em-55)`, or `[BR-12](./br.md#br-12)` for another section of the same book.
+
+## Figures
+
+- Each figure listed in the unit's manifest is referenced exactly once, with its id as the alt text and the path given in the manifest:
+
+  ```
+  ![EM00218-99999](../../figures/l200/em/em00218-99999.png)
+  ```
+
+- Place the figure inside the list item of the step it sits beside on the page, on its own paragraph directly after that step's text, indented to the item. The manifest gives each figure's vertical position (`box` is x0, y0, x1, y1 in page pixels); the step whose text is level with the top of the figure owns it. A figure beside a heading or free paragraph goes directly after that paragraph.
+- Text printed inside a figure frame stays in the image and is not transcribed.
+- Check every figure id against the number printed under the frame's bottom-right corner on the page image. Use the printed number as the alt text, keep the manifest's `file` path unchanged, and report the difference. Report any figure on the page that is missing from the manifest, and any entry whose `kind` is wrong.
+- One printed number can cover two adjacent tables; give the anchor once, before the first.
+
+## Tables
+
+- Entries of kind `table` in the manifest are transcribed as tables, with no image. Put the table's printed number on the line before it as `<a id="fs00135-00000"></a>`.
+- Use Markdown pipe tables when every cell is a single row and column. Use an HTML `<table>` with `rowspan`/`colspan` when cells span.
+- Keep units, ranges and brackets as printed (`49.0 - 68.6`, `5.0 - 7.0`).
+
+## Report
+
+Reply with a short report: pages covered, figures placed, uncertain readings (page code, location, what you see), values that are legible but look wrong in the print, and anything on the pages that the conventions do not cover.
+
+Finish with one fenced `json` block listing manifest corrections, empty lists when there are none:
+
+```json
+{"ids": {"LU06002-99999": "LU00002-99999"}, "kinds": {"LU-P0276-F1": "table"}, "missing": []}
+```
+
+`ids` maps a manifest id to the number printed on the page (use `null` when nothing is printed). `kinds` maps a manifest id to its correct kind.
