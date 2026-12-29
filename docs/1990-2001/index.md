@@ -16,5 +16,6 @@ The base service manual for the L200. It has 19 sections, and the ones transcrib
 |---|---|
 | LU | [Lubrication System](l200/lu.md) |
 | CH | [Charging System](l200/ch.md) |
+| HW | [Harness & Wiring Diagram](l200/hw.md) |
 
-The remaining sections (GI, MA, EM, EC, FU, CO, IG, ST, CL, MT, FS, RS, BR, SR, BO, BE and HW) and the L201 supplements are added as they are transcribed.
+The remaining sections (GI, MA, EM, EC, FU, CO, IG, ST, CL, MT, FS, RS, BR, SR, BO and BE) and the L201 supplements are added as they are transcribed.
