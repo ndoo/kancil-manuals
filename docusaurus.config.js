@@ -2,13 +2,13 @@
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Perodua Kancil Service Manual',
-  tagline: 'Factory service manuals for the Perodua Kancil, 1990-2009',
+  title: 'Perodua Kancil Manuals',
+  tagline: 'Factory manuals for the Perodua Kancil, 1990-2009',
   url: 'https://ndoo.github.io',
-  baseUrl: '/kancil-service-manual/',
+  baseUrl: '/kancil-manuals/',
   trailingSlash: false,
   organizationName: 'ndoo',
-  projectName: 'kancil-service-manual',
+  projectName: 'kancil-manuals',
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'throw',
   i18n: {defaultLocale: 'en', locales: ['en']},
@@ -55,11 +55,11 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       navbar: {
-        title: 'Kancil Service Manual',
+        title: 'Kancil Manuals',
         items: [
           {type: 'docSidebar', sidebarId: 'mk1', position: 'left', label: '1990-2001'},
           {type: 'docSidebar', sidebarId: 'mk2', position: 'left', label: '2002-2009'},
-          {href: 'https://github.com/ndoo/kancil-service-manual', label: 'GitHub', position: 'right'},
+          {href: 'https://github.com/ndoo/kancil-manuals', label: 'GitHub', position: 'right'},
         ],
       },
       docs: {sidebar: {hideable: true, autoCollapseCategories: true}},
