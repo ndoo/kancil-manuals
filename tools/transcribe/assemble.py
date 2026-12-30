@@ -65,7 +65,8 @@ def title_case(text: str) -> str:
 def describe(text: str) -> str:
     """Put the section's main headings into the front matter, as the summary shown on index cards."""
     head, body = text.split("\n---\n", 1)
-    topics = re.findall(r"^## (.+)$", body, re.MULTILINE)
+    found = re.findall(r"^## (.+)$", body, re.MULTILINE)
+    topics = list(dict.fromkeys(re.sub(r"\s*<!--.*?-->", "", t).strip() for t in found))
     head = re.sub(r"\ndescription:.*", "", head)
     return (
         f"{head}\ndescription: {json.dumps(', '.join(topics), ensure_ascii=False)}\n---\n{body}"

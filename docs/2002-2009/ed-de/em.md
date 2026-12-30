@@ -2687,7 +2687,7 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 <tr><td rowspan="10">Piston</td><td colspan="2">Piston pin outer dia.</td><td>17.991 - 17.994 mm</td></tr>
 <tr><td colspan="2">Piston pin hole of piston dia.</td><td>18.003 - 18.038 mm</td></tr>
 <tr><td colspan="2">Piston-to-piston pin oil clearance</td><td>0.005 - 0.011 mm</td></tr>
-<tr><td colspan="2">Connecting rod small end bore dia.</td><td>17.995 - 17.989 mm</td></tr>
+<tr><td colspan="2">Connecting rod small end bore dia.</td><td>17.995 - 17.989<!-- sic --> mm</td></tr>
 <tr><td colspan="2">Connecting rod-to-piston pin interference fit</td><td>0.012 - 0.044 mm</td></tr>
 <tr><td rowspan="2">Piston ring groove side clearance</td><td>No. 1</td><td>0.03 - 0.07 mm</td></tr>
 <tr><td>No. 2</td><td>0.02 - 0.06 mm</td></tr>
@@ -2725,7 +2725,7 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 <tr><td>Cylinder block × Rear end plate</td><td>21.0 ± 4.2</td><td>2.1 ± 0.42</td><td></td></tr>
 <tr><td>Cylinder block × Oil pan</td><td>8.0 ± 1.6</td><td>0.8 ± 0.16</td><td></td></tr>
 <tr><td>Cylinder block × Oil pump</td><td>19.0 ± 3.8</td><td>1.95 ± 0.39</td><td></td></tr>
-<tr><td>Oil pump × Oil strainer</td><td>8.0 ± 1.6</td><td>0.8 ± 1.6</td><td></td></tr>
+<tr><td>Oil pump × Oil strainer</td><td>8.0 ± 1.6</td><td>0.8 ± 1.6<!-- sic --></td><td></td></tr>
 <tr><td>Oil pan drain plug</td><td>24.0 ± 4.8</td><td>2.5 ± 0.5</td><td></td></tr>
 <tr><td>Camshaft cap No.1, No. 2</td><td>12.5 ± 2.0</td><td>1.3 ± 0.2</td><td></td></tr>
 <tr><td>Surge tank stay × Cylinder head cover</td><td>9.0 ± 2.7</td><td>0.9 ± 0.27</td><td></td></tr>

@@ -1403,7 +1403,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 <a id="ma-7"></a>
 
-#### Horn, Wiper, Windshield Washer & Defroster
+### Horn, Wiper, Windshield Washer & Defroster
 
 #### Horn
 
@@ -1431,7 +1431,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 2. Check that the air amount is changed in accordance with the operation of the blower fan switch.
 
-#### Meter & Gauge
+### Meter & Gauge
 
 #### Speedometer
 

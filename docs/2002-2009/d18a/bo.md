@@ -1,7 +1,7 @@
 ---
 title: "Body"
 sidebar_position: 4
-description: "Instrument Panel, Front Door, Front Door Adjustment, Rear Door, Rear Door Adjustment, Back Door, Front Bumper & Rear Bumper, Front Fender, Hood & Hood Lock, Front Seat, Rear Seat, Seat Belt, Trim & Garnish, Roof Headlining, Front Windshield, Back Door Window, Hood Lock Control Cable, Roof Drip Molding, Accelerator Control Cable, Back Door Opener, Exhaust Pipe, Fuel Tank, Body Dimensions, Body Sectional Construction, Body Sealer, Whether Strips<!-- Sic -->, Floor Carpet, Front Frame, Body Alignment Adjustment, Appendix"
+description: "Instrument Panel, Front Door, Front Door Adjustment, Rear Door, Rear Door Adjustment, Back Door, Front Bumper & Rear Bumper, Front Fender, Hood & Hood Lock, Front Seat, Rear Seat, Seat Belt, Trim & Garnish, Roof Headlining, Front Windshield, Back Door Window, Hood Lock Control Cable, Roof Drip Molding, Accelerator Control Cable, Back Door Opener, Exhaust Pipe, Fuel Tank, Body Dimensions, Body Sectional Construction, Body Sealer, Whether Strips, Floor Carpet, Front Frame, Body Alignment Adjustment, Appendix"
 ---
 
 <a id="bo-2"></a>

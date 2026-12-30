@@ -1,7 +1,7 @@
 ---
 title: "Body Electrical System"
 sidebar_position: 18
-description: "General Information, Position of Switches & Relay, Combination Meter, Wiring Diagram for Combination Meter, Functions of Indicator and Warning Lamp, Fuel Gauge & Water Temperature Gauge, Switches, Lighting and Relatedgbn<!-- Sic --> Parts, Horn, Wiper & Washer, Rear Window Defogger, Rear Window Defogger Switch, Boost & Ventilation System"
+description: "General Information, Position of Switches & Relay, Combination Meter, Wiring Diagram for Combination Meter, Functions of Indicator and Warning Lamp, Fuel Gauge & Water Temperature Gauge, Switches, Lighting and Relatedgbn Parts, Horn, Wiper & Washer, Rear Window Defogger, Rear Window Defogger Switch, Boost & Ventilation System"
 ---
 
 <a id="be-2"></a>
