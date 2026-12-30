@@ -25,4 +25,6 @@ The Generic specification column gives the metric thread, the pitch from the man
 
 The manual's [tightening torque table](../1990-2001/l200/em.md#em-120) gives the standard torque for each division and diameter.
 
+The Interchange column links a Toyota listing where the same number is sold as a genuine Toyota part. Toyota and Daihatsu share the standard-part numbering, and a number with no link was not found in the Toyota catalogue that was checked. Hino numbers are not listed, because no Hino catalogue could be read.
+
 ## Fasteners
