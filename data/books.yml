@@ -45,7 +45,13 @@ books:
     scan: dither212
     dpi: 212
   owner:
-    title: Owner Manual
+    title: Owner's Manual Perodua Kancil (English half, pages 1-156)
+    file: Service Manuals/Perodua/Kancil Service Manual/Split Books/08 - OWNER MANUAL.pdf
+    pages: 308
+    scan: mixed
+    dpi: 300
+  owner-bm:
+    title: Buku Panduan Pemilik Perodua Kancil (Bahasa Malaysia half of the owner's manual, pages 157-308)
     file: Service Manuals/Perodua/Kancil Service Manual/Split Books/08 - OWNER MANUAL.pdf
     pages: 308
     scan: mixed

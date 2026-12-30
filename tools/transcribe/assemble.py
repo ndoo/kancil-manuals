@@ -22,6 +22,8 @@ import render
 DOCS = render.ROOT / "docs"
 
 SMALL = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with"}
+# The owner's manual is also printed in Bahasa Malaysia.
+SMALL |= {"atau", "bagi", "dan", "dari", "dengan", "di", "ke", "pada", "untuk", "yang"}
 # Abbreviations the manuals print in capitals; everything else in a heading is title-cased.
 KEEP = {
     "SST", "EFI", "ECU", "API", "SAE", "A/T", "M/T", "PCV", "EGR", "TDC", "BTDC", "ISC", "VSV", "LH",
