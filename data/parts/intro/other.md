@@ -1,1 +1,1 @@
-Part numbers that no catalogue figure on this site shows, mostly parts made only for the Kancil. Each row's note says where the number comes from. The rear combination lamp lens gasket for these lamps, `81552-87215`, is in [Fig. 81-11](group-81.md).
+Part numbers that no catalogue figure on this site shows, mostly parts made only for the Kancil. Each row's note says where the number comes from. The rear combination lamp lens gasket for these lamps, `81552-87215`, is in [Fig. 81-11](electrical/group-81.md).

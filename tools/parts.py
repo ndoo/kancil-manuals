@@ -122,8 +122,15 @@ def _anchor(figure_id: str) -> str:
     return "fig-" + "-".join(reversed(figure_id.lower().split(":")))
 
 
-def _figure_link(figure: dict) -> str:
-    target = f"group-{figure['fig_no'][:2]}.md#{_anchor(figure['figure_id'])}"
+SECTIONS = {"engine": "Engine", "chassis": "Chassis", "body": "Body", "electrical": "Electrical"}
+
+
+def _group_path(group: str, sections: dict[str, str]) -> str:
+    return f"{sections.get(group, 'body')}/group-{group}.md"
+
+
+def _figure_link(figure: dict, sections: dict[str, str], up: str = "") -> str:
+    target = f"{up}{_group_path(figure['fig_no'][:2], sections)}#{_anchor(figure['figure_id'])}"
     return f"[{figure['fig_no']} {figure['source_id']}]({target})"
 
 
@@ -164,6 +171,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
         if i["basis"] == "supersession":
             superseded.setdefault(i["part_number"], []).append(i["other"])
     out = {}
+    where = {g["group"]: g["section"] for g in tables["groups"]}
 
     rows = []
     for f in sorted(
@@ -186,7 +194,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
                 f["basis"],
                 "<br />".join(swaps),
                 _generic(f),
-                ", ".join(_figure_link(g) for g in used.get(number, [])),
+                ", ".join(_figure_link(g, where) for g in used.get(number, [])),
             ]
         )
     head = [
@@ -208,6 +216,8 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     groups: dict[str, list[dict]] = {}
     for f in tables["figures"]:
         groups.setdefault(f["fig_no"][:2], []).append(f)
+    names = {g["group"]: g["name"] for g in tables["groups"]}
+    index = {key: [] for key in SECTIONS}
     for group, members in sorted(groups.items()):
         members.sort(key=lambda f: (f["fig_no"], sources[f["source_id"]]["kind"], f["source_id"]))
         sections = []
@@ -228,7 +238,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
             if f["notes"]:
                 lines += ["", f["notes"] + "."]
             for image in f["images"].split():
-                lines += ["", f"![{Path(image).stem.upper()}](../{image})"]
+                lines += ["", f"![{Path(image).stem.upper()}](../../{image})"]
             rows = []
             for u in tables["usage"]:
                 if u["figure_id"] != f["figure_id"]:
@@ -241,7 +251,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
                     name = ", ".join(x for x in (name or fastener["type"].capitalize(), spec) if x)
                 confirmed = u["confirmed_by"]
                 if confirmed in figures:
-                    confirmed = _figure_link(figures[confirmed])
+                    confirmed = _figure_link(figures[confirmed], where, "../")
                 elif confirmed:
                     confirmed = f"[listing]({confirmed})"
                 notes = [u["notes"]] if u["notes"] else []
@@ -258,9 +268,29 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
             ]
             sections.append("\n".join(lines))
         titles = ", ".join(dict.fromkeys(f"{f['fig_no']} {f['title']}" for f in members))
-        out[f"group-{group}.md"] = _page(
-            f"Group {group}", 10 + int(group), f"Figures {titles}", "\n\n".join(sections)
-        )
+        name = names.get(group)
+        title = f"{group} {name}" if name else f"Group {group}"
+        path = _group_path(group, where)
+        out[path] = _page(title, int(group), f"Figures {titles}", "\n\n".join(sections))
+        for n, f in enumerate(members):
+            count = sum(u["figure_id"] == f["figure_id"] for u in tables["usage"])
+            photo = " (photograph)" if sources[f["source_id"]]["kind"] == "photo" else ""
+            index[path.split("/")[0]].append(
+                [
+                    f"[{title}]({path})" if n == 0 else "",
+                    f"[{f['fig_no']}]({path}#{_anchor(f['figure_id'])})",
+                    f["title"] + photo,
+                    str(len(f["images"].split())),
+                    str(count),
+                ]
+            )
+    head = ["Group", "Fig.", "Title", "Drawings", "Rows"]
+    body = _intro("figures")
+    for n, (key, label) in enumerate(SECTIONS.items()):
+        body += f"\n\n## {label}\n\n{_table(head, index[key])}"
+        category = {"label": label, "position": 10 + n, "link": None}
+        out[f"{key}/_category_.json"] = json.dumps(category, indent=2) + "\n"
+    out["figures.md"] = _page("Figure Index", 5, "Every catalogue figure by group, with its title", body)
 
     placed = {u["part_number"] for u in tables["usage"]}
     rows = [
@@ -336,8 +366,8 @@ def check() -> list[str]:
         path = OUT / name
         if not path.exists() or path.read_text() != text:
             errors.append(f"docs/parts/{name}: out of date, run python tools/parts.py")
-    for path in OUT.glob("*.md"):
-        if path.name not in want and HEADER in path.read_text():
+    for path in OUT.rglob("*.md"):
+        if path.relative_to(OUT).as_posix() not in want and HEADER in path.read_text():
             errors.append(f"docs/parts/{path.name}: generated page with no data behind it")
     return errors
 
@@ -355,6 +385,7 @@ def main() -> int:
         if not errors:
             OUT.mkdir(parents=True, exist_ok=True)
             for name, text in pages(tables).items():
+                (OUT / name).parent.mkdir(parents=True, exist_ok=True)
                 (OUT / name).write_text(text)
             if args.sqlite:
                 write_sqlite(schema, tables, args.sqlite)

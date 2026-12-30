@@ -1,0 +1,42 @@
+group,section,name
+09,engine,Tools
+11,engine,"Engine Assembly, Cylinder Head & Block"
+12,engine,Crankcase Ventilation
+13,engine,"Crankshaft, Camshaft & Timing Belt"
+15,engine,Lubrication
+16,engine,Cooling
+17,engine,"Intake, Exhaust & Air Cleaner"
+19,engine,"Ignition, Charging & Starting"
+21,engine,Fuel Pipe & Carburetor
+23,engine,Fuel Pump & Filter
+25,engine,Exhaust Gas Recirculation
+31,chassis,Clutch
+32,chassis,Manual Transaxle
+41,chassis,Wheels
+43,chassis,Drive Shaft & Front Hub
+45,chassis,Steering
+46,chassis,Parking Brake
+47,chassis,Brakes
+48,chassis,Suspension
+51,body,Frame & Spare Wheel Carrier
+52,body,Bumpers
+53,body,"Hood, Fender & Front Body"
+55,body,Instrument Panel & Cowl
+58,body,Floor
+61,body,Side & Roof Panels
+64,body,Interior Trim
+67,body,Doors
+71,body,Seats & Seat Belts
+74,body,Interior Fittings
+75,body,Emblems & Mouldings
+76,body,Mudguards & Aero Parts
+77,body,Fuel Tank
+78,body,Accelerator Link
+81,electrical,Lamps
+82,electrical,Battery & Wiring
+83,electrical,Meter
+84,electrical,Switches & Relays
+85,electrical,"Wipers, Washers & Power Windows"
+86,electrical,Audio & Horn
+87,electrical,Mirrors & Heater
+88,electrical,Air Conditioner
