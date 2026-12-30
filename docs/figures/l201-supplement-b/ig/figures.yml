@@ -1,0 +1,217 @@
+- id: IG-P0066-F1
+  kind: figure
+  page: 66
+  box: [198, 658, 2407, 3301]
+  synthetic: true
+  mode: grey9
+  angle: 0.138
+  file: figures/l201-supplement-b/ig/ig-p0066-f1.png
+- id: IG-P0068-F1
+  kind: figure
+  page: 68
+  box: [1567, 960, 2400, 1511]
+  synthetic: true
+  mode: grey9
+  angle: -0.099
+  file: figures/l201-supplement-b/ig/ig-p0068-f1.png
+- id: IG-P0068-F2
+  kind: figure
+  page: 68
+  box: [1567, 2159, 2403, 2710]
+  synthetic: true
+  mode: grey9
+  angle: -0.007
+  file: figures/l201-supplement-b/ig/ig-p0068-f2.png
+- id: IG-P0068-F3
+  kind: figure
+  page: 68
+  box: [1568, 2759, 2404, 3305]
+  synthetic: true
+  mode: grey9
+  angle: 0.009
+  file: figures/l201-supplement-b/ig/ig-p0068-f3.png
+- id: IG-P0069-F1
+  kind: figure
+  page: 69
+  box: [1688, 353, 2519, 905]
+  synthetic: true
+  mode: grey9
+  angle: 0.143
+  file: figures/l201-supplement-b/ig/ig-p0069-f1.png
+- id: IG-P0069-F2
+  kind: figure
+  page: 69
+  box: [1687, 953, 2519, 1504]
+  synthetic: true
+  mode: grey9
+  angle: 0.044
+  file: figures/l201-supplement-b/ig/ig-p0069-f2.png
+- id: IG-P0069-F3
+  kind: figure
+  page: 69
+  box: [1685, 1556, 2519, 2108]
+  synthetic: true
+  mode: grey9
+  angle: 0.219
+  file: figures/l201-supplement-b/ig/ig-p0069-f3.png
+- id: IG-P0069-F4
+  kind: figure
+  page: 69
+  box: [1685, 2152, 2518, 2698]
+  synthetic: true
+  mode: grey9
+  angle: 0.162
+  file: figures/l201-supplement-b/ig/ig-p0069-f4.png
+- id: IG-P0070-F1
+  kind: figure
+  page: 70
+  box: [1570, 961, 2403, 1511]
+  synthetic: true
+  mode: grey9
+  angle: -0.05
+  file: figures/l201-supplement-b/ig/ig-p0070-f1.png
+- id: IG-P0071-F1
+  kind: figure
+  page: 71
+  box: [1683, 1552, 2511, 2103]
+  synthetic: true
+  mode: grey9
+  angle: 0.294
+  file: figures/l201-supplement-b/ig/ig-p0071-f1.png
+- id: IG-P0071-F2
+  kind: figure
+  page: 71
+  box: [1682, 2151, 2511, 2697]
+  synthetic: true
+  mode: grey9
+  angle: 0.311
+  file: figures/l201-supplement-b/ig/ig-p0071-f2.png
+- id: IG-P0072-F1
+  kind: figure
+  page: 72
+  box: [1572, 356, 2404, 912]
+  synthetic: true
+  mode: grey9
+  angle: -0.244
+  file: figures/l201-supplement-b/ig/ig-p0072-f1.png
+- id: IG-P0072-F2
+  kind: figure
+  page: 72
+  box: [1572, 959, 2404, 1511]
+  synthetic: true
+  mode: grey9
+  angle: -0.191
+  file: figures/l201-supplement-b/ig/ig-p0072-f2.png
+- id: IG-P0072-F3
+  kind: figure
+  page: 72
+  box: [1572, 1560, 2404, 2112]
+  synthetic: true
+  mode: grey9
+  angle: 0.043
+  file: figures/l201-supplement-b/ig/ig-p0072-f3.png
+- id: IG-P0072-F4
+  kind: figure
+  page: 72
+  box: [1572, 2158, 2403, 2709]
+  synthetic: true
+  mode: grey9
+  angle: -0.034
+  file: figures/l201-supplement-b/ig/ig-p0072-f4.png
+- id: IG-P0072-F5
+  kind: figure
+  page: 72
+  box: [1572, 2758, 2407, 3303]
+  synthetic: true
+  mode: grey9
+  angle: 0.012
+  file: figures/l201-supplement-b/ig/ig-p0072-f5.png
+- id: IG-P0073-F2
+  kind: figure
+  page: 73
+  box: [1684, 956, 2513, 1505]
+  synthetic: true
+  mode: grey9
+  angle: 0.165
+  file: figures/l201-supplement-b/ig/ig-p0073-f2.png
+- id: IG-P0073-F3
+  kind: figure
+  page: 73
+  box: [1684, 1555, 2511, 2105]
+  synthetic: true
+  mode: grey9
+  angle: 0.307
+  file: figures/l201-supplement-b/ig/ig-p0073-f3.png
+- id: IG-P0073-F4
+  kind: figure
+  page: 73
+  box: [1682, 2152, 2511, 2698]
+  synthetic: true
+  mode: grey9
+  angle: 0.155
+  file: figures/l201-supplement-b/ig/ig-p0073-f4.png
+- id: IG-P0073-F5
+  kind: figure
+  page: 73
+  box: [1682, 2745, 2511, 3293]
+  synthetic: true
+  mode: grey9
+  angle: 0.161
+  file: figures/l201-supplement-b/ig/ig-p0073-f5.png
+- id: IG-P0074-F1
+  kind: figure
+  page: 74
+  box: [1572, 354, 2405, 912]
+  synthetic: true
+  mode: grey9
+  angle: -0.083
+  file: figures/l201-supplement-b/ig/ig-p0074-f1.png
+- id: IG-P0074-F2
+  kind: figure
+  page: 74
+  box: [1570, 959, 2403, 1512]
+  synthetic: true
+  mode: grey9
+  angle: 0.006
+  file: figures/l201-supplement-b/ig/ig-p0074-f2.png
+- id: IG-P0074-F3
+  kind: figure
+  page: 74
+  box: [1569, 1561, 2402, 2111]
+  synthetic: true
+  mode: grey9
+  angle: 0.08
+  file: figures/l201-supplement-b/ig/ig-p0074-f3.png
+- id: IG-P0074-F4
+  kind: figure
+  page: 74
+  box: [1568, 2160, 2401, 2711]
+  synthetic: true
+  mode: grey9
+  angle: 0.115
+  file: figures/l201-supplement-b/ig/ig-p0074-f4.png
+- id: IG-P0074-F5
+  kind: figure
+  page: 74
+  box: [1568, 2759, 2405, 3305]
+  synthetic: true
+  mode: grey9
+  angle: 0.206
+  file: figures/l201-supplement-b/ig/ig-p0074-f5.png
+- id: IG-P0075-F3
+  kind: table
+  page: 75
+  box: [313, 1636, 2511, 2592]
+  synthetic: true
+  mode: grey9
+  angle: 0.085
+  cells:
+  - {id: IG-P0075-F3-R3C1, row: 3, col: 1, file: figures/l201-supplement-b/ig/ig-p0075-f3-r3c1.png}
+  - {id: IG-P0075-F3-R4C1, row: 4, col: 1, file: figures/l201-supplement-b/ig/ig-p0075-f3-r4c1.png}
+- id: IG-P0075-F3-R2C1
+  kind: figure
+  page: 75
+  box: [462, 1780, 720, 1932]
+  mode: grey9
+  angle: 0.0
+  file: figures/l201-supplement-b/ig/ig-p0075-f3-r2c1.png

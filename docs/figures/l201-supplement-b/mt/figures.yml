@@ -1,0 +1,8 @@
+- id: MT-P0081-F1
+  kind: figure
+  page: 81
+  box: [192, 458, 2404, 3299]
+  synthetic: true
+  mode: grey9
+  angle: -0.046
+  file: figures/l201-supplement-b/mt/mt-p0081-f1.png

@@ -1,0 +1,16 @@
+- id: EC-P0057-F1
+  kind: figure
+  page: 57
+  box: [319, 433, 2527, 1843]
+  synthetic: true
+  mode: grey9
+  angle: 0.179
+  file: figures/l201-supplement-b/ec/ec-p0057-f1.png
+- id: EC-P0057-F2
+  kind: figure
+  page: 57
+  box: [317, 1900, 2523, 3299]
+  synthetic: true
+  mode: grey9
+  angle: 0.239
+  file: figures/l201-supplement-b/ec/ec-p0057-f2.png

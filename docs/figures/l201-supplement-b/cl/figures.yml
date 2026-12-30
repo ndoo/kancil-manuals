@@ -1,0 +1,49 @@
+- id: CL-P0077-F1
+  kind: figure
+  page: 77
+  box: [200, 525, 2404, 2108]
+  synthetic: true
+  mode: grey9
+  angle: 0.071
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-b/cl/cl-p0077-f1.png
+- id: CL-P0077-F2
+  kind: table
+  page: 77
+  box: [196, 2229, 2408, 3305]
+  synthetic: true
+  angle: 0.145
+  notes: [figure number not read; verify against the page]
+- id: CL-P0078-F1
+  kind: table
+  page: 78
+  box: [315, 443, 2525, 1724]
+  synthetic: true
+  angle: -0.013
+  notes: [figure number not read; verify against the page]
+- id: CL-P0078-F2
+  kind: table
+  page: 78
+  box: [311, 1816, 2525, 2497]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  cells:
+  - {id: CL-P0078-F2-R2C1, row: 2, col: 1, file: figures/l201-supplement-b/cl/cl-p0078-f2-r2c1.png}
+  - {id: CL-P0078-F2-R3C1, row: 3, col: 1, file: figures/l201-supplement-b/cl/cl-p0078-f2-r3c1.png}
+  - {id: CL-P0078-F2-R4C1, row: 4, col: 1, file: figures/l201-supplement-b/cl/cl-p0078-f2-r4c1.png}
+- id: CL-P0078-F3
+  kind: table
+  page: 78
+  box: [313, 2590, 2525, 3301]
+  synthetic: true
+  angle: 0.043
+  notes: [figure number not read; verify against the page]
+- id: CL-P0079-F1
+  kind: table
+  page: 79
+  box: [198, 452, 2408, 1127]
+  synthetic: true
+  angle: 0.133
+  notes: [figure number not read; verify against the page]

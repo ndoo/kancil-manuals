@@ -1,0 +1,90 @@
+- id: FU-P0059-F1
+  kind: figure
+  page: 59
+  box: [195, 444, 2408, 3299]
+  synthetic: true
+  mode: grey9
+  angle: 0.136
+  file: figures/l201-supplement-b/fu/fu-p0059-f1.png
+- id: FU-P0061-F1
+  kind: figure
+  page: 61
+  box: [1557, 363, 2391, 918]
+  synthetic: true
+  mode: grey9
+  angle: 0.01
+  file: figures/l201-supplement-b/fu/fu-p0061-f1.png
+- id: FU-P0061-F2
+  kind: figure
+  page: 61
+  box: [1551, 2162, 2384, 2716]
+  synthetic: true
+  mode: grey9
+  angle: 0.221
+  file: figures/l201-supplement-b/fu/fu-p0061-f2.png
+- id: FU-P0061-F3
+  kind: figure
+  page: 61
+  box: [1549, 2763, 2386, 3309]
+  synthetic: true
+  mode: grey9
+  angle: 0.155
+  file: figures/l201-supplement-b/fu/fu-p0061-f3.png
+- id: FU-P0062-F1
+  kind: figure
+  page: 62
+  box: [1690, 353, 2519, 906]
+  synthetic: true
+  mode: grey9
+  angle: -0.066
+  file: figures/l201-supplement-b/fu/fu-p0062-f1.png
+- id: FU-P0062-F2
+  kind: figure
+  page: 62
+  box: [1690, 954, 2519, 1505]
+  synthetic: true
+  mode: grey9
+  angle: -0.01
+  file: figures/l201-supplement-b/fu/fu-p0062-f2.png
+- id: FU-P0063-F1
+  kind: figure
+  page: 63
+  box: [191, 444, 2393, 1511]
+  synthetic: true
+  mode: grey9
+  angle: -0.015
+  file: figures/l201-supplement-b/fu/fu-p0063-f1.png
+- id: FU-P0063-F2
+  kind: figure
+  page: 63
+  box: [1561, 1560, 2392, 2109]
+  synthetic: true
+  mode: grey9
+  angle: 0.082
+  file: figures/l201-supplement-b/fu/fu-p0063-f2.png
+- id: FU-P0063-F3
+  kind: figure
+  page: 63
+  box: [1560, 2156, 2393, 2708]
+  synthetic: true
+  mode: grey9
+  angle: 0.064
+  file: figures/l201-supplement-b/fu/fu-p0063-f3.png
+- id: FU-P0063-F4
+  kind: figure
+  page: 63
+  box: [1560, 2757, 2396, 3300]
+  synthetic: true
+  mode: grey9
+  angle: -0.04
+  file: figures/l201-supplement-b/fu/fu-p0063-f4.png
+- id: FU-P0064-F1
+  kind: table
+  page: 64
+  box: [317, 441, 2517, 1257]
+  synthetic: true
+  mode: grey9
+  angle: 0.019
+  cells:
+  - {id: FU-P0064-F1-R2C1, row: 2, col: 1, file: figures/l201-supplement-b/fu/fu-p0064-f1-r2c1.png}
+  - {id: FU-P0064-F1-R3C1, row: 3, col: 1, file: figures/l201-supplement-b/fu/fu-p0064-f1-r3c1.png}
