@@ -12,3 +12,4 @@ The catalogues and listings the part numbers were read from. A source of kind `p
 |---|---|---|---|
 | Perodua parts catalogue (printed) | Malaysia | photo | Pages seen only as photographs in seller listings; each figure links the listing it was read from |
 | [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113) | Asia and Middle East | catalogue | Figures read for variants L200RSGKDS (EF-CL, 660 cc) and L201RSGKDS (ED, 850 cc), both right-hand drive with manual transmission |
+| [Maintainer's Kancil parts notes](https://ndoo.sg/projects:automotive:kancil:service:parts_list) | Malaysia | notes | Part numbers read from parts and listings for the Kancil; the source of the Connectors, Bulbs and Other Parts pages |

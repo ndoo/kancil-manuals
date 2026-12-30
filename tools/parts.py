@@ -261,6 +261,14 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
             f"Group {group}", 10 + int(group), f"Figures {titles}", "\n\n".join(sections)
         )
 
+    placed = {u["part_number"] for u in tables["usage"]}
+    rows = [
+        [p["part_number"], p["name"], p["notes"]] for p in tables["parts"] if p["part_number"] not in placed
+    ]
+    if rows:
+        body = f"{_intro('other')}\n\n{_table(['Part number', 'Name', 'Notes'], rows)}"
+        out["other.md"] = _page("Other Parts", 4, "Part numbers with no catalogue figure", body)
+
     def numbers(connector_id: str, role: str) -> str:
         return "<br />".join(
             f"{c['maker']} {c['number']}"
