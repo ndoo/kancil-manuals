@@ -8,7 +8,7 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 
 ## Carburetor Schematic Diagram
 
-![FU-P0062-F1](../../figures/l201-supplement-a/fu/fu-p0062-f1.png)
+![FU-P0059-F1](../../figures/l201-supplement-b/fu/fu-p0059-f1.png)
 
 <a id="fu-3"></a>
 
@@ -45,7 +45,7 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 
 1. Disconnect the battery ground cable terminal from the negative (-) terminal of the battery.
 
-   ![FU-P0064-F1](../../figures/l201-supplement-a/fu/fu-p0064-f1.png)
+   ![FU-P0061-F1](../../figures/l201-supplement-b/fu/fu-p0061-f1.png)
 
 2. Drain the coolant.<br />(Refer to the CO section.)
 3. Remove the air cleaner assembly.<br />(Refer to the EM section.)
@@ -58,12 +58,12 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
    6. Disconnect the connector.
 5. Remove the carburetor by removing two attaching nuts.
 
-   ![FU-P0064-F2](../../figures/l201-supplement-a/fu/fu-p0064-f2.png)
+   ![FU-P0061-F2](../../figures/l201-supplement-b/fu/fu-p0061-f2.png)
 
 6. Remove the carburetor.
 7. Remove the gasket.
 
-   ![FU-P0064-F3](../../figures/l201-supplement-a/fu/fu-p0064-f3.png)
+   ![FU-P0061-F3](../../figures/l201-supplement-b/fu/fu-p0061-f3.png)
 
 <a id="fu-5"></a>
 
@@ -71,7 +71,7 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 
 1. Install the heat insulator to the intake manifold.
 
-   ![FU-P0065-F1](../../figures/l201-supplement-a/fu/fu-p0065-f1.png)
+   ![FU-P0062-F1](../../figures/l201-supplement-b/fu/fu-p0062-f1.png)
 
    :::note[NOTE]
 
@@ -82,7 +82,7 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 
 2. Install the carburetor on the heat insulator.<br />Tightening Torque: 12.75 ± 2.55 N·m<br />(1.30 ± 0.26 kgf-m)
 
-   ![FU-P0065-F2](../../figures/l201-supplement-a/fu/fu-p0065-f2.png)
+   ![FU-P0062-F2](../../figures/l201-supplement-b/fu/fu-p0062-f2.png)
 
 3. Install or connect the following parts to the carburetor.<br />(Refer to the EM section.)
    1. Vacuum hoses (Refer to the EC section.)
@@ -103,13 +103,13 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 
 ## Fuel Pump
 
-![FU-P0066-F1](../../figures/l201-supplement-a/fu/fu-p0066-f1.png)
+![FU-P0063-F1](../../figures/l201-supplement-b/fu/fu-p0063-f1.png)
 
 ### In-Vehicle Inspection
 
 1. Release the fuel tank inner pressure by removing the fuel filler cap.
 
-   ![FU-P0066-F2](../../figures/l201-supplement-a/fu/fu-p0066-f2.png)
+   ![FU-P0063-F2](../../figures/l201-supplement-b/fu/fu-p0063-f2.png)
 
 2. Disconnect the fuel inlet hose from the fuel pump.
 
@@ -121,13 +121,13 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 
 3. Connect a vacuum meter to the fuel inlet pipe of the fuel pump.
 
-   ![FU-P0066-F3](../../figures/l201-supplement-a/fu/fu-p0066-f3.png)
+   ![FU-P0063-F3](../../figures/l201-supplement-b/fu/fu-p0063-f3.png)
 
 4. Ensure that the indication of the vacuum meter is the specified value or more when cranking the engine by means of the starter motor or when starting the engine.<br />Specified Negative Pressure:<br />10.56 kPa (80 mmHg) or more
 
-   If not, check the fuel pump push rod or cam stroke. If no trouble is found on the push rod or cam, replace the fuel pump.
+   ![FU-P0063-F4](../../figures/l201-supplement-b/fu/fu-p0063-f4.png)
 
-   ![FU-P0066-F4](../../figures/l201-supplement-a/fu/fu-p0066-f4.png)
+   If not, check the fuel pump push rod or cam stroke. If no trouble is found on the push rod or cam, replace the fuel pump.
 
 <a id="fu-7"></a>
 
@@ -135,24 +135,80 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 
 | Shape | Part number and Part name | Purpose | Remarks |
 | --- | --- | --- | --- |
-| ![FU-P0067-F1-R2C1](../../figures/l201-supplement-a/fu/fu-p0067-f1-r2c1.png) | 09243-87201-000<br />Idle adjust wrench | Adjustment of the idle mixture adjusting screw | |
-| ![FU-P0067-F1-R3C1](../../figures/l201-supplement-a/fu/fu-p0067-f1-r3c1.png) | 09240-00014-000<br />Carburetor adjuster gauge set | Adjustment of the carburetor | |
+| ![FU-P0064-F1-R2C1](../../figures/l201-supplement-b/fu/fu-p0064-f1-r2c1.png) | 09243-87201-000<br />Idle adjust wrench | Adjustment of the idle mixture adjusting screw | |
+| ![FU-P0064-F1-R3C1](../../figures/l201-supplement-b/fu/fu-p0064-f1-r3c1.png) | 09240-00014-000<br />Carburetor adjuster gauge set | Adjustment of the carburetor | |
 
 ## Tightening Torques
 
 <table>
-<thead>
-<tr><th rowspan="2">Tightening component</th><th colspan="3">Tightening torque</th><th rowspan="2">Remarks</th></tr>
-<tr><th>N·m</th><th>kgf-m</th><th>ft-lb</th></tr>
-</thead>
-<tbody>
-<tr><td>Main jet</td><td>1.8 ± 0.5</td><td>0.18 ± 0.05</td><td>1.3 ± 0.4</td><td></td></tr>
-<tr><td>Choke breaker cover</td><td>2.5 ± 0.5</td><td>0.25 ± 0.05</td><td>1.8 ± 0.4</td><td></td></tr>
-<tr><td>Valve seat retaining plate</td><td>2.0 ± 0.5</td><td>0.20 ± 0.05</td><td>1.4 ± 0.4</td><td></td></tr>
-<tr><td>Solenoid valve</td><td>2.9 ± 0.5</td><td>0.30 ± 0.05</td><td>2.2 ± 0.4</td><td></td></tr>
-<tr><td>Depression chamber</td><td>3.4 ± 1.0</td><td>0.35 ± 0.10</td><td>2.5 ± 0.7</td><td></td></tr>
-<tr><td>Carburetor × manifold</td><td>12.7 ± 3.8</td><td>1.30 ± 0.26</td><td>9.4 ± 1.9</td><td></td></tr>
-<tr><td>Fuel pump × cylinder head</td><td>19.1 ± 3.8</td><td>1.95 ± 0.39</td><td>14.1 ± 2.8</td><td></td></tr>
-<tr><td>Outervent solenoid</td><td>2.0 ± 0.5</td><td>0.20 ± 0.05</td><td>1.4 ± 0.4</td><td></td></tr>
-</tbody>
+  <thead>
+    <tr>
+      <th rowspan="2">Tightening component</th>
+      <th colspan="3">Tightening torque</th>
+      <th rowspan="2">Remarks</th>
+    </tr>
+    <tr>
+      <th>N·m</th>
+      <th>kgf-m</th>
+      <th>ft-lb</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Main jet</td>
+      <td>1.8 ± 0.5</td>
+      <td>0.18 ± 0.05</td>
+      <td>1.3 ± 0.4</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Choke breaker cover</td>
+      <td>2.5 ± 0.5</td>
+      <td>0.25 ± 0.05</td>
+      <td>1.8 ± 0.4</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Valve seat retaining plate</td>
+      <td>2.0 ± 0.5</td>
+      <td>0.20 ± 0.05</td>
+      <td>1.4 ± 0.4</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Solenoid valve</td>
+      <td>2.9 ± 0.5</td>
+      <td>0.30 ± 0.05</td>
+      <td>2.2 ± 0.4</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Depression chamber</td>
+      <td>3.4 ± 1.0</td>
+      <td>0.35 ± 0.10</td>
+      <td>2.5 ± 0.7</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Carburetor × manifold</td>
+      <td>12.7 ± 3.8</td>
+      <td>1.30 ± 0.26</td>
+      <td>9.4 ± 1.9</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fuel pump × cylinder head</td>
+      <td>19.1 ± 3.8</td>
+      <td>1.95 ± 0.39</td>
+      <td>14.1 ± 2.8</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Outervent<!-- sic --> solenoid</td>
+      <td>2.0 ± 0.5</td>
+      <td>0.20 ± 0.05</td>
+      <td>1.4 ± 0.4</td>
+      <td></td>
+    </tr>
+  </tbody>
 </table>

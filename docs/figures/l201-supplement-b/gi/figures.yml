@@ -1,0 +1,117 @@
+- id: GI-P0008-F1
+  kind: figure
+  page: 8
+  box: [195, 470, 2401, 3301]
+  synthetic: true
+  mode: grey9
+  angle: 0.06
+  file: figures/l201-supplement-b/gi/gi-p0008-f1.png
+- id: GI-P0011-F1
+  kind: table
+  page: 11
+  box: [313, 351, 2514, 2401]
+  synthetic: true
+  angle: -0.048
+  notes: [figure number not read; verify against the page]
+- id: GI-P0012-F1
+  kind: figure
+  page: 12
+  box: [193, 771, 2395, 1909]
+  synthetic: true
+  mode: grey9
+  angle: -0.053
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-b/gi/gi-p0012-f1.png
+- id: GI-P0012-F2
+  kind: table
+  page: 12
+  box: [194, 2037, 2398, 3298]
+  synthetic: true
+  angle: -0.006
+  notes: [figure number not read; verify against the page]
+- id: GI-P0013-F1
+  kind: figure
+  page: 13
+  box: [320, 444, 2521, 2003]
+  synthetic: true
+  mode: grey9
+  angle: 0.101
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-b/gi/gi-p0013-f1.png
+- id: GI-P0013-F2
+  kind: table
+  page: 13
+  box: [322, 2104, 2517, 3305]
+  synthetic: true
+  angle: 0.147
+  notes: [figure number not read; verify against the page]
+- id: GI-P0014-F1
+  kind: figure
+  page: 14
+  box: [196, 456, 2402, 2018]
+  synthetic: true
+  mode: grey9
+  angle: 0.084
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-b/gi/gi-p0014-f1.png
+- id: GI-P0014-F2
+  kind: table
+  page: 14
+  box: [194, 2158, 2396, 3345]
+  synthetic: true
+  angle: 0.17
+- id: GI-P0015-F1
+  kind: figure
+  page: 15
+  box: [318, 578, 2513, 2007]
+  synthetic: true
+  mode: grey9
+  angle: -0.027
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-b/gi/gi-p0015-f1.png
+- id: GI-P0015-F2
+  kind: table
+  page: 15
+  box: [319, 2132, 2515, 2603]
+  synthetic: true
+  angle: -0.03
+  notes: [figure number not read; verify against the page]
+- id: GI-P0015-F3
+  kind: figure
+  page: 15
+  box: [320, 2746, 2515, 3293]
+  synthetic: true
+  mode: grey9
+  angle: 0.002
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-b/gi/gi-p0015-f3.png
+- id: GI-P0016-F1
+  kind: figure
+  page: 16
+  box: [190, 1559, 2400, 3303]
+  synthetic: true
+  mode: grey9
+  angle: 0.07
+  notes: [figure number not read; verify against the page]
+  file: figures/l201-supplement-b/gi/gi-p0016-f1.png
+- id: GI-P0017-F1
+  kind: table
+  page: 17
+  box: [322, 415, 2511, 828]
+  synthetic: true
+  angle: -0.001
+  notes: [figure number not read; verify against the page]
+- id: GI-P0017-F2
+  kind: table
+  page: 17
+  box: [320, 1012, 2511, 1375]
+  synthetic: true
+  angle: 0.03
+  notes: [figure number not read; verify against the page]
+- id: GI-P0006-F2
+  kind: figure
+  page: 6
+  box: [215, 1100, 2155, 2360]
+  mode: grey9
+  angle: 0.0
+  file: figures/l201-supplement-b/gi/gi-p0006-f2.png

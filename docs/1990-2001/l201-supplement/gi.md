@@ -53,11 +53,11 @@ The following list describes general WARNINGS:
 - To prevent serious burns, avoid contact with hot metal parts such as the radiator, exhaust manifold, tail pipe, catalytic converter and muffler.
 - Do not smoke while working on a vehicle.
 - To avoid injury, always remove rings, watches, loose hanging jewelry, and loose clothing before beginning to work on a vehicle.
-- Keep hands and other objects clear of radiator fan blades! The electric cooling fan is mounted on the radiator and can start to operate at any time by an increase in underhood temperature. The electric cooling fan is also mounted on the condenser for air conditioner and start to operate in anytime during air conditioner switch "ON". For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
+- Keep hands and other objects clear of radiator fan blades! The electric cooling fan is mounted on the radiator and can start to operate at any time by an increase in underhood temperature. The electric cooling fan is also mounted on the condenser for air conditioner and start to operate in anytime during air conditioner switch “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
 
-The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (International System of Unit), and alternatively showed<!-- sic --> in the metric system and pound system.
+The UNITS used in this manual are showed as the SI UNIT (International System of Unit), and alternatively showed in the metric system and pound system.
 
-"Example"
+“Example”
 
 24.5-34.3 Nm (2.5-3.5 kgf-m, 18.1-25.3 ft-lb)
 
@@ -65,14 +65,14 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 
 ## Vehicle Models
 
-| Model code | Engine | Catalyzer | Fuel system | Fuel evap. CANISTER | Destination |
+| Model code | Engine | Catalyzer | Fuel system | Fuel evap.<br />CANISTER | Destination |
 | --- | --- | --- | --- | --- | --- |
-| L201RS - GMDSM | ED-10 | Without | Carburetor | Without | Malaysia |
-| L201RS - GHDSM | ED-10 | With | Carburetor | Without | Malaysia |
+| L201RS – GMDSM | ED-10 | Without | Carburetor | Without | Malaysia |
+| L201RS – GHDSM | ED-10 | With | Carburetor | Without | Malaysia |
 
 ## Explanation of Vehicle Model Code
 
-![GI-P0006-M1](../../figures/l201-supplement-a/gi/gi-p0006-m1.png)
+![GI-P0006-F2](../../figures/l201-supplement-b/gi/gi-p0006-f2.png)
 
 <a id="gi-5"></a>
 
@@ -82,18 +82,18 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 | --- | --- |
 | W14 | White |
 | P06 | Silver. M |
-| G33 | Elegan Green |
+| G33 | Elegan<!-- sic --> Green |
 | T07 | Gold |
 | F01 | Silver |
 | Y03 | Yellow |
 | B01 | Blue |
-| B27 | Siber Blue |
+| B27 | Siber<!-- sic --> Blue |
 
 <a id="gi-6"></a>
 
 ## Performance Diagram (Manual Transmission)
 
-![GI-P0008-F1](../../figures/l201-supplement-a/gi/gi-p0008-f1.png)
+![GI-P0008-F1](../../figures/l201-supplement-b/gi/gi-p0008-f1.png)
 
 <a id="gi-7"></a>
 
@@ -110,19 +110,19 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 <tr><td colspan="2">Tire inflation pressure front/rear 155/70R12 kpa (kg/cm<sup>2</sup>)</td><td>200 (2.0)</td></tr>
 <tr><td colspan="2">Wheel nut tightening torque Nm (kgf-m, ft-lb)</td><td>88 - 117 (9 - 12, 65 - 87)</td></tr>
 <tr><td colspan="2">Accelerator cable free play mm (inch)</td><td>0.5 - 1.0 (0.020 - 0.039)</td></tr>
-<tr><td colspan="2">Idle speed rpm</td><td>M/T 1000 <sup>+100</sup><sub>-50</sub></td></tr>
+<tr><td>Idle speed rpm</td><td></td><td>M/T 1000 <sup>+100</sup><sub>-50</sub></td></tr>
 <tr><td rowspan="2">Engine oil</td><td>Capacity ℓ</td><td>2.6 (whole)</td></tr>
 <tr><td>Grade</td><td>M-TEC 10W-30 API SE or higher</td></tr>
 <tr><td rowspan="3">Manual transmission oil</td><td>Grade</td><td>API GL-4</td></tr>
 <tr><td>Viscosity</td><td>SAE 80W</td></tr>
 <tr><td>Capacity ℓ</td><td>1.60 (5-speed)</td></tr>
-<tr><td rowspan="2">Automatic transmission oil</td><td>Grade</td><td>CALTEX ATF 13686</td></tr>
+<tr><td rowspan="2">Automatic<br />transmission<br />oil</td><td>Grade</td><td>CALTEX ATF 13686</td></tr>
 <tr><td>Capacity ℓ</td><td>4.0</td></tr>
 <tr><td>Brake fluid</td><td>Grade</td><td>DOT 3 or SAE J1703</td></tr>
-<tr><td colspan="2">Brake pedal free play mm (inch)</td><td>7 - 12 (0.27 - 0.47) while engine is stopped</td></tr>
+<tr><td>Brake pedal free play</td><td>mm (inch)</td><td>7 - 12 (0.27 - 0.47) while engine is stopped</td></tr>
 <tr><td colspan="2">Clutch pedal free play mm (inch)</td><td>10 - 30 (0.40 - 1.18)</td></tr>
-<tr><td colspan="2">Parking brake lever</td><td>Should "set" within 2 - 6 notches when apply 20 kgf by hand</td></tr>
-<tr><td rowspan="2">Exhaust emission concentration (At tail pipe)</td><td>Idle CO Vol. %</td><td>1.5 <sup>+1.0</sup><sub>-0.5</sub></td></tr>
+<tr><td colspan="2">Parking brake lever</td><td>Should “set” within 2 - 6 notches when apply 20 kgf by hand</td></tr>
+<tr><td rowspan="2">Exhaust emission<br />concentration<br />(At tail pipe)</td><td>Idle CO Vol. %</td><td>1.5 <sup>+1.0</sup><sub>-0.5</sub></td></tr>
 <tr><td>Idle HC Max. ppm</td><td>800 and under</td></tr>
 </tbody>
 </table>
@@ -168,7 +168,7 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 <tr><th colspan="3">Item</th><th>Specifications</th></tr>
 </thead>
 <tbody>
-<tr><td rowspan="8">TRANS-<br />MISSION</td><td colspan="2">Type</td><td>5 speed, Synchromesh</td></tr>
+<tr><td rowspan="8">TRANSMISSION</td><td colspan="2">Type</td><td>5 speed, Synchromesh</td></tr>
 <tr><td rowspan="6">Gear ratio</td><td>1st gear</td><td>3.500</td></tr>
 <tr><td>2nd gear</td><td>2.111</td></tr>
 <tr><td>3rd gear</td><td>1.392</td></tr>
@@ -205,7 +205,7 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 
 ### Clutch
 
-### Description
+#### Description
 
 The clutch mechanism is a dry, single-disc, diaphragm spring type.
 
@@ -213,27 +213,27 @@ The clutch uses a cable operation type.
 
 The installation height and reserve travel of the clutch pedal are adjusted at the pedal side.
 
-![GI-P0012-F1](../../figures/l201-supplement-a/gi/gi-p0012-f1.png)
+![GI-P0012-F1](../../figures/l201-supplement-b/gi/gi-p0012-f1.png)
 
-### Specifications
+#### Specifications
 
 <table>
 <thead>
-<tr><th colspan="3">Model<br />Item</th><th>L201</th></tr>
+<tr><th colspan="4">Item / Model</th><th>L201</th></tr>
 </thead>
 <tbody>
-<tr><td rowspan="9">Clutch</td><td colspan="2">Mechanism from engine to transmission</td><td>Engine-clutch-transmission</td></tr>
-<tr><td colspan="2">Reduction ratio from engine to transmission</td><td>1.000</td></tr>
-<tr><td colspan="2">Manufacturer</td><td>DAIKIN</td></tr>
-<tr><td colspan="2">Type</td><td>Dry, single-disc, diaphragm</td></tr>
-<tr><td colspan="2">Operation method</td><td>Mechanically operated type</td></tr>
-<tr><td rowspan="4">Facing</td><td>Manufacturer</td><td>DAIKIN</td></tr>
-<tr><td>Dimensions mm (inch)<br />[Outer dia. × inner dia. × thickness]</td><td>170 × 110 × 3.0 (6.70 × 4.33 × 0.12)</td></tr>
-<tr><td>Facing area and No. of piece<br />cm<sup>2</sup> (inch)<sup>2</sup></td><td>131 (20.31)</td></tr>
-<tr><td>Material</td><td>Molding</td></tr>
-<tr><td rowspan="3">Clutch<br />pedal</td><td>Installation height of clutch pedal mm (inch)<br />(0 to 5 mm lower than height of brake pedal)</td><td>RHD</td><td>154.5 ± 2.5 (6.08 ± 0.1)</td></tr>
-<tr><td>Clearance between upper surface of pedal pad and floor sheet with clutch disengaged</td><td>RHD</td><td>68 mm (2.7 inches) or more</td></tr>
-<tr><td colspan="2">Free travel mm (inch)</td><td>10 - 30 (0.4 - 1.2)</td></tr>
+<tr><td rowspan="9">Clutch</td><td colspan="3">Mechanism from engine to transmission</td><td>Engine-clutch-transmission</td></tr>
+<tr><td colspan="3">Reduction ratio from engine to transmission</td><td>1.000</td></tr>
+<tr><td colspan="3">Manufacturer</td><td>DAIKIN</td></tr>
+<tr><td colspan="3">Type</td><td>Dry, single-disc, diaphragm</td></tr>
+<tr><td colspan="3">Operation method</td><td>Mechanically operated type</td></tr>
+<tr><td rowspan="4">Facing</td><td colspan="2">Manufacturer</td><td>DAIKIN</td></tr>
+<tr><td colspan="2">Dimensions mm (inch)<br />[Outer dia. × inner dia. × thickness]</td><td>170 × 110 × 3.0 (6.70 × 4.33 × 0.12)</td></tr>
+<tr><td colspan="2">Facing area and No. of piece<br />cm<sup>2</sup> (inch)<sup>2</sup></td><td>131 (20.31)</td></tr>
+<tr><td colspan="2">Material</td><td>Molding</td></tr>
+<tr><td rowspan="3">Clutch pedal</td><td colspan="2">Installation height of clutch pedal<br />mm (inch)<br />(0 to 5 mm lower than height of brake pedal)</td><td>RHD</td><td>154.5 ± 2.5 (6.08 ± 0.1)</td></tr>
+<tr><td colspan="2">Clearance between upper surface of pedal pad and floor sheet with clutch disengaged</td><td>RHD</td><td>68 mm (2.7 inches) or more</td></tr>
+<tr><td colspan="3">Free travel mm (inch)</td><td>10 - 30 (0.4 - 1.2)</td></tr>
 </tbody>
 </table>
 
@@ -241,7 +241,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 
 ## Manual Transmission
 
-![GI-P0013-F1](../../figures/l201-supplement-a/gi/gi-p0013-f1.png)
+![GI-P0013-F1](../../figures/l201-supplement-b/gi/gi-p0013-f1.png)
 
 ### Specifications
 
@@ -271,9 +271,9 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 
 ## Automatic Transmission
 
-![GI-P0014-F1](../../figures/l201-supplement-a/gi/gi-p0014-f1.png)
+![GI-P0014-F1](../../figures/l201-supplement-b/gi/gi-p0014-f1.png)
 
-### Automatic Transmission Specifications
+#### Automatic Transmission Specifications
 
 <table>
 <thead>
@@ -281,10 +281,10 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 </thead>
 <tbody>
 <tr><td colspan="3">Engine type</td><td>ED-10</td></tr>
-<tr><td rowspan="3">Torque<br />converter</td><td colspan="2">Type</td><td>Three-element, one-stage, two-phase type</td></tr>
+<tr><td rowspan="3">Torque converter</td><td colspan="2">Type</td><td>Three-element, one-stage, two-phase type</td></tr>
 <tr><td colspan="2">Stall torque ratio</td><td>(2.8 ~ 3.0)</td></tr>
 <tr><td colspan="2">Standard stall rpm</td><td>(3400)</td></tr>
-<tr><td rowspan="7">Transmission<br />type</td><td colspan="2">Automatic gear shift</td><td>Three forward speeds, One reverse speed</td></tr>
+<tr><td rowspan="7">Transmission type</td><td colspan="2">Automatic gear shift</td><td>Three forward speeds, One reverse speed</td></tr>
 <tr><td colspan="2">Control element</td><td>Wet type multiple clutch : 2 set<br />Band type brake : 1 set<br />Wet type multiple brake : 1 set<br />One way clutch : 1 piece</td></tr>
 <tr><td colspan="2">Gear ratio</td><td>1st gear: 2.800, 2nd gear: 1.540, 3rd gear: 1.000<br />Reverse gear: 2.333</td></tr>
 <tr><td colspan="2">Reduction gear ratio</td><td>3.966</td></tr>
@@ -292,7 +292,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 <tr><td rowspan="2">Fluid to be used</td><td>Type</td><td>CALTEX ATF 13686</td></tr>
 <tr><td>Capacity ℓ</td><td>4.0</td></tr>
 <tr><td rowspan="2">Control system</td><td colspan="2">Gear shift control method</td><td>Governor and throttle pressure shift control method</td></tr>
-<tr><td colspan="2">Manual control pattern</td><td>P-R-N-D-2-L</td></tr>
+<tr><td colspan="2">Manual control pattern</td><td>P–R–N–D–2–L</td></tr>
 </tbody>
 </table>
 
@@ -304,7 +304,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 
 - The steering mechanism employs a rack and pinion type.
 
-![GI-P0015-F1](../../figures/l201-supplement-a/gi/gi-p0015-f1.png)
+![GI-P0015-F1](../../figures/l201-supplement-b/gi/gi-p0015-f1.png)
 
 ### Specifications
 
@@ -320,7 +320,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 
 ### Steering Wheel
 
-![GI-P0015-F3](../../figures/l201-supplement-a/gi/gi-p0015-f3.png)
+![GI-P0015-F3](../../figures/l201-supplement-b/gi/gi-p0015-f3.png)
 
 <a id="gi-14"></a>
 
@@ -333,17 +333,17 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 - A solid disc rotor is installed at the front brake.
 - On all models, the rear brake is provided with a leading and trailing type drum brake having a function of automatic clearance adjustment.
 - All vehicles are provided with a proportioning valve which optimizes the rear brake fluid pressure in accordance with the front brake fluid pressure. However, the type of the proportioning valve varies, depending upon the brake piping methods and destinations.
-- The general specification adopt a front/rear type dual brake piping.
-- The parking brake employs a center level type. The working travel of the parking brake can be adjusted at the vehicle interior.
+- The general specification adopt<!-- sic --> a front/rear type dual brake piping.
+- The parking brake employs a center level<!-- sic --> type. The working travel of the parking brake can be adjusted at the vehicle interior.
 - A suspension type brake pedal is employed.
 
 ### Brake Booster and Master Cylinder
 
-![GI-P0016-F1](../../figures/l201-supplement-a/gi/gi-p0016-f1.png)
+![GI-P0016-F1](../../figures/l201-supplement-b/gi/gi-p0016-f1.png)
 
 <a id="gi-15"></a>
 
-### Master Cylinder Specifications
+#### Master Cylinder Specifications
 
 <table>
 <tbody>
@@ -353,14 +353,14 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 </tbody>
 </table>
 
-### Brake Booster Specfications<!-- Sic -->
+#### Brake Booster Specfications <!-- Sic -->
 
 <table>
 <tbody>
-<tr><td>Size</td><td>inch</td><td>6</td></tr>
-<tr><td>Effective stroke</td><td>mm (inch)</td><td>32.5 (1.28)</td></tr>
-<tr><td>Diaphragm diameter</td><td>mm (inch)</td><td>153 (6.02)</td></tr>
-<tr><td>Servo ratio</td><td></td><td>2.5</td></tr>
-<tr><td>Jumping</td><td>kg (lb)</td><td>10 (22.05)</td></tr>
+<tr><td>Size inch</td><td>6</td></tr>
+<tr><td>Effective stroke mm (inch)</td><td>32.5 (1.28)</td></tr>
+<tr><td>Diaphragm diameter mm (inch)</td><td>153 (6.02)</td></tr>
+<tr><td>Servo ratio</td><td>2.5</td></tr>
+<tr><td>Jumping kg (lb)</td><td>10 (22.05)</td></tr>
 </tbody>
 </table>

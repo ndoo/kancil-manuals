@@ -1,0 +1,48 @@
+- id: LFS00007-00005
+  kind: figure
+  page: 89
+  box: [1574, 361, 2408, 915]
+  mode: grey9
+  angle: -0.051
+  file: figures/l201-supplement-b/fs/lfs00007-00005.png
+- id: FS-P0089-F2
+  kind: figure
+  page: 89
+  box: [1570, 2157, 2400, 2708]
+  synthetic: true
+  mode: grey9
+  angle: 0.166
+  file: figures/l201-supplement-b/fs/fs-p0089-f2.png
+- id: FS-P0089-F3
+  kind: figure
+  page: 89
+  box: [1568, 2756, 2400, 3301]
+  synthetic: true
+  mode: grey9
+  angle: 0.19
+  file: figures/l201-supplement-b/fs/fs-p0089-f3.png
+- id: FS-P0090-D4
+  kind: figure
+  page: 90
+  box: [1680, 355, 2511, 908]
+  mode: grey9
+  angle: 0.087
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/l201-supplement-b/fs/fs-p0090-d4.png
+  synthetic: true
+- id: FS-P0090-F2
+  kind: figure
+  page: 90
+  box: [1682, 2149, 2515, 2695]
+  synthetic: true
+  mode: grey9
+  angle: 0.167
+  file: figures/l201-supplement-b/fs/fs-p0090-f2.png
+- id: FS-P0090-F3
+  kind: figure
+  page: 90
+  box: [1682, 2742, 2515, 3291]
+  synthetic: true
+  mode: grey9
+  angle: 0.124
+  file: figures/l201-supplement-b/fs/fs-p0090-f3.png
