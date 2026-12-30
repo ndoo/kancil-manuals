@@ -20,7 +20,7 @@ Bulb type for each lamp position, read on a Kancil K4 660. The Qty column counts
 | Side Turn Signal | Side Turn Signal | 2 | T10/W5W | 5 | Amber or White |
 | Map Light | Map Light | 1 | 31mm Festoon | 5 | Any |
 | Brake | Rear Combination Lamp | 2 | 1157/BAY15D/P21/5W | 21/5 | Red |
-| Reverse | Rear Combination Lamp | 2 | T15/W16W | 21 | White |
+| Reverse | Rear Combination Lamp | 2 | T15 wedge | 21 | White |
 | Rear Turn Signal | Rear Combination Lamp | 2 | 1141/BAU15S/PY21W | 21 | Amber |
 | License Plate | Rear License Plate | 2 | 36mm Festoon | 5 | White |
 
