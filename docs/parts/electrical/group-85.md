@@ -114,7 +114,7 @@ Applies to `(9003-9501) L2#`.
 | 33 | 90044-80364 | Grommet | 1 | 850 | 03.1990 - 01.1995 |  | OD 20 ID 5 |
 | 26 | 85035-87212 | Nozzle assy, rear washer | 1 | 660 | 07.1991 - 01.1995 |  | Superseded by 85391-97211 |
 | 26 | 85035-87212 | Nozzle assy, rear washer | 1 | 850 | 03.1990 - 01.1995 |  | Superseded by 85391-97211 |
-|  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 4 | 660 850 |  |  | ⒹTRXX; Printed 2 times |
+|  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 | 660 850 |  |  |  |
 
 <a id="fig-85-11-amayama-gen"></a>
 

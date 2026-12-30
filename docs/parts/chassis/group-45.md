@@ -10,51 +10,59 @@ description: "Figures 45-01 Steering Column & Gear Housing, 45-04 Steering Wheel
 
 ## Fig. 45-01 Steering Column & Gear Housing
 
-Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9501) 2WS`.
+Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9208-9501) L2#; (9003-9501) 2WS`.
 
 ![113-4501-05](../../figures/parts/45/113-4501-05.png)
+
+![113-4501-38](../../figures/parts/45/113-4501-38.png)
 
 ![113-4501-40](../../figures/parts/45/113-4501-40.png)
 
 | Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|---|
 | 157 | 45286-87215-010 | Cover, steering column, upper | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 45286-87215-130 |
-| 157 | 45286-87215-010 | Cover, steering column, upper | 1 | 660 850 | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 45286-87215-130 |
-| 157 | 45286-87215-130 | Cover, steering column, upper | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 14 | 45020-87210 | Bracket assy, steering column upper w/switch | 1 | 660 850 | 03.1990 - 08.1994 |  | W/ STEERING LOCK; Superseded by 45020-87212 |
+| 157 | 45286-87215-010 | Cover, steering column, upper | 1 | 660 850 5MT | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 45286-87215-130 |
+| 157 | 45286-87215-130 | Cover, steering column, upper | 1 | 660 850 5MT | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 14 | 45020-87210 | Bracket assy, steering column upper w/switch | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | W/ STEERING LOCK; Superseded by 45020-87212 |
 | 22 | 45205-87235 | Tube sub-assy, steering column | 1 | 660 | 08.1991 - 01.1995 |  |  |
 | 22 | 45205-87235 | Tube sub-assy, steering column | 1 | 850 | 03.1990 - 01.1995 |  |  |
 | 241 | 45028-87201 | Cover, main shaft lower dust | 1 | 660 | 08.1991 - 01.1995 |  |  |
 | 241 | 45028-87201 | Cover, main shaft lower dust | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 213 | 45817-87201 | Stopper sub-assy, steering shaft thrust | 1 | 660 | 08.1991 - 01.1995 |  |  |
+| 241 | 45028-87201 | Cover, main shaft lower dust | 1 | 5MT | 08.1992 - 01.1995 |  |  |
+| 213 | 45817-87201 | Stopper sub-assy, steering shaft thrust | 1 | 660 5MT | 08.1991 - 01.1995 |  |  |
 | 213 | 45817-87201 | Stopper sub-assy, steering shaft thrust | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 37 | 45253-87201 | Cover, steering column hole | 1 | 660 | 05.1991 - 01.1995 |  |  |
+| 37 | 45253-87201 | Cover, steering column hole | 1 | 660 5MT | 05.1991 - 01.1995 |  |  |
 | 37 | 45253-87201 | Cover, steering column hole | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 255 | 90045-21056 | Ring, hole snap | 1 | 660 | 08.1991 - 01.1995 |  | ID 39.5 ,T 0.8 |
+| 255 | 90045-21056 | Ring, hole snap | 1 | 660 5MT | 08.1991 - 01.1995 |  | ID 39.5 ,T 0.8 |
 | 255 | 90045-21056 | Ring, hole snap | 1 | 850 | 03.1990 - 01.1995 |  | ID 39.5 ,T 0.8 |
-| 38 | 45254-87208 | Shield, steering column hole cover | 1 | 660 | 05.1991 - 01.1995 |  |  |
+| 38 | 45254-87208 | Shield, steering column hole cover | 1 | 660 5MT | 05.1991 - 01.1995 |  |  |
 | 38 | 45254-87208 | Shield, steering column hole cover | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 180 | 45290-87202 | Joint, steering shaft | 1 | 660 | 10.1991 - 09.1994 |  | Superseded by 45290-87205 |
+| 180 | 45290-87202 | Joint, steering shaft | 1 | 660 5MT | 10.1991 - 09.1994 |  | Superseded by 45290-87205 |
 | 180 | 45290-87202 | Joint, steering shaft | 1 | 850 | 03.1991 - 09.1994 |  | Superseded by 45290-87205 |
-| 133 | 45230-87210 | Joint assy, steering shaft universal | 1 | 660 850 | 03.1991 - 01.1995 |  |  |
+| 133 | 45230-87210 | Joint assy, steering shaft universal | 1 | 660 850 5MT | 03.1991 - 01.1995 |  |  |
 | 19 | 45202-87219 | Shaft sub-assy, steering main | 1 | 660 | 08.1991 - 05.1993 |  | Superseded by 45202-87226 |
 | 19 | 45202-87219 | Shaft sub-assy, steering main | 1 | 850 | 03.1990 - 05.1993 |  | Superseded by 45202-87226 |
+| 19 | 45202-87219 | Shaft sub-assy, steering main | 1 | 5MT | 08.1991 - 08.1994 |  | Superseded by 45202-87226 |
 | 19 | 45202-87223 | Shaft sub-assy, steering main | 1 | 660 850 | 06.1993 - 01.1995 |  | Superseded by 45202-87226 |
 | 153 | 90045-64298 | Shim (for main shaft) | 33 | 660 | 08.1991 - 06.1993 |  | T 0.10 |
 | 153 | 90045-64298 | Shim (for main shaft) | 33 | 850 | 03.1990 - 06.1993 |  | T 0.10 |
+| 153 | 90045-64298 | Shim (for main shaft) | 33 | 5MT | 08.1991 - 08.1994 |  | T 0.10 |
 | 153 | 90045-64299 | Shim (for main shaft) | 33 | 660 | 08.1991 - 06.1993 |  | T 0.20 |
 | 153 | 90045-64299 | Shim (for main shaft) | 33 | 850 | 03.1990 - 06.1993 |  | T 0.20 |
-| 253 | 90043-63123 | Bearing, radial ball | 1 | 660 | 08.1991 - 01.1995 |  | NSK(OD 40,ID 17, S 12) |
+| 153 | 90045-64299 | Shim (for main shaft) | 33 | 5MT | 08.1991 - 08.1994 |  | T 0.20 |
+| 253 | 90043-63123 | Bearing, radial ball | 1 | 660 5MT | 08.1991 - 01.1995 |  | NSK(OD 40,ID 17, S 12) |
 | 253 | 90043-63123 | Bearing, radial ball | 1 | 850 | 03.1990 - 01.1995 |  | NSK(OD 40,ID 17, S 12) |
 | 51 | 45636-87201 | Protector, flexible joint | 1 | 660 | 08.1991 - 01.1995 |  |  |
 | 51 | 45636-87201 | Protector, flexible joint | 1 | 850 | 03.1990 - 01.1995 |  |  |
+| 51 | 45636-87201 | Protector, flexible joint | 1 | 5MT | 08.1992 - 01.1995 |  |  |
 | 158 | 45287-87216-010 | Cover, steering column, lower | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 158 | 45287-87216-010 | Cover, steering column, lower | 1 | 660 850 | 08.1993 - 01.1995 |  | BLACK (R263) |
-| 158 | 45287-87216-130 | Cover, steering column, lower | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 45287-87216-010 |
-| 47 | 45281-87203 | Housing, steering column | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 109 | 45897-87601 | Bolt, steering lock set | 2 | 660 850 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
+| 158 | 45287-87216-010 | Cover, steering column, lower | 1 | 660 850 5MT | 08.1993 - 01.1995 |  | BLACK (R263) |
+| 158 | 45287-87216-130 | Cover, steering column, lower | 1 | 660 850 5MT | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 45287-87216-010 |
+| 47 | 45281-87203 | Housing, steering column | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
+| 109 | 45897-87601 | Bolt, steering lock set | 2 | 660 850 5MT | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
 | 222 | 96150-01700 | Ring, snap | 1 | 660 | 08.1991 - 06.1993 |  | OD 19 ID 15.7 T 1 |
 | 222 | 96150-01700 | Ring, snap | 1 | 850 | 03.1990 - 06.1993 |  | OD 19 ID 15.7 T 1 |
+| 222 | 96150-01700 | Ring, snap | 1 | 5MT | 08.1991 - 08.1994 |  | OD 19 ID 15.7 T 1 |
 | 79 | 45504-87231 | Gear sub-assy, steering l/tie rod end | 1 | 660 | 08.1991 - 08.1994 |  |  |
 | 15 | 45046-87283 | End sub-assy, steering tie rod | 1 | 660 850 | 03.1990 - 08.1994 |  | RH; Superseded by 45046-B9220 |
 | 15 | 45047-87281 | End sub-assy, steering tie rod | 1 | 660 850 | 03.1990 - 08.1994 |  | LH; Superseded by 45047-B9160 |
@@ -93,6 +101,7 @@ Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9501) 2WS`.
 | 159 | 45536-87204 | Boots, steering rack, no.2 | 1 | 850 | 03.1990 - 08.1994 |  |  |
 | 334 | 45514-87204 | Bracket, steering rack housing, rh | 1 | 660 | 09.1990 - 01.1995 |  |  |
 | 334 | 45514-87204 | Bracket, steering rack housing, rh | 1 | 850 | 03.1990 - 01.1995 |  |  |
+|  | 90041-19746 |  |  | 660 850 |  |  |  |
 | 157 | 45286-87215-030 | Cover, steering column, upper | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 45286-87215-130 |
 | 180 | 45290-87201 | Joint, steering shaft | 1 | 850 | 03.1990 - 03.1991 |  |  |
 | 133 | 45230-87207 | Joint assy, steering shaft universal | 1 | 850 | 03.1990 - 03.1991 |  |  |
@@ -103,19 +112,26 @@ Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9501) 2WS`.
 | 88 | 45521-87226 | Rack, steering | 1 | 850 | 06.1990 - 08.1994 |  |  |
 | 90 | 90045-01429 | Spring, compression | 1 | 850 | 03.1990 - 09.1990 |  |  |
 | 77 | 45501-87218 | Housing sub-assy, steering rack | 1 | 850 | 05.1991 - 08.1994 |  |  |
-| *1 | 90041-19718 |  | 3 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-14016 | Screw | 2 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-54020 | Screw | 4 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-56012 | Screw | 2 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 91656-60828 | Bolt, M8 x 28, 6T | 5 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  | Printed 2 times |
-|  | 91656-40618 | Bolt, M6 x 18, 4T | 4 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 90042-01451 | Washer, plate(for steering main shaft) |  | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-| *A | 90041-71003 |  | 2 | 660 850 | (9003-9501) 2WS |  |  |
-| *B | 95381-02525 | Pin | 2 | 660 850 | (9003-9501) 2WS |  |  |
-|  | 94125-41200 | Nut, M12, 4T | 2 | 660 850 | (9003-9501) 2WS |  | Printed 2 times |
-|  | 91611-61025 | Bolt, M10 x 25, 6T | 4 | 660 850 | (9003-9501) 2WS |  | (2WD); Printed 2 times |
-|  | 90041-19746 |  | 4 | 660 850 | (9003-9501) 2WS |  | (4WD); Printed 2 times |
-|  | 90041-70277 | Nut(for steering rack guide spring cap) | 1 | 660 850 | (9003-9501) 2WS |  |  |
+| 22 | 45205-87245 | Tube sub-assy, steering column | 1 | 5MT | 08.1992 - 08.1994 |  |  |
+| *1 | 90041-19718 |  | 3 | 660 850 5MT | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-14016 | Screw | 2 | 660 850 5MT | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-54020 | Screw | 4 | 660 850 5MT | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-56012 | Screw | 2 | 660 850 5MT | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 91656-60828 | Bolt, M8 x 28, 6T | 5 | 660 850 5MT | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  | Printed 2 times |
+|  | 91656-40618 | Bolt, M6 x 18, 4T | 4 | 660 850 5MT | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 90042-01451 | Washer, plate(for steering main shaft) |  | 660 850 5MT | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+| *1 | 93540-56012 | Screw | 2 | 5MT | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *2 | 91656-40618 | Bolt, M6 x 18, 4T | 4 | 5MT | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *3 | 90041-19718 |  | 3 | 5MT | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *4 | 90042-01451 | Washer, plate(for steering main shaft) |  | 5MT | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *5 | 91656-60828 | Bolt, M8 x 28, 6T | 4 | 5MT | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *6 | 93540-14016 | Screw | 2 | 5MT | (9208-9501) L2# |  | SEPARATED COLUMN (L/AIR BAG) |
+| *7 | 93540-54020 | Screw | 2 | 5MT | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *A | 90041-71003 |  | 2 | 660 850 5MT | (9003-9501) 2WS |  |  |
+| *B | 95381-02525 | Pin | 2 | 660 850 5MT | (9003-9501) 2WS |  |  |
+|  | 94125-41200 | Nut, M12, 4T | 2 | 660 850 5MT | (9003-9501) 2WS |  | Printed 2 times |
+|  | 91611-61025 | Bolt, M10 x 25, 6T | 4 | 660 850 5MT | (9003-9501) 2WS |  | (2WD); Printed 2 times |
+|  | 90041-70277 | Nut(for steering rack guide spring cap) | 1 | 660 850 5MT | (9003-9501) 2WS |  |  |
 
 <a id="fig-45-04-amayama-gen"></a>
 
@@ -132,17 +148,17 @@ Applies to `(9003-9501) L2# 2本 スポーク 2SPOKES; (9003-9501 ) L2# 3 SPOKES
 | Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|---|
 | 13 | 45104-87214-010 | Pad sub-assy, steering wheel | 1 | 660 | 10.1991 - 08.1992 |  |  |
-| 13 | 45104-87214-010 | Pad sub-assy, steering wheel | 1 | 660 850 | 08.1993 - 01.1995 |  |  |
+| 13 | 45104-87214-010 | Pad sub-assy, steering wheel | 1 | 660 850 5MT | 08.1993 - 01.1995 |  |  |
 | 13 | 45104-87214-010 | Pad sub-assy, steering wheel | 1 | 850 | 06.1990 - 08.1992 |  |  |
-| 13 | 45104-87214-130 | Pad sub-assy, steering wheel | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 13 | 45104-87229-010 | Pad sub-assy, steering wheel | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 13 | 45104-87229-030 | Pad sub-assy, steering wheel | 1 | 660 850 | 08.1992 - 07.1993 |  |  |
+| 13 | 45104-87214-130 | Pad sub-assy, steering wheel | 1 | 660 850 5MT | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 13 | 45104-87229-010 | Pad sub-assy, steering wheel | 1 | 660 850 5MT | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 13 | 45104-87229-030 | Pad sub-assy, steering wheel | 1 | 660 850 5MT | 08.1992 - 07.1993 |  |  |
 | 15 | 45100-87246-010 | Wheel assy, steering | 1 | 660 | 09.1991 - 08.1992 |  | BLACK (R263) |
-| 15 | 45100-87246-010 | Wheel assy, steering | 1 | 660 850 | 08.1993 - 01.1995 |  | BLACK (R263) |
-| 15 | 45100-87246-130 | Wheel assy, steering | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 15 | 45100-87246-010 | Wheel assy, steering | 1 | 660 850 5MT | 08.1993 - 01.1995 |  | BLACK (R263) |
+| 15 | 45100-87246-130 | Wheel assy, steering | 1 | 660 850 5MT | 08.1992 - 07.1993 |  | GRAY (RS20) |
 | 15 | 45100-87247-030 | Wheel assy, steering | 1 | 660 850 | 06.1990 - 08.1992 |  | GRAY(RS12) P.P HANDLE; Superseded by 45100-87247-130 |
-| 15 | 45100-87270-010 | Wheel assy, steering | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 15 | 45100-87270-030 | Wheel assy, steering | 1 | 660 850 | 08.1992 - 07.1993 |  |  |
+| 15 | 45100-87270-010 | Wheel assy, steering | 1 | 660 850 5MT | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 15 | 45100-87270-030 | Wheel assy, steering | 1 | 660 850 5MT | 08.1992 - 07.1993 |  |  |
 | 57 | 45180-87201 | Cover sub-assy, steering wheel | 1 | 660 | 07.1991 - 01.1995 |  |  |
 | 57 | 45180-87201 | Cover sub-assy, steering wheel | 1 | 850 | 03.1990 - 01.1995 |  |  |
 | 57 | 45180-87207 | Cover sub-assy, steering wheel | 1 | 660 850 | 08.1992 - 08.1994 |  |  |
@@ -166,26 +182,26 @@ Applies to `(9003-9501) L2# 2本 スポーク 2SPOKES; (9003-9501 ) L2# 3 SPOKES
 | 72 | 45183-87201 | Cover, steering wheel, boss, lower, no.1 | 1 | 660 850 | 08.1992 - 08.1994 |  |  |
 | 50 | 45144-87202 | Pad, energy absorbing | 1 | 660 850 | 08.1992 - 08.1994 |  |  |
 | 64 | 45137-87206 | Plate, horn button contact, no.2 | 1 | 660 850 | 08.1992 - 08.1994 |  |  |
-| 13 | 45105-87215-010 | Pad sub-assy, steering wheel | 1 | 850 | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 45105-87215-130 |
-| 13 | 45105-87215-030 | Pad sub-assy, steering wheel | 1 | 850 | 06.1990 - 08.1992 |  | GRAY (RS12); Superseded by 45105-87215-130 |
-| 13 | 45105-87215-130 | Pad sub-assy, steering wheel | 1 | 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 13 | 45105-87215-010 | Pad sub-assy, steering wheel | 1 | 850 5MT | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 45105-87215-130 |
+| 13 | 45105-87215-030 | Pad sub-assy, steering wheel | 1 | 850 5MT | 06.1990 - 08.1992 |  | GRAY (RS12); Superseded by 45105-87215-130 |
+| 13 | 45105-87215-130 | Pad sub-assy, steering wheel | 1 | 850 5MT | 08.1992 - 07.1993 |  | GRAY (RS20) |
 | 15 | 45100-87246-030 | Wheel assy, steering | 1 | 850 | 06.1990 - 08.1992 |  | GRAY (RS12) |
-| 15 | 45100-87247-010 | Wheel assy, steering | 1 | 850 | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 45100-87247-130 |
-| 15 | 45100-87247-130 | Wheel assy, steering | 1 | 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-|  | 90041-70014 | Nut, steering wheel set | 1 | 660 850 | (9003-9501) L2# 2本 スポーク 2SPOKES |  |  |
-|  | 94511-01200 | Washer | 1 | 660 850 | (9003-9501) L2# 2本 スポーク 2SPOKES |  |  |
-|  | 90041-79116 |  | 1 | 660 850 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
-| *A | 90041-60066 |  | 1 | 660 850 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
-| *B | 90041-50104 |  | 3 | 660 850 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
-| *C | 90042-02080 |  | 3 | 660 850 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  | ( -9207) |
-| *A | 94511-00600 | Washer, lock, no.2 | 2 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  | (W／ダンパ) |
-| *B | 94110-40600 | Nut, M6, 4T | 2 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  | (W／ダンパ) |
-| *C | 90041-68081 |  | 2 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
-| *D | 90041-50105 |  | 2 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
-| *E | 90041-50098 |  | 1 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
-| *F | 90041-50099 |  | 4 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
-| *G | 90041-79116 |  | 1 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
-| *H | 90041-68025 |  | 2 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| 15 | 45100-87247-010 | Wheel assy, steering | 1 | 850 5MT | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 45100-87247-130 |
+| 15 | 45100-87247-130 | Wheel assy, steering | 1 | 850 5MT | 08.1992 - 07.1993 |  | GRAY (RS20) |
+|  | 90041-70014 | Nut, steering wheel set | 1 | 660 850 5MT | (9003-9501) L2# 2本 スポーク 2SPOKES |  |  |
+|  | 94511-01200 | Washer | 1 | 660 850 5MT | (9003-9501) L2# 2本 スポーク 2SPOKES |  |  |
+|  | 90041-79116 |  | 1 | 660 850 5MT | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
+| *A | 90041-60066 |  | 1 | 660 850 5MT | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
+| *B | 90041-50104 |  | 3 | 660 850 5MT | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
+| *C | 90042-02080 |  | 3 | 660 850 5MT | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  | ( -9207) |
+| *A | 94511-00600 | Washer, lock, no.2 | 2 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  | (W／ダンパ) |
+| *B | 94110-40600 | Nut, M6, 4T | 2 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  | (W／ダンパ) |
+| *C | 90041-68081 |  | 2 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *D | 90041-50105 |  | 2 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *E | 90041-50098 |  | 1 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *F | 90041-50099 |  | 4 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *G | 90041-79116 |  | 1 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *H | 90041-68025 |  | 2 | 660 850 5MT | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
 
 ## Sources
 

@@ -182,6 +182,7 @@ Applies to `(9003-9501) 2WD,4WS`.
 | 44 | 12306-87215 | Insulator, engine mounting, rear | 1 | 660 850 | 03.1994 - 01.1995 |  | Superseded by 12306-87216 |
 | 48 | 12373-87205 | Insulator, engine mounting, lower lh | 1 | 660 850 | 03.1990 - 02.1994 |  | Superseded by 12373-87210 |
 | 48 | 12373-87210 | Insulator, engine mounting, lower lh | 1 | 660 850 | 03.1994 - 01.1995 |  |  |
+|  | 93385-16020 |  |  | 660 850 |  |  |  |
 | *A | 91611-60816 | Bolt, M8 x 16, 6T | 5 | 660 850 |  |  | (VAN); (SED); Printed 2 times |
 | *B | 91611-60820 | Bolt, M8 x 20, 6T | 1 | 660 850 |  |  | (SED) |
 | *C | 90041-19723 |  | 2 | 660 850 |  |  |  |
@@ -192,7 +193,6 @@ Applies to `(9003-9501) 2WD,4WS`.
 |  | 90041-70307 |  | 2 | 660 850 |  |  | Printed 2 times |
 |  | 90041-05138 |  | 1 | 660 850 |  |  |  |
 |  | 91611-61018 | Bolt, M10 x 18, 6T | 9 | 660 850 |  |  | (2WD); (4WS); Printed 2 times |
-|  | 93385-16020 |  | 1 | 660 850 |  |  | (EFI) |
 
 ## Sources
 

@@ -16,46 +16,47 @@ Applies to `(9003-9501) L2#`.
 
 | Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|---|
-| 19 | 42652-87212 | Tire, tubeless (for spare tire) | 1 | 660 | 08.1992 - 08.1994 |  | 145/70SR12(DUNLOP) |
+| 19 | 42652-87212 | Tire, tubeless (for spare tire) | 1 | 660 5MT | 08.1992 - 08.1994 |  | 145/70SR12(DUNLOP) |
 | 19 | 42652-87212 | Tire, tubeless (for spare tire) | 1 | 850 | 06.1990 - 08.1994 |  | 145/70SR12(DUNLOP) |
 | 19 | 42652-87235 | Tire, tubeless (for spare tire) | 1 | 660 | 01.1992 - 08.1992 |  |  |
 | 19 | 42652-87237 | Tire, tubeless (for spare tire) | 1 | 660 | 01.1992 - 08.1992 |  |  |
 | 19 | 42652-87263 | Tire, tubeless (for spare tire) | 1 | 660 | 07.1991 - 01.1992 |  | T105/90 D12 (OHTSU) |
 | 19 | 42652-87269 | Tire, tubeless (for spare tire) | 1 | 660 | 01.1992 - 08.1992 |  |  |
-| 19 | 42652-87272 | Tire, tubeless (for spare tire) | 1 | 660 | 08.1992 - 08.1994 |  | 145/70R12(BS) |
+| 19 | 42652-87272 | Tire, tubeless (for spare tire) | 1 | 660 5MT | 08.1992 - 08.1994 |  | 145/70R12(BS) |
 | 19 | 42652-87272 | Tire, tubeless (for spare tire) | 1 | 850 | 04.1991 - 08.1994 |  | 145/70R12(BS) |
 | 19 | 42652-87274 | Tire, tubeless (for spare tire) | 1 | 660 | 01.1992 - 08.1994 |  |  |
-| 20 | 42652-87212 | Tire, tubeless (for spare tire) | 4 | 660 | 08.1992 - 08.1994 |  | 145/70SR12(DUNLOP) |
+| 20 | 42652-87212 | Tire, tubeless (for spare tire) | 4 | 660 5MT | 08.1992 - 08.1994 |  | 145/70SR12(DUNLOP) |
 | 20 | 42652-87212 | Tire, tubeless (for spare tire) | 4 | 850 | 03.1990 - 08.1994 |  | 145/70SR12(DUNLOP) |
 | 20 | 42652-87235 | Tire, tubeless (for spare tire) | 4 | 660 | 07.1991 - 08.1992 |  |  |
 | 20 | 42652-87237 | Tire, tubeless (for spare tire) | 4 | 660 | 07.1991 - 08.1992 |  |  |
 | 20 | 42652-87269 | Tire, tubeless (for spare tire) | 4 | 660 | 07.1991 - 08.1992 |  |  |
-| 20 | 42652-87272 | Tire, tubeless (for spare tire) | 4 | 660 | 08.1992 - 08.1994 |  | 145/70R12(BS) |
+| 20 | 42652-87272 | Tire, tubeless (for spare tire) | 4 | 660 5MT | 08.1992 - 08.1994 |  | 145/70R12(BS) |
 | 20 | 42652-87272 | Tire, tubeless (for spare tire) | 4 | 850 | 04.1991 - 08.1994 |  | 145/70R12(BS) |
 | 20 | 42652-87274 | Tire, tubeless (for spare tire) | 4 | 660 | 08.1991 - 08.1992 |  |  |
 | 13 | 42611-87253 | Wheel, disc (for spare tire) | 1 | 660 | 07.1991 - 01.1992 |  | T105/90 D12 FOR ONLY SPARE TIRE; Superseded by 42611-87543 |
-| 13 | 42611-87256 | Wheel, disc (for spare tire) | 1 | 660 | 01.1992 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
+| 13 | 42611-87256 | Wheel, disc (for spare tire) | 1 | 660 5MT | 01.1992 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
 | 13 | 42611-87256 | Wheel, disc (for spare tire) | 1 | 850 | 06.1990 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
-| 13 | 42611-87257 | Wheel, disc (for spare tire) | 1 | 660 | 01.1992 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
+| 13 | 42611-87257 | Wheel, disc (for spare tire) | 1 | 660 5MT | 01.1992 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
 | 13 | 42611-87257 | Wheel, disc (for spare tire) | 1 | 850 | 06.1990 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
-| 13 | 42611-87B08 | Wheel, disc (for spare tire) | 1 | 660 850 | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
-| 26 | 90049-11033 | Nut, hub | 16 | 660 | 08.1992 - 01.1995 |  | M12CAP NUT (WHITE); Superseded by 90049-11070 |
+| 13 | 42611-87B08 | Wheel, disc (for spare tire) | 1 | 660 850 5MT | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
+| 26 | 90049-11033 | Nut, hub | 16 | 660 5MT | 08.1992 - 01.1995 |  | M12CAP NUT (WHITE); Superseded by 90049-11070 |
 | 26 | 90049-11033 | Nut, hub | 16 | 850 | 03.1990 - 01.1995 |  | M12CAP NUT (WHITE); Superseded by 90049-11070 |
 | 26 | 90049-11036 | Nut, hub | 16 | 660 | 08.1991 - 01.1995 |  | M12(YELLOW) |
 | 26 | 90049-11036 | Nut, hub | 16 | 850 | 06.1990 - 01.1995 |  | M12(YELLOW) |
-| 14 | 42611-87256 | Wheel, disc (for spare tire) | 4 | 660 | 07.1991 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
+| 14 | 42611-87256 | Wheel, disc (for spare tire) | 4 | 660 5MT | 07.1991 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
 | 14 | 42611-87256 | Wheel, disc (for spare tire) | 4 | 850 | 03.1990 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
-| 14 | 42611-87257 | Wheel, disc (for spare tire) | 4 | 660 | 07.1991 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
+| 14 | 42611-87257 | Wheel, disc (for spare tire) | 4 | 660 5MT | 07.1991 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
 | 14 | 42611-87257 | Wheel, disc (for spare tire) | 4 | 850 | 03.1990 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
-| 14 | 42611-87B08 | Wheel, disc (for spare tire) | 4 | 660 850 | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
+| 14 | 42611-87B08 | Wheel, disc (for spare tire) | 4 | 660 850 5MT | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
 | 14 | 42611-87B17 | Wheel, disc | 4 | 660 850 | 08.1993 - 08.1994 |  | Superseded by 42611-87B18 |
 | 14 | 42611-87B18 | Wheel, disc | 4 | 660 850 | 08.1993 - 08.1994 |  |  |
 | 35 | 90049-02019 | Valve | 4 | 660 850 | 03.1990 - 01.1995 |  |  |
+| 35 | 90049-02019 | Valve | 4 | 5MT | 08.1992 - 01.1995 |  |  |
 | 23 | 42602-87240 | Cap, wheel | 4 | 660 | 06.1991 - 08.1992 |  |  |
 | 23 | 42602-87254-030 | Cap, wheel | 4 | 660 850 | 08.1992 - 07.1993 |  | SILVER M(Y53M) |
 | 23 | 42602-87259-030 | Cap, wheel | 4 | 660 850 | 08.1993 - 08.1994 |  | SILVER M (D10M) |
-| 11 | 42638-87211 | Ornament sub-assy, wheel hub | 4 | 660 850 | 08.1993 - 01.1995 |  | OD 78 |
-| 11 | 42638-87212 | Ornament sub-assy, wheel hub | 4 | 660 | 08.1992 - 07.1993 |  | Superseded by 42638-87211 |
+| 11 | 42638-87211 | Ornament sub-assy, wheel hub | 4 | 660 850 5MT | 08.1993 - 01.1995 |  | OD 78 |
+| 11 | 42638-87212 | Ornament sub-assy, wheel hub | 4 | 660 5MT | 08.1992 - 07.1993 |  | Superseded by 42638-87211 |
 | 11 | 42638-87212 | Ornament sub-assy, wheel hub | 4 | 850 | 03.1990 - 07.1993 |  | Superseded by 42638-87211 |
 | 19 | 42652-87262 | Tire, tubeless (for spare tire) | 1 | 850 | 03.1990 - 04.1991 |  | 145/70R12(BS) |
 | 20 | 42652-87262 | Tire, tubeless (for spare tire) | 4 | 850 | 03.1990 - 04.1991 |  | 145/70R12(BS) |

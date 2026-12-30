@@ -16,7 +16,7 @@ This catalogue lists part numbers for the Kancil and for the Daihatsu Mira L200 
 
 The catalogue covers the right-hand-drive five-door car, so drawings and rows the source prints for left-hand drive or for the three-door body only are left out.
 
-The Model column says whether a row was read in the catalogue of the 660 cc car, the 850 cc car or both, and the Period column gives the production months the catalogue prints for it.
+The Model column says which cars' catalogues list a row: `660` and `850` are the 660 cc and 850 cc cars with the four-speed manual transmission, and `5MT` is the 850 cc car with the five-speed manual. The five-speed car was read for the clutch, transaxle and chassis groups (31 to 48) only, so `5MT` appears nowhere else. The Period column gives the production months the catalogue prints for the row.
 
 The Ref column holds the reference number printed beside a part. A ref that starts with `*` is a mark such as ※A, which the figure prints beside a fastener and explains in a small table on the drawing. A row with no ref is a standard part the figure prints with its full number.
 
