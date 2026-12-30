@@ -1,6 +1,7 @@
 # Source books. `file` is relative to $KANCIL_SRC.
 # scan: grey316 = tiled greyscale JPEG ~316 dpi, dither212 = tiled dithered ~212 dpi,
-#       ccitt200 = one 1-bit image per page with the watermark as a separate overlay.
+#       ccitt200 = one 1-bit image per page with the watermark as a separate overlay,
+#       embedded = one 1-bit or greyscale image per page, of varying size, under the same overlay.
 books:
   l200:
     title: Service Manual Kancil L200
@@ -62,3 +63,9 @@ books:
     pages: 914
     scan: ccitt200
     dpi: 200
+  owner-mk1:
+    title: Owner's Manual Perodua Kancil L200/L201 (pages 777-914 of the MK1 combined scan)
+    file: Perodua Kancil MK1 Factory Service Manual 1990-2001.pdf
+    pages: 914
+    scan: embedded
+    dpi: 283

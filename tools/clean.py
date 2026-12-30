@@ -31,6 +31,11 @@ BLACK_GAMMA = 2.5
 BLACK_IN = 40
 
 DITHER_THRESHOLD = 150
+
+# Greyscale pages of an embedded scan: half the 1-bit pages' resolution, with print showing through.
+HALF_RES_WIDTH = 1600
+SHOW_THROUGH_KNEE = 150
+SHOW_THROUGH_WHITE = 215
 SPECKLE_AREA = 2
 
 
@@ -186,6 +191,16 @@ def clean(book: str, page_no: int) -> np.ndarray:
     scan = render.books()[book]["scan"]
     page = render.render(book, page_no)
     if scan == "ccitt200":
+        return rotate(page, deskew_angle(page))
+    if scan == "embedded":
+        if np.unique(page).size > 2:
+            if page.shape[1] < HALF_RES_WIDTH:
+                page = cv2.resize(page, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)
+            out = page.astype(np.float32)
+            hi = out > SHOW_THROUGH_KNEE
+            gain = (255.0 - SHOW_THROUGH_KNEE) / (SHOW_THROUGH_WHITE - SHOW_THROUGH_KNEE)
+            out[hi] = SHOW_THROUGH_KNEE + (out[hi] - SHOW_THROUGH_KNEE) * gain
+            page = np.clip(out, 0, 255).astype(np.uint8)
         return rotate(page, deskew_angle(page))
     if scan == "dither212":
         page = despeckle(np.where(page < DITHER_THRESHOLD, 0, 255).astype(np.uint8))

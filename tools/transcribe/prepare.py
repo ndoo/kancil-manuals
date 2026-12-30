@@ -30,8 +30,8 @@ def prepare(book: str, section: str, first: int, last: int) -> Path:
         page = np.array(Image.open(clean.clean_to_file(book, page_no)))
         h, w = page.shape
         if w > h:
-            # A landscape page sits in wide margins; one image of its printed area reads best.
-            x0, y0, x1, y1 = LANDSCAPE_WINDOW
+            # A landscape page in wide margins reads best as one image of its printed area.
+            x0, y0, x1, y1 = LANDSCAPE_WINDOW if render.books()[book]["scan"] == "mixed" else (0, 0, w, h)
             Image.fromarray(page[y0:y1, x0:x1]).save(unit / f"p{page_no:04d}-top.png", optimize=True)
         else:
             cut = int(h * (0.5 + HALF_OVERLAP))

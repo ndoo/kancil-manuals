@@ -1,0 +1,36 @@
+- id: S07-P0828-F1
+  kind: figure
+  page: 828
+  box: [834, 236, 1546, 796]
+  synthetic: true
+  mode: grey9
+  angle: 0.049
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s07/s07-p0828-f1.png
+- id: S07-P0828-F2
+  kind: figure
+  page: 828
+  box: [1599, 236, 2310, 796]
+  synthetic: true
+  mode: grey9
+  angle: 0.006
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s07/s07-p0828-f2.png
+- id: S07-P0829-F1
+  kind: figure
+  page: 829
+  box: [778, 258, 1488, 816]
+  synthetic: true
+  mode: grey9
+  angle: -0.029
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s07/s07-p0829-f1.png
+- id: S07-P0829-F2
+  kind: figure
+  page: 829
+  box: [9, 259, 721, 817]
+  synthetic: true
+  mode: grey9
+  angle: -0.047
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s07/s07-p0829-f2.png

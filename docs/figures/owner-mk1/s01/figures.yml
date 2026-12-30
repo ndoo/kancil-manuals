@@ -1,0 +1,9 @@
+- id: S01-P0785-F1
+  kind: figure
+  page: 785
+  box: [202, 327, 912, 886]
+  synthetic: true
+  mode: 1bit
+  angle: -0.207
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s01/s01-p0785-f1.png

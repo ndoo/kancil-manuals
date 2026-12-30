@@ -1,0 +1,81 @@
+- id: S03-P0802-F1
+  kind: figure
+  page: 802
+  box: [76, 255, 786, 813]
+  synthetic: true
+  mode: grey9
+  angle: 0.069
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0802-f1.png
+- id: S03-P0802-F2
+  kind: figure
+  page: 802
+  box: [841, 256, 1551, 814]
+  synthetic: true
+  mode: grey9
+  angle: 0.084
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0802-f2.png
+- id: S03-P0803-F1
+  kind: figure
+  page: 803
+  box: [2, 258, 710, 816]
+  synthetic: true
+  mode: 1bit
+  angle: 0.116
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0803-f1.png
+- id: S03-P0805-F1
+  kind: figure
+  page: 805
+  box: [1664, 249, 2374, 809]
+  synthetic: true
+  mode: grey9
+  angle: 0.042
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0805-f1.png
+- id: S03-P0805-F2
+  kind: figure
+  page: 805
+  box: [900, 250, 1609, 808]
+  synthetic: true
+  mode: grey9
+  angle: 0.028
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0805-f2.png
+- id: S03-P0806-F1
+  kind: figure
+  page: 806
+  box: [1627, 257, 2335, 816]
+  synthetic: true
+  mode: 1bit
+  angle: -0.069
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0806-f1.png
+- id: S03-P0806-F2
+  kind: figure
+  page: 806
+  box: [862, 258, 1571, 816]
+  synthetic: true
+  mode: 1bit
+  angle: -0.029
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0806-f2.png
+- id: S03-P0806-F3
+  kind: figure
+  page: 806
+  box: [97, 259, 806, 816]
+  synthetic: true
+  mode: 1bit
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0806-f3.png
+- id: S03-P0807-F1
+  kind: figure
+  page: 807
+  box: [120, 260, 832, 820]
+  synthetic: true
+  mode: grey9
+  angle: 0.12
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s03/s03-p0807-f1.png

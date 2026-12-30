@@ -44,6 +44,10 @@ def render(book: str, page: int) -> np.ndarray:
         scan = _largest_bilevel_image(doc, pg)
         if scan is not None:
             return scan
+    if cfg["scan"] == "embedded":
+        scan = _largest_scan_image(doc, pg)
+        if scan is not None:
+            return scan
     zoom = cfg["dpi"] / 72.0
     pix = pg.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csGRAY, alpha=False)
     return np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width).copy()
@@ -62,3 +66,15 @@ def _largest_bilevel_image(doc: pymupdf.Document, pg: pymupdf.Page) -> np.ndarra
         return None
     data = doc.extract_image(best[0])["image"]
     return np.array(Image.open(io.BytesIO(data)).convert("L"))
+
+
+WATERMARK_SIZE = (1414, 2000)
+
+
+def _largest_scan_image(doc: pymupdf.Document, pg: pymupdf.Page) -> np.ndarray | None:
+    # Pages hold one scan, 1-bit or greyscale, under the watermark overlay; composed pages have none.
+    scans = [i for i in pg.get_images(full=True) if (i[2], i[3]) != WATERMARK_SIZE and i[5] == "DeviceGray"]
+    if not scans:
+        return None
+    xref = max(scans, key=lambda i: i[2] * i[3])[0]
+    return np.array(Image.open(io.BytesIO(doc.extract_image(xref)["image"])).convert("L"))

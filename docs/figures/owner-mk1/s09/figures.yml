@@ -1,0 +1,66 @@
+- id: S09-P0836-F1
+  kind: figure
+  page: 836
+  box: [780, 231, 1490, 792]
+  synthetic: true
+  mode: grey9
+  angle: 0.083
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s09/s09-p0836-f1.png
+- id: S09-P0837-F1
+  kind: table
+  page: 837
+  box: [48, 582, 751, 1095]
+  synthetic: true
+  angle: -0.054
+  notes: [figure number not read; verify against the page]
+- id: S09-P0837-F2
+  kind: table
+  page: 837
+  box: [815, 702, 1521, 1080]
+  synthetic: true
+  angle: 0.038
+  notes: [figure number not read; verify against the page]
+- id: S09-P0838-F1
+  kind: figure
+  page: 838
+  box: [5, 244, 718, 805]
+  synthetic: true
+  mode: grey9
+  angle: -0.051
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s09/s09-p0838-f1.png
+- id: S09-P0839-F1
+  kind: table
+  page: 839
+  box: [804, 884, 1515, 1102]
+  synthetic: true
+  angle: 0.05
+  notes: [figure number not read; verify against the page]
+- id: S09-P0843-F1
+  kind: figure
+  page: 843
+  box: [833, 309, 1549, 878]
+  synthetic: true
+  mode: grey9
+  angle: 0.188
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s09/s09-p0843-f1.png
+- id: S09-P0844-F1
+  kind: figure
+  page: 844
+  box: [164, 513, 871, 1500]
+  synthetic: true
+  mode: grey9
+  angle: 0.046
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s09/s09-p0844-f1.png
+- id: S09-P0844-F2
+  kind: figure
+  page: 844
+  box: [931, 513, 2401, 1500]
+  synthetic: true
+  mode: grey9
+  angle: 0.032
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s09/s09-p0844-f2.png
