@@ -10,7 +10,7 @@ description: "Figures 53-02 Hood & Front Fender, 53-03 Hood Lock & Hinge, 53-04 
 
 ## Fig. 53-02 Hood & Front Fender
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5302), read 2026-12-30. Applies to `(9003-9501) NTBO L201`.
+Applies to `(9003-9501) NTBO L201`.
 
 ![113-5302-20](../../figures/parts/53/113-5302-20.png)
 
@@ -38,7 +38,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 53-03 Hood Lock & Hinge
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5303), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5303-01](../../figures/parts/53/113-5303-01.png)
 
@@ -61,7 +61,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 53-04 Front Fender Appron & Dash Panel
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5304), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5304-01](../../figures/parts/53/113-5304-01.png)
 
@@ -114,7 +114,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 53-05 Floor Side Member
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5305), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5305-01](../../figures/parts/53/113-5305-01.png)
 
@@ -142,3 +142,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 50 | 57654-87210 | Crossmember sub-assy, rear | 1 | 850 | 01.1992 - 03.1994 |  |  |
 | 50 | 57654-87216 | Crossmember sub-assy, rear | 1 | 850 | 03.1994 - 08.1994 |  | Superseded by 57654-87213 |
 |  | 90044-68040 |  | 2 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [53-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5302), [53-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5303), [53-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5304), [53-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5305).

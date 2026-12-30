@@ -10,7 +10,7 @@ description: "Figures 78-01 Accelerator Link"
 
 ## Fig. 78-01 Accelerator Link
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7801), read 2026-12-30. Applies to `(9003-9501) RHD; (9003-9408) LHD`.
+Applies to `(9003-9501) RHD; (9003-9408) LHD`.
 
 ![113-7801-10](../../figures/parts/78/113-7801-10.png)
 
@@ -38,3 +38,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 91616-40630 | Bolt, M6 x 30, 4T | 2 | 660 850 | (9003-9501) RHD |  |  |
 |  | 93219-13005 | Screw | 1 | 660 850 | (9003-9408) LHD |  |  |
 |  | 91651-40625 | Bolt, M6 x 25, 4T | 2 | 660 850 | (9003-9408) LHD |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [78-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7801).

@@ -17,7 +17,7 @@ The strength division is the minimum tensile strength in units of 10 kgf/mm², s
 | 6T | `6`, or two embossed lines | 60 kgf/mm² (588 MPa) | 6.8 (600 MPa) | Medium-carbon steel |
 | 7T | `7`, or three embossed lines | 70 kgf/mm² (686 MPa) | 8.8 (800 MPa) | Medium-carbon steel, quenched and tempered |
 
-The tensile figures are those of the T classes in JIS B 1051 before its 2000 revision, as the [Japan Research Institute for Screw Threads and Fasteners](http://jfri.jp/wordpress/wp-content/uploads/2015/01/JIS-B-1051.pdf) records them. The ISO column names the lowest common property class whose minimum tensile strength reaches the division, and the two systems test different properties, so the match is a substitute and never an identity. The materials are those usual for the covering ISO class. Three embossed lines also mark 8T, and a welded bolt or a stud without a mark is 4T.
+The tensile figures are those of the T classes in JIS B 1051 before its 2000 revision. The ISO column names the lowest common property class whose minimum tensile strength reaches the division, and the two systems test different properties, so the match is a substitute and never an identity. The materials are those usual for the covering ISO class. Three embossed lines also mark 8T, and a welded bolt or a stud without a mark is 4T.
 
 All four divisions are plated carbon steel. Stainless A2-70 (SS304) has a minimum tensile strength of 700 MPa and a 0.2% proof stress of 450 MPa under ISO 3506-1, against 640 MPa for class 8.8, so it reaches 4T to 6T on tensile strength and falls short of 7T on proof stress. The manual's torque values are given for the steel bolts.
 
@@ -25,6 +25,6 @@ The Generic specification column gives the metric thread, the pitch from the man
 
 The manual's [tightening torque table](../1990-2001/l200/em.md#em-120) gives the standard torque for each division and diameter.
 
-The Interchange column links a Toyota listing where the same number is sold as a genuine Toyota part. Toyota and Daihatsu share the standard-part numbering, and a number with no link was not found in the Toyota catalogue that was checked. Hino numbers are not listed, because no Hino catalogue could be read.
+The Interchange column names Toyota where the same number is sold as a genuine Toyota part. Toyota and Daihatsu share the standard-part numbering, and a number without a Toyota entry was not found in the Toyota parts listing that was checked. Hino numbers are not listed, because no Hino catalogue could be read.
 
 ## Fasteners

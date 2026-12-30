@@ -10,7 +10,7 @@ description: "Figures 16-01 Water Pump, 16-03 Radiator & Fan, 16-05 V Belt"
 
 ## Fig. 16-01 Water Pump
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1601), read 2026-12-30. Applies to `(9003-9501) EF ED`.
+Applies to `(9003-9501) EF ED`.
 
 ![113-1601-01](../../figures/parts/16/113-1601-01.png)
 
@@ -37,7 +37,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 16-03 Radiator & Fan
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1603), read 2026-12-30. Applies to `(9003-9501) EFCL(2VALVE··NTBO); (9006-9408) ED#··GEN,AUS`.
+Applies to `(9003-9501) EFCL(2VALVE··NTBO); (9006-9408) ED#··GEN,AUS`.
 
 ![113-1603-10](../../figures/parts/16/113-1603-10.png)
 
@@ -137,7 +137,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 16-05 V Belt
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1605), read 2026-12-30. Applies to `(9003- ) EF#`.
+Applies to `(9003- ) EF#`.
 
 ![113-1605-01](../../figures/parts/16/113-1605-01.png)
 
@@ -150,3 +150,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 13 | 99331-50666 | Belt, v (cooler) | 1 | 660 | 08.1992 - 07.1993 |  |  |
 | 11 | 90048-32067 | Belt, v (fan) | 1 | 850 | 03.1990 - 07.1991 |  | MITSUBOSHI; Superseded by 90048-32076 |
 | 11 | 90048-32069 | Belt, v (fan) | 1 | 850 | 10.1990 - 09.1991 |  | BANDO; Superseded by 90048-32076 |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [16-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1601), [16-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1603), [16-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1605).

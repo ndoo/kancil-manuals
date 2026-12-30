@@ -10,7 +10,6 @@ description: "Figures 64-01 Inside Trimboard & Door Opening Trim Moulding, 64-02
 
 ## Fig. 64-01 Inside Trimboard & Door Opening Trim Moulding
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6401), read 2026-12-30.
 
 ![113-6401-30](../../figures/parts/64/113-6401-30.png)
 
@@ -74,7 +73,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 64-02 Roof Headlining & Silencer Pad
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6402), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-6402-10](../../figures/parts/64/113-6402-10.png)
 
@@ -96,7 +95,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 64-03 Package Tray Panel & Deck Side Trim
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6403), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-6403-01](../../figures/parts/64/113-6403-01.png)
 
@@ -137,3 +136,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 56 | 64322-87205-030 | Trim, package tray side, lh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 64322-87205-130 |
 |  | 91661-40620 | Bolt, M6 x 20, 4T | 4 | 660 850 |  |  | Printed 2 times |
 | *1 | 90041-68067 |  | 2 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [64-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6401), [64-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6402), [64-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6403).

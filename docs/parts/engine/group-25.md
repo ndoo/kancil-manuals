@@ -10,7 +10,7 @@ description: "Figures 25-01 Exhaust Gas Recirculation System"
 
 ## Fig. 25-01 Exhaust Gas Recirculation System
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2501), read 2026-12-30. Applies to `(9003-9501) EFCL,EFXL,EFHL`.
+Applies to `(9003-9501) EFCL,EFXL,EFHL`.
 
 ![113-2501-01](../../figures/parts/25/113-2501-01.png)
 
@@ -26,3 +26,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 91511-40612 | Bolt, M6 x 12, 4T | 1 | 660 850 |  |  | EFCL··SED |
 |  | 90041-79052 | Nut | 10 | 660 850 |  |  | EFCL··SED; EFXL; EFCL··VAN (9003-9107); EFCL··VAN (9107- ); EFHL; Printed 5 times |
 |  | 91511-40610 | Bolt, M6 x 10, 4T | 1 | 660 850 |  |  | EFHL |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [25-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2501).

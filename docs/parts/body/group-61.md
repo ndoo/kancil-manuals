@@ -10,7 +10,7 @@ description: "Figures 61-01 Side Panel, 61-02 Roof Side Ventilator, 61-04 Roof P
 
 ## Fig. 61-01 Side Panel
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6101), read 2026-12-30. Applies to `(9003-9501) 5D`.
+Applies to `(9003-9501) 5D`.
 
 ![113-6101-20](../../figures/parts/61/113-6101-20.png)
 
@@ -83,7 +83,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 61-02 Roof Side Ventilator
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6102), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-6102-01](../../figures/parts/61/113-6102-01.png)
 
@@ -103,7 +103,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 61-04 Roof Panel
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6104), read 2026-12-30. Applies to `(9003-9501) L2#-(NEFI··LMT)`.
+Applies to `(9003-9501) L2#-(NEFI··LMT)`.
 
 ![113-6104-10](../../figures/parts/61/113-6104-10.png)
 
@@ -118,3 +118,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 17 | 63111-87222 | Panel, roof | 1 | 850 | 08.1992 - 01.1995 |  |  |
 | 17 | 63111-87223 | Panel, roof | 1 | 660 | 08.1992 - 08.1994 |  | ROOF ANTENA |
 | 17 | 63111-87223 | Panel, roof | 1 | 850 | 08.1990 - 08.1994 |  | ROOF ANTENA |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [61-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6101), [61-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6102), [61-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6104).

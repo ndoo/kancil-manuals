@@ -10,7 +10,7 @@ description: "Figures 76-01 Mudguard & Aero-Parts"
 
 ## Fig. 76-01 Mudguard & Aero-Parts
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7601), read 2026-12-30. Applies to `(9003-9501) 3D`.
+Applies to `(9003-9501) 3D`.
 
 ![113-7601-30](../../figures/parts/76/113-7601-30.png)
 
@@ -33,3 +33,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | *A | 90044-68149 | Clip | 6 | 660 850 |  |  |  |
 | *B | 90041-89021 | Grommet | 2 | 660 850 |  |  |  |
 |  | 90041-59271 | Screw | 2 | 660 850 |  |  | 3D; 5D; Printed 2 times |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [76-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7601).

@@ -10,7 +10,7 @@ description: "Figures 46-01 Parking Brake & Cable"
 
 ## Fig. 46-01 Parking Brake & Cable
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4601), read 2026-12-30. Applies to `(9003-9501) L2# (タダシPADSハ除ク) (タダシPADIハ除ク)`.
+Applies to `(9003-9501) L2# (タダシPADSハ除ク) (タダシPADIハ除ク)`.
 
 ![113-4601-10](../../figures/parts/46/113-4601-10.png)
 
@@ -46,3 +46,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 91611-60612 | Bolt, M6 x 12, 6T | 2 | 660 850 |  |  |  |
 |  | 91665-40620 | Bolt, M6 x 20, 4T | 1 | 660 850 |  |  |  |
 |  | 91661-60820 | Bolt, M8 x 20, 6T | 1 | 660 850 |  |  | (2WD) |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [46-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4601).

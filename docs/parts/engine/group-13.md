@@ -10,7 +10,7 @@ description: "Figures 13-01 Crankshaft & Piston, 13-02 Camshaft & Valve, 13-04 T
 
 ## Fig. 13-01 Crankshaft & Piston
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1301), read 2026-12-30. Applies to `(9003-9501)EF# ED#`.
+Applies to `(9003-9501)EF# ED#`.
 
 ![113-1301-10](../../figures/parts/13/113-1301-10.png)
 
@@ -128,7 +128,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 13-02 Camshaft & Valve
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1302), read 2026-12-30. Applies to `(9003-9501) EFCL,EFXL,EFKL(2 VALVE) ED`.
+Applies to `(9003-9501) EFCL,EFXL,EFKL(2 VALVE) ED`.
 
 ![113-1302-10](../../figures/parts/13/113-1302-10.png)
 
@@ -177,7 +177,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 13-04 Timing Belt
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1304), read 2026-12-30. Applies to `(9003-9501) EF ED`.
+Applies to `(9003-9501) EF ED`.
 
 ![113-1304-01](../../figures/parts/13/113-1304-01.png)
 
@@ -192,3 +192,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 20 | 13514-87206 | Belt, timing | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 13568-87201 |
 | 20 | 13514-87211 | Belt, timing | 1 | 850 | 08.1992 - 08.1994 |  | Superseded by 13568-87201 |
 |  | 91612-61040 | Bolt(for transmission case & engine setting), M10 x 40, 6T | 1 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [13-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1301), [13-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1302), [13-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1304).

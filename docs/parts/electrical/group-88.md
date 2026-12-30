@@ -10,7 +10,7 @@ description: "Figures 88-02 Car Air Conditioner"
 
 ## Fig. 88-02 Car Air Conditioner
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8802), read 2026-12-30. Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION; (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY; (9003-9501) L2# コンデンサ CONDENSER; (9003-9501) L2# クーリングユニット COOLING UNIT; (9003-9501) L2# コンプレッサ COMPRESSOR; (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT; (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY`.
+Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION; (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY; (9003-9501) L2# コンデンサ CONDENSER; (9003-9501) L2# クーリングユニット COOLING UNIT; (9003-9501) L2# コンプレッサ COMPRESSOR; (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT; (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY`.
 
 ![113-8802-10](../../figures/parts/88/113-8802-10.png)
 
@@ -369,3 +369,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | *AA | 93385-16010 | Bolt | 1 | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹX4R) |
 | *AB | 93381-15012 | Bolt |  | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
 | *AC | 93385-16012 | Bolt |  | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [88-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8802).

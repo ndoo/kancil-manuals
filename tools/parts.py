@@ -103,6 +103,11 @@ def _intro(name: str) -> str:
     return (DATA / "intro" / f"{name}.md").read_text().strip()
 
 
+def _footer(name: str) -> str:
+    path = DATA / "intro" / f"{name}.sources.md"
+    return f"\n\n## Sources\n\n{path.read_text().strip()}" if path.exists() else ""
+
+
 def _cell(text: str) -> str:
     return text.replace("|", "\\|") if text else ""
 
@@ -208,7 +213,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
         "Generic specification",
         "Figures",
     ]
-    body = f"{_intro('fasteners')}\n\n{_table(head, rows)}"
+    body = f"{_intro('fasteners')}\n\n{_table(head, rows)}{_footer('fasteners')}"
     out["fasteners.md"] = _page(
         "Fasteners", 1, "Standard bolts, studs, nuts and washers with size and strength division", body
     )
@@ -230,11 +235,8 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
                 f"## Fig. {f['fig_no']} {f['title']}{photo}",
                 "",
             ]
-            cite = f"[{source['name']}]({f['url']})" if f["url"] else source["name"]
-            lines.append(
-                f"Source: {cite}, read {f['read_on']}."
-                + (f" Applies to `{f['applicability']}`." if f["applicability"] else "")
-            )
+            if f["applicability"]:
+                lines.append(f"Applies to `{f['applicability']}`.")
             if f["notes"]:
                 lines += ["", f["notes"] + "."]
             for image in f["images"].split():
@@ -271,7 +273,15 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
         name = names.get(group)
         title = f"{group} {name}" if name else f"Group {group}"
         path = _group_path(group, where)
-        out[path] = _page(title, int(group), f"Figures {titles}", "\n\n".join(sections))
+        cited: dict[tuple[str, str], list[str]] = {}
+        for f in members:
+            link = f"[{f['fig_no']}]({f['url']})" if f["url"] else f["fig_no"]
+            cited.setdefault((f["source_id"], f["read_on"]), []).append(link)
+        footer = "## Sources\n\n" + "\n".join(
+            f"- {sources[key]['name']}, read {day}: Fig. {', '.join(figs)}."
+            for (key, day), figs in cited.items()
+        )
+        out[path] = _page(title, int(group), f"Figures {titles}", "\n\n".join([*sections, footer]))
         for n, f in enumerate(members):
             count = sum(u["figure_id"] == f["figure_id"] for u in tables["usage"])
             photo = " (photograph)" if sources[f["source_id"]]["kind"] == "photo" else ""
@@ -297,7 +307,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
         [p["part_number"], p["name"], p["notes"]] for p in tables["parts"] if p["part_number"] not in placed
     ]
     if rows:
-        body = f"{_intro('other')}\n\n{_table(['Part number', 'Name', 'Notes'], rows)}"
+        body = f"{_intro('other')}\n\n{_table(['Part number', 'Name', 'Notes'], rows)}{_footer('other')}"
         out["other.md"] = _page("Other Parts", 4, "Part numbers with no catalogue figure", body)
 
     def numbers(connector_id: str, role: str) -> str:
@@ -316,21 +326,16 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
             numbers(c["connector_id"], "housing"),
             numbers(c["connector_id"], "terminal"),
             c["notes"],
-            "<br />".join(
-                f"[{b['label']}]({b['url']})"
-                for b in tables["purchase"]
-                if b["connector_id"] == c["connector_id"]
-            ),
         ]
         for c in tables["connectors"]
     ]
-    head = ["Connector", "Housing", "Terminals", "Notes", "Where to buy"]
-    body = f"{_intro('connectors')}\n\n{_table(head, rows)}"
+    head = ["Connector", "Housing", "Terminals", "Notes"]
+    body = f"{_intro('connectors')}\n\n{_table(head, rows)}{_footer('connectors')}"
     out["connectors.md"] = _page("Connectors", 2, "Connector housings and terminals by maker's number", body)
 
     rows = [[b["function"], b["location"], b["qty"], b["bulb"], b["led_colour"]] for b in tables["bulbs"]]
     head = ["Function", "Location", "Qty", "Bulb", "LED colour"]
-    body = f"{_intro('bulbs')}\n\n{_table(head, rows)}"
+    body = f"{_intro('bulbs')}\n\n{_table(head, rows)}{_footer('bulbs')}"
     out["bulbs.md"] = _page("Bulbs", 3, "Bulb type for each lamp position", body)
 
     rows = [

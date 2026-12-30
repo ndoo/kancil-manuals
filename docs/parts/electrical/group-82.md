@@ -10,7 +10,7 @@ description: "Figures 82-01 Battery & Battery Cable, 82-02 Wiring Harness & Clam
 
 ## Fig. 82-01 Battery & Battery Cable
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8201), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-8201-03](../../figures/parts/82/113-8201-03.png)
 
@@ -42,7 +42,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 82-02 Wiring Harness & Clamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8202), read 2026-12-30. Applies to `(9903-9501) L2#; (9208-9501) L2#`.
+Applies to `(9903-9501) L2#; (9208-9501) L2#`.
 
 ![113-8202-10](../../figures/parts/82/113-8202-10.png)
 
@@ -150,3 +150,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90041-19452 |  | 1 | 660 850 | (9903-9501) L2# |  |  |
 |  | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 | (9903-9501) L2# |  |  |
 | *A | 91651-40614 | Bolt, M6 x 14, 4T |  | 660 850 | (9208-9501) L2# |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [82-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8201), [82-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8202).

@@ -10,7 +10,7 @@ description: "Figures 43-01 Front Drive Shaft & Front Axle Hub & Front Different
 
 ## Fig. 43-01 Front Drive Shaft & Front Axle Hub & Front Differential
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4301), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-4301-15](../../figures/parts/43/113-4301-15.png)
 
@@ -86,3 +86,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90042-52016 | Pin | 1 | 660 850 |  |  | (W/PIN) SIGA:9003- IKEDA:9003-9405 |
 |  | 90041-71053 | Nut | 1 | 660 850 |  |  | (W/PIN) SIGA:9003- IKEDA:9003-9405 |
 |  | 90041-79255 |  | 1 | 660 850 |  |  | (L/PIN) IKEDA:9405-9408 |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [43-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4301).

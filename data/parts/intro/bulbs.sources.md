@@ -1,0 +1,1 @@
+- The maintainer's [lamp notes](https://ndoo.sg/projects:automotive:kancil:k4_660_upgrades:lamps).

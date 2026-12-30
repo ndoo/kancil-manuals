@@ -10,7 +10,7 @@ description: "Figures 81-01 Head Lamp, 81-03 Front Turn Signal Lamp, 81-06 Side 
 
 ## Fig. 81-01 Head Lamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8101), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-8101-01](../../figures/parts/81/113-8101-01.png)
 
@@ -51,7 +51,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 81-03 Front Turn Signal Lamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8103), read 2026-12-30. Applies to `(9003-9208) L2#; (9208-9501) L2# Ⓓ標準型 ⒼⒺⒶL2#`.
+Applies to `(9003-9208) L2#; (9208-9501) L2# Ⓓ標準型 ⒼⒺⒶL2#`.
 
 ![113-8103-01](../../figures/parts/81/113-8103-01.png)
 
@@ -84,7 +84,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 81-06 Side Turn Signal Lamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8106), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-8106-01](../../figures/parts/81/113-8106-01.png)
 
@@ -98,7 +98,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 81-11 Rear Combination Lamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8111), read 2026-12-30. Applies to `(9003-9208) L2#; (9208-9501) L2#`.
+Applies to `(9003-9208) L2#; (9208-9501) L2#`.
 
 ![113-8111-10](../../figures/parts/81/113-8111-10.png)
 
@@ -146,7 +146,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 81-13 Rear License Plate Lamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8113), read 2026-12-30. Applies to `(9006-9408) L2#`.
+Applies to `(9006-9408) L2#`.
 
 ![113-8113-10](../../figures/parts/81/113-8113-10.png)
 
@@ -160,7 +160,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 81-15 Center Stop Lamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8115), read 2026-12-30. Applies to `(9003-9501) L2# 標準型`.
+Applies to `(9003-9501) L2# 標準型`.
 
 ![113-8115-10](../../figures/parts/81/113-8115-10.png)
 
@@ -196,3 +196,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 25 | 81574-87203-010 | Cover assy, stop center lamp | 1 | 850 | 06.1990 - 08.1994 |  | BLACK (R263) |
 | 30 | 90049-51062 | Bulb | 1 | 850 | 06.1990 - 08.1994 |  | 12V 21W(KOITO); Superseded by 99132-11210-760 |
 |  | 91651-40612 | Bolt, M6 x 12, 4T | 3 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [81-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8101), [81-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8103), [81-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8106), [81-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8111), [81-13](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8113), [81-15](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8115).

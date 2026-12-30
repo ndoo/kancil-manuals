@@ -10,7 +10,7 @@ description: "Figures 52-01 Front Bumper, 52-02 Rear Bumper"
 
 ## Fig. 52-01 Front Bumper
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5201), read 2026-12-30. Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105); (9208-9501) L2#-(TRXX,RV4)`.
+Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105); (9208-9501) L2#-(TRXX,RV4)`.
 
 ![113-5201-10](../../figures/parts/52/113-5201-10.png)
 
@@ -74,7 +74,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 52-02 Rear Bumper
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5202), read 2026-12-30. Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105); (9208-9501) L2#-(TRXX,RV4)`.
+Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105); (9208-9501) L2#-(TRXX,RV4)`.
 
 ![113-5202-10](../../figures/parts/52/113-5202-10.png)
 
@@ -117,3 +117,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90041-89026 | Clamp | 2 | 660 850 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-19564 | Bolt | 3 | 660 850 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-59306 | Screw | 2 | 660 850 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [52-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5201), [52-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5202).

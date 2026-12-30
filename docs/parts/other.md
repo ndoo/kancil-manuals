@@ -17,3 +17,7 @@ Part numbers that no catalogue figure on this site shows, mostly parts made only
 | 81550-87294 | Lamp assy, rear combination, rh | Kancil K1-K3 only. From the maintainer's parts notes; not in the Mira catalogue |
 | 81561-87233 | Lens, rear combination lamp, lh | Kancil K1-K3 only. From the maintainer's parts notes; not in the Mira catalogue |
 | 81551-87233 | Lens, rear combination lamp, rh | Kancil K1-K3 only. From the maintainer's parts notes; not in the Mira catalogue |
+
+## Sources
+
+- The maintainer's [parts notes](https://ndoo.sg/projects:automotive:kancil:service:parts_list).

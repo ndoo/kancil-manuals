@@ -10,7 +10,7 @@ description: "Figures 51-01 Frame, 51-04 Spare Wheel Carrier"
 
 ## Fig. 51-01 Frame
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5101), read 2026-12-30. Applies to `(9003-9501) 2WD··2WS`.
+Applies to `(9003-9501) 2WD··2WS`.
 
 ![113-5101-10](../../figures/parts/51/113-5101-10.png)
 
@@ -37,10 +37,14 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 51-04 Spare Wheel Carrier
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5104), read 2026-12-30. Applies to `(9003-9501) L2#··(-RV4)`.
+Applies to `(9003-9501) L2#··(-RV4)`.
 
 ![113-5104-01](../../figures/parts/51/113-5104-01.png)
 
 | Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|---|
 | 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [51-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5101), [51-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5104).
