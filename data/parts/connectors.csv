@@ -1,18 +1,15 @@
-connector_id,name,notes
-combination-meter,Combination Meter,Kancil K4 660
-combination-meter-a-female-16p-meter-flex-pcb,"Combination Meter A (female, 16-way), mates with meter flex PCB","Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter)<br />MN-FPC16AY-GR, 3.0mm pitch, unsealed; blue version is 6158-8616<br />Matched from drawings and photos; part number on a real plug not read yet<br />Sumitomo ""old series"", production status unconfirmed<br />Not 6158-0001 (brown, latch on opposite side)<br />[Drawing](https://prd.sws.co.jp/components/products/draw_img/61589616.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf)<br />Malaysian sellers: ""16 Pin Meter Dashboard Socket Kancil Daihatsu Mira L2S L5 Kelisa"" (matches in photos)"
-combination-meter-b-female-10p-meter-flex-pcb,"Combination Meter B (female, 10-way), mates with meter flex PCB","Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter)<br />MN-FPC10AY-L, 3.0mm pitch, unsealed<br />Matched from drawings and photos; part number on a real plug not read yet<br />Sumitomo ""old series"", production status unconfirmed<br />[Drawing](https://prd.sws.co.jp/components/products/draw_img/61588610.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf)<br />No 10-way housing seller found"
-etr-tuner-female-12p-headunit,"ETR Tuner (female, 12-way), mates with headunit",Kancil K4 660
-etr-tuner-male-12p-car-harness,"ETR Tuner (male, 12-way), mates with car harness",Kancil K4 660
-radio-female-10p-headunit,"Radio (female, 10-way), mates with headunit",Kancil K3; not confirmed for K1 and K2
-radio-female-6p-headunit,"Radio (female, 6-way), mates with headunit",Kancil K3; not confirmed for K1 and K2
-radio-male-10p-car-harness,"Radio (male, 10-way), mates with car harness",Kancil K3; not confirmed for K1 and K2
-radio-male-6p-car-harness,"Radio (male, 6-way), mates with car harness",Kancil K3; not confirmed for K1 and K2
-iso-a-power-headunit,"ISO-A (power), mates with headunit",
-iso-b-speaker-headunit,"ISO-B (speaker), mates with headunit",
-iso-a-power-car-harness,"ISO-A (power), mates with car harness",
-iso-b-speaker-car-harness,"ISO-B (speaker), mates with car harness",
-extension-android-headunit-16-pin-60cm,"Extension, Android headunit 16-pin, 60cm, headunit-end and harness-end",Pre-crimped
-pigtail-android-headunit-16-pin-headunit,"Pigtail, Android headunit 16-pin, mates with headunit",Pre-crimped
-ignition-coil-female-3p-coil,"Ignition Coil (female, 3-way), mates with coil",For 3-pin coil with resistor (Kancil 660/contact point distributor)
-ignition-coil-male-spades-3p-car-harness,"Ignition Coil (male spades, 3-way), mates with car harness",Moulded into the coil; for fitment reference only
+connector_id,system,name,ways,gender,mates_with,fits,notes,drawing
+combination-meter,meter,Combination meter,,,,K4 660,,
+combination-meter-a-female-16p-meter-flex-pcb,meter,Combination meter A,16,Female,Meter flex PCB,K2-K3 with VDO 73230E meter,"MN-FPC16AY-GR, 3.0 mm pitch, unsealed. Blue version is 6158-8616. 6158-0001 has its latch on the other side",https://prd.sws.co.jp/components/products/draw_img/61589616.pdf
+combination-meter-b-female-10p-meter-flex-pcb,meter,Combination meter B,10,Female,Meter flex PCB,K2-K3 with VDO 73230E meter,"MN-FPC10AY-L, 3.0 mm pitch, unsealed",https://prd.sws.co.jp/components/products/draw_img/61588610.pdf
+etr-tuner-female-12p-headunit,audio,ETR tuner,12,Female,Head unit,K4 660,,
+etr-tuner-male-12p-car-harness,audio,ETR tuner,12,Male,Car harness,K4 660,,
+radio-female-10p-headunit,audio,Radio,10,Female,Head unit,K3; K1-K2 unconfirmed,,
+radio-female-6p-headunit,audio,Radio,6,Female,Head unit,K3; K1-K2 unconfirmed,,
+radio-male-10p-car-harness,audio,Radio,10,Male,Car harness,K3; K1-K2 unconfirmed,,
+radio-male-6p-car-harness,audio,Radio,6,Male,Car harness,K3; K1-K2 unconfirmed,,
+iso-a-power-headunit,audio,ISO-A (power),8,,Head unit,Aftermarket head unit,,
+iso-b-speaker-headunit,audio,ISO-B (speaker),8,,Head unit,Aftermarket head unit,,
+iso-a-power-car-harness,audio,ISO-A (power),8,,Car harness,Aftermarket head unit,,
+iso-b-speaker-car-harness,audio,ISO-B (speaker),8,,Car harness,Aftermarket head unit,,
+ignition-coil-female-3p-coil,ignition,Ignition coil,3,Female,Ignition coil,"660 with contact-point distributor, 3-pin coil with resistor",,

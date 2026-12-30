@@ -84,8 +84,14 @@
     "key": ["connector_id"],
     "columns": {
       "connector_id": {"required": true, "pattern": "^[a-z0-9-]+$"},
+      "system": {"required": true, "enum": ["meter", "audio", "ignition"]},
       "name": {"required": true},
-      "notes": {}
+      "ways": {"pattern": "^[0-9]+$"},
+      "gender": {"enum": ["Female", "Male"]},
+      "mates_with": {},
+      "fits": {},
+      "notes": {},
+      "drawing": {"pattern": "^https?://\\S+$"}
     }
   },
   "connector_parts": {
