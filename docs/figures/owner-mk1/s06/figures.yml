@@ -1,0 +1,213 @@
+- id: S06-P0825-F1
+  kind: figure
+  page: 825
+  box: [1624, 291, 2332, 844]
+  synthetic: true
+  mode: grey9
+  angle: 0.031
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s06/s06-p0825-f1.png
+- id: S06-P0825-F2
+  kind: figure
+  page: 825
+  box: [1625, 948, 2333, 1506]
+  synthetic: true
+  mode: grey9
+  angle: 0.187
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s06/s06-p0825-f2.png
+- id: S06-P0826-F1
+  kind: figure
+  page: 826
+  box: [764, 234, 1474, 793]
+  synthetic: true
+  mode: grey9
+  angle: 0.012
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s06/s06-p0826-f1.png
+- id: S06-P0826-F2
+  kind: figure
+  page: 826
+  box: [1528, 234, 2237, 793]
+  synthetic: true
+  mode: grey9
+  angle: 0.016
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s06/s06-p0826-f2.png
+- id: S06-P0826-F3
+  kind: figure
+  page: 826
+  box: [761, 904, 1468, 1468]
+  synthetic: true
+  mode: grey9
+  angle: 0.023
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s06/s06-p0826-f3.png
+- id: S06-P0823-F1
+  kind: figure
+  page: 823
+  box: [38, 554, 1050, 1047]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0823-f1.png
+- id: S06-P0823-F2
+  kind: figure
+  page: 823
+  box: [27, 1435, 984, 1569]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0823-f2.png
+- id: S06-P0823-M1
+  kind: figure
+  page: 823
+  box: [1223, 490, 1327, 567]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0823-m1.png
+- id: S06-P0823-M2
+  kind: figure
+  page: 823
+  box: [1226, 766, 1339, 843]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0823-m2.png
+- id: S06-P0823-M3
+  kind: figure
+  page: 823
+  box: [1227, 997, 1341, 1074]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0823-m3.png
+- id: S06-P0823-M4
+  kind: figure
+  page: 823
+  box: [1228, 1273, 1340, 1349]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0823-m4.png
+- id: S06-P0823-M5
+  kind: figure
+  page: 823
+  box: [1225, 1507, 1320, 1583]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0823-m5.png
+- id: S06-P0824-F1
+  kind: figure
+  page: 824
+  box: [29, 364, 509, 598]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-f1.png
+- id: S06-P0824-M1
+  kind: figure
+  page: 824
+  box: [11, 762, 91, 796]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-m1.png
+- id: S06-P0824-M2
+  kind: figure
+  page: 824
+  box: [10, 807, 91, 840]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-m2.png
+- id: S06-P0824-M3
+  kind: figure
+  page: 824
+  box: [1003, 922, 1082, 956]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-m3.png
+- id: S06-P0824-M4
+  kind: figure
+  page: 824
+  box: [789, 967, 869, 1002]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-m4.png
+- id: S06-P0824-M5
+  kind: figure
+  page: 824
+  box: [289, 1102, 371, 1137]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-m5.png
+- id: S06-P0824-F2
+  kind: figure
+  page: 824
+  box: [12, 1362, 324, 1579]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-f2.png
+- id: S06-P0824-F3
+  kind: figure
+  page: 824
+  box: [1668, 552, 2148, 837]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0824-f3.png
+- id: S06-P0825-M1
+  kind: figure
+  page: 825
+  box: [420, 495, 468, 529]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0825-m1.png
+- id: S06-P0825-M2
+  kind: figure
+  page: 825
+  box: [542, 495, 583, 529]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0825-m2.png
+- id: S06-P0825-M3
+  kind: figure
+  page: 825
+  box: [191, 833, 270, 866]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0825-m3.png
+- id: S06-P0825-M4
+  kind: figure
+  page: 825
+  box: [150, 877, 197, 912]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0825-m4.png
+- id: S06-P0825-M5
+  kind: figure
+  page: 825
+  box: [218, 879, 267, 912]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0825-m5.png
+- id: S06-P0825-M6
+  kind: figure
+  page: 825
+  box: [325, 877, 366, 911]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0825-m6.png
+- id: S06-P0825-M7
+  kind: figure
+  page: 825
+  box: [341, 993, 381, 1026]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s06/s06-p0825-m7.png
+- id: S06-P0826-F4
+  kind: figure
+  page: 826
+  box: [0, 232, 708, 411]
+  mode: 1bit
+  angle: -0.1
+  file: figures/owner-mk1/s06/s06-p0826-f4.png
+- id: S06-P0826-F5
+  kind: figure
+  page: 826
+  box: [0, 503, 707, 681]
+  mode: 1bit
+  angle: -0.1
+  file: figures/owner-mk1/s06/s06-p0826-f5.png

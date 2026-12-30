@@ -1,0 +1,70 @@
+- id: S05-P0818-F1
+  kind: figure
+  page: 818
+  box: [1527, 255, 2237, 814]
+  synthetic: true
+  mode: grey9
+  angle: 0.009
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s05/s05-p0818-f1.png
+- id: S05-P0819-F1
+  kind: figure
+  page: 819
+  box: [1594, 260, 2303, 819]
+  synthetic: true
+  mode: 1bit
+  angle: -0.04
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s05/s05-p0819-f1.png
+- id: S05-P0819-F2
+  kind: figure
+  page: 819
+  box: [830, 262, 1539, 820]
+  synthetic: true
+  mode: 1bit
+  angle: -0.014
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s05/s05-p0819-f2.png
+- id: S05-P0820-F1
+  kind: figure
+  page: 820
+  box: [184, 235, 896, 794]
+  synthetic: true
+  mode: grey9
+  angle: 0.046
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s05/s05-p0820-f1.png
+- id: S05-P0820-F2
+  kind: figure
+  page: 820
+  box: [952, 236, 1661, 795]
+  synthetic: true
+  mode: grey9
+  angle: 0.036
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s05/s05-p0820-f2.png
+- id: S05-P0820-F3
+  kind: figure
+  page: 820
+  box: [1716, 236, 2425, 796]
+  synthetic: true
+  mode: grey9
+  angle: 0.033
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s05/s05-p0820-f3.png
+- id: S05-P0821-F1
+  kind: figure
+  page: 821
+  box: [7, 266, 715, 824]
+  synthetic: true
+  mode: 1bit
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/s05/s05-p0821-f1.png
+- id: S05-P0817-M1
+  kind: figure
+  page: 817
+  box: [80, 290, 1190, 1165]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/s05/s05-p0817-m1.png

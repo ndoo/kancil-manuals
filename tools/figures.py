@@ -230,6 +230,8 @@ def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None
     dpi = cfg["dpi"]
     # Greyscale scans keep their tone; bilevel sources have none to keep.
     mode = "grey9" if cfg["scan"] in ("grey316", "mixed") else "1bit"
+    if cfg["scan"] == "embedded" and np.count_nonzero((page > 60) & (page < 195)) > page.size * 0.002:
+        mode = "grey9"
     out = []
     n = 0
     frames = find_frames(page, dpi)
@@ -263,7 +265,7 @@ def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None
 
 
 # Frame stroke in pixels at each scan resolution, measured from the printed frames.
-BORDER_PX = {316: 6, 300: 6, 212: 5, 200: 5}
+BORDER_PX = {316: 6, 300: 6, 283: 6, 212: 5, 200: 5}
 FRINGE_PX = 3
 FRINGE_KEEP_BELOW = 110
 STROKE_MAX_PX = 14

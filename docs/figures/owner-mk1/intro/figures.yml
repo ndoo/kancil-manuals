@@ -1,0 +1,62 @@
+- id: INTRO-P0777-F1
+  kind: table
+  page: 777
+  box: [914, 653, 1616, 946]
+  synthetic: true
+  angle: -0.102
+  notes: [figure number not read; verify against the page]
+- id: INTRO-P0777-F2
+  kind: table
+  page: 777
+  box: [913, 1008, 1617, 1292]
+  synthetic: true
+  angle: -0.105
+  notes: [figure number not read; verify against the page]
+- id: INTRO-P0778-F1
+  kind: figure
+  page: 778
+  box: [20, 191, 731, 752]
+  synthetic: true
+  mode: grey9
+  angle: 0.091
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/intro/intro-p0778-f1.png
+- id: INTRO-P0778-F2
+  kind: figure
+  page: 778
+  box: [787, 192, 1497, 753]
+  synthetic: true
+  mode: grey9
+  angle: 0.034
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/intro/intro-p0778-f2.png
+- id: INTRO-P0780-F1
+  kind: figure
+  page: 780
+  box: [10, 223, 2251, 1336]
+  synthetic: true
+  mode: grey9
+  angle: 0.152
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-mk1/intro/intro-p0780-f1.png
+- id: INTRO-P0781-M1
+  kind: figure
+  page: 781
+  box: [175, 285, 2150, 1600]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/intro/intro-p0781-m1.png
+- id: INTRO-P0782-M1
+  kind: figure
+  page: 782
+  box: [130, 210, 1320, 790]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/intro/intro-p0782-m1.png
+- id: INTRO-P0782-M2
+  kind: figure
+  page: 782
+  box: [130, 885, 1320, 1475]
+  mode: 1bit
+  angle: 0.0
+  file: figures/owner-mk1/intro/intro-p0782-m2.png
