@@ -1,0 +1,88 @@
+- id: S05-P0045-F1
+  kind: figure
+  page: 45
+  box: [687, 765, 2585, 1702]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0045-f1.png
+- id: S05-P0046-F1
+  kind: figure
+  page: 46
+  box: [2017, 813, 2620, 1301]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0046-f1.png
+- id: S05-P0047-F1
+  kind: figure
+  page: 47
+  box: [1339, 798, 1939, 1286]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0047-f1.png
+- id: S05-P0047-F2
+  kind: figure
+  page: 47
+  box: [1987, 798, 2590, 1286]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0047-f2.png
+- id: S05-P0048-F1
+  kind: figure
+  page: 48
+  box: [716, 803, 1321, 1295]
+  synthetic: true
+  mode: grey9
+  angle: -0.181
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0048-f1.png
+- id: S05-P0048-F2
+  kind: figure
+  page: 48
+  box: [2014, 804, 2616, 1292]
+  synthetic: true
+  mode: grey9
+  angle: 0.308
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0048-f2.png
+- id: S05-P0049-F1
+  kind: figure
+  page: 49
+  box: [1338, 796, 1940, 1285]
+  synthetic: true
+  mode: grey9
+  angle: 0.027
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0049-f1.png
+- id: S05-P0049-F2
+  kind: figure
+  page: 49
+  box: [689, 797, 1292, 1286]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0049-f2.png
+- id: S05-P0049-F3
+  kind: figure
+  page: 49
+  box: [1986, 797, 2586, 1285]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s05/s05-p0049-f3.png
+- id: S05-P0048-M1
+  kind: figure
+  page: 48
+  box: [1368, 803, 1968, 1292]
+  mode: grey9
+  angle: -0.3
+  file: figures/owner/s05/s05-p0048-m1.png

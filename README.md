@@ -1,11 +1,11 @@
 # Perodua Kancil Manuals
 
-The Perodua Kancil factory service manuals as a searchable website, for owners and mechanics working on the car. The site is at <https://ndoo.github.io/kancil-manuals/>.
+The Perodua Kancil factory service and owner's manuals as a searchable website, for owners and mechanics working on the car. The site is at <https://ndoo.github.io/kancil-manuals/>.
 
 The manuals are filed by model year, then by manual, then by section:
 
 - **1990-2001**: the L200 service manual and its L201 supplements.
-- **2002-2009**: the D18A service manual, the ED-DE engine supplements and later supplements.
+- **2002-2009**: the D18A service manual, the ED-DE engine supplement and the owner's manual.
 
 A section that is identical in both year ranges is published once, and the other year range links to it. A section with any difference is published in full under both.
 

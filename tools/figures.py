@@ -267,6 +267,7 @@ BORDER_PX = {316: 6, 300: 6, 212: 5, 200: 5}
 FRINGE_PX = 3
 FRINGE_KEEP_BELOW = 110
 STROKE_MAX_PX = 14
+EDGE_REACH_PX = 12
 
 
 def _run(profile: np.ndarray) -> int:
@@ -294,12 +295,18 @@ def frame_interior(page: np.ndarray, fig: Figure) -> tuple[np.ndarray, list[int]
     r, c = np.flatnonzero(rows), np.flatnonzero(cols)
     if r.size < 2 or c.size < 2:
         return page[y0:y1, x0:x1], []
-    strokes = [_run(rows[r[0] :]), _run(rows[r[-1] :: -1]), _run(cols[c[0] :]), _run(cols[c[-1] :: -1])]
+    # A side too faint to find sits at the box edge; text close outside the box is no frame line.
+    bounds, strokes = [], []
+    for found, line, lo, hi in ((r, rows, y0 - py0, y1 - py0 - 1), (c, cols, x0 - px0, x1 - px0 - 1)):
+        low, high = found[abs(found - lo) <= EDGE_REACH_PX], found[abs(found - hi) <= EDGE_REACH_PX]
+        first, last = (low[0] if low.size else lo), (high[-1] if high.size else hi)
+        bounds += [first, last]
+        strokes += [_run(line[first:]) if low.size else 0, _run(line[last::-1]) if high.size else 0]
     # A dark photo touching the frame reads as one thick stroke; take the frame's other sides instead.
-    thin = [s for s in strokes if s <= STROKE_MAX_PX]
-    strokes = [s if s <= STROKE_MAX_PX else (min(thin) if thin else STROKE_MAX_PX // 2) for s in strokes]
+    thin = [s for s in strokes if 0 < s <= STROKE_MAX_PX]
+    strokes = [s if 0 < s <= STROKE_MAX_PX else (min(thin) if thin else STROKE_MAX_PX // 2) for s in strokes]
     top, bottom, left, right = strokes
-    inner = patch[r[0] + top : r[-1] + 1 - bottom, c[0] + left : c[-1] + 1 - right].copy()
+    inner = patch[bounds[0] + top : bounds[1] + 1 - bottom, bounds[2] + left : bounds[3] + 1 - right].copy()
     # Clear the scanned frame's soft edge, but keep drawing ink that runs into the frame.
     rim = np.ones(inner.shape, dtype=bool)
     rim[FRINGE_PX:-FRINGE_PX, FRINGE_PX:-FRINGE_PX] = False

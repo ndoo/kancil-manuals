@@ -176,7 +176,6 @@ owner:
   - {section: S12, first: 94, last: 113}
   - {section: S13, first: 114, last: 143}
   - {section: S14, first: 144, last: 149}
-  - {section: S15, first: 150, last: 156}
 owner-bm:
   front_matter: [1, 0]
   sections:
@@ -195,4 +194,3 @@ owner-bm:
   - {section: S12, first: 247, last: 266}
   - {section: S13, first: 267, last: 296}
   - {section: S14, first: 297, last: 302}
-  - {section: S15, first: 303, last: 308}

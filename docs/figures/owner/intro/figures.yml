@@ -1,0 +1,80 @@
+- id: INTRO-P0006-F1
+  kind: table
+  page: 6
+  box: [1343, 1149, 1940, 1401]
+  synthetic: true
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+- id: INTRO-P0006-F2
+  kind: table
+  page: 6
+  box: [1343, 1455, 1940, 1695]
+  synthetic: true
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+- id: INTRO-P0007-F1
+  kind: figure
+  page: 7
+  box: [664, 757, 2564, 1889]
+  synthetic: true
+  mode: grey9
+  angle: 0.007
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/intro/intro-p0007-f1.png
+- id: INTRO-P0009-F1
+  kind: table
+  page: 9
+  box: [678, 1043, 1607, 1454]
+  synthetic: true
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+- id: INTRO-P0009-F2
+  kind: table
+  page: 9
+  box: [679, 1594, 1608, 1812]
+  synthetic: true
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+- id: INTRO-P0009-F3
+  kind: table
+  page: 9
+  box: [1652, 1635, 2580, 1813]
+  synthetic: true
+  angle: 0.036
+- id: INTRO-P0010-F1
+  kind: figure
+  page: 10
+  box: [732, 793, 1334, 1272]
+  synthetic: true
+  mode: grey9
+  angle: -0.08
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/intro/intro-p0010-f1.png
+- id: INTRO-P0009-M1
+  kind: figure
+  page: 9
+  box: [1668, 1680, 2072, 1773]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner/intro/intro-p0009-m1.png
+- id: INTRO-P0010-M1
+  kind: figure
+  page: 10
+  box: [1381, 793, 1981, 1269]
+  mode: grey9
+  angle: -0.08
+  file: figures/owner/intro/intro-p0010-m1.png
+- id: INTRO-P0011-M1
+  kind: figure
+  page: 11
+  box: [840, 725, 2405, 1890]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner/intro/intro-p0011-m1.png
+- id: INTRO-P0012-M1
+  kind: figure
+  page: 12
+  box: [748, 835, 1768, 1476]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner/intro/intro-p0012-m1.png
