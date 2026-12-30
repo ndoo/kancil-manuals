@@ -310,27 +310,48 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
         body = f"{_intro('other')}\n\n{_table(['Part number', 'Name', 'Notes'], rows)}{_footer('other')}"
         out["other.md"] = _page("Other Parts", 4, "Part numbers with no catalogue figure", body)
 
-    def numbers(connector_id: str, role: str) -> str:
-        return "<br />".join(
-            f"{c['maker']} {c['number']}"
-            + (f" ({c['detail']})" if c["detail"] else "")
-            + ("\\*" if c["status"] == "unconfirmed" else "")
-            + (f"<br />= {c['equivalents']}" if c["equivalents"] else "")
-            for c in tables["connector_parts"]
-            if c["connector_id"] == connector_id and c["role"] == role
-        )
+    def star(text: str) -> str:
+        return text.replace("*", "&#42;")
 
-    rows = [
-        [
-            c["name"],
-            numbers(c["connector_id"], "housing"),
-            numbers(c["connector_id"], "terminal"),
-            c["notes"],
-        ]
-        for c in tables["connectors"]
+    def lines(text: str) -> str:
+        return star(text).replace("; ", "<br />")
+
+    heads = [
+        "Description",
+        "Housing Part Number",
+        "Pins Part Number",
+        "Original Manufacturer(s)",
+        "Housing Interchange",
+        "Pins Interchange",
+        "Notes",
     ]
-    head = ["Connector", "Housing", "Terminals", "Notes"]
-    body = f"{_intro('connectors')}\n\n{_table(head, rows)}{_footer('connectors')}"
+    html = [
+        "<table>",
+        "<thead>",
+        "<tr>" + "".join(f"<th>{h}</th>" for h in heads) + "</tr>",
+        "</thead>",
+        "<tbody>",
+    ]
+    footnotes = []
+    for c in tables["connectors"]:
+        pins = [x for x in tables["connector_pins"] if x["connector_id"] == c["connector_id"]]
+        pins = pins or [{"pin": "", "interchange": ""}]
+        notes = star(c["notes"])
+        if c["footnote"]:
+            footnotes.append(c["footnote"])
+            notes += f" <sup>{len(footnotes)}</sup>"
+        span = f' rowspan="{len(pins)}"' if len(pins) > 1 else ""
+        cell = [f"<td{span}>{star(c['description'])}</td>"]
+        cell += [f"<td{span}>{lines(c[k])}</td>" for k in ("housing", "maker", "housing_interchange")]
+        for n, x in enumerate(pins):
+            row = [f"<td>{lines(x['pin'])}</td>", f"<td>{lines(x['interchange'])}</td>"]
+            if n == 0:
+                row = [cell[0], cell[1], row[0], cell[2], cell[3], row[1], f"<td{span}>{notes}</td>"]
+            html.append("<tr>" + "".join(row) + "</tr>")
+    html += ["</tbody>", "</table>", "", "\\* Not confirmed"]
+    html += ["", *[f"{n}. {text}." for n, text in enumerate(footnotes, start=1)]]
+    body = _intro("connectors") + "\n\n" + "\n".join(html)
+    body += _footer("connectors")
     out["connectors.md"] = _page("Connectors", 2, "Connector housings and terminals by maker's number", body)
 
     rows = [
