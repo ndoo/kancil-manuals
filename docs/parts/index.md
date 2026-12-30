@@ -16,7 +16,18 @@ This catalogue lists part numbers for the Kancil and for the Daihatsu Mira L200 
 
 The catalogue covers the right-hand-drive five-door car, so drawings and rows the source prints for left-hand drive or for the three-door body only are left out.
 
-The Model column says which cars' catalogues list a row: `660` and `850` are the 660 cc and 850 cc cars with the four-speed manual transmission, and `5MT` is the 850 cc car with the five-speed manual. The five-speed car was read for the clutch, transaxle and chassis groups (31 to 48) only, so `5MT` appears nowhere else. The Period column gives the production months the catalogue prints for the row.
+Each model sold in Malaysia is read from the one catalogue variant closest to it, and a figure shows that variant's drawings and rows only:
+
+| Model | Malaysian model code | Catalogue variant read |
+|---|---|---|
+| 660 four-speed | `L200RS-GKRSM` | `L200RSGKDS`, Asia and Middle East edition |
+| 850 five-speed | `L201RS-GMDSM` | `L201RSGMDSW`, Europe edition |
+
+A figure number that both models have appears twice on its group page, once for each model, with the model named in the heading. The 660 five-speed (`L200RS-GMDSM`) and the automatic and fuel-injected 850 have no variant read yet.
+
+The 850 five-speed comes from the Europe edition, the only one with a five-speed 850, so it carries equipment a Malaysian car lacks, such as an oxygen sensor, a charcoal canister and a rear fog lamp. Each of its figures has a box saying so. Where the box is a warning, it counts the rows that the Asia-market catalogue does not list under the same figure number, and the Notes column marks those rows. Figures of the transaxle group are exempt from that comparison, because the Asia-market cars have the four-speed transaxle.
+
+The Period column gives the production months the catalogue prints for the row.
 
 The Ref column holds the reference number printed beside a part. A ref that starts with `*` is a mark such as ※A, which the figure prints beside a fastener and explains in a small table on the drawing. A row with no ref is a standard part the figure prints with its full number.
 

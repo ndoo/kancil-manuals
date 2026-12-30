@@ -8,7 +8,7 @@ description: "Figures 17-01 Manifold, 17-02 Exhaust Pipe, 17-03 Air Cleaner, 17-
 
 <a id="fig-17-01-amayama-gen"></a>
 
-## Fig. 17-01 Manifold
+## Fig. 17-01 Manifold (660 Four-Speed)
 
 Applies to `(9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN; (9107-9501)EFCL(2VALVE··NTBO)`.
 
@@ -16,62 +16,103 @@ Applies to `(9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN; (9107-
 
 ![113-1701-27](../../figures/parts/17/113-1701-27.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 16 | 90044-04054 | Union | 1 | 660 | 03.1990 - 10.1994 |  | PT1/8 L 41 FOR B00STER; Superseded by 90044-04122 |
-| 47 | 17177-87208 | Gasket, intake manifold to head | 1 | 660 850 | 08.1990 - 08.1992 |  | Superseded by 17177-87213 |
-| 47 | 17177-87213 | Gasket, intake manifold to head | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 42 | 17173-87205 | Gasket, exhaust manifold to head | 1 | 660 | 07.1991 - 08.1992 |  | Superseded by 17173-87219 |
-| 42 | 17173-87219 | Gasket, exhaust manifold to head | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 104 | 12281-87206 | Hanger, engine | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 292 | 17138-87201 | Stay, intake manifold | 1 | 660 | 03.1990 - 08.1994 |  |  |
-| 284 | 90044-62265 | Clamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 64 | 17897-87207 | Cover, exhaust manifold | 1 | 660 | 07.1991 - 08.1992 |  | Superseded by 17897-87214 |
-| 64 | 17897-87214 | Cover, exhaust manifold | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 27 | 17118-87202 | Stay, manifold | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 17 | 17101-87232 | Manifold, intake | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 33 | 17105-87214 | Case, exhaust manifold, no.2 | 1 | 660 | 08.1991 - 01.1995 |  |  |
-| 97 | 18405-87201 | Cushion sub-assy, monolithic catalyst | 2 | 660 | 07.1991 - 03.1994 |  | OD 84 ID 72 |
-| 90 | 17198-87201 | Gasket, exhaust manifold, no.2 | 1 | 660 | 07.1991 - 01.1995 |  | ID 73 |
-| 30 | 17141-87209 | Case, exhaust manifold, no.1 | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 16 | 90044-04022 | Union | 1 | 850 | 06.1990 - 08.1994 |  | L 46.5 PT 1/8 |
-| 47 | 17177-87207 | Gasket, intake manifold to head | 1 | 850 | 03.1990 - 08.1990 |  | Superseded by 17177-87213 |
-| 42 | 17173-87204 | Gasket, exhaust manifold to head | 1 | 850 | 03.1990 - 08.1992 |  | Superseded by 17173-87221 |
-| 42 | 17173-87221 | Gasket, exhaust manifold to head | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 29 | 17141-87213 | Manifold, exhaust | 1 | 850 | 03.1990 - 08.1994 |  |  |
-| 292 | 17138-87204 | Stay, intake manifold | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 64 | 17897-87209 | Cover, exhaust manifold | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 17897-87216 |
-| 64 | 17897-87216 | Cover, exhaust manifold | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 27 | 17118-87207 | Stay, manifold | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 17 | 17101-87236 | Manifold, intake | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| *1 | 94110-40800 | Nut, M8, 4T | 3 | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | ( -9007) |
-| *1 | 94110-70800 | Nut, M8, 7T | 5 | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | (9007- ) |
-|  | 90041-79201 |  |  | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
-|  | 91651-61020 | Bolt, M10 x 20, 6T |  | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
-|  | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
-|  | 92112-40870 | Stud, M8 x 70, 4T | 2 | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | (ED) |
-|  | 92112-40820 | Bolt, stud, M8 x 20, 4T | 4 | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | (EF); Printed 2 times |
-|  | 91622-60612 | Bolt, M6 x 12, 6T | 2 | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
-|  | 90041-79052 | Nut | 6 | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
-|  | 90041-19429 | Bolt | 2 | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | ( -9007) |
-|  | 91515-40816 | Bolt, M8 x 16, 4T |  | 660 850 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
-| *1 | 94130-00802 | Nut | 5 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-| *2 | 90041-01405 |  | 2 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501)(M8,L=22) |
-| *2 | 90041-01306 |  | 4 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  | (9501- )(M8,L=20) |
-| *3 | 90041-70226 | Nut | 2 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501) |
-| *4 | 90041-16271 | Bolt, stud | 2 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501) |
-| *5 | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9407) |
-|  | 90041-79201 |  |  | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-|  | 91651-61020 | Bolt, M10 x 20, 6T |  | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-|  | 92112-40820 | Bolt, stud, M8 x 20, 4T | 4 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  | Printed 2 times |
-|  | 90041-79052 | Nut | 6 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-|  | 92122-40814 | Bolt, stud (for oil pan), M8 x 14, 4T |  | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-|  | 91621-G0612 | Bolt | 4 | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-|  | 90041-05064 |  |  | 660 850 | (9107-9501)EFCL(2VALVE··NTBO) |  | (M8,L=12) |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 16 | 90044-04054 | Union | 1 | 03.1990 - 10.1994 |  | PT1/8 L 41 FOR B00STER; Superseded by 90044-04122 |
+| 47 | 17177-87208 | Gasket, intake manifold to head | 1 | 08.1990 - 08.1992 |  | Superseded by 17177-87213 |
+| 47 | 17177-87213 | Gasket, intake manifold to head | 1 | 08.1992 - 01.1995 |  |  |
+| 42 | 17173-87205 | Gasket, exhaust manifold to head | 1 | 07.1991 - 08.1992 |  | Superseded by 17173-87219 |
+| 42 | 17173-87219 | Gasket, exhaust manifold to head | 1 | 08.1992 - 01.1995 |  |  |
+| 104 | 12281-87206 | Hanger, engine | 1 | 03.1990 - 01.1995 |  |  |
+| 292 | 17138-87201 | Stay, intake manifold | 1 | 03.1990 - 08.1994 |  |  |
+| 284 | 90044-62265 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 64 | 17897-87207 | Cover, exhaust manifold | 1 | 07.1991 - 08.1992 |  | Superseded by 17897-87214 |
+| 64 | 17897-87214 | Cover, exhaust manifold | 1 | 08.1992 - 01.1995 |  |  |
+| 27 | 17118-87202 | Stay, manifold | 1 | 07.1991 - 01.1995 |  |  |
+| 17 | 17101-87232 | Manifold, intake | 1 | 03.1990 - 01.1995 |  |  |
+| 33 | 17105-87214 | Case, exhaust manifold, no.2 | 1 | 08.1991 - 01.1995 |  |  |
+| 97 | 18405-87201 | Cushion sub-assy, monolithic catalyst | 2 | 07.1991 - 03.1994 |  | OD 84 ID 72 |
+| 90 | 17198-87201 | Gasket, exhaust manifold, no.2 | 1 | 07.1991 - 01.1995 |  | ID 73 |
+| 30 | 17141-87209 | Case, exhaust manifold, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| *1 | 94110-40800 | Nut, M8, 4T | 3 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | ( -9007) |
+| *1 | 94110-70800 | Nut, M8, 7T | 5 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | (9007- ) |
+|  | 90041-79201 |  |  | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
+|  | 91651-61020 | Bolt, M10 x 20, 6T |  | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
+|  | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
+|  | 92112-40870 | Stud, M8 x 70, 4T | 2 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | (ED) |
+|  | 92112-40820 | Bolt, stud, M8 x 20, 4T | 4 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | (EF); Printed 2 times |
+|  | 91622-60612 | Bolt, M6 x 12, 6T | 2 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
+|  | 90041-79052 | Nut | 6 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
+|  | 90041-19429 | Bolt | 2 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | ( -9007) |
+|  | 91515-40816 | Bolt, M8 x 16, 4T |  | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
+| *1 | 94130-00802 | Nut | 5 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+| *2 | 90041-01405 |  | 2 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501)(M8,L=22) |
+| *2 | 90041-01306 |  | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  | (9501- )(M8,L=20) |
+| *3 | 90041-70226 | Nut | 2 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501) |
+| *4 | 90041-16271 | Bolt, stud | 2 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501) |
+| *5 | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9407) |
+|  | 90041-79201 |  |  | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+|  | 91651-61020 | Bolt, M10 x 20, 6T |  | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+|  | 92112-40820 | Bolt, stud, M8 x 20, 4T | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  | Printed 2 times |
+|  | 90041-79052 | Nut | 6 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+|  | 92122-40814 | Bolt, stud (for oil pan), M8 x 14, 4T |  | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+|  | 91621-G0612 | Bolt | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+|  | 90041-05064 |  |  | (9107-9501)EFCL(2VALVE··NTBO) |  | (M8,L=12) |
+
+<a id="fig-17-01-amayama-eur"></a>
+
+## Fig. 17-01 Manifold (850 Five-Speed)
+
+Applies to `(9003-9408)ED#··EUR,AUS`.
+
+![113-1701-31](../../figures/parts/17/113-1701-31.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 14 of the 34 rows are absent from the Asia-market catalogue's Fig. 17-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 16 | 90044-04115 | Union | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 17 | 17101-87245 | Manifold, intake | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 292 | 17138-87204 | Stay, intake manifold | 1 | 06.1990 - 08.1994 |  |  |
+| 284 | 90044-62265 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 30 | 17141-87221 | Case, exhaust manifold, no.1 | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 25 | 90043-41053 | Plug, w/head straight screw | 1 | 08.1990 - 08.1994 |  | M12S X 1.25, L 19.5; Not in the Asia-market figure |
+| 64 | 17897-87210 | Cover, exhaust manifold | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure; Superseded by 17897-87217 |
+| 64 | 17897-87217 | Cover, exhaust manifold | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 104 | 12281-87206 | Hanger, engine | 1 | 03.1990 - 01.1995 |  |  |
+| 42 | 17173-87219 | Gasket, exhaust manifold to head | 1 | 08.1992 - 01.1995 |  |  |
+| 47 | 17177-87208 | Gasket, intake manifold to head | 1 | 08.1990 - 08.1992 |  | Superseded by 17177-87213 |
+| 47 | 17177-87213 | Gasket, intake manifold to head | 1 | 08.1992 - 01.1995 |  |  |
+| 145 | 90044-64526 | Clamp | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 27 | 17118-87202 | Stay, manifold | 1 | 07.1991 - 01.1995 |  |  |
+| 97 | 18405-87701 | Cushion sub-assy, monolithic catalyst | 1 | 08.1990 - 03.1994 |  | Not in the Asia-market figure |
+| 90 | 17198-87203 | Gasket, exhaust manifold, no.2 | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 33 | 17105-87210 | Case, exhaust manifold, no.2 | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 33 | 17105-87213 | Case, exhaust manifold, no.2 | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+|  | 92112-40870 | Stud, M8 x 70, 4T | 2 |  |  |  |
+|  | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  |  |  |  |
+|  | 91651-61020 | Bolt, M10 x 20, 6T |  |  |  |  |
+|  | 90041-79201 |  |  |  |  |  |
+|  | 90041-79052 | Nut | 6 |  |  |  |
+|  | 91513-60820 | Bolt, M8 x 20, 6T | 2 |  |  | (EUR); Not in the Asia-market figure |
+|  | 91622-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
+|  | 90041-16271 | Bolt, stud | 2 |  |  |  |
+|  | 90041-05064 |  |  |  |  | (M8,L=12) |
+| *1 | 94110-40800 | Nut, M8, 4T | 3 |  |  | ( -9007) |
+| *1 | 94110-70800 | Nut, M8, 7T | 5 |  |  | (9007- ) |
+| *2 | 90041-01405 |  | 2 |  |  |  |
+| *3 | 90041-70226 | Nut | 2 |  |  |  |
+| *4 | 90041-19429 | Bolt | 2 |  |  | ( -9007) |
+| *5 | 90041-19598 |  |  |  |  | (L=111)( -9007); Not in the Asia-market figure |
+| *6 | 90041-16393 |  |  |  |  | (L=126)(9007- ); Not in the Asia-market figure |
 
 <a id="fig-17-02-amayama-gen"></a>
 
-## Fig. 17-02 Exhaust Pipe
+## Fig. 17-02 Exhaust Pipe (660 Four-Speed)
 
 Applies to `(9003-9501) SED··NTBO-(4WD,4WS)`.
 
@@ -79,104 +120,181 @@ Applies to `(9003-9501) SED··NTBO-(4WD,4WS)`.
 
 ![113-1702-25](../../figures/parts/17/113-1702-25.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 147 | 17595-87205 | Protector, exhaust pipe, lower no.3 | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 19 | 17410-87232 | Pipe assy, exhaust, front | 1 | 660 | 07.1991 - 08.1992 |  | Superseded by 17410-87242 |
-| 19 | 17410-87241 | Pipe assy, exhaust, front | 1 | 660 | 08.1992 - 01.1995 |  | Superseded by 17410-87242 |
-| 84 | 17521-87208 | Protector, exhaust pipe, upper no.1 | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 146 | 17594-87208 | Protector, exhaust pipe, lower no.2 | 1 | 660 | 07.1991 - 06.1994 |  | Superseded by 17594-87210 |
-| 146 | 17594-87210 | Protector, exhaust pipe, lower no.2 | 1 | 660 | 06.1994 - 01.1995 |  |  |
-| 26 | 90044-61637 | Clamp | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 42 | 17451-87209 | Gasket, exhaust pipe | 1 | 660 850 | 03.1990 - 07.1994 |  | Superseded by 17451-B1020 |
-| 42 | 17451-87213 | Gasket, exhaust pipe | 1 | 660 850 | 07.1994 - 01.1995 |  | Superseded by 17451-B1020 |
-| 140 | 17152-87201 | Spring, exhaust manifold | 2 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 17152-97201 |
-| 123 | 17569-87202 | Bolt | 2 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 17569-97201 |
-| 52 | 17567-87208 | Support, muffler, no.1, lh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 53 | 17567-87704 | Support, muffler, no.2 | 2 | 660 850 | 08.1992 - 01.1995 |  | L 63 S 46 T 26 |
-| 53 | 17567-87704 | Support, muffler, no.2 | 3 | 660 850 | 03.1990 - 08.1992 |  | L 63 S 46 T 26 |
-| 50 | 17567-87101 | Support, muffler | 1 | 660 850 | 03.1990 - 08.1992 |  |  |
-| 50 | 17567-87210 | Support, muffler | 1 | 660 850 | 08.1992 - 08.1993 |  | Superseded by 17567-B1010 |
-| 50 | 17567-87704 | Support, muffler, no.2 | 1 | 660 850 | 08.1993 - 01.1995 |  | L 63 S 46 T 26 |
-| 28 | 17430-87224 | Pipe assy, tail | 1 | 660 | 08.1992 - 01.1995 |  | Superseded by 17430-87B05 |
-| 28 | 17430-87279 | Pipe assy, tail | 1 | 660 | 07.1991 - 12.1991 |  | Superseded by 17430-87B05 |
-| 28 | 17430-87279 | Pipe assy, tail | 1 | 850 | 03.1990 - 12.1991 |  | Superseded by 17430-87B05 |
-| 28 | 17430-87B05 | Pipe assy, tail | 1 | 660 850 | 12.1991 - 03.1992 |  |  |
-| 28 | 17430-87B21 | Pipe assy, tail | 1 | 660 | 04.1992 - 08.1992 |  |  |
-| 37 | 90044-30270 | Gasket, exhaust pipe (for rear) | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 48 |
-| 19 | 17410-87233 | Pipe assy, exhaust, front | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 17410-87243 |
-| 19 | 17410-87243 | Pipe assy, exhaust, front | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 28 | 17430-87B25 | Pipe assy, tail | 1 | 850 | 08.1992 - 08.1994 |  | Superseded by 17430-87B05 |
-| *A | 91651-40614 | Bolt, M6 x 14, 4T |  | 660 850 |  |  | Printed 2 times |
-|  | 90041-79187 |  | 4 | 660 850 |  |  | Printed 2 times |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 147 | 17595-87205 | Protector, exhaust pipe, lower no.3 | 1 | 07.1991 - 01.1995 |  |  |
+| 19 | 17410-87232 | Pipe assy, exhaust, front | 1 | 07.1991 - 08.1992 |  | Superseded by 17410-87242 |
+| 19 | 17410-87241 | Pipe assy, exhaust, front | 1 | 08.1992 - 01.1995 |  | Superseded by 17410-87242 |
+| 84 | 17521-87208 | Protector, exhaust pipe, upper no.1 | 1 | 07.1991 - 01.1995 |  |  |
+| 146 | 17594-87208 | Protector, exhaust pipe, lower no.2 | 1 | 07.1991 - 06.1994 |  | Superseded by 17594-87210 |
+| 146 | 17594-87210 | Protector, exhaust pipe, lower no.2 | 1 | 06.1994 - 01.1995 |  |  |
+| 26 | 90044-61637 | Clamp | 1 | 07.1991 - 01.1995 |  |  |
+| 42 | 17451-87209 | Gasket, exhaust pipe | 1 | 03.1990 - 07.1994 |  | Superseded by 17451-B1020 |
+| 42 | 17451-87213 | Gasket, exhaust pipe | 1 | 07.1994 - 01.1995 |  | Superseded by 17451-B1020 |
+| 140 | 17152-87201 | Spring, exhaust manifold | 2 | 03.1990 - 01.1995 |  | Superseded by 17152-97201 |
+| 123 | 17569-87202 | Bolt | 2 | 03.1990 - 01.1995 |  | Superseded by 17569-97201 |
+| 52 | 17567-87208 | Support, muffler, no.1, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 53 | 17567-87704 | Support, muffler, no.2 | 2 | 08.1992 - 01.1995 |  | L 63 S 46 T 26 |
+| 53 | 17567-87704 | Support, muffler, no.2 | 3 | 03.1990 - 08.1992 |  | L 63 S 46 T 26 |
+| 50 | 17567-87101 | Support, muffler | 1 | 03.1990 - 08.1992 |  |  |
+| 50 | 17567-87210 | Support, muffler | 1 | 08.1992 - 08.1993 |  | Superseded by 17567-B1010 |
+| 50 | 17567-87704 | Support, muffler, no.2 | 1 | 08.1993 - 01.1995 |  | L 63 S 46 T 26 |
+| 28 | 17430-87224 | Pipe assy, tail | 1 | 08.1992 - 01.1995 |  | Superseded by 17430-87B05 |
+| 28 | 17430-87279 | Pipe assy, tail | 1 | 07.1991 - 12.1991 |  | Superseded by 17430-87B05 |
+| 28 | 17430-87B05 | Pipe assy, tail | 1 | 12.1991 - 03.1992 |  |  |
+| 28 | 17430-87B21 | Pipe assy, tail | 1 | 04.1992 - 08.1992 |  |  |
+| 37 | 90044-30270 | Gasket, exhaust pipe (for rear) | 1 | 03.1990 - 01.1995 |  | ID 48 |
+| *A | 91651-40614 | Bolt, M6 x 14, 4T |  |  |  | Printed 2 times |
+|  | 90041-79187 |  | 4 |  |  | Printed 2 times |
+
+<a id="fig-17-02-amayama-eur"></a>
+
+## Fig. 17-02 Exhaust Pipe (850 Five-Speed)
+
+Applies to `(9003-9501) SED··NTBO-(4WD,4WS)`.
+
+![113-1702-20](../../figures/parts/17/113-1702-20.png)
+
+![113-1702-25](../../figures/parts/17/113-1702-25.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 147 | 17595-87205 | Protector, exhaust pipe, lower no.3 | 1 | 07.1991 - 01.1995 |  |  |
+| 19 | 17410-87241 | Pipe assy, exhaust, front | 1 | 08.1992 - 01.1995 |  | Superseded by 17410-87242 |
+| 84 | 17521-87208 | Protector, exhaust pipe, upper no.1 | 1 | 07.1991 - 01.1995 |  |  |
+| 146 | 17594-87208 | Protector, exhaust pipe, lower no.2 | 1 | 07.1991 - 06.1994 |  | Superseded by 17594-87210 |
+| 146 | 17594-87210 | Protector, exhaust pipe, lower no.2 | 1 | 06.1994 - 01.1995 |  |  |
+| 26 | 90044-61637 | Clamp | 1 | 07.1991 - 01.1995 |  |  |
+| 42 | 17451-87209 | Gasket, exhaust pipe | 1 | 03.1990 - 07.1994 |  | Superseded by 17451-B1020 |
+| 42 | 17451-87213 | Gasket, exhaust pipe | 1 | 07.1994 - 01.1995 |  | Superseded by 17451-B1020 |
+| 140 | 17152-87201 | Spring, exhaust manifold | 2 | 03.1990 - 01.1995 |  | Superseded by 17152-97201 |
+| 123 | 17569-87202 | Bolt | 2 | 03.1990 - 01.1995 |  | Superseded by 17569-97201 |
+| 52 | 17567-87208 | Support, muffler, no.1, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 53 | 17567-87704 | Support, muffler, no.2 | 2 | 08.1992 - 01.1995 |  | L 63 S 46 T 26 |
+| 50 | 17567-87210 | Support, muffler | 1 | 08.1992 - 08.1993 |  | Superseded by 17567-B1010 |
+| 50 | 17567-87704 | Support, muffler, no.2 | 1 | 08.1993 - 01.1995 |  | L 63 S 46 T 26 |
+| 28 | 17430-87B25 | Pipe assy, tail | 1 | 08.1992 - 08.1994 |  | Superseded by 17430-87B05 |
+| 37 | 90044-30270 | Gasket, exhaust pipe (for rear) | 1 | 03.1990 - 01.1995 |  | ID 48 |
+| *A | 91651-40614 | Bolt, M6 x 14, 4T |  |  |  | Printed 2 times |
+|  | 90041-79187 |  | 4 |  |  | Printed 2 times |
 
 <a id="fig-17-03-amayama-gen"></a>
 
-## Fig. 17-03 Air Cleaner
+## Fig. 17-03 Air Cleaner (660 Four-Speed)
 
 Applies to `(9003-9501) ⒹEFCL ⒺED#`.
 
 ![113-1703-11](../../figures/parts/17/113-1703-11.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 18 | 17700-87258 | Cleaner assy, air | 1 | 660 | 07.1991 - 12.1993 |  |  |
-| 18 | 17700-87261 | Cleaner assy, air | 1 | 660 850 | 12.1993 - 04.1994 |  | Superseded by 17700-87262 |
-| 18 | 17700-87262 | Cleaner assy, air | 1 | 660 850 | 04.1994 - 01.1995 |  |  |
-| 88 | 90044-48347 | Hose | 1 | 660 850 | 03.1990 - 11.1992 |  | ID 3.5 L 205 |
-| 88 | 90044-48589 | Hose | 1 | 660 850 | 11.1992 - 01.1995 |  | Superseded by 90044-48387 |
-| 94 | 90044-48348 | Hose | 1 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 90044-48387 |
-| 115 | 96111-10420 | Clamp, hose (for hot air inlet) | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 42 |
-| 29 | 17124-87206 | Duct, hot air intake | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 17124-87207 |
-| 29 | 17124-87207 | Duct, hot air intake | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 62 | 17881-87210 | Hose, air cleaner, no.1 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 179 | 90044-80475 | Grommet | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 45 | 17762-87201 | Bracket, air cleaner inlet duct | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 76 | 90044-80487 | Grommet | 4 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 103 | 90044-30271 | Gasket | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 32 | 17728-87203 | Valve, thermostatic | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 32 | 17728-87203 | Valve, thermostatic | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 48 | 17801-87214 | Element sub-assy, air cleaner filter | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 27 | 17705-87216 | Cap sub-assy, air cleaner | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 59 | 90044-80486 | Grommet | 3 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 142 | 90043-89105 | Collar | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 216 | 90043-89106 | Collar | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 55 | 90044-30219 | Gasket, air cleaner to carburetor | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 60, ID 44.5 T 8 |
-| 100 | 90043-39029 | Plug | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 3.5 OD 8 L 17 |
-| 171 | 90044-13072 | Way, 3 | 1 | 660 850 | 03.1990 - 01.1995 |  | L 34 & 27 |
-| 154 | 90044-65456 | Clamp | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 18 | 17700-87254 | Cleaner assy, air | 1 | 850 | 03.1990 - 12.1993 |  |  |
-| *1 | 91511-40610 | Bolt, M6 x 10, 4T |  | 660 850 |  |  | (SED) |
-| *2 | 91661-60635 | Bolt, M6 x 35, 6T | 2 | 660 850 |  |  |  |
-| *3 | 91651-60614 | Bolt (for rear differential breather plug oil deflector), M6 x 14, 6T |  | 660 850 |  |  |  |
-| *4 | 90041-58014 |  | 2 | 660 850 |  |  |  |
-|  | 90041-22010 |  |  | 660 850 |  |  |  |
-|  | 91631-60622 | Bolt, M6 x 22, 6T | 2 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 18 | 17700-87258 | Cleaner assy, air | 1 | 07.1991 - 12.1993 |  |  |
+| 18 | 17700-87261 | Cleaner assy, air | 1 | 12.1993 - 04.1994 |  | Superseded by 17700-87262 |
+| 18 | 17700-87262 | Cleaner assy, air | 1 | 04.1994 - 01.1995 |  |  |
+| 88 | 90044-48347 | Hose | 1 | 03.1990 - 11.1992 |  | ID 3.5 L 205 |
+| 88 | 90044-48589 | Hose | 1 | 11.1992 - 01.1995 |  | Superseded by 90044-48387 |
+| 94 | 90044-48348 | Hose | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-48387 |
+| 115 | 96111-10420 | Clamp, hose (for hot air inlet) | 1 | 03.1990 - 01.1995 |  | ID 42 |
+| 29 | 17124-87206 | Duct, hot air intake | 1 | 03.1990 - 08.1992 |  | Superseded by 17124-87207 |
+| 29 | 17124-87207 | Duct, hot air intake | 1 | 08.1992 - 01.1995 |  |  |
+| 62 | 17881-87210 | Hose, air cleaner, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 179 | 90044-80475 | Grommet | 1 | 03.1990 - 01.1995 |  |  |
+| 45 | 17762-87201 | Bracket, air cleaner inlet duct | 1 | 03.1990 - 01.1995 |  |  |
+| 76 | 90044-80487 | Grommet | 4 | 03.1990 - 01.1995 |  |  |
+| 103 | 90044-30271 | Gasket | 2 | 03.1990 - 01.1995 |  |  |
+| 32 | 17728-87203 | Valve, thermostatic | 1 | 07.1991 - 01.1995 |  |  |
+| 48 | 17801-87214 | Element sub-assy, air cleaner filter | 1 | 03.1990 - 01.1995 |  |  |
+| 27 | 17705-87216 | Cap sub-assy, air cleaner | 1 | 03.1990 - 01.1995 |  |  |
+| 59 | 90044-80486 | Grommet | 3 | 03.1990 - 01.1995 |  |  |
+| 142 | 90043-89105 | Collar | 2 | 03.1990 - 01.1995 |  |  |
+| 216 | 90043-89106 | Collar | 2 | 03.1990 - 01.1995 |  |  |
+| 55 | 90044-30219 | Gasket, air cleaner to carburetor | 1 | 03.1990 - 01.1995 |  | OD 60, ID 44.5 T 8 |
+| 100 | 90043-39029 | Plug | 1 | 03.1990 - 01.1995 |  | ID 3.5 OD 8 L 17 |
+| 171 | 90044-13072 | Way, 3 | 1 | 03.1990 - 01.1995 |  | L 34 & 27 |
+| 154 | 90044-65456 | Clamp | 1 | 07.1991 - 01.1995 |  |  |
+| *1 | 91511-40610 | Bolt, M6 x 10, 4T |  |  |  | (SED) |
+| *2 | 91661-60635 | Bolt, M6 x 35, 6T | 2 |  |  |  |
+| *3 | 91651-60614 | Bolt (for rear differential breather plug oil deflector), M6 x 14, 6T |  |  |  |  |
+| *4 | 90041-58014 |  | 2 |  |  |  |
+|  | 90041-22010 |  |  |  |  |  |
+|  | 91631-60622 | Bolt, M6 x 22, 6T | 2 |  |  |  |
+
+<a id="fig-17-03-amayama-eur"></a>
+
+## Fig. 17-03 Air Cleaner (850 Five-Speed)
+
+Applies to `(9003-9501) ⒹEFCL ⒺED#`.
+
+![113-1703-11](../../figures/parts/17/113-1703-11.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 18 | 17700-87254 | Cleaner assy, air | 1 | 03.1990 - 12.1993 |  |  |
+| 18 | 17700-87261 | Cleaner assy, air | 1 | 12.1993 - 04.1994 |  | Superseded by 17700-87262 |
+| 18 | 17700-87262 | Cleaner assy, air | 1 | 04.1994 - 01.1995 |  |  |
+| 88 | 90044-48347 | Hose | 1 | 03.1990 - 11.1992 |  | ID 3.5 L 205 |
+| 88 | 90044-48589 | Hose | 1 | 11.1992 - 01.1995 |  | Superseded by 90044-48387 |
+| 94 | 90044-48348 | Hose | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-48387 |
+| 115 | 96111-10420 | Clamp, hose (for hot air inlet) | 1 | 03.1990 - 01.1995 |  | ID 42 |
+| 29 | 17124-87206 | Duct, hot air intake | 1 | 03.1990 - 08.1992 |  | Superseded by 17124-87207 |
+| 29 | 17124-87207 | Duct, hot air intake | 1 | 08.1992 - 01.1995 |  |  |
+| 62 | 17881-87210 | Hose, air cleaner, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 179 | 90044-80475 | Grommet | 1 | 03.1990 - 01.1995 |  |  |
+| 45 | 17762-87201 | Bracket, air cleaner inlet duct | 1 | 03.1990 - 01.1995 |  |  |
+| 76 | 90044-80487 | Grommet | 4 | 03.1990 - 01.1995 |  |  |
+| 103 | 90044-30271 | Gasket | 2 | 03.1990 - 01.1995 |  |  |
+| 32 | 17728-87203 | Valve, thermostatic | 1 | 07.1991 - 01.1995 |  |  |
+| 48 | 17801-87214 | Element sub-assy, air cleaner filter | 1 | 03.1990 - 01.1995 |  |  |
+| 27 | 17705-87216 | Cap sub-assy, air cleaner | 1 | 03.1990 - 01.1995 |  |  |
+| 59 | 90044-80486 | Grommet | 3 | 03.1990 - 01.1995 |  |  |
+| 142 | 90043-89105 | Collar | 2 | 03.1990 - 01.1995 |  |  |
+| 216 | 90043-89106 | Collar | 2 | 03.1990 - 01.1995 |  |  |
+| 55 | 90044-30219 | Gasket, air cleaner to carburetor | 1 | 03.1990 - 01.1995 |  | OD 60, ID 44.5 T 8 |
+| 100 | 90043-39029 | Plug | 1 | 03.1990 - 01.1995 |  | ID 3.5 OD 8 L 17 |
+| 171 | 90044-13072 | Way, 3 | 1 | 03.1990 - 01.1995 |  | L 34 & 27 |
+| *1 | 91511-40610 | Bolt, M6 x 10, 4T |  |  |  | (SED) |
+| *2 | 91661-60635 | Bolt, M6 x 35, 6T | 2 |  |  |  |
+| *3 | 91651-60614 | Bolt (for rear differential breather plug oil deflector), M6 x 14, 6T |  |  |  |  |
+| *4 | 90041-58014 |  | 2 |  |  |  |
+|  | 90041-22010 |  |  |  |  |  |
+|  | 91631-60622 | Bolt, M6 x 22, 6T | 2 |  |  |  |
 
 <a id="fig-17-06-amayama-gen"></a>
 
-## Fig. 17-06 Manifold Air Injection
+## Fig. 17-06 Manifold Air Injection (660 Four-Speed)
 
 Applies to `(9003-9501) EFCL,EFHL`.
 
 ![113-1706-10](../../figures/parts/17/113-1706-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 44 | 90044-48301 | Hose (for reed valve) | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 32 | 17350-87203 | Valve assy, reed w/air control | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 25 | 17327-87203 | Bracket, reed valve | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 27 | 17331-87204 | Gasket, air suction pipe | 1 | 660 | 05.1991 - 01.1995 |  | T 0.40 |
-| 40 | 90044-67294 | Clip (for air suction hose) | 2 | 660 | 07.1991 - 01.1995 |  |  |
-| 96 | 90044-48290 | Hose (air cleaner to reed valve) | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 13 | 17309-87207 | Pipe sub-assy, air suction | 1 | 660 | 07.1991 - 01.1995 |  |  |
-|  | 91611-40828 | Bolt, M8 x 28, 4T | 4 | 660 850 |  |  | Printed 2 times |
-|  | 91515-60816 | Bolt, M8 x 16, 6T | 3 | 660 850 |  |  | Printed 3 times |
-|  | 94130-60800 | Nut, M8, 6T | 3 | 660 850 |  |  | Printed 2 times |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 44 | 90044-48301 | Hose (for reed valve) | 1 | 07.1991 - 01.1995 |  |  |
+| 32 | 17350-87203 | Valve assy, reed w/air control | 1 | 07.1991 - 01.1995 |  |  |
+| 25 | 17327-87203 | Bracket, reed valve | 1 | 07.1991 - 01.1995 |  |  |
+| 27 | 17331-87204 | Gasket, air suction pipe | 1 | 05.1991 - 01.1995 |  | T 0.40 |
+| 40 | 90044-67294 | Clip (for air suction hose) | 2 | 07.1991 - 01.1995 |  |  |
+| 96 | 90044-48290 | Hose (air cleaner to reed valve) | 1 | 07.1991 - 01.1995 |  |  |
+| 13 | 17309-87207 | Pipe sub-assy, air suction | 1 | 07.1991 - 01.1995 |  |  |
+|  | 91611-40828 | Bolt, M8 x 28, 4T | 4 |  |  | Printed 2 times |
+|  | 91515-60816 | Bolt, M8 x 16, 6T | 3 |  |  | Printed 3 times |
+|  | 94130-60800 | Nut, M8, 6T | 3 |  |  | Printed 2 times |
 
 <a id="fig-17-08-amayama-gen"></a>
 
-## Fig. 17-08 Vacuum Hose Piping
+## Fig. 17-08 Vacuum Hose Piping (660 Four-Speed)
 
 Applies to `(9105-9501) L200..SED..MTM..NTBO(EFCL); (9006-9408) ED#; (9003-9408) ED#,EF#`.
 
@@ -186,89 +304,155 @@ Applies to `(9105-9501) L200..SED..MTM..NTBO(EFCL); (9006-9408) ED#; (9003-9408)
 
 ![113-1708-96](../../figures/parts/17/113-1708-96.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 122 | 90048-24005 | Filter assy, air | 1 | 660 | 07.1992 - 01.1995 |  | NATURAL L 37.3 |
-| 75 | 90044-64108 | Clamp, no.1 | 5 | 660 850 | 03.1990 - 01.1995 |  | BLACK 2 CLAMP TYPE |
-| 71 | 90044-13053 | Way, 3, no.1 | 1 | 660 850 | 08.1992 - 01.1995 |  | L 34 & 27 |
-| 71 | 90044-13053 | Way, 3, no.1 | 6 | 660 | 10.1991 - 01.1995 |  | L 34 & 27 |
-| 71 | 90044-13053 | Way, 3, no.1 | 6 | 850 | 03.1990 - 08.1992 |  | L 34 & 27 |
-| 28 | 90043-39029 | Plug | 2 | 660 | 08.1990 - 01.1995 |  | ID 3.5 OD 8 L 17 |
-| 81 | 90044-64107 | Clamp, no.2 | 6 | 660 850 | 03.1990 - 01.1995 |  | 4 CLAMP TYPE |
-| 142 | 90044-64479 | Clamp | 1 | 660 | 03.1990 - 01.1995 |  | 3 CLAMP TYPE ID 21,ID 7,ID 7 |
-| 139 | 90044-67122 | Clip | 6 | 660 850 | 03.1990 - 01.1995 |  | ID 6.8 |
-| 243 | 90044-64493 | Clamp | 1 | 660 850 | 05.1990 - 01.1995 |  | 2HOSE CLAMP TYPE ID 20 ID 7.2 S 7 |
-| 161 | 17308-87213 | Hose sub-assy, vacuum, no.2 | 1 | 660 | 03.1990 - 01.1995 |  | Superseded by 17308-87235 |
-| 27 | 90048-29036 | Valve, bimetal vacuum switching | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 85 | 90044-64055 | Clamp, no.3 | 4 | 660 | 07.1991 - 01.1995 |  | 5 CLAMP TYPE |
-| 85 | 90044-64055 | Clamp, no.3 | 4 | 850 | 03.1990 - 01.1995 |  | 5 CLAMP TYPE |
-| 59 | 88680-87203 | Switch, vacuum | 1 | 660 | 07.1993 - 01.1995 |  |  |
-| 59 | 88680-87206 | Switch, vacuum | 1 | 660 | 07.1991 - 07.1993 |  | SKY BLUE & BLACK; Superseded by 88680-87203 |
-| 145 | 96132-31000 | Clip | 4 | 660 | 03.1990 - 01.1995 |  | ID 15.5; Superseded by 90044-67214 |
-| 103 | 90044-64108 | Clamp, no.1 | 2 | 660 | 05.1991 - 01.1995 |  | BLACK 2 CLAMP TYPE |
-| 79 | 90044-13034 | Way, 3, no.2 | 2 | 660 | 03.1990 - 01.1995 |  | L 29 & 21 |
-| 92 | 90044-14015 | Way, 4, no.2 | 2 | 660 | 03.1990 - 01.1995 |  | L 34 & 29 |
-| 179 | 90044-48339 | Hose | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 76 | 90048-21008 | Valve, vacuum transmitting | 2 | 660 | 03.1990 - 01.1995 |  | BLACK / WHITE / DARK BLUE. 200CC/MIN |
-| 66 | 90048-20008 | Valve, check | 2 | 660 850 | 03.1990 - 01.1995 |  | BLACK & ORANGE L 51,OD 19 |
-| 107 | 90044-64002 | Clamp | 1 | 660 850 | 06.1990 - 01.1995 |  | ID 11.5 & 7.2 2 CLAMP |
-| 113 | 17308-87221 | Hose sub-assy, vacuum | 1 | 660 | 06.1990 - 01.1995 |  |  |
-| 181 | 90044-48337 | Hose | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 128 | 90044-64477 | Clamp | 1 | 660 | 07.1991 - 01.1995 |  | 2 CLAMP TYPE ID 28 & 22.5 |
-| 253 | 90044-48330 | Hose | 1 | 660 | 07.1992 - 01.1995 |  | Superseded by 90044-45886 |
-| 34 | 90044-67122 | Clip | 33 | 660 850 | 03.1990 - 01.1995 |  | ID 6.8 |
-| 161 | 17308-87217 | Hose sub-assy, vacuum, no.2 | 1 | 850 | 06.1990 - 08.1994 |  | Superseded by 17308-87235 |
-| 27 | 90048-29020 | Valve, bimetal vacuum switching | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 113 | 17308-87218 | Hose sub-assy, vacuum | 1 | 850 | 06.1990 - 08.1994 |  | Superseded by 90044-48387 |
-| 162 | 17308-87219 | Hose sub-assy, vacuum, no.3 | 1 | 850 | 06.1990 - 08.1994 |  | Superseded by 90044-46690 |
-| *A | 95411-10995 | Hose, vacuum control |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *B | 95411-10095 | Hose |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950); Superseded by 95411-19995 |
-| *C | 95411-12595 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *D | 95411-12695 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *E | 95411-11895 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *F | 95411-11195 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *G | 95411-10595 | Hose |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *H | 95411-11795 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *J | 95411-11395 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *K | 95411-10195 | Hose |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *L | 95411-10495 | Hose, fuel |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *M | 95411-11295 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *N | 95411-11995 |  |  | 660 850 | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
-| *A | 95411-10695 | Hose |  | 660 850 | (9006-9408) ED# |  | (L=950) |
-| *B | 95411-10495 | Hose, fuel |  | 660 850 | (9006-9408) ED# |  | (L=950) |
-| *C | 95411-10395 | Hose |  | 660 850 | (9006-9408) ED# |  | (L=950) |
-| *D | 95411-12695 |  |  | 660 850 | (9006-9408) ED# |  |  |
-|  | 90044-67122 | Clip |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 96132-31000 | Clip |  | 660 850 | (9003-9408) ED#,EF# |  | Superseded by 90044-67214 |
-|  | 90044-67059 | Clip |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64108 | Clamp, no.1 |  | 660 850 | (9003-9408) ED#,EF# |  | Printed 2 times |
-|  | 90044-64107 | Clamp, no.2 |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64055 | Clamp, no.3 |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64175 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64366 | 3 clamp type |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64002 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64477 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64216 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  | Printed 2 times |
-|  | 90044-64505 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64479 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64122 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64493 | Clamp |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-64137 | Clamp, accelerator control cable |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-65646 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-65504 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-13053 | Way, 3, no.1 |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-13034 | Way, 3, no.2 |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90044-14015 | Way, 4, no.2 |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 88680-87206 | Switch, vacuum |  | 660 850 | (9003-9408) ED#,EF# |  | Superseded by 88680-87203 |
-|  | 88680-87212 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90048-20008 | Valve, check |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90048-20011 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90048-28005 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90048-28006 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90048-28014 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90048-21008 | Valve, vacuum transmitting |  | 660 850 | (9003-9408) ED#,EF# |  |  |
-|  | 90048-21027 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 122 | 90048-24005 | Filter assy, air | 1 | 07.1992 - 01.1995 |  | NATURAL L 37.3 |
+| 75 | 90044-64108 | Clamp, no.1 | 5 | 03.1990 - 01.1995 |  | BLACK 2 CLAMP TYPE |
+| 71 | 90044-13053 | Way, 3, no.1 | 1 | 08.1992 - 01.1995 |  | L 34 & 27 |
+| 71 | 90044-13053 | Way, 3, no.1 | 6 | 10.1991 - 01.1995 |  | L 34 & 27 |
+| 28 | 90043-39029 | Plug | 2 | 08.1990 - 01.1995 |  | ID 3.5 OD 8 L 17 |
+| 81 | 90044-64107 | Clamp, no.2 | 6 | 03.1990 - 01.1995 |  | 4 CLAMP TYPE |
+| 142 | 90044-64479 | Clamp | 1 | 03.1990 - 01.1995 |  | 3 CLAMP TYPE ID 21,ID 7,ID 7 |
+| 139 | 90044-67122 | Clip | 6 | 03.1990 - 01.1995 |  | ID 6.8 |
+| 243 | 90044-64493 | Clamp | 1 | 05.1990 - 01.1995 |  | 2HOSE CLAMP TYPE ID 20 ID 7.2 S 7 |
+| 161 | 17308-87213 | Hose sub-assy, vacuum, no.2 | 1 | 03.1990 - 01.1995 |  | Superseded by 17308-87235 |
+| 27 | 90048-29036 | Valve, bimetal vacuum switching | 1 | 07.1991 - 01.1995 |  |  |
+| 85 | 90044-64055 | Clamp, no.3 | 4 | 07.1991 - 01.1995 |  | 5 CLAMP TYPE |
+| 59 | 88680-87203 | Switch, vacuum | 1 | 07.1993 - 01.1995 |  |  |
+| 59 | 88680-87206 | Switch, vacuum | 1 | 07.1991 - 07.1993 |  | SKY BLUE & BLACK; Superseded by 88680-87203 |
+| 145 | 96132-31000 | Clip | 4 | 03.1990 - 01.1995 |  | ID 15.5; Superseded by 90044-67214 |
+| 103 | 90044-64108 | Clamp, no.1 | 2 | 05.1991 - 01.1995 |  | BLACK 2 CLAMP TYPE |
+| 79 | 90044-13034 | Way, 3, no.2 | 2 | 03.1990 - 01.1995 |  | L 29 & 21 |
+| 92 | 90044-14015 | Way, 4, no.2 | 2 | 03.1990 - 01.1995 |  | L 34 & 29 |
+| 179 | 90044-48339 | Hose | 1 | 07.1991 - 01.1995 |  |  |
+| 76 | 90048-21008 | Valve, vacuum transmitting | 2 | 03.1990 - 01.1995 |  | BLACK / WHITE / DARK BLUE. 200CC/MIN |
+| 66 | 90048-20008 | Valve, check | 2 | 03.1990 - 01.1995 |  | BLACK & ORANGE L 51,OD 19 |
+| 107 | 90044-64002 | Clamp | 1 | 06.1990 - 01.1995 |  | ID 11.5 & 7.2 2 CLAMP |
+| 113 | 17308-87221 | Hose sub-assy, vacuum | 1 | 06.1990 - 01.1995 |  |  |
+| 181 | 90044-48337 | Hose | 1 | 07.1991 - 01.1995 |  |  |
+| 128 | 90044-64477 | Clamp | 1 | 07.1991 - 01.1995 |  | 2 CLAMP TYPE ID 28 & 22.5 |
+| 253 | 90044-48330 | Hose | 1 | 07.1992 - 01.1995 |  | Superseded by 90044-45886 |
+| 34 | 90044-67122 | Clip | 33 | 03.1990 - 01.1995 |  | ID 6.8 |
+| *A | 95411-10995 | Hose, vacuum control |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *B | 95411-10095 | Hose |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950); Superseded by 95411-19995 |
+| *C | 95411-12595 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *D | 95411-12695 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *E | 95411-11895 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *F | 95411-11195 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *G | 95411-10595 | Hose |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *H | 95411-11795 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *J | 95411-11395 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *K | 95411-10195 | Hose |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *L | 95411-10495 | Hose, fuel |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *M | 95411-11295 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *N | 95411-11995 |  |  | (9105-9501) L200..SED..MTM..NTBO(EFCL) |  | (L=950) |
+| *A | 95411-10695 | Hose |  | (9006-9408) ED# |  | (L=950) |
+| *B | 95411-10495 | Hose, fuel |  | (9006-9408) ED# |  | (L=950) |
+| *C | 95411-10395 | Hose |  | (9006-9408) ED# |  | (L=950) |
+| *D | 95411-12695 |  |  | (9006-9408) ED# |  |  |
+|  | 90044-67122 | Clip |  | (9003-9408) ED#,EF# |  |  |
+|  | 96132-31000 | Clip |  | (9003-9408) ED#,EF# |  | Superseded by 90044-67214 |
+|  | 90044-67059 | Clip |  | (9003-9408) ED#,EF# |  | Superseded by 90044-67246 |
+|  | 90044-64108 | Clamp, no.1 |  | (9003-9408) ED#,EF# |  | Printed 2 times |
+|  | 90044-64107 | Clamp, no.2 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64055 | Clamp, no.3 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64175 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64366 | 3 clamp type |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64002 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64477 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64216 | Clamp |  | (9003-9408) ED#,EF# |  | Printed 2 times |
+|  | 90044-64505 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64479 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64122 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64493 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64137 | Clamp, accelerator control cable |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-65646 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-65504 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-13053 | Way, 3, no.1 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-13034 | Way, 3, no.2 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-14015 | Way, 4, no.2 |  | (9003-9408) ED#,EF# |  |  |
+|  | 88680-87206 | Switch, vacuum |  | (9003-9408) ED#,EF# |  | Superseded by 88680-87203 |
+|  | 88680-87212 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-20008 | Valve, check |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-20011 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-28005 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-28006 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-28014 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-21008 | Valve, vacuum transmitting |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-21027 |  |  | (9003-9408) ED#,EF# |  |  |
+
+<a id="fig-17-08-amayama-eur"></a>
+
+## Fig. 17-08 Vacuum Hose Piping (850 Five-Speed)
+
+Applies to `(9008-9408) ED#; (9003-9408) ED#,EF#`.
+
+![113-1708-80](../../figures/parts/17/113-1708-80.png)
+
+![113-1708-96](../../figures/parts/17/113-1708-96.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 52 rows are absent from the Asia-market catalogue's Fig. 17-08 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 139 | 90044-67122 | Clip | 6 | 03.1990 - 01.1995 |  | ID 6.8 |
+| 66 | 90048-20008 | Valve, check | 2 | 03.1990 - 01.1995 |  | BLACK & ORANGE L 51,OD 19 |
+| 57 | 90048-28006 |  | 1 | 08.1990 - 08.1994 |  | AISIN 200CC/MIN WHITE&DARK BLUE |
+| 218 | 90044-48393 | Hose | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 243 | 90044-64493 | Clamp | 1 | 05.1990 - 01.1995 |  | 2HOSE CLAMP TYPE ID 20 ID 7.2 S 7 |
+| 145 | 96132-31000 | Clip | 4 | 03.1990 - 01.1995 |  | ID 15.5; Superseded by 90044-67214 |
+| 132 | 90044-64505 | Clamp | 1 | 12.1990 - 08.1994 |  | 2 CLAMP TYPE ID 2.5 |
+| 161 | 17308-87217 | Hose sub-assy, vacuum, no.2 | 1 | 06.1990 - 08.1994 |  | Superseded by 17308-87235 |
+| 92 | 90044-14015 | Way, 4, no.2 | 2 | 03.1990 - 01.1995 |  | L 34 & 29 |
+| 87 | 90044-64175 | Clamp | 3 | 07.1991 - 01.1995 |  | 6 CLAMP TYPE |
+| 75 | 90044-64108 | Clamp, no.1 | 5 | 03.1990 - 01.1995 |  | BLACK 2 CLAMP TYPE |
+| 55 | 90048-28005 |  | 1 | 06.1990 - 08.1994 |  | 100CC/MIN YELLOW |
+| 162 | 17308-87219 | Hose sub-assy, vacuum, no.3 | 1 | 06.1990 - 08.1994 |  | Superseded by 90044-46690 |
+| 81 | 90044-64107 | Clamp, no.2 | 6 | 03.1990 - 01.1995 |  | 4 CLAMP TYPE |
+| 113 | 17308-87218 | Hose sub-assy, vacuum | 1 | 06.1990 - 08.1994 |  | Superseded by 90044-48387 |
+| 107 | 90044-64002 | Clamp | 1 | 06.1990 - 01.1995 |  | ID 11.5 & 7.2 2 CLAMP |
+| 147 | 90044-67059 | Clip | 1 | 08.1990 - 08.1994 |  | ID 15.5 S 12; Superseded by 90044-67246 |
+| *A | 95411-10695 | Hose |  | (9008-9408) ED# |  | (L=950) |
+| *B | 95411-11995 |  |  | (9008-9408) ED# |  | (L=950) |
+| *C | 95411-12595 |  |  | (9008-9408) ED# |  | (L=950) |
+| *D | 95411-10295 | Hose |  | (9008-9408) ED# |  | (L=950); Not in the Asia-market figure |
+| *E | 95411-12895 |  |  | (9008-9408) ED# |  | (L=950); Not in the Asia-market figure |
+|  | 90044-67122 | Clip |  | (9003-9408) ED#,EF# |  |  |
+|  | 96132-31000 | Clip |  | (9003-9408) ED#,EF# |  | Superseded by 90044-67214 |
+|  | 90044-67059 | Clip |  | (9003-9408) ED#,EF# |  | Superseded by 90044-67246 |
+|  | 90044-64108 | Clamp, no.1 |  | (9003-9408) ED#,EF# |  | Printed 2 times |
+|  | 90044-64107 | Clamp, no.2 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64055 | Clamp, no.3 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64175 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64366 | 3 clamp type |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64002 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64477 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64216 | Clamp |  | (9003-9408) ED#,EF# |  | Printed 2 times |
+|  | 90044-64505 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64479 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64122 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64493 | Clamp |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-64137 | Clamp, accelerator control cable |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-65646 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-65504 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-13053 | Way, 3, no.1 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-13034 | Way, 3, no.2 |  | (9003-9408) ED#,EF# |  |  |
+|  | 90044-14015 | Way, 4, no.2 |  | (9003-9408) ED#,EF# |  |  |
+|  | 88680-87206 | Switch, vacuum |  | (9003-9408) ED#,EF# |  | Superseded by 88680-87203 |
+|  | 88680-87212 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-20008 | Valve, check |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-20011 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-28005 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-28006 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-28014 |  |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-21008 | Valve, vacuum transmitting |  | (9003-9408) ED#,EF# |  |  |
+|  | 90048-21027 |  |  | (9003-9408) ED#,EF# |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [17-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1701), [17-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1702), [17-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1703), [17-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1706), [17-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1708).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [17-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1701), [17-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1702), [17-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1703), [17-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1708).

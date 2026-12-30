@@ -4,6 +4,9 @@
 - id: 113-1701-27
   kind: figure
   file: figures/parts/17/113-1701-27.png
+- id: 113-1701-31
+  kind: figure
+  file: figures/parts/17/113-1701-31.png
 - id: 113-1702-20
   kind: figure
   file: figures/parts/17/113-1702-20.png
@@ -22,6 +25,9 @@
 - id: 113-1708-70
   kind: figure
   file: figures/parts/17/113-1708-70.png
+- id: 113-1708-80
+  kind: figure
+  file: figures/parts/17/113-1708-80.png
 - id: 113-1708-96
   kind: figure
   file: figures/parts/17/113-1708-96.png

@@ -8,32 +8,57 @@ description: "Figures 76-01 Mudguard & Aero-Parts"
 
 <a id="fig-76-01-amayama-gen"></a>
 
-## Fig. 76-01 Mudguard & Aero-Parts
+## Fig. 76-01 Mudguard & Aero-Parts (660 Four-Speed)
 
 Applies to `(9003-9501) 3D`.
 
 ![113-7601-30](../../figures/parts/76/113-7601-30.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 30 | 76621-87204 | Mudguard sub-assy, front fender, rh | 1 | 660 | 10.1991 - 08.1994 |  |  |
-| 30 | 76621-87204 | Mudguard sub-assy, front fender, rh | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 31 | 76622-87204 | Mudguard sub-assy, front fender, lh | 1 | 660 | 10.1991 - 08.1994 |  |  |
-| 31 | 76622-87204 | Mudguard sub-assy, front fender, lh | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 34 | 76625-87203 | Mudguard sub-assy, quarter panel, rh | 1 | 660 | 10.1991 - 08.1992 |  |  |
-| 34 | 76625-87203 | Mudguard sub-assy, quarter panel, rh | 1 | 850 | 06.1990 - 08.1992 |  |  |
-| 34 | 76625-87206 | Mudguard sub-assy, quarter panel, rh | 1 | 660 850 | 08.1992 - 08.1994 |  |  |
-| 35 | 76626-87203 | Mudguard sub-assy, quarter panel, lh | 1 | 660 | 10.1991 - 08.1992 |  |  |
-| 35 | 76626-87203 | Mudguard sub-assy, quarter panel, lh | 1 | 850 | 06.1990 - 08.1992 |  |  |
-| 35 | 76626-87206 | Mudguard sub-assy, quarter panel, lh | 1 | 660 850 | 08.1992 - 08.1994 |  |  |
-| 23 | 76691-87202 | Protector, quarter panel, rear rh | 1 | 660 850 | 10.1990 - 08.1994 |  |  |
-| 24 | 76692-87202 | Protector, quarter panel, rear lh | 1 | 660 850 | 10.1990 - 08.1994 |  |  |
-| 36 | 76673-87202 | Protector, rear door panel, rh | 1 | 660 850 | 10.1990 - 08.1994 |  |  |
-| 37 | 76674-87202 | Protector, rear door panel, lh | 1 | 660 850 | 10.1990 - 08.1994 |  |  |
-| *A | 90044-68149 | Clip | 6 | 660 850 |  |  |  |
-| *B | 90041-89021 | Grommet | 2 | 660 850 |  |  |  |
-|  | 90041-59271 | Screw | 1 | 660 850 |  |  | 5D |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 30 | 76621-87204 | Mudguard sub-assy, front fender, rh | 1 | 10.1991 - 08.1994 |  |  |
+| 31 | 76622-87204 | Mudguard sub-assy, front fender, lh | 1 | 10.1991 - 08.1994 |  |  |
+| 34 | 76625-87203 | Mudguard sub-assy, quarter panel, rh | 1 | 10.1991 - 08.1992 |  |  |
+| 34 | 76625-87206 | Mudguard sub-assy, quarter panel, rh | 1 | 08.1992 - 08.1994 |  |  |
+| 35 | 76626-87203 | Mudguard sub-assy, quarter panel, lh | 1 | 10.1991 - 08.1992 |  |  |
+| 35 | 76626-87206 | Mudguard sub-assy, quarter panel, lh | 1 | 08.1992 - 08.1994 |  |  |
+| 23 | 76691-87202 | Protector, quarter panel, rear rh | 1 | 10.1990 - 08.1994 |  |  |
+| 24 | 76692-87202 | Protector, quarter panel, rear lh | 1 | 10.1990 - 08.1994 |  |  |
+| 36 | 76673-87202 | Protector, rear door panel, rh | 1 | 10.1990 - 08.1994 |  |  |
+| 37 | 76674-87202 | Protector, rear door panel, lh | 1 | 10.1990 - 08.1994 |  |  |
+| *A | 90044-68149 | Clip | 6 |  |  |  |
+| *B | 90041-89021 | Grommet | 2 |  |  |  |
+|  | 90041-59271 | Screw | 1 |  |  | 5D |
+
+<a id="fig-76-01-amayama-eur"></a>
+
+## Fig. 76-01 Mudguard & Aero-Parts (850 Five-Speed)
+
+Applies to `(9003-9501) 3D`.
+
+![113-7601-30](../../figures/parts/76/113-7601-30.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 30 | 76621-87204 | Mudguard sub-assy, front fender, rh | 1 | 06.1990 - 08.1994 |  |  |
+| 31 | 76622-87204 | Mudguard sub-assy, front fender, lh | 1 | 06.1990 - 08.1994 |  |  |
+| 34 | 76625-87206 | Mudguard sub-assy, quarter panel, rh | 1 | 08.1992 - 08.1994 |  |  |
+| 35 | 76626-87206 | Mudguard sub-assy, quarter panel, lh | 1 | 08.1992 - 08.1994 |  |  |
+| 23 | 76691-87202 | Protector, quarter panel, rear rh | 1 | 10.1990 - 08.1994 |  |  |
+| 24 | 76692-87202 | Protector, quarter panel, rear lh | 1 | 10.1990 - 08.1994 |  |  |
+| 36 | 76673-87202 | Protector, rear door panel, rh | 1 | 10.1990 - 08.1994 |  |  |
+| 37 | 76674-87202 | Protector, rear door panel, lh | 1 | 10.1990 - 08.1994 |  |  |
+| *A | 90044-68149 | Clip | 6 |  |  |  |
+| *B | 90041-89021 | Grommet | 2 |  |  |  |
+|  | 90041-59271 | Screw | 1 |  |  | 5D |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [76-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7601).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [76-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7601).

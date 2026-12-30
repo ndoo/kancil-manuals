@@ -8,23 +8,45 @@ description: "Figures 09-01 Standard Tool"
 
 <a id="fig-09-01-amayama-gen"></a>
 
-## Fig. 09-01 Standard Tool
+## Fig. 09-01 Standard Tool (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-0901-02](../../figures/parts/09/113-0901-02.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 11 | 09101-87211 | Tool set, standard l/jack | 1 | 660 | 07.1991 - 07.1993 |  |  |
-| 11 | 09101-87211 | Tool set, standard l/jack | 1 | 850 | 03.1990 - 07.1993 |  |  |
-| 71 | 09155-87205 | Wrench, spark plug | 1 | 660 850 | 03.1990 - 08.1994 |  |  |
-| 74 | 09158-87202 | Handle, spark plug wrench | 1 | 660 850 | 03.1990 - 08.1994 |  |  |
-| 65 | 09151-87702 | Wrench, hub nut box | 1 | 660 | 08.1991 - 01.1995 |  |  |
-| 65 | 09151-87702 | Wrench, hub nut box | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 22 | 09111-87209 | Jack sub-assy, pantograph | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 23 | 09113-87207 | Handle, jack | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 09101-87211 | Tool set, standard l/jack | 1 | 07.1991 - 07.1993 |  |  |
+| 71 | 09155-87205 | Wrench, spark plug | 1 | 03.1990 - 08.1994 |  |  |
+| 74 | 09158-87202 | Handle, spark plug wrench | 1 | 03.1990 - 08.1994 |  |  |
+| 65 | 09151-87702 | Wrench, hub nut box | 1 | 08.1991 - 01.1995 |  |  |
+| 22 | 09111-87209 | Jack sub-assy, pantograph | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 09113-87207 | Handle, jack | 1 | 03.1990 - 01.1995 |  |  |
+
+<a id="fig-09-01-amayama-eur"></a>
+
+## Fig. 09-01 Standard Tool (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-0901-02](../../figures/parts/09/113-0901-02.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 09101-87211 | Tool set, standard l/jack | 1 | 08.1992 - 07.1993 |  |  |
+| 71 | 09155-87205 | Wrench, spark plug | 1 | 03.1990 - 08.1994 |  |  |
+| 74 | 09158-87202 | Handle, spark plug wrench | 1 | 03.1990 - 08.1994 |  |  |
+| 65 | 09151-87702 | Wrench, hub nut box | 1 | 08.1992 - 01.1995 |  |  |
+| 22 | 09111-87209 | Jack sub-assy, pantograph | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 09113-87207 | Handle, jack | 1 | 03.1990 - 01.1995 |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [09-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/0901).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [09-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/0901).

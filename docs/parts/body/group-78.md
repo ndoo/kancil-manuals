@@ -8,34 +8,52 @@ description: "Figures 78-01 Accelerator Link"
 
 <a id="fig-78-01-amayama-gen"></a>
 
-## Fig. 78-01 Accelerator Link
+## Fig. 78-01 Accelerator Link (660 Four-Speed)
 
 Applies to `(9003-9501) RHD`.
 
 ![113-7801-10](../../figures/parts/78/113-7801-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 62 | 90044-64466 | Clamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 35 | 78180-87216 | Cable assy, accelerator | 1 | 660 | 03.1990 - 01.1995 |  | Superseded by 78180-87234 |
-| 20 | 78122-87210 | Pedal, accelerator | 1 | 660 850 | 11.1990 - 01.1995 |  |  |
-| 25 | 78124-87212 | Bracket, accelerator pedal support | 1 | 660 850 | 11.1990 - 01.1995 |  |  |
-| 57 | 96160-00800 | Ring, e | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 16 ID 8 T 0.8 |
-| 26 | 90045-08291 | Spring, torsion | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-|  | 91651-40625 | Bolt, M6 x 25, 4T |  | 660 850 |  |  |  |
-| 47 | 78301-87215 | Cable sub-assy, choke | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 56 | 90044-80362 | Grommet (for choke cable) | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 48 | 78313-87501 | Nut, choke cable | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 49 | 78311-87202 | Knob, choke cable | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 35 | 78180-87219 | Cable assy, accelerator | 1 | 850 | 06.1990 - 04.1991 |  | Superseded by 78180-87230 |
-| 35 | 78180-87225 | Cable assy, accelerator | 1 | 850 | 04.1991 - 08.1992 |  | Superseded by 78180-87230 |
-| 35 | 78180-87230 | Cable assy, accelerator | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 20 | 78122-87207 | Pedal, accelerator | 1 | 850 | 03.1990 - 11.1990 |  |  |
-| 25 | 78124-87206 | Bracket, accelerator pedal support | 1 | 850 | 03.1990 - 11.1990 |  |  |
-|  | 93219-13005 | Screw | 1 | 660 850 |  |  |  |
-|  | 90042-41069 |  | 1 | 660 850 |  |  |  |
-|  | 91616-40630 | Bolt, M6 x 30, 4T | 2 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 62 | 90044-64466 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 35 | 78180-87216 | Cable assy, accelerator | 1 | 03.1990 - 01.1995 |  | Superseded by 78180-87234 |
+| 20 | 78122-87210 | Pedal, accelerator | 1 | 11.1990 - 01.1995 |  |  |
+| 25 | 78124-87212 | Bracket, accelerator pedal support | 1 | 11.1990 - 01.1995 |  |  |
+| 57 | 96160-00800 | Ring, e | 1 | 03.1990 - 01.1995 |  | OD 16 ID 8 T 0.8 |
+| 26 | 90045-08291 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
+|  | 91651-40625 | Bolt, M6 x 25, 4T |  |  |  |  |
+|  | 93219-13005 | Screw | 1 |  |  |  |
+|  | 90042-41069 |  | 1 |  |  |  |
+|  | 91616-40630 | Bolt, M6 x 30, 4T | 2 |  |  |  |
+
+<a id="fig-78-01-amayama-eur"></a>
+
+## Fig. 78-01 Accelerator Link (850 Five-Speed)
+
+Applies to `(9003-9501) RHD`.
+
+![113-7801-10](../../figures/parts/78/113-7801-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 9 rows are absent from the Asia-market catalogue's Fig. 78-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 62 | 90044-64597 | Clamp | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 35 | 78180-87233 | Cable assy, accelerator | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure; Superseded by 78180-87242 |
+| 20 | 78122-87210 | Pedal, accelerator | 1 | 11.1990 - 01.1995 |  |  |
+| 25 | 78124-87212 | Bracket, accelerator pedal support | 1 | 11.1990 - 01.1995 |  |  |
+| 57 | 96160-00800 | Ring, e | 1 | 03.1990 - 01.1995 |  | OD 16 ID 8 T 0.8 |
+| 26 | 90045-08291 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
+|  | 93219-13005 | Screw | 1 |  |  |  |
+|  | 90042-41069 |  | 1 |  |  |  |
+|  | 91616-40630 | Bolt, M6 x 30, 4T | 2 |  |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [78-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7801).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [78-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7801).

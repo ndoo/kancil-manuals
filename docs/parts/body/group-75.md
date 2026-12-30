@@ -8,7 +8,7 @@ description: "Figures 75-01 Emblem & Name Plate, 75-03 Side Moulding"
 
 <a id="fig-75-01-amayama-gen"></a>
 
-## Fig. 75-01 Emblem & Name Plate
+## Fig. 75-01 Emblem & Name Plate (660 Four-Speed)
 
 Applies to `(9006-9208) L2#; (9208-9501) L2#`.
 
@@ -16,34 +16,77 @@ Applies to `(9006-9208) L2#; (9208-9501) L2#`.
 
 ![113-7501-61](../../figures/parts/75/113-7501-61.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 53 | 75442-87212-040 | Plate, back door name, no.2 | 1 | 660 850 | 06.1990 - 08.1994 |  | DAIHATSU CUORE (GUN M); Superseded by 75442-87212-230 |
-| 53 | 75442-87212-230 | Plate, back door name, no.2 | 1 | 660 850 | 06.1990 - 07.1993 |  | DAIHATSU CUORE (WARM SILVER) |
-| 17 | 75311-87209-080 | Emblem, radiator grille (or front panel) | 1 | 660 850 | 06.1990 - 08.1992 |  | DAIHATSU(WHITE) |
-| 17 | 75311-87219-080 | Emblem, radiator grille (or front panel) | 1 | 660 850 | 08.1992 - 07.1993 |  | DAIHATSU WHITE,BLACK (W06,A11S) |
-| 17 | 75311-87219-180 | Emblem, radiator grille (or front panel) | 1 | 660 850 | 08.1993 - 08.1994 |  | DAIHATSU WHITE,BLACK(W09,A11S) |
-| 53 | 75442-87226-130 | Plate, back door name, no.2 | 1 | 850 | 08.1992 - 08.1994 |  | MIRA DAIHATSU(GUNM,YELLOW) |
-| 53 | 75442-87227-030 | Plate, back door name, no.2 | 1 | 850 | 06.1990 - 08.1992 |  | MIRA DAIHATSU(SILVER,RED); Superseded by 75442-87227-130 |
-| 53 | 75442-87227-130 | Plate, back door name, no.2 | 1 | 850 | 06.1990 - 08.1992 |  | MIRA DAIHATSU(GUN.M,RED) |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 53 | 75442-87212-040 | Plate, back door name, no.2 | 1 | 06.1990 - 08.1994 |  | DAIHATSU CUORE (GUN M); Superseded by 75442-87212-230 |
+| 53 | 75442-87212-230 | Plate, back door name, no.2 | 1 | 06.1990 - 07.1993 |  | DAIHATSU CUORE (WARM SILVER) |
+| 17 | 75311-87209-080 | Emblem, radiator grille (or front panel) | 1 | 06.1990 - 08.1992 |  | DAIHATSU(WHITE) |
+| 17 | 75311-87219-080 | Emblem, radiator grille (or front panel) | 1 | 08.1992 - 07.1993 |  | DAIHATSU WHITE,BLACK (W06,A11S) |
+| 17 | 75311-87219-180 | Emblem, radiator grille (or front panel) | 1 | 08.1993 - 08.1994 |  | DAIHATSU WHITE,BLACK(W09,A11S) |
+
+<a id="fig-75-01-amayama-eur"></a>
+
+## Fig. 75-01 Emblem & Name Plate (850 Five-Speed)
+
+Applies to `(9006-9208) L2#; (9208-9501) L2#`.
+
+![113-7501-20](../../figures/parts/75/113-7501-20.png)
+
+![113-7501-61](../../figures/parts/75/113-7501-61.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 53 | 75442-87226-130 | Plate, back door name, no.2 | 1 | 11.1993 - 08.1994 |  | MIRA DAIHATSU(GUNM,YELLOW) |
+| 17 | 75311-87219-080 | Emblem, radiator grille (or front panel) | 1 | 08.1992 - 07.1993 |  | DAIHATSU WHITE,BLACK (W06,A11S) |
+| 17 | 75311-87219-180 | Emblem, radiator grille (or front panel) | 1 | 08.1993 - 08.1994 |  | DAIHATSU WHITE,BLACK(W09,A11S) |
 
 <a id="fig-75-03-amayama-gen"></a>
 
-## Fig. 75-03 Side Moulding
+## Fig. 75-03 Side Moulding (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-7503-10](../../figures/parts/75/113-7503-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 13 | 75551-87209 | Moulding, roof drip side finish, front rh | 1 | 660 850 | 03.1990 - 11.1993 |  | Superseded by 75551-87212 |
-| 13 | 75551-87212 | Moulding, roof drip side finish, front rh | 1 | 660 850 | 12.1993 - 01.1995 |  |  |
-| 17 | 75555-87203 | Moulding, roof drip side finish, rh | 1 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 75555-87208 |
-| 19 | 75556-87203 | Moulding, roof drip side finish, lh | 1 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 75556-87208 |
-| 15 | 75552-87209 | Moulding, roof drip side finish, front lh | 1 | 660 850 | 03.1990 - 11.1993 |  | Superseded by 75552-87212 |
-| 15 | 75552-87212 | Moulding, roof drip side finish, front lh | 1 | 660 850 | 12.1993 - 01.1995 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 75551-87209 | Moulding, roof drip side finish, front rh | 1 | 03.1990 - 11.1993 |  | Superseded by 75551-87212 |
+| 13 | 75551-87212 | Moulding, roof drip side finish, front rh | 1 | 12.1993 - 01.1995 |  |  |
+| 17 | 75555-87203 | Moulding, roof drip side finish, rh | 1 | 03.1990 - 01.1995 |  | Superseded by 75555-87208 |
+| 19 | 75556-87203 | Moulding, roof drip side finish, lh | 1 | 03.1990 - 01.1995 |  | Superseded by 75556-87208 |
+| 15 | 75552-87209 | Moulding, roof drip side finish, front lh | 1 | 03.1990 - 11.1993 |  | Superseded by 75552-87212 |
+| 15 | 75552-87212 | Moulding, roof drip side finish, front lh | 1 | 12.1993 - 01.1995 |  |  |
+
+<a id="fig-75-03-amayama-eur"></a>
+
+## Fig. 75-03 Side Moulding (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-7503-10](../../figures/parts/75/113-7503-10.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 75551-87209 | Moulding, roof drip side finish, front rh | 1 | 03.1990 - 11.1993 |  | Superseded by 75551-87212 |
+| 13 | 75551-87212 | Moulding, roof drip side finish, front rh | 1 | 12.1993 - 01.1995 |  |  |
+| 17 | 75555-87203 | Moulding, roof drip side finish, rh | 1 | 03.1990 - 01.1995 |  | Superseded by 75555-87208 |
+| 19 | 75556-87203 | Moulding, roof drip side finish, lh | 1 | 03.1990 - 01.1995 |  | Superseded by 75556-87208 |
+| 15 | 75552-87209 | Moulding, roof drip side finish, front lh | 1 | 03.1990 - 11.1993 |  | Superseded by 75552-87212 |
+| 15 | 75552-87212 | Moulding, roof drip side finish, front lh | 1 | 12.1993 - 01.1995 |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [75-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7501), [75-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7503).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [75-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7501), [75-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7503).

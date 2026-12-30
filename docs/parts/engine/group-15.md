@@ -8,56 +8,119 @@ description: "Figures 15-01 Oil Pump, 15-02 Oil Filter"
 
 <a id="fig-15-01-amayama-gen"></a>
 
-## Fig. 15-01 Oil Pump
+## Fig. 15-01 Oil Pump (660 Four-Speed)
 
 Applies to `(9003-9501) EF ED`.
 
 ![113-1501-01](../../figures/parts/15/113-1501-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 15 | 15100-87203 | Pump assy, oil | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 23 | 15115-87201 | Cover, oil pump | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 38 T 8 |
-| 25 | 15102-87201 | Gear, oil pump drive | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 62 | 90043-44012 | Plug, taper screw | 1 | 660 850 | 03.1990 - 01.1995 |  | L 12 |
-| 38 | 90043-03072 | Seal, dust | 2 | 660 850 | 03.1990 - 01.1995 |  | L 37 |
-| 77 | 96721-19009 | Ring, o | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 33 | 15135-87701 | Retainer, oil pump relief valve | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 5 OD 11 H 3 T 0.5 |
-| 28 | 15131-87201 | Valve, oil pump relief | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 9.8 OD 11.5 H 16.5 |
-| 81 | 11452-87206 | Guide, oil level gage | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 41 | 90048-71128 | Plug, hole | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 9, H 6 |
-| 75 | 90043-11189 | Seal, type t oil | 1 | 660 850 | 03.1990 - 11.1991 |  | OD 46 ID 32 S 6(NOK); Superseded by 90043-11284 |
-| 75 | 90043-11284 | Seal, type t oil | 1 | 660 850 | 12.1991 - 01.1995 |  | ID 32 OD 46 S 6 (FOR SHAFT OD 32.0) |
-| 29 | 90045-01519 | Spring, compression | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 6.3 OD 8.7 |
-| 35 | 15149-87201 | Gasket, oil strainer flange | 1 | 660 850 | 03.1990 - 08.1992 |  | T 0.50; Superseded by 15149-87203 |
-| 35 | 15149-87203 | Gasket, oil strainer flange | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 19 | 15140-87201 | Strainer sub-assy, oil | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 50 | 90043-01135 | Ring, o (for oil pump outlet pipe) | 1 | 660 850 | 03.1990 - 01.1995 |  | ID 52.3 ,OD 57.7,S 5.8 |
-| 45 | 15197-87201 | Gasket, oil pump | 1 | 660 850 | 03.1990 - 12.1991 |  | T 0.50; Superseded by 15197-87202 |
-| 45 | 15197-87202 | Gasket, oil pump | 1 | 660 850 | 01.1992 - 08.1994 |  |  |
-|  | 91611-60828 | Bolt, M8 x 28, 6T | 5 | 660 850 |  |  | Printed 2 times |
-|  | 90041-19429 | Bolt | 1 | 660 850 |  |  |  |
-|  | 90041-79059 |  | 2 | 660 850 |  |  |  |
-|  | 91511-60610 | Bolt, M6 x 10, 6T | 1 | 660 850 |  |  |  |
-| *A | 91651-40816 | Bolt, M8 x 16, 4T | 1 | 660 850 |  |  |  |
-| *B | 93220-16014 | Screw | 5 | 660 850 |  |  |  |
-| *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 | 660 850 |  |  |  |
-| *D | 95381-02525 | Pin | 1 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 15 | 15100-87203 | Pump assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 15115-87201 | Cover, oil pump | 1 | 03.1990 - 01.1995 |  | ID 38 T 8 |
+| 25 | 15102-87201 | Gear, oil pump drive | 1 | 03.1990 - 01.1995 |  |  |
+| 62 | 90043-44012 | Plug, taper screw | 1 | 03.1990 - 01.1995 |  | L 12 |
+| 38 | 90043-03072 | Seal, dust | 2 | 03.1990 - 01.1995 |  | L 37 |
+| 77 | 96721-19009 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
+| 33 | 15135-87701 | Retainer, oil pump relief valve | 1 | 03.1990 - 01.1995 |  | ID 5 OD 11 H 3 T 0.5 |
+| 28 | 15131-87201 | Valve, oil pump relief | 1 | 03.1990 - 01.1995 |  | ID 9.8 OD 11.5 H 16.5 |
+| 81 | 11452-87206 | Guide, oil level gage | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 90048-71128 | Plug, hole | 1 | 03.1990 - 01.1995 |  | OD 9, H 6 |
+| 75 | 90043-11189 | Seal, type t oil | 1 | 03.1990 - 11.1991 |  | OD 46 ID 32 S 6(NOK); Superseded by 90043-11284 |
+| 75 | 90043-11284 | Seal, type t oil | 1 | 12.1991 - 01.1995 |  | ID 32 OD 46 S 6 (FOR SHAFT OD 32.0) |
+| 29 | 90045-01519 | Spring, compression | 1 | 03.1990 - 01.1995 |  | ID 6.3 OD 8.7 |
+| 35 | 15149-87201 | Gasket, oil strainer flange | 1 | 03.1990 - 08.1992 |  | T 0.50; Superseded by 15149-87203 |
+| 35 | 15149-87203 | Gasket, oil strainer flange | 1 | 08.1992 - 01.1995 |  |  |
+| 19 | 15140-87201 | Strainer sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+| 50 | 90043-01135 | Ring, o (for oil pump outlet pipe) | 1 | 03.1990 - 01.1995 |  | ID 52.3 ,OD 57.7,S 5.8 |
+| 45 | 15197-87201 | Gasket, oil pump | 1 | 03.1990 - 12.1991 |  | T 0.50; Superseded by 15197-87202 |
+| 45 | 15197-87202 | Gasket, oil pump | 1 | 01.1992 - 08.1994 |  |  |
+|  | 91611-60828 | Bolt, M8 x 28, 6T | 5 |  |  | Printed 2 times |
+|  | 90041-19429 | Bolt | 1 |  |  |  |
+|  | 90041-79059 |  | 2 |  |  |  |
+|  | 91511-60610 | Bolt, M6 x 10, 6T | 1 |  |  |  |
+| *A | 91651-40816 | Bolt, M8 x 16, 4T | 1 |  |  |  |
+| *B | 93220-16014 | Screw | 5 |  |  |  |
+| *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 |  |  |  |
+| *D | 95381-02525 | Pin | 1 |  |  |  |
+
+<a id="fig-15-01-amayama-eur"></a>
+
+## Fig. 15-01 Oil Pump (850 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1501-01](../../figures/parts/15/113-1501-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 15 | 15100-87203 | Pump assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 15115-87201 | Cover, oil pump | 1 | 03.1990 - 01.1995 |  | ID 38 T 8 |
+| 25 | 15102-87201 | Gear, oil pump drive | 1 | 03.1990 - 01.1995 |  |  |
+| 62 | 90043-44012 | Plug, taper screw | 1 | 03.1990 - 01.1995 |  | L 12 |
+| 38 | 90043-03072 | Seal, dust | 2 | 03.1990 - 01.1995 |  | L 37 |
+| 77 | 96721-19009 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
+| 33 | 15135-87701 | Retainer, oil pump relief valve | 1 | 03.1990 - 01.1995 |  | ID 5 OD 11 H 3 T 0.5 |
+| 28 | 15131-87201 | Valve, oil pump relief | 1 | 03.1990 - 01.1995 |  | ID 9.8 OD 11.5 H 16.5 |
+| 81 | 11452-87206 | Guide, oil level gage | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 90048-71128 | Plug, hole | 1 | 03.1990 - 01.1995 |  | OD 9, H 6 |
+| 75 | 90043-11284 | Seal, type t oil | 1 | 12.1991 - 01.1995 |  | ID 32 OD 46 S 6 (FOR SHAFT OD 32.0) |
+| 29 | 90045-01519 | Spring, compression | 1 | 03.1990 - 01.1995 |  | ID 6.3 OD 8.7 |
+| 35 | 15149-87201 | Gasket, oil strainer flange | 1 | 03.1990 - 08.1992 |  | T 0.50; Superseded by 15149-87203 |
+| 35 | 15149-87203 | Gasket, oil strainer flange | 1 | 08.1992 - 01.1995 |  |  |
+| 19 | 15140-87201 | Strainer sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+| 50 | 90043-01135 | Ring, o (for oil pump outlet pipe) | 1 | 03.1990 - 01.1995 |  | ID 52.3 ,OD 57.7,S 5.8 |
+| 45 | 15197-87202 | Gasket, oil pump | 1 | 01.1992 - 08.1994 |  |  |
+|  | 91611-60828 | Bolt, M8 x 28, 6T | 5 |  |  | Printed 2 times |
+|  | 90041-19429 | Bolt | 1 |  |  |  |
+|  | 90041-79059 |  | 2 |  |  |  |
+|  | 91511-60610 | Bolt, M6 x 10, 6T | 1 |  |  |  |
+| *A | 91651-40816 | Bolt, M8 x 16, 4T | 1 |  |  |  |
+| *B | 93220-16014 | Screw | 5 |  |  |  |
+| *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 |  |  |  |
+| *D | 95381-02525 | Pin | 1 |  |  |  |
 
 <a id="fig-15-02-amayama-gen"></a>
 
-## Fig. 15-02 Oil Filter
+## Fig. 15-02 Oil Filter (660 Four-Speed)
 
 Applies to `(9003-9501) EF ED`.
 
 ![113-1502-01](../../figures/parts/15/113-1502-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 14 | 15601-87204 | Element sub-assy, oil filter | 1 | 660 850 | 03.1990 - 01.1995 |  | ($)DENSO; Superseded by 15601-B2030 |
-| 14 | 15601-87703 | Element sub-assy, oil filter | 1 | 660 850 | 03.1990 - 01.1995 |  | ($)TOKYOROKI; Superseded by 15601-B2010 |
-|  | 91512-60820 | Bolt, M8 x 20, 6T | 2 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 15601-87204 | Element sub-assy, oil filter | 1 | 03.1990 - 01.1995 |  | ($)DENSO; Superseded by 15601-B2030 |
+| 14 | 15601-87703 | Element sub-assy, oil filter | 1 | 03.1990 - 01.1995 |  | ($)TOKYOROKI; Superseded by 15601-B2010 |
+|  | 91512-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
+
+<a id="fig-15-02-amayama-eur"></a>
+
+## Fig. 15-02 Oil Filter (850 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1502-01](../../figures/parts/15/113-1502-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 15601-87204 | Element sub-assy, oil filter | 1 | 03.1990 - 01.1995 |  | ($)DENSO; Superseded by 15601-B2030 |
+| 14 | 15601-87703 | Element sub-assy, oil filter | 1 | 03.1990 - 01.1995 |  | ($)TOKYOROKI; Superseded by 15601-B2010 |
+|  | 91512-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [15-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1501), [15-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1502).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [15-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1501), [15-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1502).

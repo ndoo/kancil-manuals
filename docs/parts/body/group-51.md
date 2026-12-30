@@ -8,43 +8,94 @@ description: "Figures 51-01 Frame, 51-04 Spare Wheel Carrier"
 
 <a id="fig-51-01-amayama-gen"></a>
 
-## Fig. 51-01 Frame
+## Fig. 51-01 Frame (660 Four-Speed)
 
 Applies to `(9003-9501) 2WD··2WS`.
 
 ![113-5101-10](../../figures/parts/51/113-5101-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 31 | 12327-87201 | Stay, engine mouting, rear rh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 11 | 51001-87211 | Frame assy | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 17 | 57105-87201 | Spacer | 4 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 20 | 52211-87207 | Cushion, front frame, upper | 2 | 660 850 | 03.1990 - 08.1994 |  | FRONT; Superseded by 52211-87208 |
-| 20 | 52211-87208 | Cushion, front frame, upper | 4 | 660 850 | 03.1990 - 08.1994 |  | REAR |
-| 23 | 52212-87204 | Cushion, front frame, lower | 4 | 660 850 | 03.1990 - 01.1995 |  | ID 15,OD 45,H 26 |
-| 28 | 51204-87201 | Member sub-assy, engine mounting center | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 51204-87203 |
-| 28 | 51204-87203 | Member sub-assy, engine mounting center | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| *A | 90041-05136 |  | 6 | 660 850 |  |  | (9003-9106) |
-| *A | 90041-05154 |  | 6 | 660 850 |  |  | (9106- ) |
-| *B | 90042-01631 |  | 8 | 660 850 |  |  |  |
-|  | 90041-16303 |  | 2 | 660 850 |  |  |  |
-|  | 91651-60820 | Bolt, M8 x 20, 6T | 2 | 660 850 |  |  |  |
-|  | 90041-70293 |  | 2 | 660 850 |  |  |  |
-|  | 90041-19719 |  | 2 | 660 850 |  |  |  |
-|  | 91651-61025 | Bolt, M10 x 25, 6T | 1 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 31 | 12327-87201 | Stay, engine mouting, rear rh | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 51001-87211 | Frame assy | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 57105-87201 | Spacer | 4 | 03.1990 - 01.1995 |  |  |
+| 20 | 52211-87207 | Cushion, front frame, upper | 2 | 03.1990 - 08.1994 |  | FRONT; Superseded by 52211-87208 |
+| 20 | 52211-87208 | Cushion, front frame, upper | 4 | 03.1990 - 08.1994 |  | REAR |
+| 23 | 52212-87204 | Cushion, front frame, lower | 4 | 03.1990 - 01.1995 |  | ID 15,OD 45,H 26 |
+| 28 | 51204-87201 | Member sub-assy, engine mounting center | 1 | 03.1990 - 08.1992 |  | Superseded by 51204-87203 |
+| 28 | 51204-87203 | Member sub-assy, engine mounting center | 1 | 08.1992 - 01.1995 |  |  |
+| *A | 90041-05136 |  | 6 |  |  | (9003-9106) |
+| *A | 90041-05154 |  | 6 |  |  | (9106- ) |
+| *B | 90042-01631 |  | 8 |  |  |  |
+|  | 90041-16303 |  | 2 |  |  |  |
+|  | 91651-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
+|  | 90041-70293 |  | 2 |  |  |  |
+|  | 90041-19719 |  | 2 |  |  |  |
+|  | 91651-61025 | Bolt, M10 x 25, 6T | 1 |  |  |  |
+
+<a id="fig-51-01-amayama-eur"></a>
+
+## Fig. 51-01 Frame (850 Five-Speed)
+
+Applies to `(9003-9501) 2WD··2WS`.
+
+![113-5101-10](../../figures/parts/51/113-5101-10.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 31 | 12327-87201 | Stay, engine mouting, rear rh | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 51001-87211 | Frame assy | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 57105-87201 | Spacer | 4 | 03.1990 - 01.1995 |  |  |
+| 20 | 52211-87207 | Cushion, front frame, upper | 2 | 03.1990 - 08.1994 |  | FRONT; Superseded by 52211-87208 |
+| 20 | 52211-87208 | Cushion, front frame, upper | 4 | 03.1990 - 08.1994 |  | REAR |
+| 23 | 52212-87204 | Cushion, front frame, lower | 4 | 03.1990 - 01.1995 |  | ID 15,OD 45,H 26 |
+| 28 | 51204-87203 | Member sub-assy, engine mounting center | 1 | 08.1992 - 01.1995 |  |  |
+| *A | 90041-05136 |  | 6 |  |  | (9003-9106) |
+| *A | 90041-05154 |  | 6 |  |  | (9106- ) |
+| *B | 90042-01631 |  | 8 |  |  |  |
+|  | 90041-16303 |  | 2 |  |  |  |
+|  | 91651-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
+|  | 90041-70293 |  | 2 |  |  |  |
+|  | 90041-19719 |  | 2 |  |  |  |
+|  | 91651-61025 | Bolt, M10 x 25, 6T | 1 |  |  |  |
 
 <a id="fig-51-04-amayama-gen"></a>
 
-## Fig. 51-04 Spare Wheel Carrier
+## Fig. 51-04 Spare Wheel Carrier (660 Four-Speed)
 
 Applies to `(9003-9501) L2#··(-RV4)`.
 
 ![113-5104-01](../../figures/parts/51/113-5104-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 03.1990 - 01.1995 |  |  |
+
+<a id="fig-51-04-amayama-eur"></a>
+
+## Fig. 51-04 Spare Wheel Carrier (850 Five-Speed)
+
+Applies to `(9003-9501) L2#··(-RV4)`.
+
+![113-5104-01](../../figures/parts/51/113-5104-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 03.1990 - 01.1995 |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [51-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5101), [51-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5104).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [51-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5101), [51-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5104).

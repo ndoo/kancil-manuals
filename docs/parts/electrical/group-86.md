@@ -8,78 +8,142 @@ description: "Figures 86-01 Radio & Antenna, 86-02 Car Stereo, 86-11 Horn"
 
 <a id="fig-86-01-amayama-gen"></a>
 
-## Fig. 86-01 Radio & Antenna
+## Fig. 86-01 Radio & Antenna (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-8601-01](../../figures/parts/86/113-8601-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 59 | 86310-87223 | Antenna assy, w/holder | 1 | 660 | 04.1991 - 08.1992 |  | MATSUSHITA |
-| 59 | 86310-87230 | Antenna assy, w/holder | 1 | 660 850 | 08.1992 - 08.1994 |  | CR PLATE(TEN) |
-| 84 | 86301-87208 | Pole sub-assy, antenna | 1 | 660 850 | 08.1992 - 08.1994 |  | CR PLATE(TEN) |
-| 76 | 90049-80061 | Cable, bond | 1 | 660 | 05.1991 - 01.1995 |  | L 210 |
-| 76 | 90049-80061 | Cable, bond | 1 | 850 | 04.1990 - 06.1990 |  | L 210 |
-| 20 | 86316-87203 | Cord sub-assy, antenna | 1 | 660 | 08.1992 - 01.1995 |  | ﾙ-ﾌ ｱﾝﾃﾅﾖｳ (TEN) |
-| 20 | 86316-87203 | Cord sub-assy, antenna | 1 | 850 | 06.1990 - 01.1995 |  | ﾙ-ﾌ ｱﾝﾃﾅﾖｳ (TEN) |
-| 46 | 90049-80090 | Cable, bond, no.2 | 1 | 660 | 08.1991 - 08.1993 |  | Superseded by 90049-80091 |
-| 46 | 90049-80091 | Cable, bond, no.2 | 1 | 660 | 08.1993 - 01.1995 |  |  |
-| 46 | 90049-80091 | Cable, bond, no.2 | 1 | 850 | 08.1992 - 01.1995 |  |  |
-| 59 | 86310-87228 | Antenna assy, w/holder | 1 | 850 | 06.1990 - 08.1992 |  | BLACK(TEN); Superseded by 86310-87230 |
-| 84 | 86301-87207 | Pole sub-assy, antenna | 1 | 850 | 06.1990 - 08.1992 |  | BLACK(TEN) |
-| 61 | 78514-87211 | Terminal, cable | 1 | 850 | 06.1990 - 01.1995 |  |  |
-| 76 | 90049-80092 | Cable, bond | 1 | 850 | 06.1990 - 01.1995 |  | L 220,140 (2WIRE) |
-| 32 | 86160-87234 | Speaker assy | 1 | 850 | 03.1990 - 01.1995 |  | TEN |
-| 72 | 86100-87264 | Radio assy | 1 | 850 | 06.1990 - 08.1992 |  |  |
-| 72 | 86100-87276 | Radio assy | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 72 | 86100-87B01 | Radio assy | 1 | 850 | 11.1993 - 08.1994 |  |  |
-|  | 90042-01588 |  |  | 660 850 |  |  | ROOF ANTENA |
-|  | 90041-79113 |  | 4 | 660 850 |  |  | ROOF ANTENA |
-|  | 90041-59366 |  | 2 | 660 850 |  |  | PILLAR ANTENA |
-| *A | 93567-55014 | Bolt | 2 | 660 850 |  |  | (9003-9301) |
-| *A | 90041-68072 |  | 2 | 660 850 |  |  | (9301- ) |
-| *B | 93567-55014 | Bolt | 4 | 660 850 |  |  | (9003-9301) |
-| *B | 90041-68072 |  | 4 | 660 850 |  |  | (9301- ) |
-| *C | 93567-55014 | Bolt | 2 | 660 850 |  |  |  |
-|  | 93229-15010 |  | 3 | 660 850 |  |  |  |
-|  | 93385-15010 | Screw (for steering tilt lever) | 1 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 59 | 86310-87223 | Antenna assy, w/holder | 1 | 04.1991 - 08.1992 |  | MATSUSHITA |
+| 59 | 86310-87230 | Antenna assy, w/holder | 1 | 08.1992 - 08.1994 |  | CR PLATE(TEN) |
+| 84 | 86301-87208 | Pole sub-assy, antenna | 1 | 08.1992 - 08.1994 |  | CR PLATE(TEN) |
+| 76 | 90049-80061 | Cable, bond | 1 | 05.1991 - 01.1995 |  | L 210 |
+| 20 | 86316-87203 | Cord sub-assy, antenna | 1 | 08.1992 - 01.1995 |  | ﾙ-ﾌ ｱﾝﾃﾅﾖｳ (TEN) |
+| 46 | 90049-80090 | Cable, bond, no.2 | 1 | 08.1991 - 08.1993 |  | Superseded by 90049-80091 |
+| 46 | 90049-80091 | Cable, bond, no.2 | 1 | 08.1993 - 01.1995 |  |  |
+|  | 90042-01588 |  |  |  |  | ROOF ANTENA |
+|  | 90041-79113 |  | 4 |  |  | ROOF ANTENA |
+|  | 90041-59366 |  | 2 |  |  | PILLAR ANTENA |
+| *A | 93567-55014 | Bolt | 2 |  |  | (9003-9301) |
+| *A | 90041-68072 |  | 2 |  |  | (9301- ) |
+| *B | 93567-55014 | Bolt | 4 |  |  | (9003-9301) |
+| *B | 90041-68072 |  | 4 |  |  | (9301- ) |
+| *C | 93567-55014 | Bolt | 2 |  |  |  |
+|  | 93229-15010 |  | 3 |  |  |  |
+|  | 93385-15010 | Screw (for steering tilt lever) | 1 |  |  |  |
+
+<a id="fig-86-01-amayama-eur"></a>
+
+## Fig. 86-01 Radio & Antenna (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8601-01](../../figures/parts/86/113-8601-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 59 | 86310-87230 | Antenna assy, w/holder | 1 | 08.1992 - 08.1994 |  | CR PLATE(TEN) |
+| 84 | 86301-87208 | Pole sub-assy, antenna | 1 | 08.1992 - 08.1994 |  | CR PLATE(TEN) |
+| 76 | 90049-80061 | Cable, bond | 1 | 08.1992 - 01.1995 |  | L 210 |
+| 20 | 86316-87203 | Cord sub-assy, antenna | 1 | 08.1992 - 01.1995 |  | ﾙ-ﾌ ｱﾝﾃﾅﾖｳ (TEN) |
+| 32 | 86160-87234 | Speaker assy | 1 | 08.1992 - 08.1994 |  | TEN |
+|  | 90042-01588 |  |  |  |  | ROOF ANTENA |
+|  | 90041-79113 |  | 4 |  |  | ROOF ANTENA |
+|  | 90041-59366 |  | 2 |  |  | PILLAR ANTENA |
+| *A | 93567-55014 | Bolt | 2 |  |  | (9003-9301) |
+| *A | 90041-68072 |  | 2 |  |  | (9301- ) |
+| *B | 93567-55014 | Bolt | 4 |  |  | (9003-9301) |
+| *B | 90041-68072 |  | 4 |  |  | (9301- ) |
+| *C | 93567-55014 | Bolt | 2 |  |  |  |
+|  | 93229-15010 |  | 3 |  |  |  |
+|  | 93385-15010 | Screw (for steering tilt lever) | 1 |  |  |  |
 
 <a id="fig-86-02-amayama-gen"></a>
 
-## Fig. 86-02 Car Stereo
+## Fig. 86-02 Car Stereo (660 Four-Speed)
 
 Applies to `(9003-9501) VAN OPT=ⒹⒺ`.
 
 ![113-8602-10](../../figures/parts/86/113-8602-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 22 | 86150-87205 | Speaker, w/box | 2 | 660 | 10.1991 - 09.1992 |  | MATSUSHITA W/GRILL |
-| 22 | 86150-87205 | Speaker, w/box | 2 | 850 | 06.1990 - 08.1992 |  | MATSUSHITA W/GRILL |
-| 22 | 86150-87218 | Speaker, w/box | 2 | 660 | 09.1992 - 08.1994 |  | MATSUSHITA W/GRILL |
-| 22 | 86150-87218 | Speaker, w/box | 2 | 850 | 08.1992 - 08.1994 |  | MATSUSHITA W/GRILL |
-|  | 93567-55014 | Bolt | 8 | 660 850 |  |  | Printed 2 times |
-|  | 93560-15020 | Screw | 4 | 660 850 |  |  |  |
-|  | 91651-40620 | Bolt, M6 x 20, 4T | 5 | 660 850 |  |  |  |
-|  | 90041-79143 | Nut | 5 | 660 850 |  |  |  |
-| *A | 93385-15010 | Screw (for steering tilt lever) | 2 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 22 | 86150-87205 | Speaker, w/box | 2 | 10.1991 - 09.1992 |  | MATSUSHITA W/GRILL |
+| 22 | 86150-87218 | Speaker, w/box | 2 | 09.1992 - 08.1994 |  | MATSUSHITA W/GRILL |
+|  | 93567-55014 | Bolt | 8 |  |  | Printed 2 times |
+|  | 93560-15020 | Screw | 4 |  |  |  |
+|  | 91651-40620 | Bolt, M6 x 20, 4T | 5 |  |  |  |
+|  | 90041-79143 | Nut | 5 |  |  |  |
+| *A | 93385-15010 | Screw (for steering tilt lever) | 2 |  |  |  |
+
+<a id="fig-86-02-amayama-eur"></a>
+
+## Fig. 86-02 Car Stereo (850 Five-Speed)
+
+Applies to `(9003-9501) VAN OPT=ⒹⒺ`.
+
+![113-8602-10](../../figures/parts/86/113-8602-10.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 22 | 86150-87205 | Speaker, w/box | 2 | 06.1990 - 08.1992 |  | MATSUSHITA W/GRILL |
+|  | 93567-55014 | Bolt | 8 |  |  | Printed 2 times |
+|  | 93560-15020 | Screw | 4 |  |  |  |
+|  | 91651-40620 | Bolt, M6 x 20, 4T | 5 |  |  |  |
+|  | 90041-79143 | Nut | 5 |  |  |  |
+| *A | 93385-15010 | Screw (for steering tilt lever) | 2 |  |  |  |
 
 <a id="fig-86-11-amayama-gen"></a>
 
-## Fig. 86-11 Horn
+## Fig. 86-11 Horn (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-8611-01](../../figures/parts/86/113-8611-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 20 | 86520-87204 | Horn assy, low pitch | 1 | 660 850 | 03.1990 - 01.1995 |  | ()DENSO; Superseded by 86520-B0020 |
-| 20 | 86520-87205 | Horn assy, low pitch | 1 | 660 850 | 05.1991 - 01.1995 |  | ($)MARUKO |
-|  | 90041-79096 |  |  | 660 850 |  |  |  |
-|  | 91651-40814 | Bolt, M8 x 14, 4T | 1 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 20 | 86520-87204 | Horn assy, low pitch | 1 | 03.1990 - 01.1995 |  | ()DENSO; Superseded by 86520-B0020 |
+| 20 | 86520-87205 | Horn assy, low pitch | 1 | 05.1991 - 01.1995 |  | ($)MARUKO |
+|  | 90041-79096 |  |  |  |  |  |
+|  | 91651-40814 | Bolt, M8 x 14, 4T | 1 |  |  |  |
+
+<a id="fig-86-11-amayama-eur"></a>
+
+## Fig. 86-11 Horn (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8611-01](../../figures/parts/86/113-8611-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 86-11, so every row may be European specification.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 17 | 86510-87213 | Horn assy, high pitch | 1 | 08.1990 - 08.1992 |  | DENSO; Superseded by 86510-B0020 |
+| 17 | 86510-87214 | Horn assy, high pitch | 1 | 08.1992 - 08.1994 |  | Superseded by 86510-B0020 |
+|  | 91651-40814 | Bolt, M8 x 14, 4T | 2 |  |  | EUR; Printed 2 times |
+|  | 90041-79096 |  | 1 |  |  | EUR |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [86-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8601), [86-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8602), [86-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8611).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [86-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8601), [86-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8602), [86-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8611).
