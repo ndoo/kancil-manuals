@@ -44,3 +44,4 @@ if __name__ == "__main__":
     update("2002-2009", "d18a", "l200-l201-supplement")
     update("2002-2009", "ed-de", "ed-de-a")
     update("2002-2009", "owners-manual", "owner")
+    update("2002-2009", "buku-panduan-pemilik", "owner-bm")

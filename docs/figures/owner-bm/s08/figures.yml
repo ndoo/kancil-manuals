@@ -1,0 +1,89 @@
+- id: S08-P0213-F1
+  kind: table
+  page: 213
+  box: [835, 656, 1174, 1023]
+  synthetic: true
+  angle: -0.718
+  notes: [figure number not read; verify against the page]
+- id: S08-P0213-F2
+  kind: table
+  page: 213
+  box: [640, 1305, 1181, 1550]
+  synthetic: true
+  angle: 0.312
+  notes: [figure number not read; verify against the page]
+- id: S08-P0214-F1
+  kind: figure
+  page: 214
+  box: [711, 791, 1325, 1259]
+  synthetic: true
+  mode: grey9
+  angle: -0.076
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s08/s08-p0214-f1.png
+- id: S08-P0214-F2
+  kind: figure
+  page: 214
+  box: [1380, 791, 1994, 1260]
+  synthetic: true
+  mode: grey9
+  angle: 0.081
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s08/s08-p0214-f2.png
+- id: S08-P0215-F1
+  kind: figure
+  page: 215
+  box: [1976, 805, 2601, 1273]
+  synthetic: true
+  mode: grey9
+  angle: 0.244
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s08/s08-p0215-f1.png
+- id: S08-P0215-F2
+  kind: figure
+  page: 215
+  box: [642, 806, 1269, 1276]
+  synthetic: true
+  mode: grey9
+  angle: -0.127
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s08/s08-p0215-f2.png
+- id: S08-P0215-F3
+  kind: table
+  page: 215
+  box: [1991, 1469, 2546, 1696]
+  synthetic: true
+  angle: 0.237
+  notes: [figure number not read; verify against the page]
+- id: S08-P0216-F1
+  kind: figure
+  page: 216
+  box: [700, 794, 1325, 1260]
+  synthetic: true
+  mode: grey9
+  angle: -0.001
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s08/s08-p0216-f1.png
+- id: S08-P0216-F2
+  kind: figure
+  page: 216
+  box: [1367, 794, 1990, 1260]
+  synthetic: true
+  mode: grey9
+  angle: 0.029
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s08/s08-p0216-f2.png
+- id: S08-P0216-F3
+  kind: table
+  page: 216
+  box: [873, 1451, 1267, 1671]
+  synthetic: true
+  angle: 0.269
+  notes: [figure number not read; verify against the page]
+- id: S08-P0214-M1
+  kind: figure
+  page: 214
+  box: [2051, 794, 2664, 1256]
+  mode: grey9
+  angle: -0.28
+  file: figures/owner-bm/s08/s08-p0214-m1.png

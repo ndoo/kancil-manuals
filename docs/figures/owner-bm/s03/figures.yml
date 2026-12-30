@@ -1,0 +1,90 @@
+- id: S03-P0182-F1
+  kind: figure
+  page: 182
+  box: [1345, 786, 1962, 1253]
+  synthetic: true
+  mode: grey9
+  angle: 0.056
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0182-f1.png
+- id: S03-P0182-F2
+  kind: figure
+  page: 182
+  box: [674, 787, 1291, 1253]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0182-f2.png
+- id: S03-P0183-F1
+  kind: figure
+  page: 183
+  box: [673, 800, 1298, 1270]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0183-f1.png
+- id: S03-P0183-F2
+  kind: figure
+  page: 183
+  box: [1344, 800, 1965, 1270]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0183-f2.png
+- id: S03-P0185-F1
+  kind: figure
+  page: 185
+  box: [2003, 795, 2629, 1270]
+  synthetic: true
+  mode: grey9
+  angle: 0.35
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0185-f1.png
+- id: S03-P0186-F1
+  kind: figure
+  page: 186
+  box: [677, 791, 1304, 1272]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0186-f1.png
+- id: S03-P0186-F2
+  kind: figure
+  page: 186
+  box: [1345, 791, 1968, 1277]
+  synthetic: true
+  mode: grey9
+  angle: 0.021
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0186-f2.png
+- id: S03-P0186-F3
+  kind: figure
+  page: 186
+  box: [2012, 792, 2635, 1275]
+  synthetic: true
+  mode: grey9
+  angle: 0.034
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0186-f3.png
+- id: S03-P0187-F1
+  kind: figure
+  page: 187
+  box: [666, 798, 1294, 1296]
+  synthetic: true
+  mode: grey9
+  angle: -0.118
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0187-f1.png
+- id: S03-P0187-F2
+  kind: figure
+  page: 187
+  box: [1338, 798, 1962, 1292]
+  synthetic: true
+  mode: grey9
+  angle: 0.003
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s03/s03-p0187-f2.png

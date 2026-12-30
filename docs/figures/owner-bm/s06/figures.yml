@@ -1,0 +1,308 @@
+- id: S06-P0203-F1
+  kind: table
+  page: 203
+  box: [652, 1315, 1158, 1799]
+  synthetic: true
+  mode: grey9
+  angle: 0.014
+  notes: [figure number not read; verify against the page]
+- id: S06-P0204-F1
+  kind: figure
+  page: 204
+  box: [1366, 796, 1981, 1265]
+  synthetic: true
+  mode: grey9
+  angle: 0.13
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0204-f1.png
+- id: S06-P0204-F2
+  kind: figure
+  page: 204
+  box: [2037, 796, 2655, 1264]
+  synthetic: true
+  mode: grey9
+  angle: 0.052
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0204-f2.png
+- id: S06-P0204-F3
+  kind: table
+  page: 204
+  box: [2036, 1409, 2652, 1651]
+  synthetic: true
+  angle: 0.003
+  notes: [figure number not read; verify against the page]
+- id: S06-P0205-F1
+  kind: figure
+  page: 205
+  box: [665, 791, 1290, 1260]
+  synthetic: true
+  mode: grey9
+  angle: -0.034
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0205-f1.png
+- id: S06-P0205-F2
+  kind: figure
+  page: 205
+  box: [1336, 791, 1955, 1259]
+  synthetic: true
+  mode: grey9
+  angle: 0.068
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0205-f2.png
+- id: S06-P0205-F3
+  kind: figure
+  page: 205
+  box: [2001, 791, 2624, 1260]
+  synthetic: true
+  mode: grey9
+  angle: 0.433
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0205-f3.png
+- id: S06-P0206-F1
+  kind: figure
+  page: 206
+  box: [673, 789, 1296, 1256]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0206-f1.png
+- id: S06-P0207-F1
+  kind: figure
+  page: 207
+  box: [1341, 795, 1961, 1266]
+  synthetic: true
+  mode: grey9
+  angle: 0.184
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0207-f1.png
+- id: S06-P0207-F2
+  kind: figure
+  page: 207
+  box: [2006, 798, 2631, 1267]
+  synthetic: true
+  mode: grey9
+  angle: 0.427
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0207-f2.png
+- id: S06-P0208-F1
+  kind: figure
+  page: 208
+  box: [687, 793, 1311, 1263]
+  synthetic: true
+  mode: grey9
+  angle: -0.031
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0208-f1.png
+- id: S06-P0208-F2
+  kind: figure
+  page: 208
+  box: [1354, 793, 1977, 1258]
+  synthetic: true
+  mode: grey9
+  angle: 0.002
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s06/s06-p0208-f2.png
+- id: S06-P0204-M1
+  kind: figure
+  page: 204
+  box: [2196, 1450, 2264, 1501]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0204-m1.png
+- id: S06-P0204-M2
+  kind: figure
+  page: 204
+  box: [2288, 1450, 2362, 1500]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0204-m2.png
+- id: S06-P0204-M3
+  kind: figure
+  page: 204
+  box: [2382, 1450, 2456, 1501]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0204-m3.png
+- id: S06-P0204-M4
+  kind: figure
+  page: 204
+  box: [2477, 1451, 2550, 1501]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0204-m4.png
+- id: S06-P0204-M5
+  kind: figure
+  page: 204
+  box: [2570, 1451, 2633, 1501]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0204-m5.png
+- id: S06-P0205-M1
+  kind: figure
+  page: 205
+  box: [1338, 1290, 1407, 1320]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0205-m1.png
+- id: S06-P0205-M2
+  kind: figure
+  page: 205
+  box: [1338, 1334, 1407, 1364]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0205-m2.png
+- id: S06-P0205-M3
+  kind: figure
+  page: 205
+  box: [1564, 1481, 1633, 1511]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0205-m3.png
+- id: S06-P0205-M4
+  kind: figure
+  page: 205
+  box: [1723, 1565, 1792, 1595]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0205-m4.png
+- id: S06-P0205-M5
+  kind: figure
+  page: 205
+  box: [1626, 1729, 1695, 1759]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0205-m5.png
+- id: S06-P0206-M1
+  kind: figure
+  page: 206
+  box: [2063, 1076, 2103, 1105]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0206-m1.png
+- id: S06-P0206-M2
+  kind: figure
+  page: 206
+  box: [2187, 1076, 2218, 1105]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0206-m2.png
+- id: S06-P0206-M3
+  kind: figure
+  page: 206
+  box: [2447, 1355, 2515, 1384]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0206-m3.png
+- id: S06-P0206-M4
+  kind: figure
+  page: 206
+  box: [2523, 1395, 2564, 1423]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0206-m4.png
+- id: S06-P0206-M5
+  kind: figure
+  page: 206
+  box: [2587, 1395, 2628, 1424]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0206-m5.png
+- id: S06-P0206-M6
+  kind: figure
+  page: 206
+  box: [2129, 1434, 2163, 1461]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0206-m6.png
+- id: S06-P0206-M7
+  kind: figure
+  page: 206
+  box: [2407, 1519, 2442, 1547]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0206-m7.png
+- id: S06-P0207-M1
+  kind: figure
+  page: 207
+  box: [1225, 1303, 1294, 1333]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m1.png
+- id: S06-P0207-M2
+  kind: figure
+  page: 207
+  box: [1056, 1342, 1125, 1372]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m2.png
+- id: S06-P0207-M3
+  kind: figure
+  page: 207
+  box: [1412, 1378, 1450, 1407]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m3.png
+- id: S06-P0207-M4
+  kind: figure
+  page: 207
+  box: [1414, 1453, 1482, 1482]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m4.png
+- id: S06-P0207-M5
+  kind: figure
+  page: 207
+  box: [1583, 1647, 1652, 1676]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m5.png
+- id: S06-P0207-M6
+  kind: figure
+  page: 207
+  box: [1544, 1782, 1613, 1812]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m6.png
+- id: S06-P0207-M7
+  kind: figure
+  page: 207
+  box: [2108, 1382, 2148, 1412]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m7.png
+- id: S06-P0207-M8
+  kind: figure
+  page: 207
+  box: [2109, 1466, 2177, 1495]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0207-m8.png
+- id: S06-P0208-M1
+  kind: figure
+  page: 208
+  box: [794, 1379, 827, 1407]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0208-m1.png
+- id: S06-P0208-M2
+  kind: figure
+  page: 208
+  box: [794, 1461, 859, 1489]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0208-m2.png
+- id: S06-P0208-M3
+  kind: figure
+  page: 208
+  box: [1460, 1378, 1497, 1406]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0208-m3.png
+- id: S06-P0208-M4
+  kind: figure
+  page: 208
+  box: [1461, 1460, 1526, 1488]
+  mode: grey9
+  angle: 0.0
+  file: figures/owner-bm/s06/s06-p0208-m4.png

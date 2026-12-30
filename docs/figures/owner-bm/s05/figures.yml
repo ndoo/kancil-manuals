@@ -1,0 +1,95 @@
+- id: S05-P0198-F1
+  kind: figure
+  page: 198
+  box: [696, 792, 2658, 1907]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0198-f1.png
+- id: S05-P0199-F1
+  kind: figure
+  page: 199
+  box: [1984, 800, 2609, 1272]
+  synthetic: true
+  mode: grey9
+  angle: 0.07
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0199-f1.png
+- id: S05-P0199-F2
+  kind: table
+  page: 199
+  box: [775, 1316, 1220, 1597]
+  synthetic: true
+  angle: -0.141
+  notes: [figure number not read; verify against the page]
+- id: S05-P0200-F1
+  kind: figure
+  page: 200
+  box: [1363, 793, 1984, 1262]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0200-f1.png
+- id: S05-P0200-F2
+  kind: figure
+  page: 200
+  box: [2031, 793, 2653, 1262]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0200-f2.png
+- id: S05-P0201-F1
+  kind: figure
+  page: 201
+  box: [656, 801, 1282, 1277]
+  synthetic: true
+  mode: grey9
+  angle: -0.016
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0201-f1.png
+- id: S05-P0201-F2
+  kind: figure
+  page: 201
+  box: [1991, 802, 2615, 1279]
+  synthetic: true
+  mode: grey9
+  angle: 0.379
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0201-f2.png
+- id: S05-P0202-F1
+  kind: figure
+  page: 202
+  box: [697, 794, 1321, 1266]
+  synthetic: true
+  mode: grey9
+  angle: -0.088
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0202-f1.png
+- id: S05-P0202-F2
+  kind: figure
+  page: 202
+  box: [1366, 794, 1989, 1265]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0202-f2.png
+- id: S05-P0202-F3
+  kind: figure
+  page: 202
+  box: [2033, 795, 2657, 1265]
+  synthetic: true
+  mode: grey9
+  angle: 0.003
+  notes: [figure number not read; verify against the page]
+  file: figures/owner-bm/s05/s05-p0202-f3.png
+- id: S05-P0201-M1
+  kind: figure
+  page: 201
+  box: [1327, 803, 1945, 1273]
+  mode: grey9
+  angle: -0.26
+  file: figures/owner-bm/s05/s05-p0201-m1.png
