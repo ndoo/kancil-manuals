@@ -310,48 +310,42 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
         body = f"{_intro('other')}\n\n{_table(['Part number', 'Name', 'Notes'], rows)}{_footer('other')}"
         out["other.md"] = _page("Other Parts", 4, "Part numbers with no catalogue figure", body)
 
-    systems = {"meter": "Combination Meter", "audio": "Radio and Head Unit", "ignition": "Ignition"}
-    body = _intro("connectors")
-    heads = [
-        "Connector",
-        "Ways",
-        "Mates with",
-        "Fits",
-        "Part",
-        "Maker",
-        "Number",
-        "Size or colour",
-        "Read from a part",
-        "Same part as",
+    def part(x: dict) -> str:
+        text = f"{x['maker']} {x['number']}" + (f" ({x['detail']})" if x["detail"] else "")
+        if x["status"] == "unconfirmed":
+            text += " <em>unconfirmed</em>"
+        return text + "".join(f"<br />= {e}" for e in x["equivalents"].split("; ") if e)
+
+    heads = ["Connector", "Fits", "Housing", "Terminal"]
+    html = [
+        "<table>",
+        "<thead>",
+        "<tr>" + "".join(f"<th>{h}</th>" for h in heads) + "</tr>",
+        "</thead>",
+        "<tbody>",
     ]
-    for key, label in systems.items():
-        html = ["<table>", "<thead>", "<tr>" + "".join(f"<th>{h}</th>" for h in heads) + "</tr>", "</thead>"]
-        html.append("<tbody>")
-        for c in tables["connectors"]:
-            if c["system"] != key:
-                continue
-            mine = [x for x in tables["connector_parts"] if x["connector_id"] == c["connector_id"]]
-            name = c["name"] + (f", {c['gender'].lower()}" if c["gender"] else "")
-            if c["notes"]:
-                name += f"<br />{c['notes']}"
-            if c["drawing"]:
-                name += f'<br /><a href="{c["drawing"]}">Maker drawing</a>'
-            span = f' rowspan="{len(mine)}"' if len(mine) > 1 else ""
-            lead = "".join(f"<td{span}>{v}</td>" for v in (name, c["ways"], c["mates_with"], c["fits"]))
-            for n, x in enumerate(mine):
-                cells = [
-                    x["role"].capitalize(),
-                    x["maker"],
-                    x["number"],
-                    x["detail"],
-                    "Yes" if x["status"] == "confirmed" else "No",
-                    x["equivalents"].replace("; ", "<br />"),
-                ]
-                html.append(
-                    f"<tr>{lead if n == 0 else ''}" + "".join(f"<td>{v}</td>" for v in cells) + "</tr>"
-                )
-        html += ["</tbody>", "</table>"]
-        body += f"\n\n## {label}\n\n" + "\n".join(html)
+    for c in tables["connectors"]:
+        mine = [x for x in tables["connector_parts"] if x["connector_id"] == c["connector_id"]]
+        housings = "<br />".join(part(x) for x in mine if x["role"] == "housing")
+        terminals = [part(x) for x in mine if x["role"] == "terminal"] or [""]
+        name = c["name"]
+        facts = [
+            f"{c['ways']}-way" if c["ways"] else "",
+            c["gender"].lower(),
+            c["mates_with"] and f"mates with {c['mates_with'][:1].lower() + c['mates_with'][1:]}",
+        ]
+        if any(facts):
+            name += "<br />" + ", ".join(f for f in facts if f)
+        if c["notes"]:
+            name += f"<br />{c['notes']}"
+        if c["drawing"]:
+            name += f'<br /><a href="{c["drawing"]}">Maker drawing</a>'
+        span = f' rowspan="{len(terminals)}"' if len(terminals) > 1 else ""
+        lead = "".join(f"<td{span}>{v}</td>" for v in (name, c["fits"], housings))
+        for n, t in enumerate(terminals):
+            html.append(f"<tr>{lead if n == 0 else ''}<td>{t}</td></tr>")
+    html += ["</tbody>", "</table>"]
+    body = _intro("connectors") + "\n\n" + "\n".join(html)
     body += _footer("connectors")
     out["connectors.md"] = _page("Connectors", 2, "Connector housings and terminals by maker's number", body)
 

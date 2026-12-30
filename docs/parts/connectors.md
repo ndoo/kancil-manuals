@@ -8,86 +8,45 @@ description: "Connector housings and terminals by maker's number"
 
 Wiring connectors on the car, by the maker's number of the housing and of the crimp terminals that fit it, so a damaged plug can be rebuilt without replacing the harness.
 
-Read from a part says whether the number was read from a part in the hand; No means it was matched from drawings or photographs. Same part as gives the number other makers use for the identical part.
-
-## Combination Meter
+A number marked unconfirmed was matched from drawings or photographs and has not been read from a part. A line that starts with `=` is the same part under another maker's number.
 
 <table>
 <thead>
-<tr><th>Connector</th><th>Ways</th><th>Mates with</th><th>Fits</th><th>Part</th><th>Maker</th><th>Number</th><th>Size or colour</th><th>Read from a part</th><th>Same part as</th></tr>
+<tr><th>Connector</th><th>Fits</th><th>Housing</th><th>Terminal</th></tr>
 </thead>
 <tbody>
-<tr><td rowspan="3">Combination meter</td><td rowspan="3"></td><td rowspan="3"></td><td rowspan="3">K4 660</td><td>Housing</td><td>TE Connectivity</td><td>929053-1</td><td>Shield</td><td>Yes</td><td></td></tr>
-<tr><td>Housing</td><td>TE Connectivity</td><td>968265-1</td><td>Housing</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>5-963715-1</td><td></td><td>Yes</td><td></td></tr>
-<tr><td rowspan="3">Combination meter A, female<br />MN-FPC16AY-GR, 3.0 mm pitch, unsealed. Blue version is 6158-8616. 6158-0001 has its latch on the other side<br /><a href="https://prd.sws.co.jp/components/products/draw_img/61589616.pdf">Maker drawing</a></td><td rowspan="3">16</td><td rowspan="3">Meter flex PCB</td><td rowspan="3">K2-K3 with VDO 73230E meter</td><td>Housing</td><td>Sumitomo</td><td>6158-9616</td><td>gray</td><td>No</td><td></td></tr>
-<tr><td>Terminal</td><td>Sumitomo</td><td>8100-0961</td><td>0.3–0.5mm²</td><td>No</td><td></td></tr>
-<tr><td>Terminal</td><td>Sumitomo</td><td>8100-0960</td><td>0.5–1.25mm²</td><td>No</td><td></td></tr>
-<tr><td rowspan="3">Combination meter B, female<br />MN-FPC10AY-L, 3.0 mm pitch, unsealed<br /><a href="https://prd.sws.co.jp/components/products/draw_img/61588610.pdf">Maker drawing</a></td><td rowspan="3">10</td><td rowspan="3">Meter flex PCB</td><td rowspan="3">K2-K3 with VDO 73230E meter</td><td>Housing</td><td>Sumitomo</td><td>6158-8610</td><td>blue</td><td>No</td><td></td></tr>
-<tr><td>Terminal</td><td>Sumitomo</td><td>8100-0961</td><td>0.3–0.5mm²</td><td>No</td><td></td></tr>
-<tr><td>Terminal</td><td>Sumitomo</td><td>8100-0960</td><td>0.5–1.25mm²</td><td>No</td><td></td></tr>
-</tbody>
-</table>
-
-## Radio and Head Unit
-
-<table>
-<thead>
-<tr><th>Connector</th><th>Ways</th><th>Mates with</th><th>Fits</th><th>Part</th><th>Maker</th><th>Number</th><th>Size or colour</th><th>Read from a part</th><th>Same part as</th></tr>
-</thead>
-<tbody>
-<tr><td rowspan="4">ETR tuner, female</td><td rowspan="4">12</td><td rowspan="4">Head unit</td><td rowspan="4">K4 660</td><td>Housing</td><td>Toyota</td><td>90980-10803</td><td></td><td>Yes</td><td>Tokai Rika 4F1250-000<br />Yazaki 7283-1120</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09264</td><td>0.3–0.5mm²</td><td>Yes</td><td>Tokai Rika 4R1190-000<br />Yazaki 7116-4020</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09265</td><td>0.5–1.25mm²</td><td>Yes</td><td>Tokai Rika 4R1191-000<br />Yazaki 7116-4021</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09266</td><td>2mm²</td><td>Yes</td><td>Tokai Rika 4R1192-000<br />Yazaki 7116-4022</td></tr>
-<tr><td rowspan="4">ETR tuner, male</td><td rowspan="4">12</td><td rowspan="4">Car harness</td><td rowspan="4">K4 660</td><td>Housing</td><td>Toyota</td><td>90980-10802</td><td></td><td>Yes</td><td>Tokai Rika 4G1260-000<br />Yazaki 7282-1120</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09261</td><td>0.3–0.5mm²</td><td>Yes</td><td>Tokai Rika 4R2140-000<br />Yazaki 7114-4020</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09262</td><td>0.5–1.25mm²</td><td>Yes</td><td>Tokai Rika 4R2141-000<br />Yazaki 7114-4021</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09263</td><td>2mm²</td><td>Yes</td><td>Tokai Rika 4R2142-000<br />Yazaki 7114-4022</td></tr>
-<tr><td rowspan="4">Radio, female</td><td rowspan="4">10</td><td rowspan="4">Head unit</td><td rowspan="4">K3; K1-K2 unconfirmed</td><td>Housing</td><td>Toyota</td><td>90980-10997</td><td></td><td>Yes</td><td>Sumitomo 6098-4674<br />Tokai Rika 4F1060-0000</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09264</td><td>0.3–0.5mm²</td><td>No</td><td>Sumitomo 8240-4882<br />Yazaki 7116-4020</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09265</td><td>0.5–1.25mm²</td><td>No</td><td>Sumitomo 8240-4892<br />Yazaki 7116-4021</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09266</td><td>2mm²</td><td>No</td><td>Sumitomo 8240-4942<br />Yazaki 7116-4022</td></tr>
-<tr><td rowspan="4">Radio, female</td><td rowspan="4">6</td><td rowspan="4">Head unit</td><td rowspan="4">K3; K1-K2 unconfirmed</td><td>Housing</td><td>Toyota</td><td>90980-10996</td><td></td><td>Yes</td><td>Sumitomo 6098-4673<br />Tokai Rika 4F0670-0000<br />Yazaki 7283-1261</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09264</td><td>0.3–0.5mm²</td><td>No</td><td>Sumitomo 8240-4882<br />Yazaki 7116-4020</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09265</td><td>0.5–1.25mm²</td><td>No</td><td>Sumitomo 8240-4892<br />Yazaki 7116-4021</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09266</td><td>2mm²</td><td>No</td><td>Sumitomo 8240-4942<br />Yazaki 7116-4022</td></tr>
-<tr><td rowspan="4">Radio, male</td><td rowspan="4">10</td><td rowspan="4">Car harness</td><td rowspan="4">K3; K1-K2 unconfirmed</td><td>Housing</td><td>Tokai Rika</td><td>4G6020-0000</td><td></td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09261</td><td>0.3–0.5mm²</td><td>No</td><td>Yazaki 7114-4020</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09262</td><td>0.5–1.25mm²</td><td>No</td><td>Yazaki 7114-4021</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09263</td><td>2mm²</td><td>No</td><td>Yazaki 7114-4022</td></tr>
-<tr><td rowspan="4">Radio, male</td><td rowspan="4">6</td><td rowspan="4">Car harness</td><td rowspan="4">K3; K1-K2 unconfirmed</td><td>Housing</td><td>Yazaki</td><td>7282-1261</td><td></td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09261</td><td>0.3–0.5mm²</td><td>No</td><td>Yazaki 7114-4020</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09262</td><td>0.5–1.25mm²</td><td>No</td><td>Yazaki 7114-4021</td></tr>
-<tr><td>Terminal</td><td>Toyota</td><td>90980-09263</td><td>2mm²</td><td>No</td><td>Yazaki 7114-4022</td></tr>
-<tr><td rowspan="5">ISO-A (power)</td><td rowspan="5">8</td><td rowspan="5">Head unit</td><td rowspan="5">Aftermarket head unit</td><td>Housing</td><td>TE Connectivity</td><td>962189-1</td><td></td><td>Yes</td><td></td></tr>
-<tr><td>Housing</td><td>TE Connectivity</td><td>963120-1</td><td>secondary lock</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>927771-1</td><td>0.5–1mm²</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>929939-1</td><td>0.5–1mm²</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>929937-1</td><td>1–2.5mm²</td><td>Yes</td><td></td></tr>
-<tr><td rowspan="5">ISO-B (speaker)</td><td rowspan="5">8</td><td rowspan="5">Head unit</td><td rowspan="5">Aftermarket head unit</td><td>Housing</td><td>TE Connectivity</td><td>962191-1</td><td></td><td>Yes</td><td></td></tr>
-<tr><td>Housing</td><td>TE Connectivity</td><td>963121-1</td><td>secondary lock</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>927771-1</td><td>0.5–1mm²</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>929939-1</td><td>0.5–1mm²</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>929937-1</td><td>1–2.5mm²</td><td>Yes</td><td></td></tr>
-<tr><td rowspan="3">ISO-A (power)</td><td rowspan="3">8</td><td rowspan="3">Car harness</td><td rowspan="3">Aftermarket head unit</td><td>Housing</td><td>TE Connectivity</td><td>106455-1</td><td>black</td><td>Yes</td><td></td></tr>
-<tr><td>Housing</td><td>TE Connectivity</td><td>106455-3</td><td>grey, same keying</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>927892-1</td><td>17–20 AWG</td><td>Yes</td><td></td></tr>
-<tr><td rowspan="3">ISO-B (speaker)</td><td rowspan="3">8</td><td rowspan="3">Car harness</td><td rowspan="3">Aftermarket head unit</td><td>Housing</td><td>TE Connectivity</td><td>106455-4</td><td>brown</td><td>Yes</td><td></td></tr>
-<tr><td>Housing</td><td>TE Connectivity</td><td>106455-2</td><td>yellow, same keying</td><td>Yes</td><td></td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>927892-1</td><td>17–20 AWG</td><td>Yes</td><td></td></tr>
-</tbody>
-</table>
-
-## Ignition
-
-<table>
-<thead>
-<tr><th>Connector</th><th>Ways</th><th>Mates with</th><th>Fits</th><th>Part</th><th>Maker</th><th>Number</th><th>Size or colour</th><th>Read from a part</th><th>Same part as</th></tr>
-</thead>
-<tbody>
-<tr><td rowspan="2">Ignition coil, female</td><td rowspan="2">3</td><td rowspan="2">Ignition coil</td><td rowspan="2">660 with contact-point distributor, 3-pin coil with resistor</td><td>Housing</td><td>TE Connectivity</td><td>2-172132-2</td><td></td><td>Yes</td><td>1-172132-1 (natural)</td></tr>
-<tr><td>Terminal</td><td>TE Connectivity</td><td>170342-2</td><td>20–14 AWG</td><td>Yes</td><td></td></tr>
+<tr><td>Combination meter</td><td>K4 660</td><td>TE Connectivity 929053-1 (Shield)<br />TE Connectivity 968265-1 (Housing)</td><td>TE Connectivity 5-963715-1</td></tr>
+<tr><td rowspan="2">Combination meter A<br />16-way, female, mates with meter flex PCB<br />MN-FPC16AY-GR, 3.0 mm pitch, unsealed. Blue version is 6158-8616. 6158-0001 has its latch on the other side<br /><a href="https://prd.sws.co.jp/components/products/draw_img/61589616.pdf">Maker drawing</a></td><td rowspan="2">K2-K3 with VDO 73230E meter</td><td rowspan="2">Sumitomo 6158-9616 (gray) <em>unconfirmed</em></td><td>Sumitomo 8100-0961 (0.3–0.5mm²) <em>unconfirmed</em></td></tr>
+<tr><td>Sumitomo 8100-0960 (0.5–1.25mm²) <em>unconfirmed</em></td></tr>
+<tr><td rowspan="2">Combination meter B<br />10-way, female, mates with meter flex PCB<br />MN-FPC10AY-L, 3.0 mm pitch, unsealed<br /><a href="https://prd.sws.co.jp/components/products/draw_img/61588610.pdf">Maker drawing</a></td><td rowspan="2">K2-K3 with VDO 73230E meter</td><td rowspan="2">Sumitomo 6158-8610 (blue) <em>unconfirmed</em></td><td>Sumitomo 8100-0961 (0.3–0.5mm²) <em>unconfirmed</em></td></tr>
+<tr><td>Sumitomo 8100-0960 (0.5–1.25mm²) <em>unconfirmed</em></td></tr>
+<tr><td rowspan="3">ETR tuner<br />12-way, female, mates with head unit</td><td rowspan="3">K4 660</td><td rowspan="3">Toyota 90980-10803<br />= Tokai Rika 4F1250-000<br />= Yazaki 7283-1120</td><td>Toyota 90980-09264 (0.3–0.5mm²)<br />= Tokai Rika 4R1190-000<br />= Yazaki 7116-4020</td></tr>
+<tr><td>Toyota 90980-09265 (0.5–1.25mm²)<br />= Tokai Rika 4R1191-000<br />= Yazaki 7116-4021</td></tr>
+<tr><td>Toyota 90980-09266 (2mm²)<br />= Tokai Rika 4R1192-000<br />= Yazaki 7116-4022</td></tr>
+<tr><td rowspan="3">ETR tuner<br />12-way, male, mates with car harness</td><td rowspan="3">K4 660</td><td rowspan="3">Toyota 90980-10802<br />= Tokai Rika 4G1260-000<br />= Yazaki 7282-1120</td><td>Toyota 90980-09261 (0.3–0.5mm²)<br />= Tokai Rika 4R2140-000<br />= Yazaki 7114-4020</td></tr>
+<tr><td>Toyota 90980-09262 (0.5–1.25mm²)<br />= Tokai Rika 4R2141-000<br />= Yazaki 7114-4021</td></tr>
+<tr><td>Toyota 90980-09263 (2mm²)<br />= Tokai Rika 4R2142-000<br />= Yazaki 7114-4022</td></tr>
+<tr><td rowspan="3">Radio<br />10-way, female, mates with head unit</td><td rowspan="3">K3; K1-K2 unconfirmed</td><td rowspan="3">Toyota 90980-10997<br />= Sumitomo 6098-4674<br />= Tokai Rika 4F1060-0000</td><td>Toyota 90980-09264 (0.3–0.5mm²) <em>unconfirmed</em><br />= Sumitomo 8240-4882<br />= Yazaki 7116-4020</td></tr>
+<tr><td>Toyota 90980-09265 (0.5–1.25mm²) <em>unconfirmed</em><br />= Sumitomo 8240-4892<br />= Yazaki 7116-4021</td></tr>
+<tr><td>Toyota 90980-09266 (2mm²) <em>unconfirmed</em><br />= Sumitomo 8240-4942<br />= Yazaki 7116-4022</td></tr>
+<tr><td rowspan="3">Radio<br />6-way, female, mates with head unit</td><td rowspan="3">K3; K1-K2 unconfirmed</td><td rowspan="3">Toyota 90980-10996<br />= Sumitomo 6098-4673<br />= Tokai Rika 4F0670-0000<br />= Yazaki 7283-1261</td><td>Toyota 90980-09264 (0.3–0.5mm²) <em>unconfirmed</em><br />= Sumitomo 8240-4882<br />= Yazaki 7116-4020</td></tr>
+<tr><td>Toyota 90980-09265 (0.5–1.25mm²) <em>unconfirmed</em><br />= Sumitomo 8240-4892<br />= Yazaki 7116-4021</td></tr>
+<tr><td>Toyota 90980-09266 (2mm²) <em>unconfirmed</em><br />= Sumitomo 8240-4942<br />= Yazaki 7116-4022</td></tr>
+<tr><td rowspan="3">Radio<br />10-way, male, mates with car harness</td><td rowspan="3">K3; K1-K2 unconfirmed</td><td rowspan="3">Tokai Rika 4G6020-0000</td><td>Toyota 90980-09261 (0.3–0.5mm²) <em>unconfirmed</em><br />= Yazaki 7114-4020</td></tr>
+<tr><td>Toyota 90980-09262 (0.5–1.25mm²) <em>unconfirmed</em><br />= Yazaki 7114-4021</td></tr>
+<tr><td>Toyota 90980-09263 (2mm²) <em>unconfirmed</em><br />= Yazaki 7114-4022</td></tr>
+<tr><td rowspan="3">Radio<br />6-way, male, mates with car harness</td><td rowspan="3">K3; K1-K2 unconfirmed</td><td rowspan="3">Yazaki 7282-1261</td><td>Toyota 90980-09261 (0.3–0.5mm²) <em>unconfirmed</em><br />= Yazaki 7114-4020</td></tr>
+<tr><td>Toyota 90980-09262 (0.5–1.25mm²) <em>unconfirmed</em><br />= Yazaki 7114-4021</td></tr>
+<tr><td>Toyota 90980-09263 (2mm²) <em>unconfirmed</em><br />= Yazaki 7114-4022</td></tr>
+<tr><td rowspan="3">ISO-A (power)<br />8-way, mates with head unit</td><td rowspan="3">Aftermarket head unit</td><td rowspan="3">TE Connectivity 962189-1<br />TE Connectivity 963120-1 (secondary lock)</td><td>TE Connectivity 927771-1 (0.5–1mm²)</td></tr>
+<tr><td>TE Connectivity 929939-1 (0.5–1mm²)</td></tr>
+<tr><td>TE Connectivity 929937-1 (1–2.5mm²)</td></tr>
+<tr><td rowspan="3">ISO-B (speaker)<br />8-way, mates with head unit</td><td rowspan="3">Aftermarket head unit</td><td rowspan="3">TE Connectivity 962191-1<br />TE Connectivity 963121-1 (secondary lock)</td><td>TE Connectivity 927771-1 (0.5–1mm²)</td></tr>
+<tr><td>TE Connectivity 929939-1 (0.5–1mm²)</td></tr>
+<tr><td>TE Connectivity 929937-1 (1–2.5mm²)</td></tr>
+<tr><td>ISO-A (power)<br />8-way, mates with car harness</td><td>Aftermarket head unit</td><td>TE Connectivity 106455-1 (black)<br />TE Connectivity 106455-3 (grey, same keying)</td><td>TE Connectivity 927892-1 (17–20 AWG)</td></tr>
+<tr><td>ISO-B (speaker)<br />8-way, mates with car harness</td><td>Aftermarket head unit</td><td>TE Connectivity 106455-4 (brown)<br />TE Connectivity 106455-2 (yellow, same keying)</td><td>TE Connectivity 927892-1 (17–20 AWG)</td></tr>
+<tr><td>Ignition coil<br />3-way, female, mates with ignition coil</td><td>660 with contact-point distributor, 3-pin coil with resistor</td><td>TE Connectivity 2-172132-2<br />= 1-172132-1 (natural)</td><td>TE Connectivity 170342-2 (20–14 AWG)</td></tr>
 </tbody>
 </table>
 
