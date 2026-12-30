@@ -1400,7 +1400,7 @@ Unit: mm
 <tr><td colspan="2" rowspan="5">Reference<br />Piston outer diameter</td><td>STD</td><td>66.555 - 66.585 mm</td></tr>
 <tr><td>O/S 0.25</td><td>66.805 - 66.835 mm</td></tr>
 <tr><td>O/S 0.50</td><td>67.055 - 67.085 mm</td></tr>
-<tr><td>O/S 0.75</td><td>67.305 - 67.355 mm</td></tr>
+<tr><td>O/S 0.75</td><td>67.305 - 67.355<!-- sic --> mm</td></tr>
 <tr><td>O/S 1.00</td><td>67.555 - 67.585 mm</td></tr>
 <tr><td colspan="3">NOTE:<br />The boring and/or honing operation should be carries<!-- sic --> out in accordance with the size of the replacement piston.</td><td></td></tr>
 <tr><td rowspan="4">Piston ring groove-to-piston ring side clearance</td><td rowspan="2">STD</td><td>No. 1</td><td>0.03 - 0.07 mm</td></tr>

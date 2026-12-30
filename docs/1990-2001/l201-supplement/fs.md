@@ -1,7 +1,7 @@
 ---
 title: "Front Axle & Suspension"
 sidebar_position: 13
-description: "Checks and Adjustments of Front Wheel Alignment, Checks and Adjustments of Front Wheel Alignment"
+description: "Checks and Adjustments of Front Wheel Alignment"
 ---
 
 <a id="fs-2"></a>
