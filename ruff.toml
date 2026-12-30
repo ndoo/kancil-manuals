@@ -3,7 +3,3 @@ target-version = "py312"
 
 [lint]
 select = ["E", "F", "I", "B", "UP", "RUF"]
-
-[lint.per-file-ignores]
-# These scripts extend sys.path before importing their sibling modules.
-"tools/transcribe/*.py" = ["E402"]
