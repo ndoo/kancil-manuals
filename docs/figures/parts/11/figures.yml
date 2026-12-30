@@ -10,12 +10,18 @@
 - id: 113-1104-10
   kind: figure
   file: figures/parts/11/113-1104-10.png
+- id: 113-1104-12
+  kind: figure
+  file: figures/parts/11/113-1104-12.png
 - id: 113-1105-02
   kind: figure
   file: figures/parts/11/113-1105-02.png
 - id: 113-1106-01
   kind: figure
   file: figures/parts/11/113-1106-01.png
+- id: 113-1106-10
+  kind: figure
+  file: figures/parts/11/113-1106-10.png
 - id: 113-1107-10
   kind: figure
   file: figures/parts/11/113-1107-10.png

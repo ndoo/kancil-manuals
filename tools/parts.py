@@ -163,6 +163,7 @@ def _size(f: dict) -> str:
 def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     """Generated pages, keyed by file name under docs/parts/."""
     sources = {s["source_id"]: s for s in tables["sources"]}
+    order = {s["source_id"]: n for n, s in enumerate(tables["sources"])}
     figures = {f["figure_id"]: f for f in tables["figures"]}
     for f in tables["figures"]:
         f["label"] = sources[f["source_id"]]["model"] or f["source_id"]
@@ -226,7 +227,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     names = {g["group"]: g["name"] for g in tables["groups"]}
     index = {key: [] for key in SECTIONS}
     for group, members in sorted(groups.items()):
-        members.sort(key=lambda f: (f["fig_no"], sources[f["source_id"]]["kind"], f["label"]))
+        members.sort(key=lambda f: (f["fig_no"], sources[f["source_id"]]["kind"], order[f["source_id"]]))
         sections = []
         for f in members:
             source = sources[f["source_id"]]
@@ -252,12 +253,13 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
                 if foreign == len(mine):
                     text = (
                         "The Asia-market catalogue lists none of this figure's rows under "
-                        f"Fig. {f['fig_no']}, so every row may be European specification."
+                        f"Fig. {f['fig_no']}, so every row may be specific to the {source['market']} market."
                     )
                 else:
                     text = (
                         f"{foreign} of the {len(mine)} rows are absent from the Asia-market catalogue's "
-                        f"Fig. {f['fig_no']} and may be European specification. The Notes column marks them."
+                        f"Fig. {f['fig_no']} and may be specific to the {source['market']} market. "
+                        "The Notes column marks them."
                     )
                 lines += [
                     "",

@@ -27,6 +27,32 @@ Applies to `(9003-9501) RHD`.
 |  | 90042-41069 |  | 1 |  |  |  |
 |  | 91616-40630 | Bolt, M6 x 30, 4T | 2 |  |  |  |
 
+<a id="fig-78-01-amayama-jdm"></a>
+
+## Fig. 78-01 Accelerator Link (660 Five-Speed)
+
+Applies to `(9003-9501) RHD`.
+
+![113-7801-10](../../figures/parts/78/113-7801-10.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 62 | 90044-64466 | Clamp | 1 | 08.1992 - 01.1995 |  |  |
+| 35 | 78180-87216 | Cable assy, accelerator | 1 | 03.1990 - 01.1995 |  | Superseded by 78180-87234 |
+| 20 | 78122-87210 | Pedal, accelerator | 1 | 11.1990 - 01.1995 |  |  |
+| 26 | 90045-08291 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
+| 25 | 78124-87212 | Bracket, accelerator pedal support | 1 | 11.1990 - 01.1995 |  |  |
+| 57 | 96160-00800 | Ring, e | 1 | 03.1990 - 01.1995 |  | OD 16 ID 8 T 0.8 |
+|  | 93219-13005 | Screw | 1 |  |  |  |
+|  | 90042-41069 |  | 1 |  |  |  |
+|  | 91616-40630 | Bolt, M6 x 30, 4T | 2 |  |  |  |
+
 <a id="fig-78-01-amayama-eur"></a>
 
 ## Fig. 78-01 Accelerator Link (850 Five-Speed)
@@ -37,7 +63,7 @@ Applies to `(9003-9501) RHD`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 9 rows are absent from the Asia-market catalogue's Fig. 78-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 9 rows are absent from the Asia-market catalogue's Fig. 78-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -56,4 +82,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [78-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7801).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [78-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7801).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [78-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7801).

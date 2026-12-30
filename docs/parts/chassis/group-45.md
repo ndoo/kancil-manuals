@@ -79,6 +79,81 @@ Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9501) 2WS`.
 |  | 91611-61025 | Bolt, M10 x 25, 6T | 4 | (9003-9501) 2WS |  | (2WD); Printed 2 times |
 |  | 90041-70277 | Nut(for steering rack guide spring cap) | 1 | (9003-9501) 2WS |  |  |
 
+<a id="fig-45-01-amayama-jdm"></a>
+
+## Fig. 45-01 Steering Column & Gear Housing (660 Five-Speed)
+
+Applies to `(9208-9501) L2#`.
+
+![113-4501-21](../../figures/parts/45/113-4501-21.png)
+
+![113-4501-38](../../figures/parts/45/113-4501-38.png)
+
+![113-4501-41](../../figures/parts/45/113-4501-41.png)
+
+![113-4501-51](../../figures/parts/45/113-4501-51.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 10 of the 52 rows are absent from the Asia-market catalogue's Fig. 45-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 157 | 45286-87215-130 | Cover, steering column, upper | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 157 | 45286-87215-010 | Cover, steering column, upper | 1 | 08.1993 - 01.1995 |  | black (R263); Superseded by 45286-87215-130 |
+| 158 | 45287-87216-130 | Cover, steering column, lower | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 45287-87216-010 |
+| 158 | 45287-87216-010 | Cover, steering column, lower | 1 | 08.1993 - 01.1995 |  | black(R263) steering lock with |
+| 14 | 45020-87212 | Bracket assy, steering column upper w/switch | 1 | 08.1992 - 01.1995 |  | key-removal-forgotten prevention switch.steering lock with; Not in the Asia-market figure |
+| 22 | 45205-87235 | Tube sub-assy, steering column | 1 | 08.1992 - 01.1995 |  |  |
+| 109 | 45897-87601 | Bolt, steering lock set | 2 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
+| 109 | 45897-87602 | Bolt, steering lock set | 2 | 11.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 47 | 45281-87203 | Housing, steering column | 1 | 03.1990 - 01.1995 |  |  |
+| 51 | 45636-87201 | Protector, flexible joint | 1 | 08.1992 - 01.1995 |  |  |
+| 19 | 45202-87219 | Shaft sub-assy, steering main | 1 | 08.1991 - 05.1993 |  | Superseded by 45202-87226 |
+| 19 | 45202-87223 | Shaft sub-assy, steering main | 1 | 06.1993 - 01.1995 |  | Superseded by 45202-87226 |
+| 241 | 45028-87201 | Cover, main shaft lower dust | 1 | 08.1992 - 01.1995 |  |  |
+| 153 | 90045-64298 | Shim (for main shaft) | 33 | 08.1991 - 06.1993 |  | T 0.1 |
+| 153 | 90045-64299 | Shim (for main shaft) | 33 | 08.1991 - 06.1993 |  | T 0.2 |
+| 253 | 90043-63123 | Bearing, radial ball | 1 | 08.1991 - 01.1995 |  | NSK(OD 40,ID 17, S 12) |
+| 213 | 45817-87201 | Stopper sub-assy, steering shaft thrust | 1 | 08.1991 - 01.1995 |  |  |
+| 222 | 96150-01700 | Ring, snap | 1 | 08.1991 - 06.1993 |  | OD 19 ID 15.7 T 1 |
+| 255 | 90045-21056 | Ring, hole snap | 1 | 08.1991 - 01.1995 |  | ID 39.5 ,T 0.8 |
+| 37 | 45253-87201 | Cover, steering column hole | 1 | 05.1991 - 01.1995 |  |  |
+| 38 | 45254-87208 | Shield, steering column hole cover | 1 | 05.1991 - 01.1995 |  |  |
+| 133 | 45230-87210 | Joint assy, steering shaft universal | 1 | 03.1991 - 01.1995 |  |  |
+| 180 | 45290-87202 | Joint, steering shaft | 1 | 10.1991 - 09.1994 |  | Superseded by 45290-87205 |
+| 180 | 45290-87203 | Joint, steering shaft | 1 | 10.1994 - 01.1995 |  | Not in the Asia-market figure; Superseded by 45290-87205 |
+| *1 | 90041-19718 |  | 3 |  |  |  |
+|  | 93540-14016 | Screw | 2 |  |  |  |
+|  | 93540-54020 | Screw | 4 |  |  |  |
+|  | 93540-56012 | Screw | 2 |  |  |  |
+|  | 91656-60828 | Bolt, M8 x 28, 6T | 5 |  |  | Printed 2 times |
+|  | 91656-40618 | Bolt, M6 x 18, 4T | 4 |  |  |  |
+|  | 90042-01451 | Washer, plate(for steering main shaft) |  |  |  |  |
+|  | 90042-01478 |  |  |  |  | チルト(GRAN); Not in the Asia-market figure |
+|  | 90041-79139 |  |  |  |  | チルト(GRAN); Not in the Asia-market figure |
+|  | 94512-01000 | Washer, spring |  |  |  | チルト(GRAN); Not in the Asia-market figure |
+|  | 91511-61016 | Bolt, M10 x 16, 6T |  |  |  | チルト(GRAN); Not in the Asia-market figure |
+|  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | チルト(GRAN); Not in the Asia-market figure |
+| *1 | 93540-56012 | Screw | 2 |  |  | SEPARATED COLUMN |
+| *2 | 91656-40618 | Bolt, M6 x 18, 4T | 4 |  |  | SEPARATED COLUMN |
+| *3 | 90041-19718 |  | 3 |  |  | SEPARATED COLUMN |
+| *4 | 90042-01451 | Washer, plate(for steering main shaft) |  |  |  | SEPARATED COLUMN |
+| *5 | 91656-60828 | Bolt, M8 x 28, 6T | 4 |  |  | SEPARATED COLUMN |
+| *6 | 93540-14016 | Screw | 2 |  |  | SEPARATED COLUMN (L/AIR BAG) |
+| *7 | 93540-54020 | Screw | 2 |  |  | SEPARATED COLUMN |
+| *A | 90041-71008 |  | 4 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+| *B | 95381-02525 | Pin | 4 |  |  | Read from the drawing alone; Printed 2 times |
+|  | 94125-41200 | Nut, M12, 4T |  |  |  | Read from the drawing alone; Printed 2 times |
+|  | 91611-61025 | Bolt, M10 x 25, 6T | 4 |  |  | (2WD); Read from the drawing alone; Printed 2 times |
+|  | 90041-19746 |  | 4 |  |  | (4WD); Read from the drawing alone; Printed 2 times |
+|  | 90041-70277 | Nut(for steering rack guide spring cap) |  |  |  | Read from the drawing alone |
+| *C | 91611-61025 | Bolt, M10 x 25, 6T | 4 |  |  | (2WD); Read from the drawing alone |
+| *C | 90041-19746 |  | 4 |  |  | (4WD); Read from the drawing alone |
+|  | 94115-41200 | Nut, M12, 4T |  |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+
 <a id="fig-45-01-amayama-eur"></a>
 
 ## Fig. 45-01 Steering Column & Gear Housing (850 Five-Speed)
@@ -93,7 +168,7 @@ Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9208-9501) L2#; (900
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 40 rows are absent from the Asia-market catalogue's Fig. 45-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 40 rows are absent from the Asia-market catalogue's Fig. 45-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -198,6 +273,71 @@ Applies to `(9003-9501) L2# 2本 スポーク 2SPOKES; (9003-9501 ) L2# 3 SPOKES
 | *G | 90041-79116 |  | 1 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
 | *H | 90041-68025 |  | 2 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
 
+<a id="fig-45-04-amayama-jdm"></a>
+
+## Fig. 45-04 Steering Wheel (660 Five-Speed)
+
+Applies to `(9003-9501) L2# 2本 スポーク 2SPOKES; (9003-9501 ) L2# 3 SPOKES W/O DAMPER; (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD`.
+
+![113-4504-10](../../figures/parts/45/113-4504-10.png)
+
+![113-4504-20](../../figures/parts/45/113-4504-20.png)
+
+![113-4504-40](../../figures/parts/45/113-4504-40.png)
+
+![113-4504-50](../../figures/parts/45/113-4504-50.png)
+
+![113-4504-60](../../figures/parts/45/113-4504-60.png)
+
+![113-4504-70](../../figures/parts/45/113-4504-70.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 10 of the 38 rows are absent from the Asia-market catalogue's Fig. 45-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 45104-87230-030 | Pad sub-assy, steering wheel | 1 | 08.1992 - 07.1993 |  | gray-(RS20);urethane steering wheel; Not in the Asia-market figure |
+| 13 | 45105-87213-130 | Pad sub-assy, steering wheel | 1 | 08.1992 - 07.1993 |  | gray-(RS20) with pad; Not in the Asia-market figure; Superseded by 45105-87215-130 |
+| 13 | 45104-87230-030 | Pad sub-assy, steering wheel | 1 | 11.1992 - 07.1993 |  | gray-(RS20);limited edition car pit limited(D1); Not in the Asia-market figure |
+| 13 | 45104-87214-010 | Pad sub-assy, steering wheel | 1 | 08.1993 - 01.1995 |  | black (R263);limited edition car pit limited(D1); black (R263);urethane steering wheel |
+| 13 | 45105-87215-010 | Pad sub-assy, steering wheel | 1 | 08.1993 - 01.1995 |  | black (R263); Superseded by 45105-87215-130 |
+| 15 | 45100-87243-130 | Wheel assy, steering | 1 | 08.1992 - 07.1993 |  | gray-(RS20)P.P handle2sport-section; Not in the Asia-market figure; Superseded by 45100-87247-130 |
+| 15 | 45100-87272-030 | Wheel assy, steering | 1 | 08.1992 - 07.1993 |  | gray-(RS20);urethane steering wheel; Not in the Asia-market figure |
+| 15 | 45100-87272-030 | Wheel assy, steering | 1 | 11.1992 - 07.1993 |  | gray-(RS20);limited edition car pit limited(D1); Not in the Asia-market figure |
+| 15 | 45100-87246-010 | Wheel assy, steering | 1 | 08.1993 - 01.1995 |  | black(R263)3sport-section o-ornament D ma-section;limited edition car pit limited(D1); black(R263)3sport-section o-ornament D ma-section;urethane steering wheel |
+| 15 | 45100-87247-010 | Wheel assy, steering | 1 | 08.1993 - 01.1995 |  | black(R263)2sport-section; Superseded by 45100-87247-130 |
+| 15 | 45100-87246-010 | Wheel assy, steering | 1 | 10.1993 - 01.1995 |  | black(R263)3sport-section o-ornament D ma-section;mirapico(F1),PICO-EX |
+|  | 90041-70014 | Nut, steering wheel set | 1 | (9003-9501) L2# 2本 スポーク 2SPOKES |  |  |
+|  | 94511-01200 | Washer | 1 | (9003-9501) L2# 2本 スポーク 2SPOKES |  |  |
+|  | 90041-79116 |  | 1 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
+| *A | 90041-60066 |  | 1 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
+| *B | 90041-50104 |  | 3 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  |  |
+| *C | 90042-02080 |  | 3 | (9003-9501 ) L2# 3 SPOKES W/O DAMPER |  | ( -9207) |
+|  | 90041-79116 |  | 3 |  |  | Read from the drawing alone; Printed 3 times |
+| *A | 90041-60066 |  | 1 |  |  | Read from the drawing alone |
+| *B | 90041-50104 |  | 3 |  |  | Read from the drawing alone |
+| *C | 90042-02080 |  | 3 |  |  | (-9207); Read from the drawing alone |
+| *D | 94120-40600 | Nut, M6, 4T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *E | 94511-00600 | Washer, lock, no.2 | 2 |  |  | Read from the drawing alone |
+| *A | 94511-00600 | Washer, lock, no.2 | 2 |  |  | Read from the drawing alone |
+| *B | 94110-40600 | Nut, M6, 4T | 2 |  |  | Read from the drawing alone |
+| *C | 90041-50104 |  | 4 |  |  | Read from the drawing alone |
+| *D | 90041-60066 |  | 1 |  |  | Read from the drawing alone |
+| *E | 90042-02075 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *A | 94511-00600 | Washer, lock, no.2 | 2 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  | (W／ダンパ) |
+| *B | 94110-40600 | Nut, M6, 4T | 2 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  | (W／ダンパ) |
+| *C | 90041-68081 |  | 2 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *D | 90041-50105 |  | 2 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *E | 90041-50098 |  | 1 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *F | 90041-50099 |  | 4 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *G | 90041-79116 |  | 1 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+| *H | 90041-68025 |  | 2 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+|  | 90041-59383 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90041-68082 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+
 <a id="fig-45-04-amayama-eur"></a>
 
 ## Fig. 45-04 Steering Wheel (850 Five-Speed)
@@ -249,4 +389,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [45-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4501), [45-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4504).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [45-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4501), [45-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4504).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [45-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4501), [45-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4504).

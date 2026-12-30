@@ -33,6 +33,39 @@ Applies to `(9003-9501) L2#··MTM`.
 |  | 90042-54075 |  | 1 |  |  | (NTBO) |
 |  | 91611-60816 | Bolt, M8 x 16, 6T | 6 |  |  |  |
 
+<a id="fig-31-01-amayama-jdm"></a>
+
+## Fig. 31-01 Clutch & Release Fork (660 Five-Speed)
+
+Applies to `(9003-9501) L2#··MTM`.
+
+![113-3101-10](../../figures/parts/31/113-3101-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 2 of the 16 rows are absent from the Asia-market catalogue's Fig. 31-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 17 | 31302-87206 | Lever sub-assy, clutch release fork | 1 | 03.1990 - 08.1992 |  | Superseded by 31302-87212 |
+| 17 | 31302-87206 | Lever sub-assy, clutch release fork | 1 | 08.1992 - 01.1995 |  | L200,210..5F..(PIT,MO,Q,J4WD,PF6); Superseded by 31302-87212 |
+| 17 | 31302-87212 | Lever sub-assy, clutch release fork | 1 | 08.1994 - 01.1995 |  | L200,210..MTM..PF8; Not in the Asia-market figure |
+| 35 | 31223-87203 | Yoke, clutch release lever | 1 | 03.1990 - 01.1995 |  | lock pin for hole included |
+| 21 | 90043-86023 | Bush, no.1 | 1 | 03.1990 - 01.1995 |  | OD 17.3 W/cutout |
+| 19 | 90045-08193 | Spring, torsion (for clutch release lever) | 1 | 03.1990 - 01.1995 |  | L 29 |
+| 23 | 90043-86024 | Bush, no.2 | 1 | 03.1990 - 01.1995 |  | OD 17.0 |
+| 45 | 31230-87280 | Hub sub-assy, clutch release bearing | 1 | 03.1990 - 01.1995 |  |  |
+| 27 | 31210-87512 | Cover assy, clutch | 1 | 03.1990 - 12.1994 |  | aisin ma-section grease-n; Superseded by 31210-87526 |
+| 27 | 31210-87229 | Cover assy, clutch | 1 | 02.1992 - 01.1995 |  | DAIKIN; Superseded by 31210-87523 |
+| 27 | 31210-87234 | Cover assy, clutch | 1 | 12.1994 - 01.1995 |  | AISIN/-87234 stamp mark included; Not in the Asia-market figure; Superseded by 31210-87526 |
+| 51 | 31232-87203 | Clip or spring, release bearing hub | 1 | 08.1991 - 01.1995 |  | S 46 |
+| 59 | 31250-87247 | Disc assy, clutch | 1 | 08.1991 - 01.1995 |  | AISIN |
+| 59 | 31250-87248 | Disc assy, clutch | 1 | 02.1992 - 01.1995 |  | DAIKIN; Superseded by 31250-87259 |
+|  | 90042-54075 |  | 1 |  |  | (NTBO) |
+|  | 91611-60816 | Bolt, M8 x 16, 6T | 6 |  |  |  |
+
 <a id="fig-31-01-amayama-eur"></a>
 
 ## Fig. 31-01 Clutch & Release Fork (850 Five-Speed)
@@ -94,6 +127,41 @@ Applies to `(9003-9501) MTM`.
 |  | 94110-40800 | Nut, M8, 4T | 2 |  |  | Printed 2 times |
 |  | 91611-40830 | Bolt, M8 x 30, 4T | 2 |  |  |  |
 
+<a id="fig-31-02-amayama-jdm"></a>
+
+## Fig. 31-02 Clutch Pedal (660 Five-Speed)
+
+Applies to `(9003-9501) MTM`.
+
+![113-3102-01](../../figures/parts/31/113-3102-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 18 rows are absent from the Asia-market catalogue's Fig. 31-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 33 | 31340-87225 | Cable assy, clutch release | 1 | 03.1990 - 01.1995 |  |  |
+| 28 | 90043-85103 | Bush | 1 | 03.1990 - 01.1995 |  | OD 36 ID 13 L 20 |
+| 43 | 31304-87212 | Bracket, clutch cable | 1 | 08.1992 - 07.1994 |  | Superseded by 31304-87216 |
+| 43 | 31304-87216 | Bracket, clutch cable | 1 | 08.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 45 | 31342-87205 | Holder, clutch cable inner | 1 | 03.1990 - 01.1995 |  |  |
+| 58 | 31341-87212 | Bracket, clutch cable, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 13 | 90045-08311 | Spring (for clutch pedal) | 1 | 08.1990 - 01.1995 |  |  |
+| 17 | 90045-40127 | Cushion (for clutch pedal) | 1 | 03.1990 - 01.1995 |  | OD 18,L 17 |
+| 15 | 90043-86070 | Bush (for clutch pedal) | 2 | 03.1990 - 01.1995 |  | OD 19 ID 13 L 12 |
+| 65 | 96160-01000 | Ring, e | 1 | 03.1990 - 01.1995 |  | OD 20 ID 10 |
+| 11 | 31301-87218 | Pedal sub-assy, clutch | 1 | 03.1990 - 01.1995 |  |  |
+| 27 | 31321-87204 | Pad, clutch pedal | 1 | 03.1990 - 01.1995 |  | 45*61.5 BLACK |
+|  | 94180-40600 | Retainer, roof window hinge, M6, 4T | 1 |  |  |  |
+|  | 90042-01534 |  | 1 |  |  |  |
+|  | 91112-41030 | Bolt(for clutch pedal stopper), M10 x 30, 4T | 1 |  |  |  |
+|  | 94120-41000 | Nut, M10, 4T | 2 |  |  | Printed 2 times |
+|  | 94110-40800 | Nut, M8, 4T | 2 |  |  | Printed 2 times |
+|  | 91611-40830 | Bolt, M8 x 30, 4T | 2 |  |  |  |
+
 <a id="fig-31-02-amayama-eur"></a>
 
 ## Fig. 31-02 Clutch Pedal (850 Five-Speed)
@@ -131,4 +199,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [31-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3101), [31-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3102).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [31-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/3101), [31-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/3102).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [31-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3101), [31-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3102).

@@ -57,6 +57,81 @@ Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105); (92
 |  | 90041-89026 | Clamp | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-59306 | Screw | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 
+<a id="fig-52-01-amayama-jdm"></a>
+
+## Fig. 52-01 Front Bumper (660 Five-Speed)
+
+Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105); (9208-9501) L2#-(TRXX,RV4)`.
+
+![113-5201-10](../../figures/parts/52/113-5201-10.png)
+
+![113-5201-20](../../figures/parts/52/113-5201-20.png)
+
+![113-5201-30](../../figures/parts/52/113-5201-30.png)
+
+![113-5201-31](../../figures/parts/52/113-5201-31.png)
+
+![113-5201-32](../../figures/parts/52/113-5201-32.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 11 of the 50 rows are absent from the Asia-market catalogue's Fig. 52-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 63 | 53201-87205 | Plate-to sub assembly, radiator-terminal cover- | 1 | 08.1992 - 01.1995 |  | cold-region specification for; Not in the Asia-market figure |
+| 60 | 53155-87204 | Seal, radiator grille | 1 | 08.1992 - 01.1995 |  | cold-region specification for+TRXX paint &; Not in the Asia-market figure |
+| 72 | 90044-68198 | Clip | 4 | 03.1990 - 08.1992 |  | Superseded by 90044-68225 |
+| 72 | 90044-68225 | Clip | 4 | 08.1992 - 01.1995 |  | L 37 black |
+| 52 | 52543-87204 | Seal, front bumper | 1 | 08.1992 - 01.1995 |  | cold-region specification for; Not in the Asia-market figure |
+| 52 | 52543-87205 | Seal, front bumper | 1 | 08.1992 - 01.1995 |  | cold-region specification for+TRXX paint &; Not in the Asia-market figure |
+| 68 | 52119-87226-040 | Cover, front bumper | 1 | 08.1992 - 07.1993 |  | blue-mica (B23)､replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-070 | Cover, front bumper | 1 | 08.1992 - 07.1993 |  | grease-mica (G14) standard bumper､replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-020 | Cover, front bumper | 1 | 08.1992 - 08.1994 |  | red (R14) standard bumper､replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-030 | Cover, front bumper | 1 | 08.1992 - 08.1994 |  | silver-M (S12)standard bumper､replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-010 | Cover, front bumper | 1 | 08.1992 - 01.1995 |  | black (6A5) standard bumper､replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-080 | Cover, front bumper | 1 | 08.1992 - 01.1995 |  | white (W09)､replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-170 | Cover, front bumper | 1 | 08.1993 - 08.1994 |  | grease-mica(G14)standard bumper,replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-140 | Cover, front bumper | 1 | 08.1993 - 01.1995 |  | blue-mica(B23)standard bumper,replace with cleaning; Superseded by 52119-87226-100 |
+| 68 | 52119-87223-030 | Cover, front bumper | 1 | 09.1993 - 01.1995 |  | damper-section gray- (insertion fit);standard-door(special vehicle) |
+| 68 | 52119-87226-020 | Cover, front bumper | 1 | 10.1993 - 08.1994 |  | red (R14) standard bumper､replace with cleaning;mirapico(F1),PICO-EX; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-010 | Cover, front bumper | 1 | 10.1993 - 01.1995 |  | black (6A5) standard bumper､replace with cleaning;mirapico(F1),PICO-EX; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-080 | Cover, front bumper | 1 | 10.1993 - 01.1995 |  | white (W09)､replace with cleaning;mirapico(F1),PICO-EX; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-140 | Cover, front bumper | 1 | 10.1993 - 01.1995 |  | blue-mica(B23)standard bumper,replace with cleaning;mirapico(F1),PICO-EX; Superseded by 52119-87226-100 |
+| 68 | 52119-87226-120 | Cover, front bumper | 1 | 12.1993 - 08.1994 |  | red mica(3H1)standard bumper,replace with cleaning;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 52119-87226-100 |
+| *A | 90041-79134 | Nut | 2 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105) |  |  |
+| *B | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 3 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105) |  |  |
+| *C | 90041-83027 |  | 2 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105) |  |  |
+|  | 90041-83023 |  | 16 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105) |  | Printed 3 times |
+|  | 90041-89026 | Clamp | 2 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105) |  |  |
+|  | 90041-59306 | Screw | 2 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105) |  |  |
+|  | 90041-83023 |  | 26 |  |  | Printed 4 times |
+|  | 91661-40620 | Bolt, M6 x 20, 4T | 8 |  |  | Read from the drawing alone; Printed 4 times; Not in the Asia-market figure |
+|  | 90041-89026 | Clamp | 6 |  |  | Printed 3 times |
+|  | 90041-59306 | Screw | 6 |  |  | Printed 3 times |
+| *A | 90041-79134 | Nut | 5 |  |  | Printed 3 times |
+| *B | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 4 |  |  | Printed 2 times |
+| *C | 90041-83027 |  | 2 |  |  |  |
+| *A | 90041-79134 | Nut | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+| *B | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+| *C | 90041-89059 |  | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+| *D | 93560-15020 | Screw | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+|  | 90041-83023 |  | 16 | (9208-9501) L2#-(TRXX,RV4) |  | Printed 3 times |
+|  | 90041-89026 | Clamp | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+|  | 90041-59306 | Screw | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+| *C | 90041-89059 |  | 3 |  |  | Read from the drawing alone; Printed 2 times |
+| *D | 93560-15020 | Screw | 1 |  |  | Read from the drawing alone |
+| *B | 90041-83027 |  | 2 |  |  |  |
+| *D | 91661-40616 | Bolt, M6 x 16, 4T | 7 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *E | 90041-19462 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *F | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 3 |  |  |  |
+| *H | 93560-55020 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *J | 90041-83023 |  |  |  |  |  |
+| *K | 90041-79111 | Nut, wing (for battery clamp bolt) | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *L | 90041-19859 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+
 <a id="fig-52-01-amayama-eur"></a>
 
 ## Fig. 52-01 Front Bumper (850 Five-Speed)
@@ -69,7 +144,7 @@ Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105); (92
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 26 rows are absent from the Asia-market catalogue's Fig. 52-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 26 rows are absent from the Asia-market catalogue's Fig. 52-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -139,6 +214,56 @@ Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105); (9208-95
 |  | 90041-19564 | Bolt | 3 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-59306 | Screw | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 
+<a id="fig-52-02-amayama-jdm"></a>
+
+## Fig. 52-02 Rear Bumper (660 Five-Speed)
+
+Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105); (9208-9501) L2#-(TRXX,RV4)`.
+
+![113-5202-10](../../figures/parts/52/113-5202-10.png)
+
+![113-5202-20](../../figures/parts/52/113-5202-20.png)
+
+![113-5202-30](../../figures/parts/52/113-5202-30.png)
+
+![113-5202-31](../../figures/parts/52/113-5202-31.png)
+
+![113-5202-32](../../figures/parts/52/113-5202-32.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 16 of the 25 rows are absent from the Asia-market catalogue's Fig. 52-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 30 | 52159-87238-010 | Cover, rear bumper | 1 | 08.1992 - 01.1995 |  | black (6A5) standard bumper,for clamp base band painted; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-020 | Cover, rear bumper | 1 | 08.1992 - 01.1995 |  | red (R14) standard bumper,for clamp base band painted; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-030 | Cover, rear bumper | 1 | 08.1992 - 01.1995 |  | silver-M (S12)standard bumper(cleaning to substitute); Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-040 | Cover, rear bumper | 1 | 08.1992 - 01.1995 |  | blue-mica (B23) standard bumper; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-070 | Cover, rear bumper | 1 | 08.1992 - 01.1995 |  | grease-mica (G14) standard bumper,for clamp base band painted; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-080 | Cover, rear bumper | 1 | 08.1992 - 01.1995 |  | white (W09) standard bumper; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87235-030 | Cover, rear bumper | 1 | 09.1993 - 01.1995 |  | damper-section gray- (insertion fit);standard-door(special vehicle); Not in the Asia-market figure |
+| 30 | 52159-87238-010 | Cover, rear bumper | 1 | 10.1993 - 01.1995 |  | black (6A5) standard bumper,for clamp base band painted;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-020 | Cover, rear bumper | 1 | 10.1993 - 01.1995 |  | red (R14) standard bumper,for clamp base band painted;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-040 | Cover, rear bumper | 1 | 10.1993 - 01.1995 |  | blue-mica (B23) standard bumper;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-080 | Cover, rear bumper | 1 | 10.1993 - 01.1995 |  | white (W09) standard bumper;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+| 30 | 52159-87238-120 | Cover, rear bumper | 1 | 12.1993 - 08.1994 |  | red mica(3H1)standard bumper,for clamp base band painted;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 52159-87235-030 |
+|  | 90041-89026 | Clamp | 2 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105) |  |  |
+|  | 90041-19564 | Bolt | 3 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105) |  |  |
+|  | 90041-59306 | Screw | 2 | (9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105) |  |  |
+|  | 90041-89026 | Clamp | 6 |  |  | Printed 3 times |
+|  | 90041-19564 | Bolt | 9 |  |  | Printed 3 times |
+|  | 91661-40620 | Bolt, M6 x 20, 4T | 8 |  |  | Read from the drawing alone; Printed 6 times; Not in the Asia-market figure |
+|  | 90041-59306 | Screw | 6 |  |  | Printed 3 times |
+|  | 90041-89026 | Clamp | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+|  | 90041-19564 | Bolt | 3 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+|  | 90041-59306 | Screw | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+|  | 90041-89059 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90041-79143 | Nut | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90041-59402 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+
 <a id="fig-52-02-amayama-eur"></a>
 
 ## Fig. 52-02 Rear Bumper (850 Five-Speed)
@@ -151,7 +276,7 @@ Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4 TR4(9003-9105); (9208-95
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 13 rows are absent from the Asia-market catalogue's Fig. 52-02 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 13 rows are absent from the Asia-market catalogue's Fig. 52-02 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -174,4 +299,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [52-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5201), [52-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5202).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [52-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5201), [52-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5202).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [52-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5201), [52-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5202).

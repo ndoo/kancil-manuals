@@ -47,6 +47,50 @@ Applies to `(9003-9501) L2#`.
 | 11 | 42638-87211 | Ornament sub-assy, wheel hub | 4 | 08.1993 - 01.1995 |  | OD 78 |
 | 11 | 42638-87212 | Ornament sub-assy, wheel hub | 4 | 08.1992 - 07.1993 |  | Superseded by 42638-87211 |
 
+<a id="fig-41-03-amayama-jdm"></a>
+
+## Fig. 41-03 Disc Wheel & Wheel Cap (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-4103-10](../../figures/parts/41/113-4103-10.png)
+
+![113-4103-30](../../figures/parts/41/113-4103-30.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 8 of the 25 rows are absent from the Asia-market catalogue's Fig. 41-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 19 | 42652-87263 | Tire, tubeless (for spare tire) | 1 | 01.1992 - 01.1995 |  | T105/90 D12 (OHTSU) |
+| 20 | 42652-87B10 | Tire, tubeless | 4 | 08.1992 - 12.1992 |  | 135SR12(YOKOHAMA); Not in the Asia-market figure |
+| 20 | 42652-87278 | Tire, tubeless | 4 | 08.1992 - 09.1994 |  | 135SR12(BS); Not in the Asia-market figure |
+| 20 | 42652-87276 | Tire, tubeless | 4 | 08.1992 - 01.1995 |  | 135SR12(OUTSU); Not in the Asia-market figure |
+| 20 | 42652-87277 | Tire, tubeless | 4 | 08.1992 - 01.1995 |  | 135SR12(TOYO); Not in the Asia-market figure |
+| 20 | 42652-87280 | Tire, tubeless | 4 | 09.1994 - 01.1995 |  | 135SR12(BS); Not in the Asia-market figure |
+| 13 | 42611-87253 | Wheel, disc (for spare tire) | 1 | 01.1992 - 01.1995 |  | T105/90 D12 spare tire dedicated; Superseded by 42611-87543 |
+| 14 | 42611-87257 | Wheel, disc (for spare tire) | 4 | 07.1991 - 01.1995 |  | ($)4.00X12switch-ru(YUNO)silver- |
+| 14 | 42611-87256 | Wheel, disc (for spare tire) | 4 | 07.1991 - 10.1992 |  | ($)4.00X12switch-ru(CHUO); Superseded by 42611-87257 |
+| 14 | 42611-87B08 | Wheel, disc (for spare tire) | 4 | 10.1992 - 01.1995 |  | ($)4.00X12switch-ru(CHUO); Superseded by 42611-87257 |
+| 14 | 42611-87B17 | Wheel, disc | 4 | 08.1993 - 01.1995 |  | black 12X4.00B switch-ru(CYUO);limited edition car pit limited(D1); Superseded by 42611-87B18 |
+| 14 | 42611-87B18 | Wheel, disc | 4 | 08.1993 - 01.1995 |  | black 12X4.00B switch-ru(YUNO);limited edition car pit limited(D1) |
+| 14 | 42611-87B17 | Wheel, disc | 4 | 10.1993 - 01.1995 |  | black 12X4.00B switch-ru(CYUO);mirapico(F1),PICO-EX; Superseded by 42611-87B18 |
+| 14 | 42611-87B18 | Wheel, disc | 4 | 10.1993 - 01.1995 |  | black 12X4.00B switch-ru(YUNO);mirapico(F1),PICO-EX |
+| 26 | 90049-11045 | Nut, hub | 16 | 07.1991 - 07.1993 |  | M12cap nut(black-unplated);aluminum 12inch(18sport-section); M12cap nut(black-unplated);aluminum 12inch(new- mesh); M12cap nut(black-unplated);aluminum 12inch(11sport-section); Not in the Asia-market figure |
+| 26 | 90049-11033 | Nut, hub | 16 | 08.1992 - 01.1995 |  | M12cap nut(white plated); Superseded by 90049-11070 |
+| 26 | 90049-11036 | Nut, hub | 16 | 08.1992 - 01.1995 |  | M12(yellow-);cap fully equipped(GRAN for) |
+| 26 | 90049-11036 | Nut, hub | 16 | 11.1992 - 01.1995 |  | M12(yellow-);limited edition car pit limited(D1) |
+| 35 | 90049-02019 | Valve | 4 | 08.1992 - 01.1995 |  | L 50 OD 19 |
+| 11 | 42638-87211 | Ornament sub-assy, wheel hub | 4 | 08.1992 - 01.1995 |  | OD 78 |
+| 11 | 42638-87215 | Ornament sub-assy, wheel hub | 4 | 08.1992 - 01.1995 |  | plating;aluminum 12inch(new- mesh); plating;aluminum 12inch(11sport-section); plating;aluminum 12inch(18sport-section); Not in the Asia-market figure; Superseded by 42638-87222 |
+| 23 | 42602-87254-030 | Cap, wheel | 4 | 08.1992 - 07.1993 |  | silver-M(Y53M);cap fully equipped(GRAN for) |
+| 23 | 42602-87251-030 | Cap, wheel | 4 | 11.1992 - 07.1993 |  | silver-M(D10M) D ma-with;limited edition car pit limited(D1); Not in the Asia-market figure |
+| 23 | 42602-87259-030 | Cap, wheel | 4 | 08.1993 - 01.1995 |  | silver-M(D10M) D ma-without bracket;limited edition car pit limited(D1) |
+| 23 | 42602-87259-030 | Cap, wheel | 4 | 10.1993 - 01.1995 |  | silver-M(D10M) D ma-without bracket;mirapico(F1),PICO-EX |
+
 <a id="fig-41-03-amayama-eur"></a>
 
 ## Fig. 41-03 Disc Wheel & Wheel Cap (850 Five-Speed)
@@ -81,4 +125,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [41-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4103).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [41-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4103).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [41-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4103).

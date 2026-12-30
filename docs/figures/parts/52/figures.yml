@@ -1,12 +1,30 @@
 - id: 113-5201-10
   kind: figure
   file: figures/parts/52/113-5201-10.png
+- id: 113-5201-20
+  kind: figure
+  file: figures/parts/52/113-5201-20.png
 - id: 113-5201-30
   kind: figure
   file: figures/parts/52/113-5201-30.png
+- id: 113-5201-31
+  kind: figure
+  file: figures/parts/52/113-5201-31.png
+- id: 113-5201-32
+  kind: figure
+  file: figures/parts/52/113-5201-32.png
 - id: 113-5202-10
   kind: figure
   file: figures/parts/52/113-5202-10.png
+- id: 113-5202-20
+  kind: figure
+  file: figures/parts/52/113-5202-20.png
 - id: 113-5202-30
   kind: figure
   file: figures/parts/52/113-5202-30.png
+- id: 113-5202-31
+  kind: figure
+  file: figures/parts/52/113-5202-31.png
+- id: 113-5202-32
+  kind: figure
+  file: figures/parts/52/113-5202-32.png

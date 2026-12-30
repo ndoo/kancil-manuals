@@ -88,6 +88,86 @@ Applies to `(9003-9501)EF# ED#`.
 |  | 90041-05015 |  | 6 |  |  | (MTM··-X4R) |
 | *1 | 90042-50152 | Pin, straight(for flywheel) | 3 |  |  |  |
 
+<a id="fig-13-01-amayama-jdm"></a>
+
+## Fig. 13-01 Crankshaft & Piston (660 Five-Speed)
+
+Applies to `(9003-9501)EF#, ED#`.
+
+![113-1301-03](../../figures/parts/13/113-1301-03.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 4 of the 63 rows are absent from the Asia-market catalogue's Fig. 13-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 20 | 13101-87219-010 | Piston sub-assy, w/pin | 3 | 03.1990 - 01.1995 |  | classification:1, SAKURA; Superseded by 13101-B2140-01 |
+| 20 | 13101-87219-020 | Piston sub-assy, w/pin | 3 | 03.1990 - 01.1995 |  | classification:2, SAKURA |
+| 20 | 13101-87219-030 | Piston sub-assy, w/pin | 3 | 03.1990 - 01.1995 |  | classification:3, SAKURA |
+| 19 | 13011-87218 | Ring set, piston | 1 | 03.1990 - 01.1995 |  | ($)STD (RIKEN) ma-section:R |
+| 19 | 13011-87219 | Ring set, piston | 1 | 03.1990 - 01.1995 |  | ($)STD (NPR) ma-section:N |
+| 28 | 13405-87211 | Flywheel sub-assy | 1 | 03.1990 - 08.1993 |  | Superseded by 13405-87227 |
+| 28 | 13405-87220 | Flywheel sub-assy | 1 | 08.1993 - 01.1995 |  | Superseded by 13405-87227 |
+| 26 | 13265-87205 | Bolt, connecting rod | 6 | 03.1990 - 01.1995 |  | below the neck L 48 |
+| 54 | 13453-87206 | Gear, flywheel ring | 1 | 03.1990 - 01.1995 |  |  |
+| 22 | 13201-87208 | Rod sub-assy, connecting | 3 | 03.1990 - 01.1995 |  | Superseded by 13201-B2030 |
+| 25 | 13202-87204 | Bearing set, connecting rod | 1 | 03.1990 - 01.1995 |  | ($)repair STD DAIDO METAL; Not in the Asia-market figure |
+| 25 | 13202-87205 | Bearing set, connecting rod | 1 | 03.1990 - 01.1995 |  | ($) repair STD TAIH0; Not in the Asia-market figure |
+| 25 | 13203-87204 | Bearing set, connecting rod | 1 | 03.1990 - 01.1995 |  | ($) U/S 0.25 DAIDO METAL; Superseded by 13204-97202 |
+| 25 | 13203-87205 | Bearing set, connecting rod | 1 | 03.1990 - 01.1995 |  | ($) U/S 0.25 TAIHO |
+| 25 | 13204-87204 | Bearing set, connecting rod | 1 | 03.1990 - 01.1995 |  | ($)U/S 0.50 DAIDO METAL; Superseded by 13205-97202 |
+| 25 | 13204-87205 | Bearing set, connecting rod | 1 | 03.1990 - 01.1995 |  | ($)U/S 0.50 TAIHO |
+| 74 | 13041-87204-010 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 1 DAIDOMETAL. yellow- T 1.486-1.490; Superseded by 13041-97202-01 |
+| 74 | 13041-87204-020 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 2 DAIDOMETAL. grease-n T 1.490-1.494; Superseded by 13041-97202-02 |
+| 74 | 13041-87204-030 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 3 DAIDOMETAL. brown T 1.494-1.498; Superseded by 13041-97202-03 |
+| 74 | 13041-87204-040 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 4 DAIDOMETAL. black T 1.498-1.502; Superseded by 13041-97202-04 |
+| 74 | 13041-87204-050 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 5 DAIDOMETAL. blue- T 1.502-1.506; Superseded by 13041-97202-05 |
+| 74 | 13041-87205-010 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 1 TAIHO. yellow- T 1.486-1.490; Superseded by 13041-97203-01 |
+| 74 | 13041-87205-020 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 2 TAIHO. grease-n T 1.490-1.494; Superseded by 13041-97203-02 |
+| 74 | 13041-87205-030 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 3 TAIHO. brown T 1.494-1.498; Superseded by 13041-97203-03 |
+| 74 | 13041-87205-040 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 4 TAIHO. black T 1.498-1.502; Superseded by 13041-97203-04 |
+| 74 | 13041-87205-050 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | ($)STD classification 5 TAIHO. blue- T 1.502-1.506; Superseded by 13041-97203-05 |
+| 34 | 13401-87209 | Crankshaft | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 11011-87201 | Washer set, crankshaft thrust | 1 | 03.1990 - 01.1995 |  | repair STD (T 1.94 from 1.99) DAIDO METAL; Superseded by 11791-87203 |
+| 11 | 11012-87201 | Washer set, crankshaft thrust | 1 | 03.1990 - 01.1995 |  | O/S 0.125 DAIDO METAL; Superseded by 11012-B8010 |
+| 11 | 11013-87201 | Washer set, crankshaft thrust | 1 | 03.1990 - 01.1995 |  | O/S 0.25 DAIDO METAL; Superseded by 11013-B2010 |
+| 63 | 13482-87203 | Flange, crankshaft timing belt pulley | 2 | 03.1990 - 01.1995 |  | OD 60 T 1.5 |
+| 62 | 13521-87202 | Pulley, crankshaft timing belt | 1 | 03.1990 - 08.1992 |  |  |
+| 62 | 13521-87203 | Pulley, crankshaft timing belt | 1 | 08.1992 - 01.1995 |  |  |
+| 58 | 13471-87222 | Pulley, crankshaft | 1 | 03.1990 - 08.1992 |  | TYPE A see illustration |
+| 58 | 13471-87213 | Pulley, crankshaft | 1 | 08.1992 - 07.1993 |  | TYPE B see illustration |
+| 58 | 13471-87224 | Pulley, crankshaft | 1 | 08.1993 - 01.1995 |  |  |
+| 73 | 11701-87206-010 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 1 TAIHO. yellow- T 1.986-1.990; Superseded by 11701-97203-01 |
+| 73 | 11701-87206-020 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 2 TAIHO. grease-n T 1.990-1.994; Superseded by 11701-97203-02 |
+| 73 | 11701-87206-030 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 3 TAIHO. brown T 1.994-1.998; Superseded by 11701-97203-03 |
+| 73 | 11701-87206-040 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 4 TAIHO. black T 1.998-2.002; Superseded by 11701-97203-04 |
+| 73 | 11701-87206-050 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 5 TAIHO. blue- T 2.002-2.006; Superseded by 11701-97203-05 |
+| 73 | 11701-87206-060 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 6 TAIHO. pink T 2.006-2.010; Superseded by 11701-97203-06 |
+| 73 | 11701-87206-070 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 7 TAIHO. pa-pull T 2.010-2.014; Superseded by 11701-97203-07 |
+| 73 | 11701-87207-010 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 1 DAIDOMETAL. yellow- T 1.986-1.990; Superseded by 11701-97204-01 |
+| 73 | 11701-87207-020 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 2 DAIDOMETAL. grease-n T 1.990-1.994; Superseded by 11701-97204-02 |
+| 73 | 11701-87207-030 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 3 DAIDOMETAL. brown T 1.994-1.998; Superseded by 11701-97204-03 |
+| 73 | 11701-87207-040 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 4 DAIDOMETAL. black T 1.998-2.002; Superseded by 11701-97204-04 |
+| 73 | 11701-87207-050 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 5 DAIDOMETAL. blue- T 2.002-2.006; Superseded by 11701-97204-05 |
+| 73 | 11701-87207-060 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 6 DAIDOMETAL. pink T 2.006-2.010; Superseded by 11701-97204-06 |
+| 73 | 11701-87207-070 | Bearing, crankshaft | 4 | 03.1990 - 01.1995 |  | ($)STD classification 7 DAIDOMETAL. pa-pull T 2.010-2.01; Superseded by 11701-97204-07 |
+| 18 | 11702-87206 | Bearing set, crankshaft | 1 | 03.1990 - 01.1995 |  | ($)repair STD TAIHO; Not in the Asia-market figure |
+| 18 | 11702-87207 | Bearing set, crankshaft | 1 | 03.1990 - 01.1995 |  | ($)repair STD DAIDO METAL; Not in the Asia-market figure |
+| 18 | 11703-87206 | Bearing set, crankshaft | 1 | 03.1990 - 01.1995 |  | ($)U/S 0.25 TAIHO; Superseded by 11704-97203 |
+| 18 | 11703-87207 | Bearing set, crankshaft | 1 | 03.1990 - 01.1995 |  | ($)U/S 0.25 DAIDO METAL; Superseded by 11704-97204 |
+| 18 | 11704-87206 | Bearing set, crankshaft | 1 | 03.1990 - 01.1995 |  | ($)U/S 0.50 TAIHO; Superseded by 11705-97201 |
+| 18 | 11704-87207 | Bearing set, crankshaft | 1 | 03.1990 - 01.1995 |  | ($)U/S 0.50 DAIDO METAL; Superseded by 11705-97202 |
+|  | 90041-05116 |  |  |  |  |  |
+| *1 | 90042-50152 | Pin, straight(for flywheel) | 3 |  |  |  |
+|  | 90041-70291 | Nut | 2 |  |  |  |
+|  | 90041-05015 |  | 6 |  |  | (MTM··-X4R) |
+|  | 90042-54027 |  |  |  |  |  |
+|  | 90042-80030 | Fastener |  |  |  |  |
+|  | 90041-05139 |  |  |  |  |  |
+
 <a id="fig-13-01-amayama-eur"></a>
 
 ## Fig. 13-01 Crankshaft & Piston (850 Five-Speed)
@@ -194,6 +274,56 @@ Applies to `(9003-9501) EFCL,EFXL,EFKL(2 VALVE) ED`.
 | *B | 90042-50142 | Pin, straight | 1 |  |  |  |
 | *C | 91515-60645 | Bolt, M6 x 45, 6T | 1 |  |  |  |
 
+<a id="fig-13-02-amayama-jdm"></a>
+
+## Fig. 13-02 Camshaft & Valve (660 Five-Speed)
+
+Applies to `(9003-9501) EFCL,EFXL,EFKL(2 VALVE) ED`.
+
+![113-1302-10](../../figures/parts/13/113-1302-10.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 48 | 96411-01000 | Plug, straight screw | 4 | 03.1990 - 01.1995 |  |  |
+| 43 | 13901-87202 | Shaft sub-assy, valve rocker, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 15 | 13501-87211 | Camshaft | 1 | 03.1990 - 01.1995 |  |  |
+| 39 | 13811-87202 | Arm sub-assy, valve rocker, no.1 | 3 | 03.1990 - 08.1994 |  | ID 2.5 hole included; Superseded by 13801-87202 |
+| 39 | 13801-87201 | Arm sub-assy, valve rocker, no.1 | 3 | 08.1994 - 01.1995 |  | Superseded by 13801-87202 |
+| 42 | 90048-15006 | Screw, valve adjusting | 12 | 03.1990 - 01.1995 |  |  |
+| 64 | 90043-11277 | Seal, type t oil | 1 | 01.1991 - 01.1995 |  | T 9.2 |
+| 34 | 90045-01462 | Spring, compression (for valve) | 6 | 03.1990 - 01.1995 |  | SANKO orange |
+| 33 | 90048-13005 | Lock, valve spring retainer | 12 | 03.1990 - 01.1995 |  |  |
+| 32 | 13741-87201 | Retainer, valve spring | 6 | 03.1990 - 01.1995 |  | OD 27 ID 12.5 |
+| 19 | 13571-87202 | Ring, camshaft thrust | 1 | 03.1990 - 01.1995 |  | T 12.0 |
+| 59 | 90044-30218 | Gasket (for camshaft bearing lock) | 1 | 03.1990 - 08.1992 |  | ID 7, OD 16, T 1.0; Superseded by 90044-30286 |
+| 59 | 90044-30286 | Gasket (for camshaft bearing lock) | 1 | 08.1992 - 01.1995 |  |  |
+| 29 | 90048-12009 | Seal, valve stem oil | 6 | 03.1990 - 01.1995 |  | H 15.1 OD 14 ID 6.5 |
+| 46 | 13902-87201 | Shaft sub-assy, valve rocker, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 40 | 13811-87202 | Arm sub-assy, valve rocker, no.1 | 3 | 03.1990 - 08.1994 |  | ID 2.5 hole included; Superseded by 13801-87202 |
+| 40 | 13801-87201 | Arm sub-assy, valve rocker, no.1 | 3 | 08.1994 - 01.1995 |  | Superseded by 13801-87202 |
+| 28 | 13734-87201 | Seat, valve spring | 6 | 03.1990 - 01.1995 |  |  |
+| 23 | 13711-87201 | Valve, intake | 3 | 03.1990 - 01.1995 |  |  |
+| 47 | 90045-01336 | Spring, compression (for valve rocker shaft) | 6 | 03.1990 - 01.1995 |  |  |
+| 21 | 13523-87202 | Pulley, camshaft timing belt | 1 | 03.1990 - 08.1992 |  | Z 44 S 28 |
+| 21 | 13523-87203 | Pulley, camshaft timing belt | 1 | 08.1992 - 01.1995 |  | Superseded by 13523-87205 |
+| 21 | 13523-87205 | Pulley, camshaft timing belt | 1 | 08.1992 - 01.1995 |  | raised lettering 1 included |
+| 24 | 13715-87201 | Valve, exhaust | 3 | 03.1990 - 01.1995 |  |  |
+|  | 90041-16305 | Bolt | 2 |  |  | Printed 2 times |
+|  | 90041-05060 | Bolt | 6 |  |  | Printed 3 times |
+|  | 90041-70270 |  | 3 |  |  |  |
+|  | 90042-01629 | Washer | 1 |  |  |  |
+|  | 90041-19765 | Bolt | 1 |  |  |  |
+|  | 90042-01508 |  | 6 |  |  |  |
+| *A | 90041-70270 |  | 3 |  |  |  |
+| *B | 90042-50142 | Pin, straight | 1 |  |  |  |
+| *C | 91515-60645 | Bolt, M6 x 45, 6T | 1 |  |  |  |
+
 <a id="fig-13-02-amayama-eur"></a>
 
 ## Fig. 13-02 Camshaft & Valve (850 Five-Speed)
@@ -259,6 +389,28 @@ Applies to `(9003-9501) EF ED`.
 | 11 | 13505-87205 | Tensioner sub-assy, timing belt | 1 | 08.1992 - 01.1995 |  |  |
 |  | 91612-61040 | Bolt(for transmission case & engine setting), M10 x 40, 6T | 1 |  |  |  |
 
+<a id="fig-13-04-amayama-jdm"></a>
+
+## Fig. 13-04 Timing Belt (660 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1304-01](../../figures/parts/13/113-1304-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 20 | 13514-87281 | Belt, timing | 1 | 05.1992 - 08.1992 |  | UNITTA S 19.1 (D 13514-87205) |
+| 20 | 13514-87282 | Belt, timing | 1 | 08.1992 - 01.1995 |  | UNITTA |
+| 11 | 13505-87203 | Tensioner sub-assy, timing belt | 1 | 03.1990 - 08.1992 |  | p-rear- S 22.5 |
+| 11 | 13505-87205 | Tensioner sub-assy, timing belt | 1 | 08.1992 - 01.1995 |  | p-rear- S 27 |
+|  | 91612-61040 | Bolt(for transmission case & engine setting), M10 x 40, 6T | 1 |  |  |  |
+
 <a id="fig-13-04-amayama-eur"></a>
 
 ## Fig. 13-04 Timing Belt (850 Five-Speed)
@@ -283,4 +435,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [13-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1301), [13-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1302), [13-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1304).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [13-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1301), [13-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1302), [13-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1304).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [13-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1301), [13-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1302), [13-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1304).

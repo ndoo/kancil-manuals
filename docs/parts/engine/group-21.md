@@ -31,6 +31,36 @@ description: "Figures 21-01 Fuel Pipe & Clamp, 21-02 Carburetor Assy, 21-03 Carb
 |  | 95332-06100 | Hose |  |  |  | Printed 2 times |
 |  | 91611-60614 | Bolt, M6 x 14, 6T | 1 |  |  |  |
 
+<a id="fig-21-01-amayama-jdm"></a>
+
+## Fig. 21-01 Fuel Pipe & Clamp (660 Five-Speed)
+
+
+![113-2101-10](../../figures/parts/21/113-2101-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 14 rows are absent from the Asia-market catalogue's Fig. 21-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 75 | 96132-41000 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 10 S 8 T 0.7 |
+| 83 | 96132-30600 | Clip, hose | 2 | 03.1990 - 08.1992 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
+| 83 | 96135-41100 | Clip | 2 | 08.1992 - 01.1995 |  | ID 11.3 T 0.6 S 10 |
+| 33 | 90044-64287 | Clamp | 2 | 03.1990 - 01.1995 |  | 2hose-switch clamp type |
+| 84 | 90048-64223 | Hose, fuel (for return) | 1 | 03.1990 - 01.1995 |  |  |
+| 19 | 90044-64475 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 91 | 23801-87213 | Pipe sub-assy, fuel, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 50 | 90048-64193 | Hose, fuel (pump - filter) | 1 | 03.1990 - 01.1995 |  |  |
+| 15 | 96132-30400 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 10,T 0.7; Superseded by 96132-41000 |
+| 34 | 90044-64253 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 72 | 96135-41100 | Clip | 4 | 03.1990 - 01.1995 |  | ID 11.3 T 0.6 S 10 |
+|  | 91511-60612 | Bolt, M6 x 12, 6T | 1 |  |  | EFCL; Not in the Asia-market figure |
+|  | 95332-04095 |  |  |  |  | EFCL, L=950; EFHL, L=950; Printed 2 times |
+|  | 95332-06100 | Hose |  |  |  | EFCL, L=950; EFHL, L=950; Printed 2 times |
+
 <a id="fig-21-01-amayama-eur"></a>
 
 ## Fig. 21-01 Fuel Pipe & Clamp (850 Five-Speed)
@@ -40,7 +70,7 @@ description: "Figures 21-01 Fuel Pipe & Clamp, 21-02 Carburetor Assy, 21-03 Carb
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 5 of the 15 rows are absent from the Asia-market catalogue's Fig. 21-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 5 of the 15 rows are absent from the Asia-market catalogue's Fig. 21-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -84,6 +114,31 @@ Applies to `(9003-9501) EFCL,EFXL,EFHL; (9006-9408) ED`.
 |  | 94110-40800 | Nut, M8, 4T | 4 | (9003-9501) EFCL,EFXL,EFHL |  |  |
 |  | 94130-60800 | Nut, M8, 6T | 2 | (9006-9408) ED |  |  |
 
+<a id="fig-21-02-amayama-jdm"></a>
+
+## Fig. 21-02 Carburetor Assy (660 Five-Speed)
+
+Applies to `(9003-9501) EFCL,EFXL,EFHL`.
+
+![113-2102-01](../../figures/parts/21/113-2102-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 21100-87B51 | Carburetor assy | 1 | 05.1991 - 09.1992 |  | Superseded by 21100-87B70 |
+| 11 | 21100-87B70 | Carburetor assy | 1 | 09.1992 - 01.1995 |  |  |
+| 17 | 21673-38020 | Cap, idle limit | 1 | 03.1990 - 01.1995 |  | Superseded by 21673-87702 |
+| 20 | 21911-87207 | Gasket, carburetor | 1 | 07.1990 - 12.1992 |  | Superseded by 21911-87217 |
+| 20 | 21911-87215 | Gasket, carburetor | 1 | 12.1992 - 08.1994 |  | Superseded by 21911-87217 |
+| 20 | 21911-87217 | Gasket, carburetor | 1 | 08.1994 - 01.1995 |  |  |
+|  | 94130-60800 | Nut, M8, 6T | 2 |  |  |  |
+|  | 94110-40800 | Nut, M8, 4T | 4 |  |  |  |
+
 <a id="fig-21-02-amayama-eur"></a>
 
 ## Fig. 21-02 Carburetor Assy (850 Five-Speed)
@@ -94,7 +149,7 @@ Applies to `(9006-9408) ED`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 4 rows are absent from the Asia-market catalogue's Fig. 21-02 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 4 rows are absent from the Asia-market catalogue's Fig. 21-02 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -163,6 +218,72 @@ Applies to `(9003- ) EFCL (2VALVE··NTBO); (9006-9408) ED··GEN`.
 |  | 21655-87202 |  |  | (9003- ) EFCL (2VALVE··NTBO) |  |  |
 |  | 94512-00600 | Washer, seal (for head cover set) | 2 | (9003- ) EFCL (2VALVE··NTBO) |  |  |
 
+<a id="fig-21-03-amayama-jdm"></a>
+
+## Fig. 21-03 Carburetor (660 Five-Speed)
+
+Applies to `(9003- ) EFCL (2VALVE··NTBO)`.
+
+![113-2103-10](../../figures/parts/21/113-2103-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 6 of the 49 rows are absent from the Asia-market catalogue's Fig. 21-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 385 | 21821-87703 | Screw | 5 | 03.1990 - 01.1995 |  | AISAN 21821-31140; Superseded by 21814-87205 |
+| 412 | 21347-87214 | Valve, solenoid no.2 | 1 | 05.1991 - 09.1992 |  | Superseded by 21347-87224 |
+| 412 | 21347-87224 | Valve, solenoid no.2 | 1 | 09.1992 - 01.1995 |  |  |
+| 366 | 21885-87501 | Washer | 1 | 03.1990 - 01.1995 |  |  |
+| 419 | 21641-87204 | Gasket | 1 | 05.1991 - 01.1995 |  | AISAN 21641-13310; Superseded by 21641-87102 |
+| 419 | 21641-87102 | Gasket | 1 | 09.1992 - 01.1995 |  | AISAN 21641-13311 |
+| 400 | 21335-87203 | Valve assy | 1 | 03.1991 - 01.1995 |  | jet gauge 2.0 |
+| 168 | 21618-87205 | Gasket, needle valve seat | 1 | 03.1990 - 01.1995 |  | AISAN 21618-14010 |
+| 63 | 21205-87227 | Jet, slow | 1 | 07.1991 - 01.1995 |  | Superseded by 21205-87232 |
+| 26 | 21112-87235 | Horn, air | 1 | 05.1991 - 09.1992 |  | Superseded by 21112-87239 |
+| 26 | 21112-87239 | Horn, air | 1 | 09.1992 - 01.1995 |  |  |
+| 78 | 21301-87220 | Valve sub-assy, needle | 1 | 07.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 397 | 23532-87201 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
+| 386 | 22227-87501 | Screw | 2 | 03.1990 - 01.1995 |  | AISAN 22227-63010 |
+| 190 | 21679-87207 | Positioner | 1 | 03.1990 - 01.1995 |  |  |
+| 209 | 21763-87206 | Pin, float lever | 1 | 03.1990 - 01.1995 |  | AISAN 21763-38010 |
+| 47 | 21209-87210 | Float sub-assy | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 171 | 21622-87203 | Gasket, air horn | 1 | 09.1992 - 01.1995 |  | EFCL..L200..5F; Superseded by 21622-87207 |
+| 171 | 21622-87207 | Gasket, air horn | 1 | 09.1992 - 01.1995 |  | EFCL..L200..5F |
+| 313 | 21649-87502 | Gasket | 1 | 03.1990 - 01.1995 |  | AISAN 21649-38010 |
+| 368 | 21344-87202 | Valve, solenoid | 1 | 07.1991 - 01.1995 |  | 3P coupler |
+| 357 | 21781-87202 | Plug, main passage | 1 | 03.1990 - 01.1995 |  | AISAN 21781-15230 |
+| 162 | 21609-87202 | Diaphragm sub-assy | 1 | 06.1991 - 01.1995 |  |  |
+| 58 | 21251-87215 | Jet, 1st main | 1 | 07.1991 - 01.1995 |  | jet type (0.92) |
+| 167 | 21617-87202 | Gasket, main passage plug | 1 | 03.1990 - 01.1995 |  | AISAN 21617-30010 |
+| 163 | 21611-87201 | Gasket, main jet | 1 | 03.1990 - 01.1995 |  | AISAN 21611-22010 |
+| 69 | 21273-87204 | Screw, throttle adjusting | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 490 | 21669-87201 | Diaphragm sub assy | 1 | 03.1990 - 01.1995 |  | Superseded by 21669-87204 |
+| 486 | 21723-87205 | Spring, idle adjust | 1 | 03.1990 - 01.1995 |  | AISAN 21723-21030; Superseded by 21723-87102 |
+| 72 | 21273-87207 | Screw, adjusting | 1 | 03.1990 - 01.1995 |  |  |
+| 195 | 21722-87203 | Spring, pump damping | 1 | 03.1990 - 01.1995 |  | Superseded by 21722-87501 |
+| 172 | 21623-87203 | Gasket, body flange | 2 | 09.1992 - 01.1995 |  |  |
+| 387 | 21273-87203 | Screw | 1 | 03.1990 - 01.1995 |  |  |
+| 485 | 21723-87206 | Spring, idle adjust | 1 | 03.1990 - 01.1995 |  |  |
+| 332 | 21821-87216 | Screw | 4 | 03.1990 - 01.1995 |  |  |
+| 484 | 21723-87204 | Spring, idle adjust | 1 | 03.1990 - 01.1995 |  | AISAN 21723-11041; Superseded by 21724-87503 |
+| 36 | 21165-87201 | Insulator | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 388 | 21844-87204 | Screw | 1 | 07.1991 - 01.1995 |  |  |
+| 68 | 21271-87215 | Screw, idle adjusting | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 244 | 21852-87204 | Nut, throttle lever set | 2 | 03.1990 - 01.1995 |  | AISAN 21852-30010 |
+| 476 | 21723-87205 | Spring, idle adjust | 2 | 03.1990 - 01.1995 |  | AISAN 21723-21030; Superseded by 21723-87102 |
+| 498 | 21881-87202 | Washer, lock | 2 | 03.1990 - 01.1995 |  | AISAN 21881-60010 |
+| 515 | 90043-39036 | Plug | 1 | 03.1990 - 01.1995 |  | OD 11.8, ID 5.8 L 24 |
+| 276 | 90044-67154 | Clip | 1 | 09.1992 - 01.1995 |  | ID 11.0; Superseded by 96135-41100 |
+| 499 | 21548-87201 | From-, throttle lever- | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 289 | 21844-87201 | Screw set | 2 | 03.1990 - 01.1995 |  |  |
+|  | 93319-15010 | Screw |  |  |  |  |
+|  | 21655-87202 |  |  |  |  |  |
+|  | 94512-00600 | Washer, seal (for head cover set) | 2 |  |  |  |
+
 <a id="fig-21-03-amayama-eur"></a>
 
 ## Fig. 21-03 Carburetor (850 Five-Speed)
@@ -173,7 +294,7 @@ Applies to `(9006-9408) ED#··EUR`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 20 of the 46 rows are absent from the Asia-market catalogue's Fig. 21-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 20 of the 46 rows are absent from the Asia-market catalogue's Fig. 21-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -229,4 +350,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [21-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2101), [21-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2102), [21-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2103).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [21-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/2101), [21-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/2102), [21-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/2103).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [21-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2101), [21-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2102), [21-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2103).

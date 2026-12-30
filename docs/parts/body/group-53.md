@@ -31,6 +31,35 @@ Applies to `(9003-9501) NTBO L201`.
 |  | 90041-89021 | Grommet | 4 |  |  |  |
 |  | 90041-59271 | Screw | 4 |  |  |  |
 
+<a id="fig-53-02-amayama-jdm"></a>
+
+## Fig. 53-02 Hood & Front Fender (660 Five-Speed)
+
+Applies to `(9003-9501) NTBO L201`.
+
+![113-5302-20](../../figures/parts/53/113-5302-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 6 of the 12 rows are absent from the Asia-market catalogue's Fig. 53-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 53301-87232 | Hood sub-assy | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 23 | 53811-87239 | Fender sub-assy, front, rh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 23 | 53811-87242 | Fender sub-assy, front, rh | 1 | 08.1992 - 01.1995 |  | fender mira-; Not in the Asia-market figure |
+| 64 | 53381-87202 | Seal, hood to radiator support | 1 | 03.1990 - 01.1995 |  | S 25,H 25,L 1000;snow area; S 25,H 25,L 1000;cold-region specification for; Not in the Asia-market figure; Superseded by 53381-87203 |
+| 26 | 53812-87241 | Fender sub-assy, front, lh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 26 | 53812-87244 | Fender sub-assy, front, lh | 1 | 08.1992 - 01.1995 |  | fender mira-; Not in the Asia-market figure |
+| 35 | 53875-87209 | Liner, front fender, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 38 | 53876-87208 | Liner, front fender, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 65 | 90044-68060 | Clip | 12 | 03.1990 - 01.1995 |  | black |
+|  | 91631-40614 | Bolt, M6 x 14, 4T | 12 |  |  | Printed 2 times |
+|  | 90041-89021 | Grommet | 4 |  |  |  |
+|  | 90041-59271 | Screw | 4 |  |  |  |
+
 <a id="fig-53-02-amayama-eur"></a>
 
 ## Fig. 53-02 Hood & Front Fender (850 Five-Speed)
@@ -41,7 +70,7 @@ Applies to `(9003-9501) NTBO L201`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 10 rows are absent from the Asia-market catalogue's Fig. 53-02 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 10 rows are absent from the Asia-market catalogue's Fig. 53-02 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -81,6 +110,34 @@ Applies to `(9003-9501) L2#`.
 |  | 91651-60616 | Bolt, M6 x 16, 6T | 3 |  |  |  |
 | *A | 91631-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
 
+<a id="fig-53-03-amayama-jdm"></a>
+
+## Fig. 53-03 Hood Lock & Hinge (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5303-01](../../figures/parts/53/113-5303-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 53401-87204 | Hinge assy, hood, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 53402-87204 | Hinge assy, hood, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 44 | 53630-87214 | Cable assy, hood lock control | 1 | 03.1990 - 01.1995 |  | Superseded by 53630-87216 |
+| 22 | 53451-87204 | Rod, hood support | 1 | 03.1990 - 01.1995 |  |  |
+| 35 | 53510-87212 | Lock assy, hood | 1 | 08.1992 - 01.1995 |  |  |
+| 13 | 90044-67316 | Clip | 1 | 06.1990 - 01.1995 |  | black rod:OD 6.0for |
+| 26 | 53455-87703 | Clamp, hood support | 1 | 03.1990 - 01.1995 |  |  |
+|  | 91631-40614 | Bolt, M6 x 14, 4T | 6 |  |  | Printed 3 times |
+|  | 91621-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
+|  | 91651-60616 | Bolt, M6 x 16, 6T | 3 |  |  |  |
+| *A | 91631-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
+
 <a id="fig-53-03-amayama-eur"></a>
 
 ## Fig. 53-03 Hood Lock & Hinge (850 Five-Speed)
@@ -91,7 +148,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 11 rows are absent from the Asia-market catalogue's Fig. 53-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 11 rows are absent from the Asia-market catalogue's Fig. 53-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -152,6 +209,50 @@ Applies to `(9003-9501) L2#`.
 | *A | 91621-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
 | *B | 91621-40614 | Bolt, M6 x 14, 4T | 1 |  |  |  |
 
+<a id="fig-53-04-amayama-jdm"></a>
+
+## Fig. 53-04 Front Fender Appron & Dash Panel (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5304-01](../../figures/parts/53/113-5304-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 4 of the 27 rows are absent from the Asia-market catalogue's Fig. 53-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 106 | 90048-71113 | Plug, hole, no.5 | 1 | 08.1992 - 01.1995 |  | OD 39,T 5.4 black;2WD without power steering |
+| 57 | 55101-87B02 | Panel sub-assy, dash | 1 | 08.1992 - 01.1995 |  |  |
+| 109 | 90048-71181 | Plug, hole, no.8 | 1 | 08.1992 - 01.1995 |  | 0D 63.5 ID 56.1; Superseded by 90950-01830 |
+| 30 | 53741-87202 | Plate, fender apron reinforce, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 24 | 53737-87204 | Plate, front fender apron to cowl side member, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 133 | 53607-87202 | Brake-switch sub assembly, front suspension upper, center | 1 | 05.1991 - 01.1995 |  | puff-months rod; Not in the Asia-market figure |
+| 134 | 53685-87203 | Rear-n/a-, front suspension upper brake-switch bracket right | 1 | 05.1991 - 01.1995 |  | puff-months rod; Not in the Asia-market figure; Superseded by 53685-87206 |
+| 136 | 51441-87204 | Cover, engine under rh | 1 | 03.1990 - 01.1995 |  | cold-region specification for; snow area; Not in the Asia-market figure |
+| 135 | 53686-87202 | Rear-n/a-, front suspension upper brake-switch bracket left | 1 | 05.1991 - 01.1995 |  | puff-months rod; Not in the Asia-market figure |
+| 44 | 90044-67087 | Clip | 3 | 03.1990 - 10.1993 |  | snow area; cold-region specification for |
+| 44 | 90044-67357 | Clip | 3 | 11.1993 - 01.1995 |  | OD 17.2 hole diameter:10.2for (black); OD 17.2 hole diameter:10.2for (black);snow area; OD 17.2 hole diameter:10.2for (black);cold-region specification for |
+| 25 | 53701-87262 | Apron sub-assy, front fender, rh | 1 | 08.1992 - 01.1995 |  | Superseded by 53701-87261 |
+| 18 | 90045-41152 | Bumper, hood to baffle | 2 | 03.1990 - 01.1995 |  | H 14 |
+| 26 | 53738-87206 | Plate, front fender apron to cowl side member, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 81 | 53211-87219 | Support, radiator side, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 32 | 53742-87201 | Plate, fender apron reinforce, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 15 | 53216-87217 | Support sub-assy, radiator upper center | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 53215-87211 | Brace sub-assy, hood lock | 1 | 08.1992 - 01.1995 |  |  |
+| 27 | 53702-87245 | Apron sub-assy, front fender, lh | 1 | 08.1992 - 01.1995 |  | Superseded by 53702-87239 |
+| 83 | 53212-87218 | Support, radiator side, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 87 | 57104-87213 | Member sub-assy, front cross | 1 | 08.1992 - 01.1995 |  |  |
+| 137 | 51442-87204 | Cover, engine under lh | 1 | 03.1990 - 01.1995 |  |  |
+|  | 90041-19742 |  | 4 |  |  |  |
+|  | 91621-40612 | Bolt, M6 x 12, 4T | 1 |  |  |  |
+|  | 94180-40600 | Retainer, roof window hinge, M6, 4T | 1 |  |  |  |
+| *A | 91621-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
+| *B | 91621-40614 | Bolt, M6 x 14, 4T | 1 |  |  |  |
+
 <a id="fig-53-04-amayama-eur"></a>
 
 ## Fig. 53-04 Front Fender Appron & Dash Panel (850 Five-Speed)
@@ -162,7 +263,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 26 rows are absent from the Asia-market catalogue's Fig. 53-04 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 26 rows are absent from the Asia-market catalogue's Fig. 53-04 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -225,6 +326,41 @@ Applies to `(9003-9501) L2#`.
 | 32 | 57402-87234 | Member assy, floor side, lh | 1 | 03.1990 - 01.1995 |  | Superseded by 57402-87241 |
 |  | 90044-68040 |  | 2 |  |  |  |
 
+<a id="fig-53-05-amayama-jdm"></a>
+
+## Fig. 53-05 Floor Side Member (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5305-01](../../figures/parts/53/113-5305-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 2 of the 18 rows are absent from the Asia-market catalogue's Fig. 53-05 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 23 | 57403-87203 | Member sub-assy, floor side, inner rear, rh | 1 | 03.1990 - 08.1994 |  |  |
+| 37 | 74790-87201 | Holder assy, warning reflector | 1 | 03.1990 - 08.1992 |  | for triangular display plate |
+| 44 | 57601-87230 | Member sub-assy, rear floor side, rh | 1 | 01.1992 - 01.1995 |  |  |
+| 50 | 57654-87206 | Crossmember sub-assy, rear | 1 | 01.1992 - 03.1994 |  | jack handle mounting clip with hole |
+| 50 | 57654-87215 | Crossmember sub-assy, rear | 1 | 03.1994 - 01.1995 |  | jack handle mounting clip without hole; Superseded by 57654-87212 |
+| 36 | 61667-87213 | Seal, quarter panel | 4 | 08.1991 - 01.1995 |  | cold-region specification for; snow area; Not in the Asia-market figure |
+| 47 | 57602-87228 | Member sub-assy, rear floor side, lh | 1 | 02.1992 - 07.1994 |  | Superseded by 57602-87238 |
+| 47 | 57602-87235 | Member sub-assy, rear floor side, lh | 1 | 08.1994 - 01.1995 |  | Not in the Asia-market figure; Superseded by 57602-87238 |
+| 26 | 57414-87208 | Member sub-assy, floor side, inner rear, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 29 | 57401-87233 | Member assy, floor side, rh | 1 | 03.1990 - 01.1995 |  | Superseded by 57401-87240 |
+| 57 | 57075-87203 | Bracket sub-assy, rear suspension arm, no.1, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 60 | 90048-74004 | Plug, hole, no.1 | 4 | 03.1990 - 01.1995 |  | OD 20 T 0.1 black |
+| 58 | 57076-87203 | Bracket sub-assy, rear suspension arm, no.1, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 57606-87214 | Member, center cross, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 75 | 90048-71116 | Plug, hole, no.2 | 6 | 03.1990 - 01.1995 |  | black(hole diameter 25)OD 33.5 H 7 |
+| 53 | 57605-87218 | Crossmember sub-assy, rear floor, no.1 | 1 | 08.1992 - 01.1995 |  |  |
+| 32 | 57402-87234 | Member assy, floor side, lh | 1 | 03.1990 - 01.1995 |  | Superseded by 57402-87241 |
+|  | 90044-68040 |  | 2 |  |  |  |
+
 <a id="fig-53-05-amayama-eur"></a>
 
 ## Fig. 53-05 Floor Side Member (850 Five-Speed)
@@ -235,7 +371,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 16 rows are absent from the Asia-market catalogue's Fig. 53-05 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 16 rows are absent from the Asia-market catalogue's Fig. 53-05 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -261,4 +397,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [53-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5302), [53-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5303), [53-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5304), [53-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5305).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [53-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5302), [53-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5303), [53-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5304), [53-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5305).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [53-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5302), [53-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5303), [53-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5304), [53-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5305).

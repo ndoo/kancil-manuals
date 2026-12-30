@@ -1,18 +1,36 @@
 - id: 113-4501-05
   kind: figure
   file: figures/parts/45/113-4501-05.png
+- id: 113-4501-21
+  kind: figure
+  file: figures/parts/45/113-4501-21.png
 - id: 113-4501-38
   kind: figure
   file: figures/parts/45/113-4501-38.png
 - id: 113-4501-40
   kind: figure
   file: figures/parts/45/113-4501-40.png
+- id: 113-4501-41
+  kind: figure
+  file: figures/parts/45/113-4501-41.png
+- id: 113-4501-51
+  kind: figure
+  file: figures/parts/45/113-4501-51.png
 - id: 113-4504-10
   kind: figure
   file: figures/parts/45/113-4504-10.png
 - id: 113-4504-20
   kind: figure
   file: figures/parts/45/113-4504-20.png
+- id: 113-4504-40
+  kind: figure
+  file: figures/parts/45/113-4504-40.png
+- id: 113-4504-50
+  kind: figure
+  file: figures/parts/45/113-4504-50.png
 - id: 113-4504-60
   kind: figure
   file: figures/parts/45/113-4504-60.png
+- id: 113-4504-70
+  kind: figure
+  file: figures/parts/45/113-4504-70.png

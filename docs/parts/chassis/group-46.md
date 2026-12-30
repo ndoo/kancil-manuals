@@ -43,6 +43,47 @@ Applies to `(9003-9501) L2# (タダシPADSハ除ク) (タダシPADIハ除ク)`.
 |  | 91665-40620 | Bolt, M6 x 20, 4T | 1 |  |  |  |
 |  | 91661-60820 | Bolt, M8 x 20, 6T | 1 |  |  | (2WD) |
 
+<a id="fig-46-01-amayama-jdm"></a>
+
+## Fig. 46-01 Parking Brake & Cable (660 Five-Speed)
+
+Applies to `(9003-9501)L2#`.
+
+![113-4601-01](../../figures/parts/46/113-4601-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 24 rows are absent from the Asia-market catalogue's Fig. 46-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 88 | 90044-67295 | Clip | 2 | 08.1992 - 08.1994 |  | HOUSEI for |
+| 88 | 90044-68202 | Clip | 2 | 08.1992 - 01.1995 |  | NBK for |
+| 51 | 46420-87210 | Cable assy, parking brake (for rear rh) | 1 | 08.1992 - 08.1994 |  | HOUSEI for (TSK) see illustration; Superseded by 46420-87217 |
+| 51 | 46420-87211 | Cable assy, parking brake (for rear rh) | 1 | 08.1992 - 01.1995 |  | NBK for (CHKK)identification plate-p:red |
+| 120 | 90044-61623 | Clamp | 3 | 08.1992 - 07.1994 |  | Superseded by 90044-61792 |
+| 120 | 90044-61792 | Clamp | 3 | 08.1994 - 01.1995 |  |  |
+| 104 | 90044-61621 | Clamp | 1 | 08.1992 - 01.1995 |  |  |
+| 119 | 90044-61676 | Clamp | 1 | 08.1992 - 01.1995 |  |  |
+| 54 | 46430-87201 | Cable assy, parking brake (for rear lh) | 1 | 08.1992 - 08.1994 |  | HOUSEI for (TSK)identification plate-p:white1high yellow-2main; Superseded by 46430-87208 |
+| 54 | 46430-87202 | Cable assy, parking brake (for rear lh) | 1 | 08.1992 - 01.1995 |  | NBK for (CHKK)identification plate-p:white 2location |
+| 13 | 46210-87242-130 | Handle assy, parking brake control | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 13 | 46210-87242-010 | Handle assy, parking brake control | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| 105 | 90044-61390 | Clamp | 1 | 08.1992 - 07.1994 |  |  |
+| 105 | 46487-87204 | Clamp | 1 | 08.1994 - 01.1995 |  | coating included |
+| 143 | 46433-87203 | Protector, parking brake tube | 1 | 08.1992 - 07.1994 |  | Superseded by 46433-87208 |
+| 143 | 46433-87208 | Protector, parking brake tube | 1 | 08.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 117 | 46524-87202-230 | Cover, parking brake dust | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 117 | 46524-87202-010 | Cover, parking brake dust | 1 | 08.1993 - 01.1995 |  | black(R263); Superseded by 46524-87202-C0 |
+|  | 91631-60620 | Bolt, M6 x 20, 6T |  |  |  | Printed 2 times |
+|  | 91651-60616 | Bolt, M6 x 16, 6T |  |  |  | Printed 6 times |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
+|  | 91661-60820 | Bolt, M8 x 20, 6T |  |  |  | (2WD) |
+|  | 91665-40620 | Bolt, M6 x 20, 4T |  |  |  |  |
+|  | 91611-60816 | Bolt, M8 x 16, 6T | 2 |  |  |  |
+
 <a id="fig-46-01-amayama-eur"></a>
 
 ## Fig. 46-01 Parking Brake & Cable (850 Five-Speed)
@@ -83,4 +124,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [46-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4601).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [46-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4601).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [46-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4601).

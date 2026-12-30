@@ -72,6 +72,75 @@ Applies to `(9003-9501) 5D`.
 | 100 | 61732-87270 | Panel sub-assy, roof side, inner lh | 1 | 03.1990 - 08.1994 |  |  |
 |  | 94220-01000 |  |  |  |  | ※:Using after drilling holes for courtesy switch. (スイッチ固定用ナットウエルド) |
 
+<a id="fig-61-01-amayama-jdm"></a>
+
+## Fig. 61-01 Side Panel (660 Five-Speed)
+
+Applies to `(9003-9501) 5D`.
+
+![113-6101-20](../../figures/parts/61/113-6101-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 3 of the 52 rows are absent from the Asia-market catalogue's Fig. 61-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 309 | 61637-87204 | Reinforcement, rear piller inner upper rh | 1 | 03.1990 - 01.1995 |  |  |
+| 39 | 61232-87218 | Rail sub-assy, roof side, inner lh | 1 | 08.1992 - 01.1995 |  |  |
+| 243 | 61661-87202 | Extension, quarter panel to upper back, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 100 | 61732-87270 | Panel sub-assy, roof side, inner lh | 1 | 03.1990 - 03.1994 |  |  |
+| 100 | 61732-87274 | Panel sub-assy, roof side, inner lh | 1 | 03.1994 - 01.1995 |  |  |
+| 37 | 61024-87232 | Pillar, front body, inner lh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 242 | 61171-87203 | Bracket, antenna pole mounting | 1 | 11.1991 - 01.1995 |  |  |
+| 246 | 61303-87210 | Reinforcement sub-assy, center body pillar upper, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 199 | 61108-87206 | Reinforcement sub-assy, front body pillar center rh | 1 | 03.1990 - 01.1995 |  |  |
+| 87 | 61618-87212 | Panel, quarter inner rear lh | 1 | 08.1992 - 01.1995 |  |  |
+| 65 | 61342-87208 | Pillar, center body inner upper, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 302 | 61507-87203 | Reinforcement sub-assy, rear door lock striker, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 179 | 61031-87206 | Extension, roof side inner, front rh | 1 | 10.1991 - 01.1995 |  |  |
+| 95 | 61646-87205 | Gusset, quarter wheel house center, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 166 | 61706-87B24 | Reinforcement, roof side inner, lh | 1 | 08.1992 - 03.1994 |  |  |
+| 166 | 61706-87B26 | Reinforcement, roof side inner, lh | 1 | 03.1994 - 01.1995 |  |  |
+| 249 | 61305-87205 | Reinforcement sub-assy, center body pillar lower, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 62 | 61346-87201 | Pillar, center body inner lower, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 251 | 61505-87202 | Reinforcement sub-assy, front door lock striker, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 304 | 61717-87201 | Reinfocement, quarter panel extention, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 160 | 90048-71248 | Plug, hose-ru (center pillar- for) | 2 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 214 | 61608-87213 | Panel sub-assy, quarter wheel house, inner lh | 1 | 03.1990 - 01.1995 |  |  |
+| 311 | 61611-87236 | Panel, quarter rear rh | 1 | 03.1990 - 01.1995 |  | 5D stopper-door hole without(rear) |
+| 51 | 61311-87206 | Pillar sub-assy, center body, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 16 | 61131-87211 | Pillar sub-assy, front body, rh | 1 | 08.1992 - 01.1995 |  | pillar-antenna hole included,stopper-door hole without |
+| 78 | 61611-87227 | Panel, quarter, rh | 1 | 03.1990 - 01.1995 |  | 5D pillar-antenna hole included,stopper-door hole without |
+| 244 | 61662-87201 | Extension, quarter panel to upper back, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 38 | 61231-87220 | Rail sub-assy, roof side, inner rh | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 61023-87235 | Pillar, front body, inner rh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 99 | 61731-87267 | Panel sub-assy, roof side, inner rh | 1 | 03.1990 - 03.1994 |  |  |
+| 99 | 61731-87269 | Panel sub-assy, roof side, inner rh | 1 | 03.1994 - 01.1995 |  |  |
+| 310 | 61638-87203 | Reinforcement, rear piller inner upper lh | 1 | 08.1992 - 01.1995 |  |  |
+| 165 | 61705-87B26 | Reinforcement, roof side inner, rh | 1 | 03.1990 - 03.1994 |  |  |
+| 165 | 61705-87B28 | Reinforcement, roof side inner, rh | 1 | 03.1994 - 01.1995 |  |  |
+| 111 | 61725-87211 | Box, fuel inlet | 1 | 03.1990 - 01.1995 |  |  |
+| 200 | 61109-87203 | Reinforcement sub-assy, front body pillar center lh | 1 | 03.1990 - 01.1995 |  |  |
+| 248 | 61304-87206 | Reinforcement sub-assy, center body pillar upper, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 64 | 61341-87208 | Pillar, center body inner upper, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 85 | 61617-87216 | Panel, quarter inner rear rh | 1 | 03.1990 - 01.1995 |  |  |
+| 253 | 61508-87202 | Reinforcement sub-assy, rear door lock striker, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 252 | 61505-87202 | Reinforcement sub-assy, front door lock striker, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 94 | 61645-87205 | Gusset, quarter wheel house center, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 180 | 61032-87205 | Extension, roof side inner, front lh | 1 | 03.1990 - 01.1995 |  |  |
+| 250 | 61306-87205 | Reinforcement sub-assy, center body pillar lower, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 60 | 61345-87202 | Pillar, center body, inner lower, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 305 | 61718-87201 | Reinfocement, quarter panel extention, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 312 | 61612-87235 | Panel, quarter rear lh | 1 | 03.1990 - 01.1995 |  | 5D stopper-door hole without(rear) |
+| 52 | 61312-87206 | Pillar sub-assy, center body, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 18 | 61132-87208 | Pillar sub-assy, front body, lh | 1 | 05.1991 - 01.1995 |  | stopper-door hole without |
+| 212 | 61607-87209 | Panel sub-assy, quarter wheel house, inner rh | 1 | 03.1990 - 01.1995 |  |  |
+| 80 | 61612-87226 | Panel, quarter, lh | 1 | 08.1992 - 01.1995 |  | 5D stopper-door hole without |
+|  | 94220-01000 |  |  |  |  | ※:Using after drilling holes for courtesy switch. (スイッチ固定用ナットウエルド) |
+
 <a id="fig-61-01-amayama-eur"></a>
 
 ## Fig. 61-01 Side Panel (850 Five-Speed)
@@ -84,7 +153,7 @@ Applies to `(9003-9501) 3D; (9003-9501) 5D`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 34 rows are absent from the Asia-market catalogue's Fig. 61-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 34 rows are absent from the Asia-market catalogue's Fig. 61-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -144,6 +213,32 @@ Applies to `(9003-9501) L2#`.
 | 18 | 90048-74004 | Plug, hole, no.1 | 9 | 01.1993 - 01.1995 |  | OD 20 T 0.1 BLACK |
 | 19 | 90048-71116 | Plug, hole, no.2 | 2 | 03.1990 - 01.1995 |  | BLACK OD 33.5 H 7 |
 
+<a id="fig-61-02-amayama-jdm"></a>
+
+## Fig. 61-02 Roof Side Ventilator (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6102-01](../../figures/parts/61/113-6102-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 22 | 90048-71211 | Plug, hole | 2 | 03.1990 - 01.1995 |  | back door hinge service hole cover- |
+| 24 | 67283-87201 | Cover, back door stopper cushion | 4 | 03.1990 - 08.1994 |  | OD 14(back door cushion for contact surface)film |
+| 18 | 90048-74004 | Plug, hole, no.1 | 6 | 03.1990 - 01.1993 |  | OD 20 T 0.1 black |
+| 18 | 90048-74004 | Plug, hole, no.1 | 6 | 10.1991 - 01.1995 |  | OD 20 T 0.1 black;cold-region specification for; OD 20 T 0.1 black;snow area |
+| 18 | 90048-74004 | Plug, hole, no.1 | 9 | 01.1993 - 01.1995 |  | OD 20 T 0.1 black |
+| 16 | 62671-87202 | Cover, lower back panel | 1 | 03.1990 - 01.1995 |  |  |
+| 19 | 90048-71116 | Plug, hole, no.2 | 2 | 03.1990 - 01.1995 |  | black(hole diameter 25)OD 33.5 H 7 |
+| 61 | 62930-87203 | Duct, quarter vent | 1 | 03.1990 - 01.1995 |  | S 82 L 89 black; Superseded by 62930-B4020 |
+| 27 | 52461-87201 | Cushion, rear bumper | 2 | 05.1991 - 01.1995 |  | 48X71X5 gray- |
+
 <a id="fig-61-02-amayama-eur"></a>
 
 ## Fig. 61-02 Roof Side Ventilator (850 Five-Speed)
@@ -179,7 +274,7 @@ Applies to `(9003-9501) 3D`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 61-03, so every row may be European specification.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 61-03, so every row may be specific to the Europe market.
 
 :::
 
@@ -208,6 +303,40 @@ Applies to `(9003-9501) L2#-(NEFI··LMT)`.
 | 17 | 63111-87222 | Panel, roof | 1 | 05.1991 - 01.1995 |  |  |
 | 17 | 63111-87223 | Panel, roof | 1 | 08.1992 - 08.1994 |  | ROOF ANTENA |
 
+<a id="fig-61-04-amayama-jdm"></a>
+
+## Fig. 61-04 Roof Panel (660 Five-Speed)
+
+Applies to `(9003-9501) L2#-(NEFI··LMT)`.
+
+![113-6104-10](../../figures/parts/61/113-6104-10.png)
+
+![113-6104-30](../../figures/parts/61/113-6104-30.png)
+
+![113-6104-31](../../figures/parts/61/113-6104-31.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 10 of the 13 rows are absent from the Asia-market catalogue's Fig. 61-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 17 | 63111-87222 | Panel, roof | 1 | 08.1992 - 01.1995 |  |  |
+| 26 | 63105-87207 | Frame, back window, upper | 1 | 10.1991 - 01.1995 |  |  |
+| 23 | 63132-87212 | Panel, windshield header, inner | 1 | 08.1992 - 01.1995 |  |  |
+| *A | 90041-59385 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *B | 96160-00300 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *C | 93219-14012 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *D | 90041-79104 | Nut, front door handle | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90041-59384 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 94180-40600 | Retainer, roof window hinge, M6, 4T | 32 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *A | 90041-19842 |  | 7 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *B | 90041-59395 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *C | 90041-58019 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *E | 90041-49077 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+
 <a id="fig-61-04-amayama-eur"></a>
 
 ## Fig. 61-04 Roof Panel (850 Five-Speed)
@@ -232,4 +361,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [61-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6101), [61-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6102), [61-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6104).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [61-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6101), [61-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6102), [61-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6104).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [61-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6101), [61-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6102), [61-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6103), [61-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6104).

@@ -61,6 +61,77 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-68061 |  | 6 |  |  |  |
 |  | 93510-16014 |  | 2 |  |  | FOR FENDER MIRROR |
 
+<a id="fig-67-01-amayama-jdm"></a>
+
+## Fig. 67-01 Front Door Panel & Glass (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6701-01](../../figures/parts/67/113-6701-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 9 of the 54 rows are absent from the Asia-market catalogue's Fig. 67-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 65 | 68111-87237 | Glass sub-assy, front door, rh | 1 | 05.1991 - 08.1992 |  | bronze;laminate-to(bronze) |
+| 65 | 68111-87235 | Glass sub-assy, front door, rh | 1 | 08.1992 - 01.1995 |  | clear-; Superseded by 68111-87236 |
+| 59 | 67861-87214 | Weatherstrip, front door, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 69 | 68141-87210 | Run, front door glass, front | 2 | 03.1990 - 01.1995 |  |  |
+| 67 | 68112-87237 | Glass sub-assy, front door, lh | 1 | 05.1991 - 08.1992 |  | bronze;laminate-to(bronze) |
+| 67 | 68112-87235 | Glass sub-assy, front door, lh | 1 | 08.1992 - 01.1995 |  | clear- |
+| 61 | 67862-87214 | Weatherstrip, front door, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 63 | 67867-87204 | Clip, door weatherstrip | 18 | 03.1990 - 07.1993 |  | LH 160 H 13.6; Superseded by 67867-B2320 |
+| 63 | 67868-87203 | Clip, door weatherstrip | 18 | 03.1990 - 07.1993 |  | RH 160 H 13.6; Superseded by 67867-B2320 |
+| 63 | 67867-87205 | Clip, door weatherstrip | 18 | 07.1993 - 01.1995 |  | LH 130 H 13; Superseded by 67867-B2320 |
+| 63 | 67868-87204 | Clip, door weatherstrip | 18 | 07.1993 - 01.1995 |  | RH 130 H 13; Superseded by 67867-B2320 |
+| 29 | 67401-87212 | Frame sub-assy, front door, front lower, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 31 | 67402-87212 | Frame sub-assy, front door, front lower, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 265 | 90048-71220 | Plug, hole | 2 | 08.1992 - 01.1995 |  | black L 41; Not in the Asia-market figure |
+| 98 | 67491-87204 | Garnish, front door lower frame bracket, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 99 | 67492-87204 | Garnish, front door lower frame bracket, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 73 | 68160-87216 | Weatherstrip, front door glass, outer | 2 | 03.1990 - 01.1995 |  |  |
+| 84 | 68143-87205 | Cushion, door window glass holder | 4 | 03.1990 - 01.1995 |  |  |
+| 102 | 67772-87101 | Cap, door trim retainer | 2 | 03.1990 - 01.1995 |  |  |
+| 75 | 68170-87216 | Weatherstrip assy, front door glass, inner | 2 | 10.1991 - 01.1995 |  |  |
+| 81 | 69951-87208 | Holder, door window glass | 4 | 03.1990 - 01.1995 |  |  |
+| 86 | 90044-80499 | Grommet (for push rod) | 2 | 10.1991 - 01.1995 |  | upper trim for (OD 16 ID 7.8 H 3.5); Not in the Asia-market figure |
+| 86 | 90044-80500 | Grommet (for push rod) | 2 | 10.1991 - 01.1995 |  | upper trim without for (OD 13 ID 7.8 H 13.5); Not in the Asia-market figure |
+| 51 | 67831-87215 | Cover, front door service hole | 1 | 05.1991 - 08.1992 |  | RH;AM/FM cassette |
+| 51 | 67832-87205 | Cover, front door service hole | 1 | 05.1991 - 08.1992 |  | LH;AM/FM cassette |
+| 51 | 67831-87214 | Cover, front door service hole | 2 | 08.1992 - 01.1995 |  |  |
+| 51 | 67831-87215 | Cover, front door service hole | 1 | 11.1992 - 01.1995 |  | RH;limited edition car pit limited(D1) |
+| 51 | 67832-87205 | Cover, front door service hole | 1 | 11.1992 - 01.1995 |  | LH;limited edition car pit limited(D1) |
+| 51 | 67831-87222 | Cover, front door service hole | 1 | 10.1993 - 01.1995 |  | RH;mirapico(F1),PICO-EX |
+| 51 | 67832-87205 | Cover, front door service hole | 1 | 10.1993 - 01.1995 |  | LH;mirapico(F1),PICO-EX |
+| 11 | 67001-87250 | Panel sub-assy, front door, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 37 | 67610-87274-030 | Board sub-assy, front door trim, rh | 1 | 03.1990 - 08.1992 |  | medium gray- (LS55) |
+| 37 | 67610-87274-130 | Board sub-assy, front door trim, rh | 1 | 08.1992 - 07.1993 |  | gray-(LS65) |
+| 37 | 67610-87B25-130 | Board sub-assy, front door trim, rh | 1 | 11.1992 - 07.1993 |  | limited edition car pit limited(D1); Superseded by 67610-87274-130 |
+| 37 | 67610-87274-010 | Board sub-assy, front door trim, rh | 1 | 08.1993 - 01.1995 |  | black(LN11) |
+| 37 | 67610-87B25-010 | Board sub-assy, front door trim, rh | 1 | 08.1993 - 01.1995 |  | black(LN11);limited edition car pit limited(D1); Superseded by 67610-87274-010 |
+| 37 | 67610-87L26-010 | Board sub-assy, front door trim, rh | 1 | 10.1993 - 01.1995 |  | black(LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 37 | 67610-87L34-030 | Board sub-assy, front door trim, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 47 | 67771-87202 | Retainer, front door trim | 30 | 03.1990 - 03.1993 |  |  |
+| 47 | 67771-87601 | Retainer, front door trim | 26 | 03.1993 - 01.1995 |  |  |
+| 13 | 67002-87241 | Panel sub-assy, front door, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 39 | 67660-87222-030 | Board sub-assy, front door trim, lh | 1 | 03.1990 - 08.1992 |  | medium gray- (LS55) |
+| 39 | 67660-87222-130 | Board sub-assy, front door trim, lh | 1 | 08.1992 - 07.1993 |  | gray-(LS65) |
+| 39 | 67660-87238-130 | Board sub-assy, front door trim, lh | 1 | 11.1992 - 07.1993 |  | limited edition car pit limited(D1); Superseded by 67660-87222-130 |
+| 39 | 67660-87222-010 | Board sub-assy, front door trim, lh | 1 | 08.1993 - 01.1995 |  | black(LN11) |
+| 39 | 67660-87238-010 | Board sub-assy, front door trim, lh | 1 | 08.1993 - 01.1995 |  | black(LN11);limited edition car pit limited(D1); Superseded by 67660-87222-010 |
+| 39 | 67660-87B51-010 | Board sub-assy, front door trim, lh | 1 | 10.1993 - 01.1995 |  | black(LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 39 | 67660-87B71-030 | Board sub-assy, front door trim, lh | 1 | 06.1994 - 01.1995 |  | gray-(GS52) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 20 | 67495-87204 | Cover-, front door lower- french-general, upper, right | 1 | 03.1990 - 01.1995 |  | fender mira-; Not in the Asia-market figure |
+| 22 | 67496-87204 | Cover-, front door lower- french-general, upper, left | 1 | 03.1990 - 01.1995 |  | fender mira-; Not in the Asia-market figure |
+|  | 91621-40610 | Bolt, M6 x 10, 4T | 3 |  |  |  |
+|  | 90041-68072 |  | 4 |  |  |  |
+|  | 90041-68061 |  | 6 |  |  |  |
+|  | 93510-16014 |  | 2 |  |  | FOR FENDER MIRROR |
+
 <a id="fig-67-01-amayama-eur"></a>
 
 ## Fig. 67-01 Front Door Panel & Glass (850 Five-Speed)
@@ -128,7 +199,7 @@ Applies to `(9003-9501) L2#`.
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
 | 71 | 69747-87205 | Button, front door locking | 2 | 03.1990 - 08.1992 |  |  |
-| 71 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0 |
+| 71 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0; Superseded by 69743-B5010-B1 |
 | 86 | 90044-80499 | Grommet (for push rod) | 2 | 06.1990 - 01.1995 |  | FOR UPPER TRIM (OD 16 ID 7.8 H 3.5) |
 | 86 | 90044-80500 | Grommet (for push rod) | 2 | 06.1990 - 01.1995 |  | FOR L/UPPER TRIM (OD 13 ID 7.8 H 13.5) |
 | 47 | 69410-87201 | Plate sub-assy, front door lock striker | 2 | 03.1990 - 01.1993 |  |  |
@@ -179,6 +250,50 @@ Applies to `(9003-9501) L2#`.
 | *C | 90041-79104 | Nut, front door handle | 2 |  |  |  |
 | *D | 90041-68083 |  | 2 |  |  | AUTO ROCK |
 
+<a id="fig-67-03-amayama-jdm"></a>
+
+## Fig. 67-03 Front Door Lock & Handle (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6703-01](../../figures/parts/67/113-6703-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 71 | 69747-87205 | Button, front door locking | 2 | 03.1990 - 08.1992 |  | L 41.handle round type |
+| 71 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46.handle to width0.5MM of rib (side)6pump included; Superseded by 69743-B5010-C0; Superseded by 69743-B5010-B1 |
+| 20 | 69210-87208 | Handle assy, front door outside, rh | 1 | 03.1990 - 01.1995 |  | black |
+| 86 | 90044-80499 | Grommet (for push rod) | 2 | 10.1991 - 01.1995 |  | upper trim for (OD 16 ID 7.8 H 3.5) |
+| 86 | 90044-80500 | Grommet (for push rod) | 2 | 10.1991 - 01.1995 |  | upper trim without for (OD 13 ID 7.8 H 13.5) |
+| 77 | 69759-87207 | Silencer, front door lock link, no.1 | 2 | 03.1990 - 01.1995 |  |  |
+| 87 | 69279-87701 | Snap, door inside handle link | 4 | 03.1990 - 01.1995 |  |  |
+| 23 | 69220-87208 | Handle assy, front door outside, lh | 1 | 03.1990 - 01.1995 |  | black |
+| 14 | 69270-87201-130 | Handle sub-assy, front door inside, rh | 1 | 08.1992 - 07.1993 |  | damper-quarter glass-(RS20); Superseded by 69270-87201-010 |
+| 14 | 69270-87201-010 | Handle sub-assy, front door inside, rh | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| 17 | 69280-87201-130 | Handle sub-assy, front door inside, lh | 1 | 08.1992 - 07.1993 |  | damper-quarter glass-(RS20); Superseded by 69280-87201-010 |
+| 17 | 69280-87201-010 | Handle sub-assy, front door inside, lh | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| 12 | 68617-87204 | Pin, door check | 2 | 03.1990 - 01.1995 |  |  |
+| 47 | 69410-87201 | Plate sub-assy, front door lock striker | 2 | 03.1990 - 01.1993 |  | paper alignment section plastic with |
+| 47 | 69410-87201 | Plate sub-assy, front door lock striker | 4 | 01.1993 - 01.1995 |  | paper alignment section plastic with |
+| 11 | 68630-87202 | Check assy, front door | 2 | 03.1990 - 01.1995 |  |  |
+| 53 | 69711-87207 | Link assy, front door open control, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 56 | 69712-87207 | Link assy, front door open control, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 35 | 69310-87222 | Lock assy, front door, rh | 1 | 08.1992 - 01.1995 |  | 5for door |
+| 41 | 69320-87223 | Lock assy, front door, lh | 1 | 08.1992 - 01.1995 |  | 5for door |
+|  | 90041-89019 | Grommet | 2 |  |  |  |
+|  | 90041-51029 |  | 2 |  |  |  |
+|  | 90041-59407 |  | 3 |  |  |  |
+| *A | 93530-55012 | Screw, door inside handle | 2 |  |  |  |
+| *B | 91651-40616 | Bolt, M6 x 16, 4T | 1 |  |  |  |
+| *C | 90041-79104 | Nut, front door handle | 2 |  |  |  |
+| *D | 90041-68083 |  | 2 |  |  | AUTO ROCK |
+
 <a id="fig-67-03-amayama-eur"></a>
 
 ## Fig. 67-03 Front Door Lock & Handle (850 Five-Speed)
@@ -196,7 +311,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
 | 71 | 69747-87205 | Button, front door locking | 2 | 03.1990 - 08.1992 |  |  |
-| 71 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0 |
+| 71 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0; Superseded by 69743-B5010-B1 |
 | 86 | 90044-80499 | Grommet (for push rod) | 2 | 10.1991 - 01.1995 |  | FOR UPPER TRIM (OD 16 ID 7.8 H 3.5) |
 | 86 | 90044-80500 | Grommet (for push rod) | 2 | 10.1991 - 01.1995 |  | FOR L/UPPER TRIM (OD 13 ID 7.8 H 13.5) |
 | 47 | 69410-87201 | Plate sub-assy, front door lock striker | 2 | 03.1990 - 01.1993 |  |  |
@@ -267,6 +382,42 @@ Applies to `(9003-9501) L2#`.
 |  | 91621-40610 | Bolt, M6 x 10, 4T | 9 |  |  | POWER WINDOW; Printed 3 times |
 |  | 90041-68037 |  | 3 |  |  | POWER WINDOW |
 
+<a id="fig-67-04-amayama-jdm"></a>
+
+## Fig. 67-04 Front Door Window Regulator & Hinge (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6704-01](../../figures/parts/67/113-6704-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 2 of the 19 rows are absent from the Asia-market catalogue's Fig. 67-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 74 | 69810-87212 | Regulator sub-assy, front door window, rh | 1 | 07.1991 - 01.1995 |  |  |
+| 74 | 69801-87203 | Regulator sub-assy, front door window, rh | 1 | 10.1993 - 01.1995 |  | power-window;mirapico(F1),PICO-EX |
+| 77 | 69820-87212 | Regulator sub-assy, front door window, lh | 1 | 07.1991 - 01.1995 |  |  |
+| 77 | 69802-87203 | Regulator sub-assy, front door window, lh | 1 | 10.1993 - 01.1995 |  | power-window;mirapico(F1),PICO-EX |
+| 50 | 68710-87208 | Hinge assy, front door, upper rh | 1 | 03.1990 - 01.1995 |  | Superseded by 68710-97206 |
+| 56 | 68720-87207 | Hinge assy, front door, upper lh | 1 | 03.1990 - 01.1995 |  | Superseded by 68730-97202 |
+| 59 | 68720-87207 | Hinge assy, front door, upper lh | 1 | 03.1990 - 01.1995 |  | Superseded by 68730-97202 |
+| 62 | 68710-87208 | Hinge assy, front door, upper rh | 1 | 03.1990 - 01.1995 |  | Superseded by 68710-97206 |
+| 71 | 69285-87201 | Plate, door vent window control handle | 4 | 08.1992 - 01.1995 |  |  |
+| 67 | 90045-20167 | Ring, shaft snap | 2 | 08.1992 - 07.1993 |  | Superseded by 90520-01002 |
+| 67 | 90045-20167 | Ring, shaft snap | 4 | 08.1993 - 01.1995 |  | Superseded by 90520-01002 |
+| 65 | 69260-87205-130 | Handle assy, front door window regulator | 2 | 08.1992 - 07.1993 |  | damper-quarter glass-(RS20); Superseded by 69260-87205-010 |
+| 65 | 69260-87205-010 | Handle assy, front door window regulator | 2 | 08.1993 - 01.1995 |  | black(R263) |
+| 11 | 85710-87205 | Motor assy, power window regulator, front, rh | 1 | 10.1993 - 01.1995 |  | tapping screw de threading specification parts des;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 85730-97202 |
+| 12 | 85720-87205 | Motor assy, power window regulator, front, lh | 1 | 10.1993 - 01.1995 |  | tapping screw de threading specification parts des;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 85740-97202 |
+|  | 90041-19620 |  | 8 |  |  | Printed 4 times |
+|  | 91651-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
+|  | 91621-40610 | Bolt, M6 x 10, 4T | 9 |  |  | POWER WINDOW; Printed 3 times |
+|  | 90041-68037 |  | 3 |  |  | POWER WINDOW |
+
 <a id="fig-67-04-amayama-eur"></a>
 
 ## Fig. 67-04 Front Door Window Regulator & Hinge (850 Five-Speed)
@@ -277,7 +428,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 16 rows are absent from the Asia-market catalogue's Fig. 67-04 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 16 rows are absent from the Asia-market catalogue's Fig. 67-04 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -361,6 +512,64 @@ Applies to `(9003-9501) L2#`.
 |  | 93229-14008 |  | 1 |  |  |  |
 |  | 91621-40610 | Bolt, M6 x 10, 4T |  |  |  |  |
 
+<a id="fig-67-05-amayama-jdm"></a>
+
+## Fig. 67-05 Rear Door Panel & Glass (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6705-01](../../figures/parts/67/113-6705-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 6 of the 41 rows are absent from the Asia-market catalogue's Fig. 67-05 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 86 | 68142-87204 | Run, rear door glass | 2 | 03.1990 - 01.1995 |  | L 740+555+740 |
+| 91 | 68188-87204 | Weatherstrip, rear door quarter window, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 74 | 68123-87216 | Glass, rear quarter window, rh | 1 | 06.1991 - 08.1992 |  | bronze;laminate-to(bronze) |
+| 74 | 68123-87214 | Glass, rear quarter window, rh | 1 | 08.1992 - 01.1995 |  | Superseded by 68123-87215 |
+| 68 | 68113-87213 | Glass sub-assy, rear door, rh | 1 | 05.1991 - 08.1992 |  | bronze;laminate-to(bronze) |
+| 68 | 68113-87211 | Glass sub-assy, rear door, rh | 1 | 08.1992 - 01.1995 |  | clear-; Superseded by 68113-87212 |
+| 92 | 68189-87203 | Weatherstrip, rear door quarter window, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 77 | 68124-87216 | Glass, rear quarter window, lh | 1 | 06.1991 - 08.1992 |  | laminate-to(bronze) |
+| 77 | 68124-87214 | Glass, rear quarter window, lh | 1 | 08.1992 - 01.1995 |  | Superseded by 68124-87215 |
+| 71 | 68114-87213 | Glass sub-assy, rear door, lh | 1 | 05.1991 - 08.1992 |  | bronze;laminate-to(bronze) |
+| 71 | 68114-87211 | Glass sub-assy, rear door, lh | 1 | 08.1992 - 01.1995 |  | clear-; Superseded by 68114-87212 |
+| 41 | 69905-87704 | Channel sub-assy, rear door glass, rh | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 44 | 69906-87703 | Channel sub-assy, rear door glass, lh | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 11 | 67003-87215 | Panel sub-assy, rear door, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 14 | 67004-87211 | Panel sub-assy, rear door, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 32 | 67407-87207 | Bar sub-assy, rear door window division, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 35 | 67408-87207 | Bar sub-assy, rear door window division, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 62 | 67871-87205 | Weatherstrip, rear door, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 65 | 67872-87204 | Weatherstrip, rear door, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 66 | 67867-87204 | Clip, door weatherstrip | 17 | 03.1990 - 07.1993 |  | LH 160 H 13.6; Superseded by 67867-B2320 |
+| 66 | 67868-87203 | Clip, door weatherstrip | 17 | 03.1990 - 07.1993 |  | RH 160 H 13.6; Superseded by 67867-B2320 |
+| 66 | 67867-87205 | Clip, door weatherstrip | 17 | 07.1993 - 01.1995 |  | LH 130 H 13; Superseded by 67867-B2320 |
+| 66 | 67868-87204 | Clip, door weatherstrip | 17 | 07.1993 - 01.1995 |  | RH 130 H 13; Superseded by 67867-B2320 |
+| 95 | 68190-87203 | Weatherstrip assy, rear door glass, inner | 2 | 10.1991 - 01.1995 |  |  |
+| 73 | 90048-71240 | Plug, hole | 2 | 08.1992 - 01.1995 |  |  |
+| 89 | 68180-87207 | Weatherstrip, rear door glass, outer | 2 | 03.1990 - 01.1995 |  |  |
+| 53 | 67841-87205 | Cover, rear door service hole | 2 | 03.1990 - 01.1995 |  |  |
+| 53 | 67841-87207 | Cover, rear door service hole | 1 | 10.1993 - 01.1995 |  | RH;mirapico(F1),PICO-EX |
+| 53 | 67842-87203 | Cover, rear door service hole | 1 | 10.1993 - 01.1995 |  | LH;mirapico(F1),PICO-EX |
+| 38 | 67630-87234-130 | Board sub-assy, rear door trim, rh | 1 | 08.1992 - 07.1993 |  | gray-(LS65) |
+| 38 | 67630-87234-010 | Board sub-assy, rear door trim, rh | 1 | 08.1993 - 01.1995 |  | black(LN11) |
+| 38 | 67630-87256-010 | Board sub-assy, rear door trim, rh | 1 | 10.1993 - 01.1995 |  | black(LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 38 | 67630-87262-030 | Board sub-assy, rear door trim, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 41 | 67640-87237-130 | Board sub-assy, rear door trim, lh | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 41 | 67640-87237-010 | Board sub-assy, rear door trim, lh | 1 | 08.1993 - 01.1995 |  | black(LN11) |
+| 41 | 67640-87259-010 | Board sub-assy, rear door trim, lh | 1 | 10.1993 - 01.1995 |  | black(LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 41 | 67640-87265-030 | Board sub-assy, rear door trim, lh | 1 | 06.1994 - 01.1995 |  | gray-(GS52) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 47 | 67771-87202 | Retainer, front door trim | 20 | 03.1990 - 03.1993 |  |  |
+| 47 | 67771-87601 | Retainer, front door trim | 20 | 03.1993 - 01.1995 |  |  |
+|  | 93229-14008 |  | 1 |  |  |  |
+|  | 91621-40610 | Bolt, M6 x 10, 4T |  |  |  |  |
+
 <a id="fig-67-05-amayama-eur"></a>
 
 ## Fig. 67-05 Rear Door Panel & Glass (850 Five-Speed)
@@ -426,7 +635,7 @@ Applies to `(9003-9501) L2#`.
 | 12 | 68617-87204 | Pin, door check | 2 | 03.1990 - 01.1995 |  |  |
 | 64 | 69279-87701 | Snap, door inside handle link | 2 | 03.1990 - 01.1995 |  |  |
 | 56 | 69747-87205 | Button, front door locking | 2 | 03.1990 - 08.1992 |  |  |
-| 56 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0 |
+| 56 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0; Superseded by 69743-B5010-B1 |
 | 63 | 69759-87207 | Silencer, front door lock link, no.1 | 2 | 03.1990 - 01.1995 |  |  |
 | 62 | 69749-87202 | Clamp, rear door lock link | 2 | 03.1990 - 01.1995 |  |  |
 | 35 | 69410-87201 | Plate sub-assy, front door lock striker | 1 | 03.1990 - 01.1995 |  |  |
@@ -478,6 +687,54 @@ Applies to `(9003-9501) L2#`.
 |  | 90042-01651 |  | 2 |  |  | AUTO ROCK |
 |  | 91612-40610 | Bolt, M6 x 10, 4T | 1 |  |  | AUTO ROCK |
 
+<a id="fig-67-06-amayama-jdm"></a>
+
+## Fig. 67-06 Rear Door Lock & Handle (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6706-01](../../figures/parts/67/113-6706-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 56 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46.handle to width0.5MM of rib (side)6pump included; Superseded by 69743-B5010-C0; Superseded by 69743-B5010-B1 |
+| 41 | 69730-87204 | Link sub-assy, rear door locking control, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 59 | 90044-80500 | Grommet (for push rod) | 2 | 10.1991 - 01.1995 |  | upper trim without for (OD 13 ID 7.8 H 13.5) |
+| 44 | 69740-87203 | Link sub-assy, rear door locking control, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 20 | 69230-87204 | Handle assy, rear door outside, rh | 1 | 08.1992 - 01.1995 |  | black |
+| 63 | 69759-87207 | Silencer, front door lock link, no.1 | 2 | 03.1990 - 01.1995 |  |  |
+| 62 | 69749-87202 | Clamp, rear door lock link | 2 | 03.1990 - 01.1995 |  |  |
+| 23 | 69240-87204 | Handle assy, rear door outside, lh | 1 | 08.1992 - 01.1995 |  | black |
+| 12 | 68617-87204 | Pin, door check | 2 | 03.1990 - 01.1995 |  |  |
+| 50 | 69713-87203 | Link assy, rear door open control, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 53 | 69714-87203 | Link assy, rear door open control, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 68630-87202 | Check assy, front door | 2 | 03.1990 - 01.1995 |  |  |
+| 29 | 69330-87207 | Lock assy, rear door, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 35 | 69410-87201 | Plate sub-assy, front door lock striker | 1 | 03.1990 - 01.1995 |  | paper alignment section plastic with |
+| 32 | 69340-87207 | Lock assy, rear door, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 64 | 69279-87701 | Snap, door inside handle link | 2 | 03.1990 - 01.1995 |  |  |
+| 14 | 69270-87201-130 | Handle sub-assy, front door inside, rh | 1 | 08.1992 - 07.1993 |  | damper-quarter glass-(RS20); Superseded by 69270-87201-010 |
+| 14 | 69270-87201-010 | Handle sub-assy, front door inside, rh | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| 17 | 69280-87201-130 | Handle sub-assy, front door inside, lh | 1 | 08.1992 - 07.1993 |  | damper-quarter glass-(RS20); Superseded by 69280-87201-010 |
+| 17 | 69280-87201-010 | Handle sub-assy, front door inside, lh | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| *A | 90041-89019 | Grommet | 2 |  |  |  |
+| *B | 90041-59407 |  | 3 |  |  |  |
+|  | 93590-16014 | Screw | 1 |  |  |  |
+|  | 90041-89019 | Grommet | 1 |  |  |  |
+|  | 90041-79104 | Nut, front door handle | 2 |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 2 |  |  |  |
+|  | 93530-55012 | Screw, door inside handle | 2 |  |  |  |
+|  | 90041-51029 |  | 2 |  |  |  |
+|  | 90041-68083 |  | 2 |  |  | AUTO ROCK |
+|  | 90042-01651 |  | 2 |  |  | AUTO ROCK |
+|  | 91612-40610 | Bolt, M6 x 10, 4T | 1 |  |  | AUTO ROCK |
+
 <a id="fig-67-06-amayama-eur"></a>
 
 ## Fig. 67-06 Rear Door Lock & Handle (850 Five-Speed)
@@ -496,7 +753,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |---|---|---|---|---|---|---|
 | 12 | 68617-87204 | Pin, door check | 2 | 03.1990 - 01.1995 |  |  |
 | 64 | 69279-87701 | Snap, door inside handle link | 2 | 03.1990 - 01.1995 |  |  |
-| 56 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0 |
+| 56 | 69747-87208 | Button, front door locking | 2 | 08.1992 - 01.1995 |  | OD 10, L 46; Superseded by 69743-B5010-C0; Superseded by 69743-B5010-B1 |
 | 63 | 69759-87207 | Silencer, front door lock link, no.1 | 2 | 03.1990 - 01.1995 |  |  |
 | 62 | 69749-87202 | Clamp, rear door lock link | 2 | 03.1990 - 01.1995 |  |  |
 | 35 | 69410-87201 | Plate sub-assy, front door lock striker | 1 | 03.1990 - 01.1995 |  |  |
@@ -570,6 +827,42 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-19689 |  | 8 |  |  | Printed 4 times |
 |  | 91621-40610 | Bolt, M6 x 10, 4T | 6 |  |  | POWER WINDOW (9208- ); Printed 2 times |
 
+<a id="fig-67-07-amayama-jdm"></a>
+
+## Fig. 67-07 Rear Door Window Regulator & Hinge (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6707-01](../../figures/parts/67/113-6707-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 2 of the 19 rows are absent from the Asia-market catalogue's Fig. 67-07 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 45 | 69975-87701 | Filler, rear door glass | 2 | 03.1990 - 01.1995 |  |  |
+| 14 | 68710-87208 | Hinge assy, front door, upper rh | 1 | 03.1990 - 01.1995 |  | Superseded by 68710-97206 |
+| 17 | 68720-87207 | Hinge assy, front door, upper lh | 1 | 03.1990 - 01.1995 |  | Superseded by 68730-97202 |
+| 41 | 69905-87704 | Channel sub-assy, rear door glass, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 44 | 69906-87703 | Channel sub-assy, rear door glass, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 20 | 68720-87207 | Hinge assy, front door, upper lh | 1 | 03.1990 - 01.1995 |  | Superseded by 68730-97202 |
+| 27 | 90045-20167 | Ring, shaft snap | 2 | 08.1992 - 07.1993 |  | Superseded by 90520-01002 |
+| 27 | 90045-20167 | Ring, shaft snap | 4 | 08.1993 - 01.1995 |  | Superseded by 90520-01002 |
+| 23 | 68710-87208 | Hinge assy, front door, upper rh | 1 | 03.1990 - 01.1995 |  | Superseded by 68710-97206 |
+| 26 | 69260-87205-130 | Handle assy, front door window regulator | 2 | 08.1992 - 07.1993 |  | damper-quarter glass-(RS20); Superseded by 69260-87205-010 |
+| 26 | 69260-87205-010 | Handle assy, front door window regulator | 2 | 08.1993 - 01.1995 |  | black(R263) |
+| 32 | 69830-87206 | Regulator sub-assy, rear door window, rh | 1 | 08.1992 - 01.1995 |  | of-circle window for |
+| 32 | 69830-87207 | Regulator sub-assy, rear door window, rh | 1 | 10.1993 - 01.1995 |  | power-window for;mirapico(F1),PICO-EX |
+| 35 | 69840-87206 | Regulator sub-assy, rear door window, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 35 | 69840-87207 | Regulator sub-assy, rear door window, lh | 1 | 10.1993 - 01.1995 |  | power-window for;mirapico(F1),PICO-EX |
+| 13 | 85730-87203 | Motor assy, power window regulator rear, rh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 14 | 85740-87201 | Motor assy, power window regulator rear, lh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+|  | 90041-19689 |  | 8 |  |  | Printed 4 times |
+|  | 91621-40610 | Bolt, M6 x 10, 4T | 6 |  |  | POWER WINDOW (9208- ); Printed 2 times |
+
 <a id="fig-67-07-amayama-eur"></a>
 
 ## Fig. 67-07 Rear Door Window Regulator & Hinge (850 Five-Speed)
@@ -580,7 +873,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 15 rows are absent from the Asia-market catalogue's Fig. 67-07 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 15 rows are absent from the Asia-market catalogue's Fig. 67-07 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -623,6 +916,38 @@ Applies to `(9003-9501) ⒹL2#··-MO ⒺL2#`.
 | 41 | 68131-87228 | Glass, back door | 1 | 08.1992 - 01.1995 |  | CLEAR W/DEFOGGER |
 | 41 | 68131-87229 | Glass, back door | 1 | 08.1992 - 01.1995 |  | TINTED W/DEFOGGER |
 | 41 | 68131-87230 | Glass, back door | 1 | 03.1990 - 08.1992 |  |  |
+|  | 90041-68071 | Visor | 6 |  |  |  |
+
+<a id="fig-67-08-amayama-jdm"></a>
+
+## Fig. 67-08 Back Door Panel & Glass (660 Five-Speed)
+
+Applies to `(9003-9501)L2#..-MD`.
+
+![113-6708-11](../../figures/parts/67/113-6708-11.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 67881-87205 | Weatherstrip, back door | 1 | 03.1990 - 01.1995 |  | Superseded by 67881-97201 |
+| 47 | 68291-87209 | Weatherstrip, back door glass | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 68131-87228 | Glass, back door | 1 | 03.1990 - 01.1995 |  | clear-, deflector- |
+| 41 | 68131-87230 | Glass, back door | 1 | 05.1991 - 08.1992 |  | bronze, W/deflector-;laminate-to(bronze) |
+| 45 | 90048-74011 | Cover, hole | 1 | 08.1992 - 01.1995 |  | D 20; Superseded by 90048-74004 |
+| 23 | 67005-87265 | Panel sub-assy, back door | 1 | 03.1990 - 01.1995 |  | without rear wiper,with defogger |
+| 23 | 67005-87266 | Panel sub-assy, back door | 1 | 08.1990 - 01.1995 |  | rear wiper hole provided,with defogger;rear wiper-& washer with |
+| 23 | 67005-87270 | Panel sub-assy, back door | 1 | 11.1992 - 01.1995 |  | without rear wiper,with defogger,ST lamp BK with;limited edition car pit limited(D1) |
+| 23 | 67005-87279 | Panel sub-assy, back door | 1 | 11.1992 - 01.1995 |  | rear wiper hole provided,with defogger,ST lamp BK with;pit limited(D1)rear wiper |
+| 23 | 67005-87279 | Panel sub-assy, back door | 1 | 08.1993 - 01.1995 |  | rear wiper hole provided,with defogger,ST lamp BK with;limited edition car pit limited(D1) |
+| 23 | 67005-87270 | Panel sub-assy, back door | 1 | 10.1993 - 01.1995 |  | without rear wiper,with defogger,ST lamp BK with;mirapico(F1),PICO-EX |
+| 23 | 67005-87279 | Panel sub-assy, back door | 1 | 10.1993 - 01.1995 |  | rear wiper hole provided,with defogger,ST lamp BK with;limited edition vehicle mira pico (F1) |
+| 24 | 90045-41138 | Cushion | 4 | 03.1990 - 01.1995 |  | OD 18 H 14 (black) |
+| 62 | 67834-87203 | Cover, back door service hole, no.1 | 1 | 05.1991 - 01.1995 |  |  |
 |  | 90041-68071 | Visor | 6 |  |  |  |
 
 <a id="fig-67-08-amayama-eur"></a>
@@ -685,6 +1010,46 @@ Applies to `(9003-9501) L2#`.
 |  | 91611-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
 |  | 91661-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
 
+<a id="fig-67-09-amayama-jdm"></a>
+
+## Fig. 67-09 Back Door Lock & Handle (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6709-01](../../figures/parts/67/113-6709-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 3 of the 23 rows are absent from the Asia-market catalogue's Fig. 67-09 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 74 | 64606-87204 | Lever sub-assy, back door lock open | 1 | 08.1992 - 12.1993 |  | winter-l lid gauge-blue without |
+| 74 | 64606-87205 | Lever sub-assy, back door lock open | 1 | 10.1993 - 12.1993 |  | winter-l lid gauge-blue included(90van);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 74 | 64606-87210 | Lever sub-assy, back door lock open | 1 | 01.1994 - 01.1995 |  |  |
+| 74 | 64606-87211 | Lever sub-assy, back door lock open | 1 | 01.1994 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 88 | 68911-87203 | Cover, back door stay | 1 | 03.1990 - 07.1993 |  |  |
+| 51 | 68961-87202 | Bolt, back door stay | 1 | 03.1990 - 01.1995 |  |  |
+| 27 | 68801-87205 | Hinge assy, back door, rh | 1 | 07.1991 - 01.1995 |  | rear wiper equipped for;rear wiper-& washer with |
+| 27 | 68801-87702 | Hinge assy, back door, lh | 1 | 08.1992 - 01.1995 |  | Superseded by 68801-87205 |
+| 37 | 68801-87702 | Hinge assy, back door, lh | 1 | 03.1990 - 01.1995 |  | Superseded by 68801-87205 |
+| 28 | 68859-87201 | Packing, back door hinge | 2 | 03.1990 - 01.1995 |  | rubber:ID 8 OD 19 T 1.6 |
+| 55 | 68950-87233 | Stay assy, back door, rh | 1 | 07.1991 - 03.1993 |  | rear-wiper-with;rear wiper-& washer with; Superseded by 68950-87242 |
+| 55 | 68950-87234 | Stay assy, back door, rh | 1 | 07.1991 - 01.1995 |  |  |
+| 55 | 68950-87242 | Stay assy, back door, rh | 1 | 03.1993 - 01.1995 |  | rear wiper-& washer with |
+| 90 | 77035-87202 | Gauge-blue sub assembly, winter-l lid lock control-ru | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 61 | 69350-87214 | Lock assy, back door | 1 | 03.1990 - 01.1995 |  | o-pneumatic-with; Superseded by 69350-87221 |
+| 69 | 69430-87211 | Striker assy, back door lock | 1 | 03.1990 - 01.1995 |  | o-pneumatic-with |
+| 76 | 64607-87208 | Cable sub-assy, back door lock control | 1 | 08.1992 - 01.1995 |  |  |
+| *A | 90041-79105 |  | 2 |  |  |  |
+| *B | 90041-19086 |  | 2 |  |  |  |
+|  | 91621-40612 | Bolt, M6 x 12, 4T | 1 |  |  |  |
+|  | 91611-40814 | Bolt (for manual transmission oil pan setting), M8 x 14, 4T | 4 |  |  | Printed 2 times |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
+|  | 91661-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
+
 <a id="fig-67-09-amayama-eur"></a>
 
 ## Fig. 67-09 Back Door Lock & Handle (850 Five-Speed)
@@ -695,7 +1060,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 20 rows are absent from the Asia-market catalogue's Fig. 67-09 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 20 rows are absent from the Asia-market catalogue's Fig. 67-09 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -750,6 +1115,39 @@ Applies to `(9003-9501) L2#`.
 | 23 | 69057-87221 | Cylinder & key set, ignition switch lock | 1 | 03.1990 - 08.1992 |  | HIGH GRADE(MIRA); Superseded by 69057-87223 |
 | 23 | 69057-87223 | Cylinder & key set, ignition switch lock | 1 | 08.1992 - 08.1994 |  |  |
 
+<a id="fig-67-12-amayama-jdm"></a>
+
+## Fig. 67-12 Lock Cylinder (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6712-01](../../figures/parts/67/113-6712-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 13 of the 16 rows are absent from the Asia-market catalogue's Fig. 67-12 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 29 | 69005-87259 | Cylinder set, lock | 1 | 08.1990 - 01.1995 |  | steering lock; Not in the Asia-market figure; Superseded by 69005-87265 |
+| 29 | 69005-87261 | Cylinder set, lock | 1 | 10.1993 - 01.1995 |  | steering lock,winter-lo-pneumatic-;mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 69005-87267 |
+| 18 | 69055-87212 | Cylinder & key set, back door lock | 1 | 08.1992 - 05.1993 |  | STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69055-87216 |
+| 18 | 69055-87219 | Cylinder & key set, back door lock | 1 | 05.1993 - 01.1995 |  | Not in the Asia-market figure; Superseded by 69055-87216 |
+| 32 | 69682-87201 | Clamp, door lock cylinder & sleeve | 3 | 03.1990 - 01.1995 |  |  |
+| 40 | 69513-87201 | Pad, back door cylinder | 1 | 03.1990 - 01.1995 |  | OD 30.5, ID 23.5, T 0.3 |
+| 39 | 69513-87202 | Pad, door cylinder | 3 | 03.1990 - 01.1995 |  | OD 35 H 3.5 |
+| 11 | 69051-87213 | Cylinder & key set, door lock, rh | 1 | 03.1990 - 05.1993 |  | STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69051-87216 |
+| 11 | 69051-87218 | Cylinder & key set, door lock, rh | 1 | 05.1993 - 01.1995 |  | HIGH GRADE(MIRA) & STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69051-87216 |
+| 17 | 69058-87208 | Cylinder & key set, fuel inlet lock | 1 | 03.1990 - 05.1993 |  | STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69058-87210 |
+| 17 | 69058-87211 | Cylinder & key set, fuel inlet lock | 1 | 05.1993 - 01.1995 |  | HIGH GRADE(MIRA) & STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69058-87210 |
+| 14 | 69052-87213 | Cylinder & key set, door lock, lh | 1 | 03.1990 - 05.1993 |  | STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69052-87216 |
+| 14 | 69052-87218 | Cylinder & key set, door lock, lh | 1 | 05.1993 - 01.1995 |  | HIGH GRADE(MIRA) & STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69052-87216 |
+| 23 | 69057-87219 | Cylinder & key set, ignition switch lock | 1 | 08.1992 - 05.1993 |  | W/ST LOCK STD(DAIHATSU); Not in the Asia-market figure; Superseded by 69057-87223 |
+| 23 | 69057-87220 | Cylinder & key set, ignition switch lock | 1 | 05.1993 - 01.1995 |  | steering lock without; Not in the Asia-market figure; Superseded by 69057-87228 |
+| 23 | 69057-87229 | Cylinder & key set, ignition switch lock | 1 | 05.1993 - 01.1995 |  | HIGH GRADE(MIRA) & STD(DAIHATSU).W/ST LOCK; Not in the Asia-market figure; Superseded by 69057-87223 |
+
 <a id="fig-67-12-amayama-eur"></a>
 
 ## Fig. 67-12 Lock Cylinder (850 Five-Speed)
@@ -780,4 +1178,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [67-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6701), [67-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6703), [67-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6704), [67-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6705), [67-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6706), [67-07](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6707), [67-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6708), [67-09](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6709), [67-12](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6712).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [67-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6701), [67-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6703), [67-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6704), [67-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6705), [67-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6706), [67-07](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6707), [67-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6708), [67-09](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6709), [67-12](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6712).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [67-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6701), [67-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6703), [67-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6704), [67-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6705), [67-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6706), [67-07](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6707), [67-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6708), [67-09](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6709), [67-12](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6712).

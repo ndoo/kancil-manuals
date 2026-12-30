@@ -47,6 +47,62 @@ Applies to `(9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER; (9008-
 |  | 90041-83025 | Nut | 1 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
 |  | 93560-15020 | Screw | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
 
+<a id="fig-83-01-amayama-jdm"></a>
+
+## Fig. 83-01 Meter (660 Five-Speed)
+
+Applies to `(9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER; (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER; (9208-9501) L2#`.
+
+![113-8301-10](../../figures/parts/83/113-8301-10.png)
+
+![113-8301-20](../../figures/parts/83/113-8301-20.png)
+
+![113-8301-30](../../figures/parts/83/113-8301-30.png)
+
+![113-8301-70](../../figures/parts/83/113-8301-70.png)
+
+![113-8301-80](../../figures/parts/83/113-8301-80.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 11 of the 31 rows are absent from the Asia-market catalogue's Fig. 83-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 36 | 90044-65498 | Clamp | 1 | 04.1991 - 01.1995 |  |  |
+| 74 | 83710-87241 | Cable assy, speedometer drive | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 83200-87B68 | Meter assy, combination | 1 | 08.1992 - 07.1993 |  | Not in the Asia-market figure |
+| 14 | 83200-87L02 | Meter assy, combination | 1 | 08.1993 - 01.1995 |  | Not in the Asia-market figure; Superseded by 83200-87B68 |
+| 143 | 83271-87501 | Relay assy, meter | 1 | 08.1992 - 01.1995 |  | exhaust temperature for |
+| 21 | 83101-87203 | Socket sub-assy, combination meter bulb, no.2 | 1 | 08.1992 - 01.1995 |  | 14V-3.4W,W/silicone cap for; Superseded by 83101-87701 |
+| 28 | 83109-87203 | Bulb | 2 | 08.1992 - 07.1993 |  | DENSO 057847-0040 3.4W,W/silicone cap |
+| 28 | 83109-87208 | Bulb | 1 | 08.1993 - 01.1995 |  | DENSO 057847-0820 red; Not in the Asia-market figure |
+| 66 | 83192-87502 | Nut, hexagon | 5 | 08.1992 - 01.1995 |  | DENSO 91160-04321 |
+| 79 | 83194-87501 | Screw, w/washer | 1 | 08.1992 - 01.1995 |  | DENSO |
+| 67 | 83191-87502 | Washer, spring | 5 | 08.1992 - 01.1995 |  | DENSO 90258-04001 |
+| 69 | 94612-10400 | Washer, plate | 5 | 08.1992 - 01.1995 |  | DENSO 90200-04331 |
+| 20 | 83101-87206 | Socket sub-assy, combination meter bulb | 20 | 08.1992 - 01.1995 |  | 14V-1.4W for |
+| 24 | 83119-87201 | Bulb | 20 | 08.1992 - 01.1995 |  | 14V-1.4W; Superseded by 99132-11018 |
+| 85 | 83194-87502 | Screw, w/washer | 2 | 08.1992 - 07.1993 |  | DENSO M3X0.5L 11 W/washer |
+| 85 | 83194-87502 | Screw, w/washer | 2 | 08.1993 - 01.1995 |  | DENSO M3X0.5 L 11 W/washer |
+| 23 | 83102-87B59 | Plate sub-assy, meter circuit | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 83102-87L11 |
+| 99 | 83132-87B02 | Case, meter | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 83132-87B18 |
+| 56 | 83243-87205 | Gage assy, combination | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 29 | 83130-87227 | Speedometer assy | 1 | 08.1992 - 07.1993 |  | DENSO; Not in the Asia-market figure |
+| 29 | 83130-87245 | Speedometer assy | 1 | 08.1993 - 01.1995 |  | Not in the Asia-market figure; Superseded by 83130-87246 |
+| 100 | 83133-87240 | Plate, meter | 1 | 08.1992 - 07.1993 |  | Not in the Asia-market figure; Superseded by 83133-87237 |
+| 100 | 83133-87256 | Plate, meter | 1 | 08.1993 - 01.1995 |  | Not in the Asia-market figure |
+| 17 | 83138-87221 | Glass, combination meter | 1 | 08.1992 - 07.1993 |  | DENSO |
+| 17 | 83138-87220 | Glass, combination meter | 1 | 08.1993 - 01.1995 |  | DENSO; Not in the Asia-market figure |
+|  | 90041-83025 | Nut | 1 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
+|  | 93560-15020 | Screw | 3 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
+|  | 90041-83025 | Nut | 1 |  |  |  |
+|  | 93560-15020 | Screw | 3 |  |  |  |
+|  | 90041-83025 | Nut | 1 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
+|  | 93560-15020 | Screw | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
+
 <a id="fig-83-01-amayama-eur"></a>
 
 ## Fig. 83-01 Meter (850 Five-Speed)
@@ -61,7 +117,7 @@ Applies to `(9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER; (9008-
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 11 of the 32 rows are absent from the Asia-market catalogue's Fig. 83-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 11 of the 32 rows are absent from the Asia-market catalogue's Fig. 83-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -103,4 +159,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [83-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8301).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [83-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8301).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [83-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8301).

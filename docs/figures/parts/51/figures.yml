@@ -1,6 +1,9 @@
 - id: 113-5101-10
   kind: figure
   file: figures/parts/51/113-5101-10.png
+- id: 113-5101-11
+  kind: figure
+  file: figures/parts/51/113-5101-11.png
 - id: 113-5104-01
   kind: figure
   file: figures/parts/51/113-5104-01.png

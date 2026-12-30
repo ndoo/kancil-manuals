@@ -59,6 +59,52 @@ Applies to `(9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN; (9107-
 |  | 91621-G0612 | Bolt | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
 |  | 90041-05064 |  |  | (9107-9501)EFCL(2VALVE··NTBO) |  | (M8,L=12) |
 
+<a id="fig-17-01-amayama-jdm"></a>
+
+## Fig. 17-01 Manifold (660 Five-Speed)
+
+Applies to `(9107-9501)EFCL(2VALVE··NTBO)`.
+
+![113-1701-27](../../figures/parts/17/113-1701-27.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 29 rows are absent from the Asia-market catalogue's Fig. 17-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 292 | 17138-87201 | Stay, intake manifold | 1 | 03.1990 - 08.1994 |  |  |
+| 47 | 17177-87208 | Gasket, intake manifold to head | 1 | 08.1990 - 08.1992 |  | Superseded by 17177-87213 |
+| 47 | 17177-87213 | Gasket, intake manifold to head | 1 | 08.1992 - 01.1995 |  |  |
+| 16 | 90044-04054 | Union | 1 | 03.1990 - 10.1994 |  | b-starter for PT 1/8 L 41; Superseded by 90044-04122 |
+| 16 | 90044-04122 | Union | 1 | 11.1994 - 01.1995 |  | b-starter for PT 1/8 L 41; Not in the Asia-market figure |
+| 284 | 90044-62265 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 17101-87232 | Manifold, intake | 1 | 03.1990 - 01.1995 |  |  |
+| 104 | 12281-87206 | Hanger, engine | 1 | 03.1990 - 01.1995 |  |  |
+| 42 | 17173-87219 | Gasket, exhaust manifold to head | 1 | 08.1992 - 01.1995 |  |  |
+| 30 | 17141-87209 | Case, exhaust manifold, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 90 | 17198-87201 | Gasket, exhaust manifold, no.2 | 1 | 07.1991 - 01.1995 |  | ID 73 |
+| 97 | 18405-87201 | Cushion sub-assy, monolithic catalyst | 2 | 07.1991 - 03.1994 |  | OD 84 ID 72 |
+| 33 | 17105-87214 | Case, exhaust manifold, no.2 | 1 | 08.1991 - 01.1995 |  |  |
+| 64 | 17897-87207 | Cover, exhaust manifold | 1 | 07.1991 - 08.1992 |  | Superseded by 17897-87214 |
+| 64 | 17897-87214 | Cover, exhaust manifold | 1 | 08.1992 - 01.1995 |  |  |
+| 27 | 17118-87202 | Stay, manifold | 1 | 07.1991 - 01.1995 |  |  |
+| *1 | 94130-00802 | Nut | 5 |  |  |  |
+| *2 | 90041-01405 |  | 2 |  |  | ( -9501)(M8,L=22) |
+| *2 | 90041-01306 |  | 4 |  |  | (9501- )(M8,L=20) |
+| *3 | 90041-70226 | Nut | 2 |  |  | ( -9501) |
+| *4 | 90041-16271 | Bolt, stud | 2 |  |  | ( -9501) |
+| *5 | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  |  |  | ( -9407) |
+|  | 90041-79201 |  |  |  |  |  |
+|  | 91651-61020 | Bolt, M10 x 20, 6T |  |  |  |  |
+|  | 92112-40820 | Bolt, stud, M8 x 20, 4T | 4 |  |  | Printed 2 times |
+|  | 90041-79052 | Nut | 6 |  |  |  |
+|  | 92122-40814 | Bolt, stud (for oil pan), M8 x 14, 4T |  |  |  |  |
+|  | 91621-G0612 | Bolt | 4 |  |  |  |
+|  | 90041-05064 |  |  |  |  | (M8,L=12) |
+
 <a id="fig-17-01-amayama-eur"></a>
 
 ## Fig. 17-01 Manifold (850 Five-Speed)
@@ -69,7 +115,7 @@ Applies to `(9003-9408)ED#··EUR,AUS`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 14 of the 34 rows are absent from the Asia-market catalogue's Fig. 17-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 14 of the 34 rows are absent from the Asia-market catalogue's Fig. 17-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -143,6 +189,43 @@ Applies to `(9003-9501) SED··NTBO-(4WD,4WS)`.
 | 28 | 17430-87279 | Pipe assy, tail | 1 | 07.1991 - 12.1991 |  | Superseded by 17430-87B05 |
 | 28 | 17430-87B05 | Pipe assy, tail | 1 | 12.1991 - 03.1992 |  |  |
 | 28 | 17430-87B21 | Pipe assy, tail | 1 | 04.1992 - 08.1992 |  |  |
+| 37 | 90044-30270 | Gasket, exhaust pipe (for rear) | 1 | 03.1990 - 01.1995 |  | ID 48 |
+| *A | 91651-40614 | Bolt, M6 x 14, 4T |  |  |  | Printed 2 times |
+|  | 90041-79187 |  | 4 |  |  | Printed 2 times |
+
+<a id="fig-17-02-amayama-jdm"></a>
+
+## Fig. 17-02 Exhaust Pipe (660 Five-Speed)
+
+Applies to `(9003-9501) SED··NTBO-(4WD,4WS)`.
+
+![113-1702-20](../../figures/parts/17/113-1702-20.png)
+
+![113-1702-25](../../figures/parts/17/113-1702-25.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 19 | 17410-87241 | Pipe assy, exhaust, front | 1 | 08.1992 - 01.1995 |  | Superseded by 17410-87242 |
+| 147 | 17595-87205 | Protector, exhaust pipe, lower no.3 | 1 | 07.1991 - 01.1995 |  |  |
+| 84 | 17521-87208 | Protector, exhaust pipe, upper no.1 | 1 | 07.1991 - 01.1995 |  |  |
+| 146 | 17594-87208 | Protector, exhaust pipe, lower no.2 | 1 | 07.1991 - 06.1994 |  | Superseded by 17594-87210 |
+| 146 | 17594-87210 | Protector, exhaust pipe, lower no.2 | 1 | 06.1994 - 01.1995 |  |  |
+| 26 | 90044-61637 | Clamp | 1 | 07.1991 - 01.1995 |  |  |
+| 42 | 17451-87209 | Gasket, exhaust pipe | 1 | 03.1990 - 07.1994 |  | Superseded by 17451-B1020 |
+| 42 | 17451-87213 | Gasket, exhaust pipe | 1 | 07.1994 - 01.1995 |  | Superseded by 17451-B1020 |
+| 140 | 17152-87201 | Spring, exhaust manifold | 2 | 03.1990 - 01.1995 |  | Superseded by 17152-97201 |
+| 123 | 17569-87202 | Bolt | 2 | 03.1990 - 01.1995 |  | Superseded by 17569-97201 |
+| 52 | 17567-87208 | Support, muffler, no.1, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 53 | 17567-87704 | Support, muffler, no.2 | 2 | 08.1992 - 01.1995 |  | L 63 S 46 T 26 |
+| 50 | 17567-87210 | Support, muffler | 1 | 08.1992 - 08.1993 |  | Superseded by 17567-B1010 |
+| 50 | 17567-87704 | Support, muffler, no.2 | 1 | 08.1993 - 01.1995 |  | L 63 S 46 T 26 |
+| 28 | 17430-87224 | Pipe assy, tail | 1 | 08.1992 - 01.1995 |  | Superseded by 17430-87B05 |
 | 37 | 90044-30270 | Gasket, exhaust pipe (for rear) | 1 | 03.1990 - 01.1995 |  | ID 48 |
 | *A | 91651-40614 | Bolt, M6 x 14, 4T |  |  |  | Printed 2 times |
 |  | 90041-79187 |  | 4 |  |  | Printed 2 times |
@@ -225,6 +308,53 @@ Applies to `(9003-9501) ⒹEFCL ⒺED#`.
 |  | 90041-22010 |  |  |  |  |  |
 |  | 91631-60622 | Bolt, M6 x 22, 6T | 2 |  |  |  |
 
+<a id="fig-17-03-amayama-jdm"></a>
+
+## Fig. 17-03 Air Cleaner (660 Five-Speed)
+
+Applies to `(9003-9501) ⒹEFCL ⒺED#`.
+
+![113-1703-11](../../figures/parts/17/113-1703-11.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 18 | 17700-87258 | Cleaner assy, air | 1 | 07.1991 - 12.1993 |  |  |
+| 18 | 17700-87261 | Cleaner assy, air | 1 | 12.1993 - 04.1994 |  | Superseded by 17700-87262 |
+| 18 | 17700-87262 | Cleaner assy, air | 1 | 04.1994 - 01.1995 |  |  |
+| 88 | 90044-48347 | Hose | 1 | 03.1990 - 11.1992 |  | ID 3.5 L 205 |
+| 88 | 90044-48589 | Hose | 1 | 11.1992 - 01.1995 |  | Superseded by 90044-48387 |
+| 171 | 90044-13072 | Way, 3 | 1 | 03.1990 - 01.1995 |  | L 34 & 27 |
+| 27 | 17705-87216 | Cap sub-assy, air cleaner | 1 | 03.1990 - 01.1995 |  |  |
+| 62 | 17881-87210 | Hose, air cleaner, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 94 | 90044-48348 | Hose | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-48387 |
+| 48 | 17801-87214 | Element sub-assy, air cleaner filter | 1 | 03.1990 - 01.1995 |  |  |
+| 115 | 96111-10420 | Clamp, hose (for hot air inlet) | 1 | 03.1990 - 01.1995 |  | ID 42 |
+| 179 | 90044-80475 | Grommet | 1 | 03.1990 - 01.1995 |  |  |
+| 154 | 90044-65456 | Clamp | 1 | 07.1991 - 01.1995 |  |  |
+| 29 | 17124-87206 | Duct, hot air intake | 1 | 03.1990 - 08.1992 |  | Superseded by 17124-87207 |
+| 29 | 17124-87207 | Duct, hot air intake | 1 | 08.1992 - 01.1995 |  |  |
+| 45 | 17762-87201 | Bracket, air cleaner inlet duct | 1 | 03.1990 - 01.1995 |  |  |
+| 32 | 17728-87203 | Valve, thermostatic | 1 | 07.1991 - 01.1995 |  |  |
+| 76 | 90044-80487 | Grommet | 4 | 03.1990 - 01.1995 |  |  |
+| 103 | 90044-30271 | Gasket | 2 | 03.1990 - 01.1995 |  |  |
+| 100 | 90043-39029 | Plug | 1 | 03.1990 - 01.1995 |  | ID 3.5 OD 8 L 17 |
+| 59 | 90044-80486 | Grommet | 3 | 03.1990 - 01.1995 |  |  |
+| 216 | 90043-89106 | Collar | 2 | 03.1990 - 01.1995 |  |  |
+| 142 | 90043-89105 | Collar | 2 | 03.1990 - 01.1995 |  |  |
+| 55 | 90044-30219 | Gasket, air cleaner to carburetor | 1 | 03.1990 - 01.1995 |  | OD 60, ID 44.5 T 8 |
+| *1 | 91511-40610 | Bolt, M6 x 10, 4T |  |  |  | (SED) |
+| *2 | 91661-60635 | Bolt, M6 x 35, 6T | 2 |  |  |  |
+| *3 | 91651-60614 | Bolt (for rear differential breather plug oil deflector), M6 x 14, 6T |  |  |  |  |
+| *4 | 90041-58014 |  | 2 |  |  |  |
+|  | 90041-22010 |  |  |  |  |  |
+|  | 91631-60622 | Bolt, M6 x 22, 6T | 2 |  |  |  |
+
 <a id="fig-17-03-amayama-eur"></a>
 
 ## Fig. 17-03 Air Cleaner (850 Five-Speed)
@@ -288,6 +418,34 @@ Applies to `(9003-9501) EFCL,EFHL`.
 | 40 | 90044-67294 | Clip (for air suction hose) | 2 | 07.1991 - 01.1995 |  |  |
 | 96 | 90044-48290 | Hose (air cleaner to reed valve) | 1 | 07.1991 - 01.1995 |  |  |
 | 13 | 17309-87207 | Pipe sub-assy, air suction | 1 | 07.1991 - 01.1995 |  |  |
+|  | 91611-40828 | Bolt, M8 x 28, 4T | 4 |  |  | Printed 2 times |
+|  | 91515-60816 | Bolt, M8 x 16, 6T | 3 |  |  | Printed 3 times |
+|  | 94130-60800 | Nut, M8, 6T | 3 |  |  | Printed 2 times |
+
+<a id="fig-17-06-amayama-jdm"></a>
+
+## Fig. 17-06 Manifold Air Injection (660 Five-Speed)
+
+Applies to `(9003-9501) EFCL,EFHL`.
+
+![113-1706-10](../../figures/parts/17/113-1706-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 11 rows are absent from the Asia-market catalogue's Fig. 17-06 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 44 | 90044-48301 | Hose (for reed valve) | 1 | 07.1991 - 01.1995 |  |  |
+| 40 | 90044-67294 | Clip (for air suction hose) | 2 | 07.1991 - 01.1995 |  |  |
+| 32 | 17350-87203 | Valve assy, reed w/air control | 1 | 07.1991 - 01.1995 |  |  |
+| 96 | 90044-48290 | Hose (air cleaner to reed valve) | 1 | 07.1991 - 01.1995 |  |  |
+| 13 | 17309-87207 | Pipe sub-assy, air suction | 1 | 07.1991 - 01.1995 |  |  |
+| 25 | 17327-87203 | Bracket, reed valve | 1 | 07.1991 - 01.1995 |  |  |
+| 104 | 12281-87206 | Hanger, engine | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 27 | 17331-87204 | Gasket, air suction pipe | 1 | 05.1991 - 01.1995 |  | T 0.4 |
 |  | 91611-40828 | Bolt, M8 x 28, 4T | 4 |  |  | Printed 2 times |
 |  | 91515-60816 | Bolt, M8 x 16, 6T | 3 |  |  | Printed 3 times |
 |  | 94130-60800 | Nut, M8, 6T | 3 |  |  | Printed 2 times |
@@ -381,6 +539,109 @@ Applies to `(9105-9501) L200..SED..MTM..NTBO(EFCL); (9006-9408) ED#; (9003-9408)
 |  | 90048-21008 | Valve, vacuum transmitting |  | (9003-9408) ED#,EF# |  |  |
 |  | 90048-21027 |  |  | (9003-9408) ED#,EF# |  |  |
 
+<a id="fig-17-08-amayama-jdm"></a>
+
+## Fig. 17-08 Vacuum Hose Piping (660 Five-Speed)
+
+
+![113-1708-27](../../figures/parts/17/113-1708-27.png)
+
+![113-1708-95](../../figures/parts/17/113-1708-95.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 25 of the 85 rows are absent from the Asia-market catalogue's Fig. 17-08 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 107 | 90044-64002 | Clamp | 1 | 06.1990 - 01.1995 |  | ID 11.5 & 7.2 2 clamp |
+| 122 | 90048-24005 | Filter assy, air | 1 | 07.1992 - 01.1995 |  | natural L 37.3 |
+| 113 | 17308-87221 | Hose sub-assy, vacuum | 1 | 06.1990 - 01.1995 |  |  |
+| 85 | 90044-64055 | Clamp, no.3 | 4 | 07.1991 - 01.1995 |  | 5 clamp type |
+| 76 | 90048-21008 | Valve, vacuum transmitting | 2 | 03.1990 - 01.1995 |  | black / white / damper-section blue-. 200CC/MIN |
+| 253 | 90044-48330 | Hose | 1 | 07.1992 - 01.1995 |  | L 110 OD 7.5 ID 3.5; Superseded by 90044-45886 |
+| 75 | 90044-64108 | Clamp, no.1 | 5 | 03.1990 - 01.1995 |  | black 2 clamp type |
+| 59 | 88680-87206 | Switch, vacuum | 1 | 07.1991 - 07.1993 |  | sky blue- & black; Superseded by 88680-87203 |
+| 59 | 88680-87203 | Switch, vacuum | 1 | 07.1993 - 01.1995 |  | gray-+pa-pull |
+| 145 | 96132-31000 | Clip | 4 | 03.1990 - 01.1995 |  | ID 15.5; Superseded by 90044-67214 |
+| 103 | 90044-64108 | Clamp, no.1 | 2 | 08.1992 - 01.1995 |  | black 2 clamp type |
+| 71 | 90044-13053 | Way, 3, no.1 | 1 | 08.1992 - 01.1995 |  | L 34 & 27 |
+| 28 | 90043-39029 | Plug | 2 | 08.1990 - 01.1995 |  | ID 3.5 OD 8 L 17 |
+| 92 | 90044-14015 | Way, 4, no.2 | 2 | 03.1990 - 01.1995 |  | L 34 & 29 |
+| 79 | 90044-13034 | Way, 3, no.2 | 2 | 03.1990 - 01.1995 |  | L 29 & 21 |
+| 139 | 90044-67122 | Clip | 6 | 03.1990 - 01.1995 |  | ID 6.8 |
+| 81 | 90044-64107 | Clamp, no.2 | 6 | 03.1990 - 01.1995 |  | 4 clamp type |
+| 179 | 90044-48339 | Hose | 1 | 07.1991 - 01.1995 |  |  |
+| 142 | 90044-64479 | Clamp | 1 | 03.1990 - 01.1995 |  | 3 clamp type ID 21,ID 7,ID 7 |
+| 66 | 90048-20008 | Valve, check | 2 | 03.1990 - 01.1995 |  | black & orange L 51,OD 19 |
+| 243 | 90044-64493 | Clamp | 1 | 05.1990 - 01.1995 |  | 2hose-switch clamp type ID 20 ID 7.2 S 7 |
+| 161 | 17308-87213 | Hose sub-assy, vacuum, no.2 | 1 | 03.1990 - 01.1995 |  | choke-ru in canister mounting; Superseded by 17308-87235 |
+| 27 | 90048-29036 | Valve, bimetal vacuum switching | 1 | 07.1991 - 01.1995 |  |  |
+| 181 | 90044-48337 | Hose | 1 | 07.1991 - 01.1995 |  |  |
+| 128 | 90044-64477 | Clamp | 1 | 07.1991 - 01.1995 |  | 2 clamp type ID 28 & 22.5 |
+| *A | 95411-10995 | Hose, vacuum control |  |  |  | (L=950) |
+| *B | 95411-10095 | Hose |  |  |  | (L=950); Superseded by 95411-19995 |
+| *C | 95411-12595 |  |  |  |  | (L=950) |
+| *D | 95411-12695 |  |  |  |  | (L=950) |
+| *E | 95411-11895 |  |  |  |  | (L=950) |
+| *F | 95411-11195 |  |  |  |  | (L=950) |
+| *G | 95411-10595 | Hose |  |  |  | (L=950) |
+| *H | 95411-11795 |  |  |  |  | (L=950) |
+| *J | 95411-11395 |  |  |  |  | (L=950) |
+| *K | 95411-10195 | Hose |  |  |  | (L=950) |
+| *L | 95411-10495 | Hose, fuel |  |  |  | (L=950) |
+| *M | 95411-11295 |  |  |  |  | (L=950) |
+| *N | 95411-11995 |  |  |  |  | (L=950) |
+|  | 90044-67122 | Clip |  |  |  | Read from the drawing alone |
+|  | 90044-67215 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 96132-31000 | Clip |  |  |  | Read from the drawing alone; Superseded by 90044-67214 |
+|  | 90044-67233 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 96132-30400 | Clip, hose |  |  |  | Read from the drawing alone; Not in the Asia-market figure; Superseded by 96132-41000 |
+|  | 90044-64110 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64108 | Clamp, no.1 |  |  |  | Read from the drawing alone; Printed 2 times |
+|  | 90044-64107 | Clamp, no.2 |  |  |  | Read from the drawing alone |
+|  | 90044-64055 | Clamp, no.3 |  |  |  | Read from the drawing alone |
+|  | 90044-64175 | Clamp |  |  |  | Read from the drawing alone |
+|  | 90044-64083 | Clamp (for spark plug cord) |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64386 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64002 | Clamp |  |  |  | Read from the drawing alone |
+|  | 90044-64477 | Clamp |  |  |  | Read from the drawing alone |
+|  | 90044-64384 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64216 | Clamp |  |  |  | Read from the drawing alone; Printed 2 times |
+|  | 90044-64479 | Clamp |  |  |  | Read from the drawing alone |
+|  | 90044-64496 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64340 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64802 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64465 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64121 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-64493 | Clamp |  |  |  | Read from the drawing alone |
+|  | 90044-64025 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-65504 |  |  |  |  | Read from the drawing alone |
+|  | 90044-61639 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-12046 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-13053 | Way, 3, no.1 |  |  |  | Read from the drawing alone |
+|  | 90044-13034 | Way, 3, no.2 |  |  |  | Read from the drawing alone |
+|  | 90044-14015 | Way, 4, no.2 |  |  |  | Read from the drawing alone |
+|  | 90044-13079 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-13080 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90044-16001 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 88680-87206 | Switch, vacuum |  |  |  | Read from the drawing alone; Superseded by 88680-87203 |
+|  | 88680-87212 |  |  |  |  | Read from the drawing alone |
+|  | 90048-20006 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90048-20011 |  |  |  |  | Read from the drawing alone |
+|  | 90048-28019 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90048-28006 |  |  |  |  | Read from the drawing alone |
+|  | 90048-28012 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90048-28014 |  |  |  |  | Read from the drawing alone |
+|  | 90048-28008 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90048-21004 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90048-21007 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90048-21008 | Valve, vacuum transmitting |  |  |  | Read from the drawing alone |
+|  | 90048-21014 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90048-21027 |  |  |  |  | Read from the drawing alone |
+
 <a id="fig-17-08-amayama-eur"></a>
 
 ## Fig. 17-08 Vacuum Hose Piping (850 Five-Speed)
@@ -393,7 +654,7 @@ Applies to `(9008-9408) ED#; (9003-9408) ED#,EF#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 52 rows are absent from the Asia-market catalogue's Fig. 17-08 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 52 rows are absent from the Asia-market catalogue's Fig. 17-08 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -455,4 +716,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [17-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1701), [17-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1702), [17-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1703), [17-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1706), [17-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1708).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [17-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1701), [17-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1702), [17-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1703), [17-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1706), [17-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1708).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [17-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1701), [17-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1702), [17-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1703), [17-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1708).

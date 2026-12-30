@@ -44,6 +44,50 @@ Applies to `(9003-9501) EF ED`.
 | *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 |  |  |  |
 | *D | 95381-02525 | Pin | 1 |  |  |  |
 
+<a id="fig-15-01-amayama-jdm"></a>
+
+## Fig. 15-01 Oil Pump (660 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1501-01](../../figures/parts/15/113-1501-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 2 of the 27 rows are absent from the Asia-market catalogue's Fig. 15-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 15 | 15100-87203 | Pump assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+| 45 | 15197-87202 | Gasket, oil pump | 1 | 01.1992 - 08.1994 |  |  |
+| 45 | 15197-87204 | Gasket, oil pump | 1 | 08.1994 - 01.1995 |  | Not in the Asia-market figure; Superseded by 15197-87206 |
+| 38 | 90043-03072 | Seal, dust | 2 | 03.1990 - 01.1995 |  | L 37 |
+| 23 | 15115-87201 | Cover, oil pump | 1 | 03.1990 - 01.1995 |  | PNC15of E/G NO must confirm |
+| 62 | 90043-44012 | Plug, taper screw | 1 | 03.1990 - 01.1995 |  | L 12 |
+| 25 | 15102-87201 | Gear, oil pump drive | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 90048-71128 | Plug, hole | 1 | 03.1990 - 01.1995 |  | OD 9, H 6 |
+| 50 | 90043-01135 | Ring, o (for oil pump outlet pipe) | 1 | 03.1990 - 01.1995 |  | ID 52.3 ,OD 57.7,S 5.8 |
+| 61 | 15301-87215 | Gage assy, oil level | 1 | 03.1990 - 01.1995 |  | handle yellow,L 453,shaft metal(round bar:OD 2.3),O ring 2cover; Not in the Asia-market figure |
+| 81 | 11452-87206 | Guide, oil level gage | 1 | 03.1990 - 01.1995 |  |  |
+| 75 | 90043-11284 | Seal, type t oil | 1 | 12.1991 - 01.1995 |  | ID 32 OD 46 S 6 |
+| 28 | 15131-87201 | Valve, oil pump relief | 1 | 03.1990 - 01.1995 |  | ID 9.8 OD 11.5 H 16.5 |
+| 29 | 90045-01519 | Spring, compression | 1 | 03.1990 - 01.1995 |  | ID 6.3 OD 8.7 |
+| 33 | 15135-87701 | Retainer, oil pump relief valve | 1 | 03.1990 - 01.1995 |  | ID 5 OD 11 H 3 T 0.5 |
+| 77 | 96721-19009 | Ring, o | 1 | 03.1990 - 01.1995 |  | ID 8.8 OD 12.6 H 1.9 |
+| 35 | 15149-87201 | Gasket, oil strainer flange | 1 | 03.1990 - 08.1992 |  | T 0.5; Superseded by 15149-87203 |
+| 35 | 15149-87203 | Gasket, oil strainer flange | 1 | 08.1992 - 01.1995 |  |  |
+| 19 | 15140-87201 | Strainer sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+|  | 91611-60828 | Bolt, M8 x 28, 6T | 5 |  |  | Printed 2 times |
+|  | 90041-19429 | Bolt | 1 |  |  |  |
+|  | 90041-79059 |  | 2 |  |  |  |
+|  | 91511-60610 | Bolt, M6 x 10, 6T | 1 |  |  |  |
+| *A | 91651-40816 | Bolt, M8 x 16, 4T | 1 |  |  |  |
+| *B | 93220-16014 | Screw | 5 |  |  |  |
+| *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 |  |  |  |
+| *D | 95381-02525 | Pin | 1 |  |  |  |
+
 <a id="fig-15-01-amayama-eur"></a>
 
 ## Fig. 15-01 Oil Pump (850 Five-Speed)
@@ -100,6 +144,26 @@ Applies to `(9003-9501) EF ED`.
 | 14 | 15601-87703 | Element sub-assy, oil filter | 1 | 03.1990 - 01.1995 |  | ($)TOKYOROKI; Superseded by 15601-B2010 |
 |  | 91512-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
 
+<a id="fig-15-02-amayama-jdm"></a>
+
+## Fig. 15-02 Oil Filter (660 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1502-01](../../figures/parts/15/113-1502-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 15601-87204 | Element sub-assy, oil filter | 1 | 03.1990 - 01.1995 |  | ($)DENSO; Superseded by 15601-B2030 |
+| 14 | 15601-87703 | Element sub-assy, oil filter | 1 | 03.1990 - 01.1995 |  | ($)TOKYOROKI; Superseded by 15601-B2010 |
+|  | 91512-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
+
 <a id="fig-15-02-amayama-eur"></a>
 
 ## Fig. 15-02 Oil Filter (850 Five-Speed)
@@ -123,4 +187,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [15-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1501), [15-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1502).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [15-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1501), [15-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1502).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [15-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1501), [15-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1502).

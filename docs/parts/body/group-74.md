@@ -66,6 +66,59 @@ Applies to `(9003-9501) L2#`.
 | *F | 90041-68071 | Visor | 1 |  |  | (D) |
 | *F | 90041-68070 |  | 1 |  |  | (E) |
 
+<a id="fig-74-01-amayama-jdm"></a>
+
+## Fig. 74-01 Arm Rest & Visor (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-7401-01](../../figures/parts/74/113-7401-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 4 of the 36 rows are absent from the Asia-market catalogue's Fig. 74-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 24 | 90044-67064-010 | Clip | 6 | 08.1992 - 01.1995 |  | black(R263) |
+| 14 | 74310-87242-130 | Visor assy, rh | 1 | 08.1992 - 07.1993 |  | gray-(LS66); Not in the Asia-market figure |
+| 14 | 74310-87242-010 | Visor assy, rh | 1 | 08.1993 - 01.1995 |  | black (L268); Not in the Asia-market figure; Superseded by 74310-87242-130 |
+| 29 | 74811-87203-130 | Pull assy, door, inside | 2 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 74811-87203-B0 |
+| 29 | 74811-87203-010 | Pull assy, door, inside | 2 | 08.1993 - 01.1995 |  | black (R263); Superseded by 74811-87203-B0 |
+| 17 | 74320-87227-130 | Visor assy, lh | 1 | 08.1992 - 07.1993 |  | gray-(LS66); Not in the Asia-market figure |
+| 17 | 74320-87227-010 | Visor assy, lh | 1 | 08.1993 - 01.1995 |  | black (L268); Superseded by 74320-87227-130 |
+| 34 | 74210-87703-530 | Armrest assy, front door, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 34 | 74210-87703-010 | Armrest assy, front door, rh | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 35 | 74210-87703-530 | Armrest assy, front door, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 35 | 74210-87703-010 | Armrest assy, front door, rh | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 18 | 74211-87205-010 | Armrest, front door, rh | 1 | 08.1992 - 01.1995 |  | black(R263) |
+| 18 | 74211-87205-010 | Armrest, front door, rh | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX |
+| 44 | 53724-87201 | Bracket, clamp | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
+| 19 | 74212-87201-010 | Armrest, front door, lh | 0 | 08.1992 - 01.1995 |  | black (R263) |
+| 19 | 74212-87201-010 | Armrest, front door, lh | 1 | 10.1993 - 01.1995 |  | black (R263);mirapico(F1),PICO-EX |
+| 42 | 74221-87202-010 | Cover, door armrest, rear, rh | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX |
+| 21 | 74221-87203-010 | Cover, door armrest, rh | 1 | 08.1992 - 01.1995 |  | black(R263) |
+| 21 | 74221-87203-010 | Cover, door armrest, rh | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX |
+| 43 | 74222-87202-010 | Cover, door armrest, rear, lh | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX |
+| 22 | 74222-87201-010 | Cover, door armrest, lh | 1 | 10.1993 - 01.1995 |  | black (R263);mirapico(F1),PICO-EX |
+| 25 | 74251-87201-010 | Arm rest, rear door, rh | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX |
+| 39 | 74252-87201-010 | A-general rest, rear door, left | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+|  | 90041-89019 | Grommet | 3 |  |  | (D) LARGE SIZE; Printed 2 times |
+|  | 93540-56020 | Screw | 4 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
+|  | 90041-89043 | Grommet, screw | 5 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
+|  | 90041-68072 |  | 4 |  |  | (D) W/POWER WINDOW |
+|  | 93566-54512 |  | 2 |  |  | (D) W/POWER WINDOW |
+|  | 93540-56025 | Screw | 3 |  |  | (D) W/POWER WINDOW |
+| *A | 93260-56016 | Bolt | 2 |  |  |  |
+| *B | 90041-68071 | Visor | 4 |  |  |  |
+| *C | 93540-56020 | Screw | 4 |  |  |  |
+| *D | 93540-56016 | Screw | 2 |  |  |  |
+| *E | 93560-16016 | Screw | 1 |  |  |  |
+| *F | 90041-68071 | Visor | 1 |  |  | (D) |
+| *F | 90041-68070 |  | 1 |  |  | (E) |
+
 <a id="fig-74-01-amayama-eur"></a>
 
 ## Fig. 74-01 Arm Rest & Visor (850 Five-Speed)
@@ -143,6 +196,33 @@ Applies to `(9003-9501) L2#`.
 | *A | 91651-40612 | Bolt, M6 x 12, 4T | 1 |  |  | ( -9208) |
 | *A | 91651-40616 | Bolt, M6 x 16, 4T | 1 |  |  | (9208- ) |
 
+<a id="fig-74-02-amayama-jdm"></a>
+
+## Fig. 74-02 Battery Carrier (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-7402-01](../../figures/parts/74/113-7402-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 26 | 74404-87202 | Clamp, battery hold down | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 74451-87703 | Bolt, battery clamp | 2 | 03.1990 - 01.1995 |  |  |
+| 28 | 90044-61620 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 74411-87204 | Carrier, battery | 1 | 03.1990 - 01.1995 |  |  |
+| 12 | 74417-87204 | Bracket, battery carrier | 1 | 03.1990 - 01.1995 |  |  |
+|  | 90041-79111 | Nut, wing (for battery clamp bolt) | 2 |  |  | Printed 2 times |
+|  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 3 |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 3 |  |  |  |
+| *A | 91651-40612 | Bolt, M6 x 12, 4T | 1 |  |  | ( -9208) |
+| *A | 91651-40616 | Bolt, M6 x 16, 4T | 1 |  |  | (9208- ) |
+
 <a id="fig-74-02-amayama-eur"></a>
 
 ## Fig. 74-02 Battery Carrier (850 Five-Speed)
@@ -187,6 +267,31 @@ Applies to `(9003-9501) L2#`.
 | 26 | 42661-87275 | Plate, tire pressure caution | 1 | 09.1991 - 01.1992 |  |  |
 | 26 | 42661-87279 | Plate, tire pressure caution | 1 | 01.1992 - 08.1992 |  |  |
 
+<a id="fig-74-03-amayama-jdm"></a>
+
+## Fig. 74-03 Caution Plate (660 Five-Speed)
+
+
+![113-7403-10](../../figures/parts/74/113-7403-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 74-03, so every row may be specific to the Japan market.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 11293-87253 | Plate, engine service caution | 1 | 03.1990 - 01.1995 |  |  |
+| 50 | 74562-87223 | Plate-to, emission control-ru system information-station | 1 | 03.1990 - 01.1995 |  |  |
+| 71 | 42668-87203 | Plate-to, compact spare tire cover-station | 1 | 08.1992 - 01.1995 |  |  |
+| 44 | 74554-87301 | Plate, cold caution | 1 | 03.1990 - 07.1993 |  | cold-region specification for |
+| 38 | 74554-87201 | Label, snow- area ma-section | 1 | 03.1990 - 07.1993 |  | snow area |
+| 66 | 74563-87225 | Plate-to, emission control-ru device identification-station | 1 | 03.1990 - 01.1995 |  |  |
+| 35 | 74552-87202 | Plate, child safety caution | 2 | 03.1990 - 01.1995 |  |  |
+| 26 | 42661-87261 | Plate, tire pressure caution | 1 | 03.1990 - 08.1992 |  | Superseded by 42661-87B14 |
+| 26 | 42661-87B11 | Plate, tire pressure caution | 1 | 08.1992 - 01.1995 |  |  |
+
 <a id="fig-74-03-amayama-eur"></a>
 
 ## Fig. 74-03 Caution Plate (850 Five-Speed)
@@ -197,7 +302,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 5 rows are absent from the Asia-market catalogue's Fig. 74-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 5 rows are absent from the Asia-market catalogue's Fig. 74-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -224,6 +329,42 @@ Applies to `(9003-9501) L2#`.
 | 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 74102-87401 |
 | 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 03.1993 - 01.1995 |  | BLACK (R263); Superseded by 74102-87401 |
 | 37 | 74102-87203-130 | Box, front ash receptacle | 1 | 08.1992 - 03.1993 |  | GRAY (RS20); Superseded by 74102-87401 |
+|  | 81205-87701 |  |  |  |  | DEALER OPTION(LAMP S/A,ASH RECEPTACLE) |
+|  | 93567-15014 | Screw, speaker | 4 |  |  | Printed 3 times |
+|  | 90041-83025 | Nut | 2 |  |  |  |
+|  | 93540-15014 | Screw | 2 |  |  |  |
+|  | 90041-54021 |  | 3 |  |  |  |
+
+<a id="fig-74-04-amayama-jdm"></a>
+
+## Fig. 74-04 Ash Receptacle (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-7404-01](../../figures/parts/74/113-7404-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 4 of the 19 rows are absent from the Asia-market catalogue's Fig. 74-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 15 | 74117-87203 | Bracket, front ash receptacle mounting | 1 | 08.1992 - 01.1995 |  | ashtray with(instrument panel for) |
+| 15 | 74117-87203 | Bracket, front ash receptacle mounting | 1 | 11.1992 - 01.1995 |  | limited edition car pit limited(D1) |
+| 15 | 74117-87203 | Bracket, front ash receptacle mounting | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
+| 156 | 55414-87205-130 | Bezel, cigar lighter hole | 1 | 08.1992 - 03.1993 |  | gray-(RS20);ashtray with(instrument panel for); Not in the Asia-market figure; Superseded by 55414-87205-C0 |
+| 156 | 55414-87205-130 | Bezel, cigar lighter hole | 1 | 11.1992 - 03.1993 |  | gray-(RS20);limited edition car pit limited(D1); Not in the Asia-market figure; Superseded by 55414-87205-C0 |
+| 156 | 55414-87205-010 | Bezel, cigar lighter hole | 1 | 03.1993 - 01.1995 |  | black (R263);limited edition car pit limited(D1); Not in the Asia-market figure; Superseded by 55414-87205-C0 |
+| 156 | 55414-87205-010 | Bezel, cigar lighter hole | 1 | 10.1993 - 01.1995 |  | black (R263);mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 55414-87205-C0 |
+| 14 | 74104-87206 | Retainer sub-assy, front ash receptacle | 1 | 08.1992 - 01.1995 |  | ashtray with(instrument panel for) |
+| 14 | 74104-87206 | Retainer sub-assy, front ash receptacle | 1 | 11.1992 - 01.1995 |  | limited edition car pit limited(D1) |
+| 14 | 74104-87206 | Retainer sub-assy, front ash receptacle | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
+| 37 | 74102-87203-130 | Box, front ash receptacle | 1 | 08.1992 - 03.1993 |  | gray-(RS20);ashtray with(instrument panel for); Superseded by 74102-87401 |
+| 37 | 74102-87203-130 | Box, front ash receptacle | 1 | 11.1992 - 03.1993 |  | gray-(RS20);limited edition car pit limited(D1); Superseded by 74102-87401 |
+| 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 03.1993 - 01.1995 |  | black (R263);limited edition car pit limited(D1); Superseded by 74102-87401 |
+| 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 10.1993 - 01.1995 |  | black (R263);mirapico(F1),PICO-EX; Superseded by 74102-87401 |
 |  | 81205-87701 |  |  |  |  | DEALER OPTION(LAMP S/A,ASH RECEPTACLE) |
 |  | 93567-15014 | Screw, speaker | 4 |  |  | Printed 3 times |
 |  | 90041-83025 | Nut | 2 |  |  |  |
@@ -259,4 +400,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [74-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7401), [74-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7402), [74-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7403), [74-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7404).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [74-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7401), [74-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7402), [74-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7403), [74-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7404).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [74-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7401), [74-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7402), [74-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7403), [74-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7404).

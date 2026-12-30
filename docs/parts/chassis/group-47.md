@@ -31,6 +31,37 @@ Applies to `(9003-9501) L2#`.
 |  | 91666-40820 | Bolt, M8 x 20, 4T | 5 |  |  | Printed 3 times |
 |  | 90042-40075 | Pin(for push rod) | 1 |  |  |  |
 
+<a id="fig-47-01-amayama-jdm"></a>
+
+## Fig. 47-01 Brake Pedal & Bracket (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-4701-01](../../figures/parts/47/113-4701-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 32 | 55106-87248 | Bracket, brake pedal | 1 | 08.1991 - 01.1995 |  | Superseded by 55106-87275 |
+| 15 | 55108-87203 | Brace sub-assy, dash to frame, rh | 1 | 08.1992 - 01.1995 |  |  |
+| 57 | 90045-60103 | Spacer | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 90043-86070 | Bush (for clutch pedal) | 4 | 03.1990 - 01.1995 |  | OD 19 ID 13 L 12 |
+| 14 | 90045-08195 | Spring (for brake pedal return) | 1 | 03.1990 - 01.1995 |  |  |
+| 12 | 90045-40127 | Cushion (for clutch pedal) | 1 | 08.1992 - 01.1995 |  | OD 18,L 17 |
+| 45 | 90044-68092 | Clip | 1 | 03.1990 - 01.1995 |  | L 36.2; Superseded by 90044-68147 |
+| 26 | 31321-87204 | Pad, clutch pedal | 1 | 08.1992 - 01.1995 |  | 45*61.5 BLACK |
+| 11 | 47101-87222 | Pedal sub-assy, brake | 1 | 05.1991 - 01.1995 |  |  |
+|  | 91121-50885 | Bolt, M8 x 85, 5T | 1 |  |  |  |
+|  | 90041-70302 |  | 2 |  |  |  |
+|  | 90041-79052 | Nut | 1 |  |  |  |
+|  | 91666-40820 | Bolt, M8 x 20, 4T | 5 |  |  | Printed 3 times |
+|  | 90042-40075 | Pin(for push rod) | 1 |  |  |  |
+
 <a id="fig-47-01-amayama-eur"></a>
 
 ## Fig. 47-01 Brake Pedal & Bracket (850 Five-Speed)
@@ -41,7 +72,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 14 rows are absent from the Asia-market catalogue's Fig. 47-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 14 rows are absent from the Asia-market catalogue's Fig. 47-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -92,6 +123,41 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-13022 | Bolt (for brake master cylinder) | 1 |  |  |  |
 |  | 90041-13056 |  | 1 |  |  | (ASB) |
 
+<a id="fig-47-02-amayama-jdm"></a>
+
+## Fig. 47-02 Brake Master Cylinder (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-4702-01](../../figures/parts/47/113-4702-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 18 rows are absent from the Asia-market catalogue's Fig. 47-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 25 | 47225-87702 | Cap, reservoir filler | 1 | 08.1992 - 01.1995 |  |  |
+| 62 | 47228-87201 | Spacer | 1 | 08.1992 - 01.1995 |  |  |
+| 23 | 44610-87205 | Booster assy, brake | 1 | 08.1992 - 01.1995 |  | nameplate,NM155V-5(blue); Not in the Asia-market figure; Superseded by 44610-87211 |
+| 60 | 47229-87202 | Diaphragm, reservoir | 1 | 08.1992 - 01.1995 |  |  |
+| 74 | 47295-87502 | Float, master cylinder reservoir | 1 | 08.1992 - 01.1995 |  | with magnet |
+| 19 | 47203-87206 | Reservoir assy, master cylinder | 1 | 08.1992 - 02.1993 |  | Superseded by 47203-87209 |
+| 19 | 47203-87207 | Reservoir assy, master cylinder | 1 | 02.1993 - 05.1994 |  | Superseded by 47203-87209 |
+| 19 | 47203-87209 | Reservoir assy, master cylinder | 1 | 05.1994 - 08.1994 |  |  |
+| 59 | 47275-87701 | Gasket, brake master cylinder | 1 | 08.1992 - 01.1995 |  | 6inch b-starter for |
+| 27 | 47201-87210 | Cylinder assy, brake master | 1 | 08.1992 - 01.1995 |  | Superseded by 47201-87227 |
+| 50 | 90044-60061 | Clamp, hose | 1 | 08.1992 - 01.1995 |  | ID 49 |
+| 33 | 90044-30194 | Gasket (for set bolt) | 1 | 08.1992 - 01.1995 |  | OD 10,ID 6,T 1.0 |
+| 17 | 04471-87223 | Repair kit, tandem master cylinder | 1 | 08.1992 - 10.1992 |  | Superseded by 04471-87231 |
+| 17 | 04471-87227 | Repair kit, tandem master cylinder | 1 | 10.1992 - 11.1992 |  | Superseded by 04471-87231 |
+| 17 | 04471-87231 | Repair kit, tandem master cylinder | 1 | 11.1992 - 01.1995 |  |  |
+|  | 90041-79109 |  | 2 |  |  |  |
+|  | 90041-13022 | Bolt (for brake master cylinder) | 1 |  |  |  |
+|  | 90041-13056 |  | 1 |  |  | (ASB) |
+
 <a id="fig-47-02-amayama-eur"></a>
 
 ## Fig. 47-02 Brake Master Cylinder (850 Five-Speed)
@@ -102,7 +168,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 17 rows are absent from the Asia-market catalogue's Fig. 47-02 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 17 rows are absent from the Asia-market catalogue's Fig. 47-02 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -156,6 +222,42 @@ Applies to `(9003-9501) L2#`.
 | 110 | 90044-67161 | Clip | 2 | 03.1990 - 01.1995 |  |  |
 | 111 | 44750-87213 | Hose, booster vacuum | 1 | 03.1990 - 01.1995 |  | W/ CHECK VALVE |
 |  | 91651-40614 | Bolt, M6 x 14, 4T |  |  |  |  |
+|  | 90041-79052 | Nut | 4 |  |  |  |
+|  | 94120-40800 | Nut, M8, 4T | 2 |  |  | Printed 2 times |
+
+<a id="fig-47-03-amayama-jdm"></a>
+
+## Fig. 47-03 Brake Booster (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-4703-10](../../figures/parts/47/113-4703-10.png)
+
+![113-4703-20](../../figures/parts/47/113-4703-20.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 44 | 44642-87205 | Piston, booster, no.1 | 1 | 08.1992 - 01.1995 |  |  |
+| 99 | 47278-87703 | Gasket, brake booster bracket | 1 | 08.1992 - 01.1995 |  | T 1.5 (PP FOAM) |
+| 135 | 44628-87202 | Retainer, booster push rod seal | 1 | 03.1990 - 01.1995 |  |  |
+| 51 | 44606-87201 | Rod, booster piston | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 44610-87205 | Booster assy, brake | 1 | 08.1992 - 01.1995 |  | nameplate,NM155V-5(blue); Superseded by 44610-87211 |
+| 15 | 44638-87201 | Spring, booster piston return | 1 | 03.1990 - 01.1995 |  |  |
+| 143 | 44632-87201 | Plate, reaction | 1 | 08.1992 - 01.1995 |  |  |
+| 182 | 44634-87201 | Spring retainer | 1 | 03.1990 - 01.1995 |  |  |
+| 56 | 44653-87202 | Ring, reaction | 1 | 03.1990 - 01.1995 |  |  |
+| 126 | 47264-87204 | Clevis, master cylinder push rod | 1 | 03.1990 - 01.1995 |  |  |
+| 184 | 44603-87206 | Valve, rod | 1 | 08.1992 - 01.1995 |  |  |
+| 144 | 44672-87201 | Bush | 1 | 03.1990 - 01.1995 |  |  |
+| 47 | 44643-87702 | Retainer, diaphragm | 1 | 03.1990 - 01.1995 |  |  |
+| 24 | 04443-87203 | Booster kit, brake | 1 | 03.1990 - 01.1995 |  |  |
+| 37 | 96150-01000 | Ring, snap | 1 | 03.1990 - 01.1995 |  |  |
 |  | 90041-79052 | Nut | 4 |  |  |  |
 |  | 94120-40800 | Nut, M8, 4T | 2 |  |  | Printed 2 times |
 
@@ -240,6 +342,55 @@ Applies to `(9107-9501) L2#-(L2#··AVR,X4R) (9003-9107) L2#-(L200··A,AVR); (9
 |  | 90041-01363 |  | 1 | (9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR) |  |  |
 |  | 90041-01411 |  | 1 | (9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR) |  |  |
 
+<a id="fig-47-05-amayama-jdm"></a>
+
+## Fig. 47-05 Front Disc Brake Caliper (660 Five-Speed)
+
+Applies to `(9107-9501) L2#-(L2#··AVR,X4R) (9003-9107) L2#-(L200··A,AVR); (9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR)`.
+
+![113-4705-01](../../figures/parts/47/113-4705-01.png)
+
+![113-4705-02](../../figures/parts/47/113-4705-02.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 4 of the 30 rows are absent from the Asia-market catalogue's Fig. 47-05 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 47710-87220 | Caliper assy, disc brake, front, rh | 1 | 06.1992 - 04.1994 |  | AKEBONO (12 SOLID DISC); Superseded by 47710-B2230 |
+| 11 | 47710-87214 | Caliper assy, disc brake, front, rh | 1 | 08.1992 - 08.1994 |  | SUMIDEN (12 SOLID DISC); Superseded by 47710-87225 |
+| 11 | 47710-87218 | Caliper assy, disc brake, front, rh | 1 | 05.1994 - 01.1995 |  | AKEBONO (12 SOLID DISC); Superseded by 47710-B2230 |
+| 11 | 47710-87217 | Caliper assy, disc brake, front, rh | 1 | 10.1994 - 01.1995 |  | SUMIDEN; Not in the Asia-market figure; Superseded by 47710-87225 |
+| 29 | 47720-87220 | Caliper assy, disc brake, front, lh | 1 | 06.1992 - 04.1994 |  | AKEBONO (12 SOLID DISC); Superseded by 47720-B2230 |
+| 29 | 47720-87214 | Caliper assy, disc brake, front, lh | 1 | 08.1992 - 08.1994 |  | SUMIDEN (12 SOLID DISC); Superseded by 47720-87225 |
+| 29 | 47720-87218 | Caliper assy, disc brake, front, lh | 1 | 05.1994 - 01.1995 |  | AKEBONO (12 SOLID DISC); Superseded by 47720-B2230 |
+| 29 | 47720-87217 | Caliper assy, disc brake, front, lh | 1 | 10.1994 - 01.1995 |  | SUMIDEN; Not in the Asia-market figure; Superseded by 47720-87225 |
+| 40 | 47548-87501 | Cap, bleeder plug | 2 | 08.1992 - 01.1995 |  | HOUSEI |
+| 39 | 47547-87206 | Plug, bleeder | 2 | 08.1992 - 08.1994 |  | SUMIDEN |
+| 39 | 47547-87207 | Plug, bleeder | 2 | 08.1992 - 01.1995 |  | AKEBONO |
+| 53 | 90042-40104 | Pin, w/hole (for disc brake pad, front) | 2 | 08.1992 - 08.1994 |  | SUMIDEN |
+| 47 | 47731-87501 | Piston, front disc brake | 2 | 08.1992 - 08.1994 |  | SUMIDEN; Superseded by 47731-B5010 |
+| 47 | 47731-87706 | Piston, front disc brake | 2 | 08.1992 - 01.1995 |  | AKEBONO; Superseded by 47731-97201 |
+| 36 | 04491-87216 | Pad kit, disc brake | 1 | 06.1992 - 08.1994 |  | AKEBONO; Superseded by 04491-B2080 |
+| 36 | 04491-87212 | Pad kit, disc brake | 1 | 08.1992 - 10.1993 |  | SUMIDEN; Superseded by 04491-B2061 |
+| 36 | 04491-87222 | Pad kit, disc brake | 1 | 11.1993 - 08.1994 |  | SUMIDEN; Superseded by 04491-B2061 |
+| 36 | 04491-87216 | Pad kit, disc brake | 1 | 08.1994 - 01.1995 |  | L200..PF8; AKEBONO; Superseded by 04491-B2080 |
+| 36 | 04491-87218 | Pad kit, disc brake | 1 | 08.1994 - 01.1995 |  | L200..PF8; AKEBONO; Not in the Asia-market figure; Superseded by 04491-B2080 |
+| 37 | 04479-87205 | Cylinder kit, disc brake | 1 | 08.1992 - 04.1994 |  | AKEBONO |
+| 37 | 04479-87204 | Cylinder kit, disc brake | 1 | 08.1992 - 08.1994 |  | SUMIDEN caliper ASSY of meter-fuse ma-section to be confirmed; Superseded by 04478-B5020 |
+| 37 | 04479-87208 | Cylinder kit, disc brake | 1 | 05.1994 - 01.1995 |  | AKEBONO caliper ASSY of meter-fuse ma-section to be confirmed; Superseded by 04478-B2120 |
+| 56 | 47748-87501 | Spring, antirattle, no.1 | 2 | 08.1992 - 08.1994 |  | SUMIDEN |
+| 59 | 47749-87501 | Clip, pin hold | 2 | 08.1992 - 08.1994 |  | SUMIDEN |
+| 59 | 47749-87202 | Clip, pin hold | 2 | 10.1994 - 01.1995 |  | SUMIDEN; Not in the Asia-market figure |
+|  | 90041-01363 |  | 1 | (9107-9501) L2#-(L2#··AVR,X4R) (9003-9107) L2#-(L200··A,AVR) |  |  |
+|  | 90041-01411 |  | 1 | (9107-9501) L2#-(L2#··AVR,X4R) (9003-9107) L2#-(L200··A,AVR) |  |  |
+|  | 90041-01362 | Bolt(for front disc brake cylinder slide) | 2 | (9107-9501) L2#-(L2#··AVR,X4R) (9003-9107) L2#-(L200··A,AVR) |  |  |
+|  | 90041-01363 |  | 1 | (9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR) |  |  |
+|  | 90041-01411 |  | 1 | (9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR) |  |  |
+
 <a id="fig-47-05-amayama-eur"></a>
 
 ## Fig. 47-05 Front Disc Brake Caliper (850 Five-Speed)
@@ -250,7 +401,7 @@ Applies to `(9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR)
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 10 rows are absent from the Asia-market catalogue's Fig. 47-05 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 10 rows are absent from the Asia-market catalogue's Fig. 47-05 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -335,6 +486,84 @@ Applies to `(9003-9501)L2#`.
 |  | 90041-05159 |  | 2 |  |  |  |
 |  | 90041-70243 |  | 4 |  |  |  |
 
+<a id="fig-47-06-amayama-jdm"></a>
+
+## Fig. 47-06 Rear Backing Plate & Wheel Cylinder (660 Five-Speed)
+
+Applies to `(9003-9501)`.
+
+![113-4706-01](../../figures/parts/47/113-4706-01.png)
+
+![113-4706-10](../../figures/parts/47/113-4706-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 9 of the 59 rows are absent from the Asia-market catalogue's Fig. 47-06 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 29 | 04474-87215 | Repair kit, wheel cylinder, rear | 2 | 08.1992 - 01.1995 |  | NBK |
+| 29 | 04474-87212 | Repair kit, wheel cylinder, rear | 2 | 08.1992 - 08.1994 |  | W/PISTON KIT,HOUSEI; Superseded by 04474-B2050 |
+| 30 | 04906-87702 | Cup kit, wheel cylinder, rear | 1 | 08.1992 - 01.1995 |  | NBK,9/16inch |
+| 30 | 04906-87212 | Cup kit, wheel cylinder, rear | 1 | 08.1992 - 08.1994 |  | HOUSEI, 9/16inch; Superseded by 04906-B2040 |
+| 65 | 90045-01293 | Spring, compression (for rear brake) | 2 | 08.1992 - 01.1995 |  | NBK |
+| 65 | 90045-01357 | Spring, compression (for rear brake) | 2 | 08.1992 - 08.1994 |  | HOUSEI |
+| 11 | 47043-87208 | Plate sub-assy, brake backing, rear rh | 1 | 08.1992 - 01.1995 |  | NBK |
+| 11 | 47043-87211 | Plate sub-assy, brake backing, rear rh | 1 | 08.1992 - 08.1994 |  | HOUSEI |
+| 15 | 47430-87214 | Shoe- assembly, rear brake-key, no.1 | 4 | 08.1992 - 08.1994 |  | HOUSEI; Not in the Asia-market figure; Superseded by 47430-B2170 |
+| 15 | 47430-87220 | Shoe- assembly, rear brake-key, no.1 | 4 | 08.1992 - 01.1995 |  | NBK; Not in the Asia-market figure |
+| 35 | 47550-87230 | Cylinder assy, rear wheel brake, rh | 1 | 08.1992 - 01.1995 |  | NBK, 9/16inch |
+| 35 | 47550-87224 | Cylinder assy, rear wheel brake, rh | 1 | 08.1992 - 08.1994 |  | HOSEI 9/16inch; Superseded by 47550-87233 |
+| 13 | 47044-87208 | Plate sub-assy, brake backing, rear lh | 1 | 08.1992 - 01.1995 |  | NBK |
+| 13 | 47044-87211 | Plate sub-assy, brake backing, rear lh | 1 | 08.1992 - 08.1994 |  | HOUSEI |
+| 39 | 47550-87230 | Cylinder assy, rear wheel brake, rh | 1 | 08.1992 - 01.1995 |  | NBK, 9/16inch |
+| 39 | 47550-87224 | Cylinder assy, rear wheel brake, rh | 1 | 08.1992 - 08.1994 |  | HOSEI 9/16inch; Superseded by 47550-87233 |
+| 12 | 42184-87201 | Bolt (for backing plate to rear axle housing setting) | 8 | 08.1992 - 01.1995 |  |  |
+| 34 | 47548-87204 | Cap, bleeder plug (for drum brake, rear) | 2 | 08.1992 - 01.1995 |  | NBK |
+| 34 | 47548-87501 | Cap, bleeder plug | 2 | 08.1992 - 08.1994 |  | HOUSEI |
+| 33 | 47547-87205 | Plug, bleeder (for drum brake, rear) | 2 | 08.1992 - 01.1995 |  | NBK; Superseded by 47546-87202 |
+| 33 | 47547-87203 | Plug, bleeder (for drum brake, rear) | 2 | 08.1992 - 08.1994 |  | HOUSEI |
+| 31 | 47491-87201 | Plug, hole (for rear brake) | 2 | 08.1992 - 08.1994 |  | HOUSEI |
+| 31 | 47491-87701 | Plug, hole (for rear brake) | 2 | 08.1992 - 01.1995 |  | NBK |
+| 60 | 04495-87214 | Shoe kit, rear brake | 1 | 08.1992 - 01.1995 |  | NBK |
+| 60 | 04495-87215 | Shoe kit, rear brake | 1 | 08.1992 - 08.1994 |  | HOUSEI; Superseded by 04495-B2300 |
+| 43 | 47601-87204 | Lever sub-assy, parking brake shoe, rh (for rear brake) | 1 | 08.1992 - 08.1994 |  | HOUSEI |
+| 43 | 47601-87205 | Lever sub-assy, parking brake shoe, rh (for rear brake) | 1 | 08.1992 - 01.1995 |  | NBK |
+| 44 | 47602-87204 | Lever sub-assy, parking brake shoe, lh (for rear brake) | 1 | 08.1992 - 08.1994 |  | HOUSEI |
+| 44 | 47602-87205 | Lever sub-assy, parking brake shoe, lh (for rear brake) | 1 | 08.1992 - 01.1995 |  | NBK |
+| 88 | 90045-06151 | Spring, tension, no.2 | 2 | 08.1992 - 01.1995 |  | NBK |
+| 88 | 90045-06182 | Spring, tension, no.2 | 1 | 08.1992 - 08.1994 |  | right for (HOUSEI); Superseded by 90045-06196 |
+| 88 | 90045-06183 | Spring, tension, no.2 | 1 | 08.1992 - 08.1994 |  | left for (HOUSEI); Superseded by 90045-06199 |
+| 86 | 90045-23037 | Ring, e | 2 | 08.1992 - 01.1995 |  | NBK |
+| 50 | 47061-87203 | Strut, parking brake shoe (for rear brake) | 1 | 08.1992 - 01.1995 |  | NBK(RH) |
+| 50 | 47062-87203 | Strut, parking brake shoe (for rear brake) | 1 | 08.1992 - 01.1995 |  | NBK(LH) |
+| 50 | 47613-87204 | Strut, parking brake shoe (for rear brake) | 2 | 08.1992 - 08.1994 |  | HOUSEI; Superseded by 47613-B2050 |
+| 89 | 90045-06178 | Spring, tension, no.3 | 1 | 08.1992 - 01.1995 |  | left for (NBK) |
+| 89 | 90045-08200 | Spring, tension, no.3 | 1 | 08.1992 - 08.1994 |  | right for (HOUSEI) |
+| 89 | 90045-08201 | Spring, tension, no.3 | 1 | 08.1992 - 08.1994 |  | left for (HOUSEI) |
+| 89 | 90045-06177 | Spring, tension, no.3 | 1 | 08.1992 - 01.1995 |  | right for (NBK) |
+| 21 | 47447-87204 | Pin, shoe hold down spring | 4 | 08.1992 - 08.1994 |  | HOUSEI |
+| 21 | 47447-87503 | Pin, shoe hold down spring | 4 | 08.1992 - 01.1995 |  | NBK |
+| 18 | 90045-06180 | Spring, tension | 2 | 08.1992 - 07.1994 |  | NBK(T 1.8) |
+| 18 | 90045-06184 | Spring, tension | 2 | 08.1992 - 08.1994 |  | HOUSEI |
+| 19 | 47446-87202 | Spring, shoe hold down | 4 | 08.1992 - 08.1994 |  | HOUSEI |
+| 19 | 47448-87202 | Spring, shoe hold down | 1 | 08.1992 - 07.1994 |  | RH rear NBK; Superseded by 47448-87701 |
+| 19 | 47449-87202 | Spring, shoe hold down | 1 | 08.1992 - 07.1994 |  | LH rear NBK; Superseded by 47449-87701 |
+| 19 | 47446-87702 | Spring, shoe hold down | 2 | 08.1992 - 01.1995 |  | front RH & front LH NBK |
+| 19 | 47448-87701 | Spring, shoe hold down | 1 | 08.1994 - 01.1995 |  | RH for (NBK); Not in the Asia-market figure |
+| 19 | 47449-87701 | Spring, shoe hold down | 1 | 08.1994 - 01.1995 |  | LH for (NBK); Not in the Asia-market figure |
+| 94 | 90045-06181 | Spring, tension, no.4 | 2 | 08.1992 - 01.1995 |  | NBK |
+| 94 | 90045-06185 | Spring, tension, no.4 | 2 | 08.1992 - 08.1994 |  | HOUSEI ; 7with; Superseded by 90045-06198 |
+|  | 94512-01000 | Washer, spring |  |  |  | Not in the Asia-market figure |
+|  | 94130-01002 | Nut |  |  |  | Not in the Asia-market figure |
+|  | 90041-05159 |  | 2 |  |  |  |
+|  | 90041-70243 |  | 8 |  |  | (2WD); Printed 2 times |
+|  | 90041-19519 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *1 | 90042-06041 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *2 | 90042-13007 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+
 <a id="fig-47-06-amayama-eur"></a>
 
 ## Fig. 47-06 Rear Backing Plate & Wheel Cylinder (850 Five-Speed)
@@ -345,7 +574,7 @@ Applies to `(9003-9501)L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 29 rows are absent from the Asia-market catalogue's Fig. 47-06 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 29 rows are absent from the Asia-market catalogue's Fig. 47-06 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -423,6 +652,71 @@ Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD`.
 | *E | 91651-40618 | Bolt, M6 x 18, 4T | 1 |  |  |  |
 | *F | 91611-60835 | Bolt, M8 x 35, 6T | 1 |  |  |  |
 
+<a id="fig-47-08-amayama-jdm"></a>
+
+## Fig. 47-08 Brake Tube & Clamp (660 Five-Speed)
+
+Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD`.
+
+![113-4708-20](../../figures/parts/47/113-4708-20.png)
+
+![113-4708-60](../../figures/parts/47/113-4708-60.png)
+
+![113-4708-65](../../figures/parts/47/113-4708-65.png)
+
+![113-4708-70](../../figures/parts/47/113-4708-70.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 14 of the 42 rows are absent from the Asia-market catalogue's Fig. 47-08 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 143 | 47325-87207 | Tube, rear brake, no.5 | 1 | 08.1992 - 01.1995 |  |  |
+| 42 | 47323-87213 | Tube, rear brake, no.3 | 1 | 03.1990 - 01.1995 |  |  |
+| 44 | 47325-87209 | Tube, rear brake, no.4 | 1 | 03.1990 - 01.1995 |  |  |
+| 144 | 47326-87210 | Tube, rear brake, no.6 | 1 | 08.1992 - 01.1995 |  |  |
+| 24 | 47313-87220 | Tube, brake (for front lh brake) | 2 | 09.1991 - 08.1992 |  |  |
+| 24 | 47313-87220 | Tube, brake (for front lh brake) | 1 | 08.1992 - 01.1995 |  |  |
+| 23 | 47312-87239 | Tube, brake (for front rh brake) | 1 | 09.1991 - 01.1995 |  |  |
+| 119 | 47353-87207 | Bracket, flexible hose, no.3 | 1 | 08.1992 - 01.1995 |  | Superseded by 47353-87208 |
+| 61 | 90049-22138 | Hose, flexible, rear | 2 | 08.1992 - 01.1995 |  | Superseded by 90049-22165 |
+| 26 | 90049-22102 | Hose, flexible, front | 2 | 08.1992 - 01.1995 |  | L 453; Superseded by 90049-22142 |
+| 43 | 47322-87235 | Tube, rear brake, no.2 | 1 | 07.1991 - 01.1995 |  |  |
+| 120 | 47354-87214 | Bracket, flexible hose, no.4 | 1 | 08.1992 - 01.1995 |  | Superseded by 47354-87215 |
+| 114 | 90044-64423 | Clamp, no.10 | 2 | 08.1992 - 01.1995 |  |  |
+| 89 | 90044-64426 | Clamp, no.1 | 2 | 03.1990 - 01.1995 |  |  |
+| 93 | 90044-64138 | Clamp, no.5 | 3 | 03.1990 - 01.1995 |  |  |
+| 111 | 90044-65441 | Clamp, tube | 4 | 08.1992 - 01.1995 |  | T 0.8 S 22.5 |
+| 181 | 77266-87204 | Protector, fuel tube, no.3 | 1 | 03.1990 - 01.1995 |  |  |
+| 63 | 90044-65441 | Clamp, tube | 6 | 08.1992 - 01.1995 |  | T 0.8 S 22.5 |
+| 159 | 96160-01200 | Ring, e | 4 | 08.1992 - 01.1995 |  | OD 23 ID 12 T 1; Superseded by 90045-23007 |
+| 11 | 47150-87212 | Valve assy, proportioning | 1 | 08.1992 - 01.1995 |  |  |
+|  | 91616-60616 | Bolt, M6 x 16, 6T | 4 |  |  | Printed 2 times |
+| *A | 91651-40614 | Bolt, M6 x 14, 4T | 1 |  |  |  |
+| *B | 91651-40620 | Bolt, M6 x 20, 4T | 1 |  |  |  |
+| *C | 91651-40614 | Bolt, M6 x 14, 4T | 1 |  |  |  |
+| *D | 91651-40618 | Bolt, M6 x 18, 4T | 1 |  |  |  |
+| *E | 91651-40618 | Bolt, M6 x 18, 4T | 1 |  |  |  |
+| *F | 91611-60835 | Bolt, M8 x 35, 6T | 1 |  |  |  |
+|  | 91651-40614 | Bolt, M6 x 14, 4T | 3 |  |  | Printed 3 times |
+|  | 91651-40632 | Bolt, M6 x 32, 4T |  |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 90041-79075 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *A | 91611-60640 | Bolt, M6 x 40, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *B | 91651-60835 | Bolt, M8 x 35, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *C | 91611-60614 | Bolt, M6 x 14, 6T | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 90041-59365 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 4 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 91611-60630 | Bolt, M6 x 30, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 91611-60614 | Bolt, M6 x 14, 6T | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *A | 91651-60625 | Bolt, M6 x 25, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *B | 91611-60614 | Bolt, M6 x 14, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *C | 90041-79059 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *D | 91611-60614 | Bolt, M6 x 14, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *E | 93610-14014 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+
 <a id="fig-47-08-amayama-eur"></a>
 
 ## Fig. 47-08 Brake Tube & Clamp (850 Five-Speed)
@@ -433,7 +727,7 @@ Applies to `(9112-9408) AUS··SED,EUR··RHD (9208-9408)`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 16 of the 36 rows are absent from the Asia-market catalogue's Fig. 47-08 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 16 of the 36 rows are absent from the Asia-market catalogue's Fig. 47-08 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -479,4 +773,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [47-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4701), [47-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4702), [47-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4703), [47-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4705), [47-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4706), [47-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4708).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [47-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4701), [47-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4702), [47-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4703), [47-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4705), [47-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4706), [47-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4708).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [47-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4701), [47-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4702), [47-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4703), [47-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4705), [47-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4706), [47-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4708).

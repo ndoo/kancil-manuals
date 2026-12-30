@@ -25,6 +25,31 @@ Applies to `(9003-9501) EFCL,EFHL ED··GEN`.
 | 15 | 23911-87701 | Gasket, fuel pump | 2 | 03.1990 - 08.1992 |  | JOINT SEAT T 0.3; Superseded by 23911-87707 |
 | *A | 90041-79052 | Nut | 8 |  |  |  |
 
+<a id="fig-23-01-amayama-jdm"></a>
+
+## Fig. 23-01 Fuel Pump (660 Five-Speed)
+
+Applies to `(9003-9501) EFCL,EFHL ED··GEN`.
+
+![113-2301-10](../../figures/parts/23/113-2301-10.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 23915-87701 | Insulator, fuel pump | 1 | 03.1990 - 08.1992 |  | Superseded by 23915-87204 |
+| 13 | 23915-87204 | Insulator, fuel pump | 1 | 08.1992 - 01.1995 |  |  |
+| 71 | 23211-87201 | Rod, fuel pump push | 1 | 03.1990 - 01.1995 |  | L 58.1 OD 6 |
+| 15 | 23911-87701 | Gasket, fuel pump | 2 | 03.1990 - 08.1992 |  | joint sheet-to T 0.3; Superseded by 23911-87707 |
+| 11 | 23100-87282 | Pump assy, fuel | 1 | 03.1990 - 08.1992 |  | Superseded by 23100-B9010 |
+| 11 | 23100-87284 | Pump assy, fuel | 1 | 08.1992 - 04.1994 |  | Superseded by 23100-B9010 |
+| 11 | 23100-87244 | Pump assy, fuel | 1 | 05.1994 - 01.1995 |  | Superseded by 23100-B9010 |
+| *A | 90041-79052 | Nut | 8 |  |  |  |
+
 <a id="fig-23-01-amayama-eur"></a>
 
 ## Fig. 23-01 Fuel Pump (850 Five-Speed)
@@ -35,7 +60,7 @@ Applies to `(9003-9408) L201··EUR,AUS`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 15 of the 19 rows are absent from the Asia-market catalogue's Fig. 23-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 15 of the 19 rows are absent from the Asia-market catalogue's Fig. 23-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -84,6 +109,31 @@ Applies to `(9003-9501) EF; (9003-9408) ED`.
 |  | 95332-06100 | Hose |  | (9003-9408) ED |  | Printed 2 times |
 |  | 91666-40616 | Bolt, M6 x 16, 4T | 2 | (9003-9408) ED |  | Printed 2 times |
 
+<a id="fig-23-02-amayama-jdm"></a>
+
+## Fig. 23-02 Fuel Filter (660 Five-Speed)
+
+Applies to `(9003-9501) EF`.
+
+![113-2302-10](../../figures/parts/23/113-2302-10.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 64 | 90044-64440 | Clamp, no,1 | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 23921-87204 | Bracket, fuel filter | 1 | 03.1990 - 01.1995 |  |  |
+| 67 | 90048-64206 | Hose | 1 | 08.1992 - 01.1995 |  | L 220 |
+| 11 | 23300-87216 | Filter assy, fuel | 1 | 03.1990 - 01.1995 |  | H 53(D ma-section+kyosan denki-with) |
+| 31 | 96132-30600 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
+|  | 91666-40616 | Bolt, M6 x 16, 4T | 4 |  |  | Printed 4 times |
+|  | 95332-06100 | Hose |  |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 2 |  |  |  |
+
 <a id="fig-23-02-amayama-eur"></a>
 
 ## Fig. 23-02 Fuel Filter (850 Five-Speed)
@@ -94,7 +144,7 @@ Applies to `(9003-9408) ED`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 7 rows are absent from the Asia-market catalogue's Fig. 23-02 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 7 rows are absent from the Asia-market catalogue's Fig. 23-02 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -111,4 +161,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [23-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2301), [23-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2302).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [23-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/2301), [23-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/2302).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [23-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2301), [23-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2302).

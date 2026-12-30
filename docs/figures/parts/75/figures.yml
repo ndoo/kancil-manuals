@@ -1,9 +1,63 @@
+- id: 113-7501-10
+  kind: figure
+  file: figures/parts/75/113-7501-10.png
+- id: 113-7501-11
+  kind: figure
+  file: figures/parts/75/113-7501-11.png
 - id: 113-7501-20
   kind: figure
   file: figures/parts/75/113-7501-20.png
+- id: 113-7501-30
+  kind: figure
+  file: figures/parts/75/113-7501-30.png
+- id: 113-7501-31
+  kind: figure
+  file: figures/parts/75/113-7501-31.png
+- id: 113-7501-32
+  kind: figure
+  file: figures/parts/75/113-7501-32.png
+- id: 113-7501-51
+  kind: figure
+  file: figures/parts/75/113-7501-51.png
+- id: 113-7501-52
+  kind: figure
+  file: figures/parts/75/113-7501-52.png
+- id: 113-7501-54
+  kind: figure
+  file: figures/parts/75/113-7501-54.png
+- id: 113-7501-55
+  kind: figure
+  file: figures/parts/75/113-7501-55.png
+- id: 113-7501-60
+  kind: figure
+  file: figures/parts/75/113-7501-60.png
 - id: 113-7501-61
   kind: figure
   file: figures/parts/75/113-7501-61.png
+- id: 113-7501-70
+  kind: figure
+  file: figures/parts/75/113-7501-70.png
+- id: 113-7501-81
+  kind: figure
+  file: figures/parts/75/113-7501-81.png
 - id: 113-7503-10
   kind: figure
   file: figures/parts/75/113-7503-10.png
+- id: 113-7507-01
+  kind: figure
+  file: figures/parts/75/113-7507-01.png
+- id: 113-7507-02
+  kind: figure
+  file: figures/parts/75/113-7507-02.png
+- id: 113-7507-10
+  kind: figure
+  file: figures/parts/75/113-7507-10.png
+- id: 113-7507-73
+  kind: figure
+  file: figures/parts/75/113-7507-73.png
+- id: 113-7507-80
+  kind: figure
+  file: figures/parts/75/113-7507-80.png
+- id: 113-7507-94
+  kind: figure
+  file: figures/parts/75/113-7507-94.png
