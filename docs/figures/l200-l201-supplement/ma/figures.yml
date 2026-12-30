@@ -1,0 +1,104 @@
+- id: MA00001-00000
+  kind: table
+  page: 29
+  box: [182, 660, 2326, 2949]
+  angle: 0.067
+- id: MA00002-00000
+  kind: table
+  page: 30
+  box: [359, 394, 2494, 2979]
+  angle: 0.05
+- id: MA00003-00000
+  kind: table
+  page: 31
+  box: [188, 397, 2329, 2735]
+  angle: 0.05
+- id: MA00004-00000
+  kind: table
+  page: 32
+  box: [364, 396, 2502, 2735]
+  angle: -0.029
+- id: MA00073-99999
+  kind: figure
+  page: 33
+  box: [1493, 335, 2323, 887]
+  mode: grey9
+  angle: -0.068
+  file: figures/l200-l201-supplement/ma/ma00073-99999.png
+- id: MA00101-99999
+  kind: figure
+  page: 33
+  box: [1493, 950, 2322, 1499]
+  mode: grey9
+  angle: -0.066
+  file: figures/l200-l201-supplement/ma/ma00101-99999.png
+- id: MA00102-99999
+  kind: figure
+  page: 33
+  box: [1493, 1559, 2322, 2107]
+  mode: grey9
+  angle: -0.103
+  file: figures/l200-l201-supplement/ma/ma00102-99999.png
+- id: MA00103-99999
+  kind: figure
+  page: 33
+  box: [1493, 2149, 2322, 2698]
+  mode: grey9
+  angle: -0.098
+  file: figures/l200-l201-supplement/ma/ma00103-99999.png
+- id: MA00104-99999
+  kind: figure
+  page: 33
+  box: [1493, 2749, 2324, 3291]
+  mode: grey9
+  angle: 0.006
+  file: figures/l200-l201-supplement/ma/ma00104-99999.png
+- id: MA00105-99999
+  kind: figure
+  page: 34
+  box: [1676, 331, 2504, 883]
+  mode: grey9
+  angle: 0.173
+  file: figures/l200-l201-supplement/ma/ma00105-99999.png
+- id: MA00106-99999
+  kind: figure
+  page: 34
+  box: [1674, 945, 2504, 1496]
+  mode: grey9
+  angle: 0.151
+  file: figures/l200-l201-supplement/ma/ma00106-99999.png
+- id: MA00107-99999
+  kind: figure
+  page: 34
+  box: [1674, 1552, 2504, 2104]
+  mode: grey9
+  angle: 0.229
+  file: figures/l200-l201-supplement/ma/ma00107-99999.png
+- id: MA00108-99999
+  kind: figure
+  page: 34
+  box: [1671, 2147, 2502, 2693]
+  mode: grey9
+  angle: 0.204
+  file: figures/l200-l201-supplement/ma/ma00108-99999.png
+- id: MA00109-99999
+  kind: figure
+  page: 34
+  box: [1670, 2750, 2498, 3297]
+  mode: grey9
+  angle: 0.271
+  file: figures/l200-l201-supplement/ma/ma00109-99999.png
+- id: MA00110-99999
+  kind: figure
+  page: 35
+  box: [1495, 331, 2324, 886]
+  mode: grey9
+  angle: -0.188
+  file: figures/l200-l201-supplement/ma/ma00110-99999.png
+- id: MA00111-99999
+  kind: figure
+  page: 35
+  box: [1497, 935, 2326, 1485]
+  mode: grey9
+  angle: -0.075
+  file: figures/l200-l201-supplement/ma/ma00111-99999.png
