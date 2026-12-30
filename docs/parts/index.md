@@ -1,0 +1,19 @@
+---
+title: Parts Catalogue
+sidebar_label: Overview
+sidebar_position: 0
+slug: /parts
+pagination_prev: null
+---
+
+This catalogue lists part numbers for the Kancil and for the Daihatsu Mira L200 and L201 it is built on. It sits beside the factory service manuals and is compiled from parts catalogues and parts listings, so every row names the figure it was read from.
+
+- [Fasteners](fasteners.md) lists the standard bolts, studs, nuts and washers with their size and strength division, and the figures that use each one.
+- The group pages follow the catalogue's figure numbers, such as Fig. 32-02 for the manual transaxle case.
+- [Sources](sources.md) lists the catalogues and listings behind the rows.
+
+The Model column says whether a row was read in the catalogue of the 660 cc car, the 850 cc car or both, and the Period column gives the production months the catalogue prints for it.
+
+The Ref column holds the reference number printed beside a part. A ref that starts with `*` is a mark such as ※A, which the figure prints beside a fastener and explains in a small table on the drawing. A row with no ref is a standard part the figure prints with its full number.
+
+A row read from a single source has an empty Confirmed by column. Check such a part number against the part in the hand, or with a parts counter, before ordering.

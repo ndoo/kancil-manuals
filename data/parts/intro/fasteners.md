@@ -1,0 +1,28 @@
+Bolts, studs, nuts and washers used across the catalogue, sorted by type, thread and length.
+
+## Reading a Standard Part Number
+
+Standard bolts, studs and nuts carry their size in the part number, as the service manual shows under [Identification Method by Part Numbers](../1990-2001/l200/em.md#em-119). In `91111-40620` the second group reads strength division 4T, nominal diameter 06 mm and nominal length 20 mm. A nut such as `94111-40800` carries the strength division and the diameter only.
+
+The Basis column says where a row's size comes from: `number` when it is decoded from the part number in this way, `catalogue` when the catalogue states it, and `measured` when it was taken from a part.
+
+## Strength Divisions
+
+The strength division is the minimum tensile strength in units of 10 kgf/mm², so a 6T bolt holds at least 60 kgf/mm². A hexagon bolt usually carries the figure embossed or stamped on the face of its head, and the manual's [identification table](../1990-2001/l200/em.md#method-identify-strength-division-of-bolts) draws each mark, including those for studs and nuts.
+
+| Division | Mark on the bolt head | Minimum tensile strength | ISO 898-1 class that covers it | Typical material |
+|---|---|---|---|---|
+| 4T | `4`, or no mark | 40 kgf/mm² (392 MPa) | 4.8 (420 MPa) | Low-carbon steel, not heat treated |
+| 5T | `5` | 50 kgf/mm² (490 MPa) | 5.8 (520 MPa) | Low or medium-carbon steel |
+| 6T | `6`, or two embossed lines | 60 kgf/mm² (588 MPa) | 6.8 (600 MPa) | Medium-carbon steel |
+| 7T | `7`, or three embossed lines | 70 kgf/mm² (686 MPa) | 8.8 (800 MPa) | Medium-carbon steel, quenched and tempered |
+
+The tensile figures are those of the T classes in JIS B 1051 before its 2000 revision, as the [Japan Research Institute for Screw Threads and Fasteners](http://jfri.jp/wordpress/wp-content/uploads/2015/01/JIS-B-1051.pdf) records them. The ISO column names the lowest common property class whose minimum tensile strength reaches the division, and the two systems test different properties, so the match is a substitute and never an identity. The materials are those usual for the covering ISO class. Three embossed lines also mark 8T, and a welded bolt or a stud without a mark is 4T.
+
+All four divisions are plated carbon steel. Stainless A2-70 (SS304) has a minimum tensile strength of 700 MPa and a 0.2% proof stress of 450 MPa under ISO 3506-1, against 640 MPa for class 8.8, so it reaches 4T to 6T on tensile strength and falls short of 7T on proof stress. The manual's torque values are given for the steel bolts.
+
+The Generic specification column gives the metric thread, the pitch from the manual's torque table and the covering ISO class. Threads above M8 are fine pitch (M10 x 1.25, M12 x 1.25), where a hardware-store bolt is usually coarse. The Form column comes from the part family as Toyota's catalogue describes it, and it is blank where no description was found.
+
+The manual's [tightening torque table](../1990-2001/l200/em.md#em-120) gives the standard torque for each division and diameter.
+
+## Fasteners

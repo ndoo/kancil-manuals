@@ -9,6 +9,12 @@ The manuals are filed by model year, then by manual, then by section:
 
 A section that is identical in both year ranges is published once, and the other year range links to it. A section with any difference is published in full under both.
 
+## Parts catalogue
+
+Beside the manuals, the site carries a parts catalogue compiled from parts catalogues and parts listings for the Kancil and for the Daihatsu Mira L200 and L201 it is built on. Each row cites the catalogue figure it was read from. Standard bolts, studs and nuts are listed with the size and strength division their part number encodes.
+
+The catalogue's data is the set of CSV tables in `data/parts/`, and `python tools/parts.py` writes the pages under `docs/parts/` from them. `python tools/parts.py --sqlite parts.sqlite` also loads the tables into a SQLite file for queries.
+
 ## How the content is made
 
 The source manuals are page scans. Each page is cleaned, its diagrams are cut out, and its text is transcribed into Markdown, section by section.
@@ -25,7 +31,7 @@ Sections are added as they are transcribed and checked, so the site is incomplet
 | Path | Contents |
 |---|---|
 | `docs/` | The manual: Markdown sections and `figures/` |
-| `data/` | Book list, chapter map, hand-placed frames and redirects |
+| `data/` | Book list, chapter map, hand-placed frames, redirects and the parts tables |
 | `tools/` | Python pipeline that renders, cleans, crops and prepares pages for transcription |
 | `src/`, `docusaurus.config.js`, `sidebars.js` | Docusaurus site |
 
