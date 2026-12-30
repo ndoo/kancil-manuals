@@ -266,6 +266,7 @@ def detect(book: str, page_no: int, page: np.ndarray, section: str | None = None
 BORDER_PX = {316: 6, 212: 5, 200: 5}
 FRINGE_PX = 3
 FRINGE_KEEP_BELOW = 110
+STROKE_MAX_PX = 14
 
 
 def _run(profile: np.ndarray) -> int:
@@ -294,6 +295,9 @@ def frame_interior(page: np.ndarray, fig: Figure) -> tuple[np.ndarray, list[int]
     if r.size < 2 or c.size < 2:
         return page[y0:y1, x0:x1], []
     strokes = [_run(rows[r[0] :]), _run(rows[r[-1] :: -1]), _run(cols[c[0] :]), _run(cols[c[-1] :: -1])]
+    # A dark photo touching the frame reads as one thick stroke; take the frame's other sides instead.
+    thin = [s for s in strokes if s <= STROKE_MAX_PX]
+    strokes = [s if s <= STROKE_MAX_PX else (min(thin) if thin else STROKE_MAX_PX // 2) for s in strokes]
     top, bottom, left, right = strokes
     inner = patch[r[0] + top : r[-1] + 1 - bottom, c[0] + left : c[-1] + 1 - right].copy()
     # Clear the scanned frame's soft edge, but keep drawing ink that runs into the frame.

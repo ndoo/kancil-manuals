@@ -1,0 +1,35 @@
+- id: LBO00201-00188
+  kind: figure
+  page: 170
+  box: [194, 525, 2390, 2094]
+  mode: grey9
+  angle: 0.05
+  file: figures/ed-de-a/bo/lbo00201-00188.png
+- id: LBO00202-00189
+  kind: figure
+  page: 170
+  box: [1560, 2142, 2387, 2692]
+  mode: grey9
+  angle: 0.276
+  file: figures/ed-de-a/bo/lbo00202-00189.png
+- id: LBO00203-00190
+  kind: figure
+  page: 170
+  box: [1559, 2743, 2388, 3285]
+  mode: grey9
+  angle: 0.097
+  file: figures/ed-de-a/bo/lbo00203-00190.png
+- id: LBO00204-00191
+  kind: figure
+  page: 171
+  box: [1674, 342, 2502, 894]
+  mode: grey9
+  angle: -0.005
+  file: figures/ed-de-a/bo/lbo00204-00191.png
+- id: LBO00208-00195
+  kind: figure
+  page: 171
+  box: [1676, 945, 2505, 1496]
+  mode: grey9
+  angle: -0.017
+  file: figures/ed-de-a/bo/lbo00208-00195.png

@@ -1,0 +1,1052 @@
+- id: DEF00002-00001
+  kind: figure
+  page: 100
+  box: [191, 493, 2382, 1864]
+  mode: grey9
+  angle: -0.094
+  file: figures/ed-de-a/ef/def00002-00001.png
+- id: DEF00003-00002
+  kind: figure
+  page: 100
+  box: [197, 2041, 2386, 3289]
+  mode: grey9
+  angle: -0.081
+  file: figures/ed-de-a/ef/def00003-00002.png
+- id: DEF00005-00004
+  kind: figure
+  page: 101
+  box: [1668, 511, 2495, 1060]
+  mode: grey9
+  angle: 0.011
+  file: figures/ed-de-a/ef/def00005-00004.png
+- id: DEF00006-00005
+  kind: figure
+  page: 101
+  box: [1668, 1112, 2497, 1663]
+  mode: grey9
+  angle: 0.014
+  file: figures/ed-de-a/ef/def00006-00005.png
+- id: DEF00007-00006
+  kind: figure
+  page: 102
+  box: [1562, 367, 2391, 920]
+  mode: grey9
+  angle: 0.053
+  file: figures/ed-de-a/ef/def00007-00006.png
+- id: DEF00008-00007
+  kind: figure
+  page: 102
+  box: [1560, 970, 2387, 1522]
+  mode: grey9
+  angle: 0.132
+  file: figures/ed-de-a/ef/def00008-00007.png
+- id: DEF00009-00008
+  kind: figure
+  page: 102
+  box: [1556, 1570, 2384, 2121]
+  mode: grey9
+  angle: 0.292
+  file: figures/ed-de-a/ef/def00009-00008.png
+- id: DEF00010-00009
+  kind: figure
+  page: 102
+  box: [1553, 2167, 2382, 2720]
+  mode: grey9
+  angle: 0.305
+  file: figures/ed-de-a/ef/def00010-00009.png
+- id: DEF00011-00010
+  kind: figure
+  page: 102
+  box: [1551, 2768, 2379, 3311]
+  mode: grey9
+  angle: 0.204
+  file: figures/ed-de-a/ef/def00011-00010.png
+- id: DEF00012-00011
+  kind: figure
+  page: 103
+  box: [1676, 336, 2503, 888]
+  mode: grey9
+  angle: -0.146
+  file: figures/ed-de-a/ef/def00012-00011.png
+- id: DEF00013-00012
+  kind: figure
+  page: 103
+  box: [1676, 935, 2503, 1485]
+  mode: grey9
+  angle: -0.151
+  file: figures/ed-de-a/ef/def00013-00012.png
+- id: DEF00014-00013
+  kind: figure
+  page: 103
+  box: [1680, 1537, 2509, 2086]
+  mode: grey9
+  angle: -0.073
+  file: figures/ed-de-a/ef/def00014-00013.png
+- id: DEF00019-00014
+  kind: figure
+  page: 105
+  box: [1674, 2155, 2504, 3295]
+  mode: grey9
+  angle: 0.101
+  file: figures/ed-de-a/ef/def00019-00014.png
+- id: DEF00020-00015
+  kind: figure
+  page: 106
+  box: [1557, 353, 2385, 907]
+  mode: grey9
+  angle: -0.076
+  file: figures/ed-de-a/ef/def00020-00015.png
+- id: DEF00021-00016
+  kind: figure
+  page: 106
+  box: [1557, 957, 2383, 1507]
+  mode: grey9
+  angle: -0.146
+  file: figures/ed-de-a/ef/def00021-00016.png
+- id: DEF00022-00017
+  kind: figure
+  page: 106
+  box: [1557, 1559, 2382, 2106]
+  mode: grey9
+  angle: 0.096
+  file: figures/ed-de-a/ef/def00022-00017.png
+- id: DEF00023-00018
+  kind: figure
+  page: 106
+  box: [1555, 2156, 2383, 2704]
+  mode: grey9
+  angle: 0.096
+  file: figures/ed-de-a/ef/def00023-00018.png
+- id: DEF00024-00019
+  kind: figure
+  page: 106
+  box: [1555, 2755, 2384, 3296]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/ef/def00024-00019.png
+- id: DEF00028-00023
+  kind: figure
+  page: 107
+  box: [1687, 943, 2516, 1496]
+  mode: grey9
+  angle: -0.137
+  file: figures/ed-de-a/ef/def00028-00023.png
+- id: DEF00029-00024
+  kind: figure
+  page: 107
+  box: [1691, 1546, 2520, 2096]
+  mode: grey9
+  angle: -0.087
+  file: figures/ed-de-a/ef/def00029-00024.png
+- id: DEF00030-00025
+  kind: figure
+  page: 108
+  box: [1540, 353, 2372, 905]
+  mode: grey9
+  angle: 0.19
+  file: figures/ed-de-a/ef/def00030-00025.png
+- id: DEF00031-00026
+  kind: figure
+  page: 108
+  box: [1538, 953, 2366, 1504]
+  mode: grey9
+  angle: 0.193
+  file: figures/ed-de-a/ef/def00031-00026.png
+- id: DEF00032-00027
+  kind: figure
+  page: 108
+  box: [1535, 1554, 2367, 2103]
+  mode: grey9
+  angle: 0.326
+  file: figures/ed-de-a/ef/def00032-00027.png
+- id: DEF00033-00028
+  kind: figure
+  page: 108
+  box: [1532, 2151, 2362, 2701]
+  mode: grey9
+  angle: 0.283
+  file: figures/ed-de-a/ef/def00033-00028.png
+- id: DEF00034-00029
+  kind: figure
+  page: 108
+  box: [1531, 2750, 2361, 3293]
+  mode: grey9
+  angle: 0.159
+  file: figures/ed-de-a/ef/def00034-00029.png
+- id: DEF00036-00031
+  kind: figure
+  page: 109
+  box: [1675, 943, 2504, 1494]
+  mode: grey9
+  angle: 0.039
+  file: figures/ed-de-a/ef/def00036-00031.png
+- id: DEF00037-00032
+  kind: figure
+  page: 109
+  box: [1677, 1546, 2506, 2096]
+  mode: grey9
+  angle: 0.182
+  file: figures/ed-de-a/ef/def00037-00032.png
+- id: DEF00038-00033
+  kind: figure
+  page: 109
+  box: [1677, 2145, 2506, 2689]
+  mode: grey9
+  angle: 0.243
+  file: figures/ed-de-a/ef/def00038-00033.png
+- id: DEF00039-00034
+  kind: figure
+  page: 110
+  box: [1552, 343, 2383, 896]
+  mode: grey9
+  angle: -0.072
+  file: figures/ed-de-a/ef/def00039-00034.png
+- id: DEF00040-00035
+  kind: figure
+  page: 110
+  box: [1552, 945, 2380, 1495]
+  mode: grey9
+  angle: -0.048
+  file: figures/ed-de-a/ef/def00040-00035.png
+- id: DEF00041-00036
+  kind: figure
+  page: 110
+  box: [1552, 1547, 2379, 2094]
+  mode: grey9
+  angle: 0.094
+  file: figures/ed-de-a/ef/def00041-00036.png
+- id: DEF00042-00037
+  kind: figure
+  page: 110
+  box: [1550, 2144, 2379, 2692]
+  mode: grey9
+  angle: 0.128
+  file: figures/ed-de-a/ef/def00042-00037.png
+- id: DEF00043-00038
+  kind: figure
+  page: 110
+  box: [1550, 2743, 2380, 3285]
+  mode: grey9
+  angle: 0.074
+  file: figures/ed-de-a/ef/def00043-00038.png
+- id: DEF00044-00039
+  kind: figure
+  page: 111
+  box: [1680, 349, 2507, 900]
+  mode: grey9
+  angle: 0.037
+  file: figures/ed-de-a/ef/def00044-00039.png
+- id: DEF00045-00040
+  kind: figure
+  page: 111
+  box: [1680, 951, 2507, 1501]
+  mode: grey9
+  angle: -0.011
+  file: figures/ed-de-a/ef/def00045-00040.png
+- id: DEF00048-00043
+  kind: figure
+  page: 112
+  box: [1543, 351, 2374, 905]
+  mode: grey9
+  angle: -0.076
+  file: figures/ed-de-a/ef/def00048-00043.png
+- id: DEF00053-00047
+  kind: figure
+  page: 113
+  box: [1685, 341, 2512, 891]
+  mode: grey9
+  angle: 0.056
+  file: figures/ed-de-a/ef/def00053-00047.png
+- id: DEF00054-00048
+  kind: figure
+  page: 113
+  box: [1685, 941, 2512, 1492]
+  mode: grey9
+  angle: 0.079
+  file: figures/ed-de-a/ef/def00054-00048.png
+- id: DEF00055-00049
+  kind: figure
+  page: 113
+  box: [1685, 1544, 2514, 2092]
+  mode: grey9
+  angle: 0.064
+  file: figures/ed-de-a/ef/def00055-00049.png
+- id: DEF00056-00050
+  kind: figure
+  page: 113
+  box: [1687, 2143, 2514, 2687]
+  mode: grey9
+  angle: 0.15
+  file: figures/ed-de-a/ef/def00056-00050.png
+- id: DEF00057-00051
+  kind: figure
+  page: 113
+  box: [1687, 2736, 2516, 3281]
+  mode: grey9
+  angle: 0.17
+  file: figures/ed-de-a/ef/def00057-00051.png
+- id: DEF00059-00053
+  kind: figure
+  page: 114
+  box: [1543, 1551, 2369, 2098]
+  mode: grey9
+  angle: 0.09
+  file: figures/ed-de-a/ef/def00059-00053.png
+- id: DEF00061-00054
+  kind: figure
+  page: 115
+  box: [299, 506, 2498, 3286]
+  mode: grey9
+  angle: -0.034
+  file: figures/ed-de-a/ef/def00061-00054.png
+- id: DEF00063-00056
+  kind: figure
+  page: 116
+  box: [187, 414, 2386, 896]
+  mode: grey9
+  angle: -0.03
+  file: figures/ed-de-a/ef/def00063-00056.png
+- id: DEF00064-00000
+  kind: table
+  page: 116
+  box: [191, 1001, 2387, 1805]
+  angle: 0.005
+- id: DEF00065-00000
+  kind: table
+  page: 116
+  box: [191, 1945, 2386, 2560]
+  angle: 0.012
+- id: DEF00066-00000
+  kind: table
+  page: 116
+  box: [191, 2708, 2386, 3084]
+  angle: 0.03
+- id: DEF00067-00057
+  kind: figure
+  page: 117
+  box: [1681, 351, 2506, 906]
+  mode: grey9
+  angle: 0.284
+  file: figures/ed-de-a/ef/def00067-00057.png
+- id: DEF00068-00058
+  kind: figure
+  page: 117
+  box: [1679, 1555, 2506, 2107]
+  mode: grey9
+  angle: 0.289
+  file: figures/ed-de-a/ef/def00068-00058.png
+- id: DEF00070-00059
+  kind: table
+  page: 118
+  box: [177, 580, 2382, 2765]
+  angle: -0.042
+- id: DEF00071-00060
+  kind: figure
+  page: 119
+  box: [320, 473, 2520, 2094]
+  mode: grey9
+  angle: -0.088
+  file: figures/ed-de-a/ef/def00071-00060.png
+- id: DEF00072-00061
+  kind: figure
+  page: 119
+  box: [1693, 2146, 2522, 2690]
+  mode: grey9
+  angle: 0.128
+  file: figures/ed-de-a/ef/def00072-00061.png
+- id: DEF00073-00000
+  kind: figure
+  page: 120
+  box: [1541, 346, 2372, 898]
+  mode: grey9
+  angle: 0.054
+  file: figures/ed-de-a/ef/def00073-00000.png
+- id: DEF00074-00062
+  kind: figure
+  page: 120
+  box: [1541, 949, 2369, 1498]
+  mode: grey9
+  angle: -0.009
+  file: figures/ed-de-a/ef/def00074-00062.png
+- id: DEF00075-00063
+  kind: figure
+  page: 120
+  box: [1540, 1549, 2369, 2097]
+  mode: grey9
+  angle: 0.07
+  file: figures/ed-de-a/ef/def00075-00063.png
+- id: DEF00076-00064
+  kind: figure
+  page: 120
+  box: [1539, 2147, 2367, 2696]
+  mode: grey9
+  angle: 0.045
+  file: figures/ed-de-a/ef/def00076-00064.png
+- id: DEF00077-00065
+  kind: figure
+  page: 121
+  box: [309, 472, 2504, 2102]
+  mode: grey9
+  angle: -0.004
+  file: figures/ed-de-a/ef/def00077-00065.png
+- id: DEF00078-00066
+  kind: figure
+  page: 121
+  box: [1677, 2152, 2506, 2696]
+  mode: grey9
+  angle: 0.127
+  file: figures/ed-de-a/ef/def00078-00066.png
+- id: DEF00079-00067
+  kind: figure
+  page: 121
+  box: [1679, 2746, 2506, 3293]
+  mode: grey9
+  angle: 0.168
+  file: figures/ed-de-a/ef/def00079-00067.png
+- id: DEF00080-00068
+  kind: figure
+  page: 122
+  box: [1557, 351, 2385, 904]
+  mode: grey9
+  angle: 0.019
+  file: figures/ed-de-a/ef/def00080-00068.png
+- id: DEF00081-00069
+  kind: figure
+  page: 122
+  box: [1555, 954, 2383, 1503]
+  mode: grey9
+  angle: 0.015
+  file: figures/ed-de-a/ef/def00081-00069.png
+- id: DEF00082-00070
+  kind: figure
+  page: 122
+  box: [1554, 1554, 2382, 2103]
+  mode: grey9
+  angle: 0.064
+  file: figures/ed-de-a/ef/def00082-00070.png
+- id: DEF00083-00071
+  kind: figure
+  page: 123
+  box: [322, 470, 2522, 2101]
+  mode: grey9
+  angle: -0.156
+  file: figures/ed-de-a/ef/def00083-00071.png
+- id: DEF00084-00072
+  kind: figure
+  page: 123
+  box: [1695, 2147, 2524, 2692]
+  mode: grey9
+  angle: -0.097
+  file: figures/ed-de-a/ef/def00084-00072.png
+- id: DEF00085-00073
+  kind: figure
+  page: 124
+  box: [1541, 354, 2370, 908]
+  mode: grey9
+  angle: 0.058
+  file: figures/ed-de-a/ef/def00085-00073.png
+- id: EF-P0124-F2
+  kind: figure
+  page: 124
+  box: [1539, 956, 2366, 1507]
+  synthetic: true
+  mode: grey9
+  angle: 0.019
+  notes: [figure number not read; verify against the page]
+  file: figures/ed-de-a/ef/ef-p0124-f2.png
+- id: DEF00086-00074
+  kind: figure
+  page: 124
+  box: [1535, 1557, 2364, 2106]
+  mode: grey9
+  angle: 0.225
+  file: figures/ed-de-a/ef/def00086-00074.png
+- id: DEF00088-00076
+  kind: figure
+  page: 124
+  box: [1533, 2152, 2362, 2703]
+  mode: grey9
+  angle: 0.227
+  file: figures/ed-de-a/ef/def00088-00076.png
+- id: DEF00000-00077
+  kind: figure
+  page: 124
+  box: [1533, 2752, 2360, 3295]
+  mode: grey9
+  angle: 0.186
+  file: figures/ed-de-a/ef/def00000-00077.png
+- id: DEF00089-00078
+  kind: figure
+  page: 125
+  box: [1673, 345, 2502, 894]
+  mode: grey9
+  angle: 0.01
+  file: figures/ed-de-a/ef/def00089-00078.png
+- id: DEF00090-00000
+  kind: table
+  page: 125
+  box: [303, 1189, 2510, 2687]
+  angle: -0.088
+- id: DEF00098-00085
+  kind: figure
+  page: 126
+  box: [183, 476, 2383, 2098]
+  mode: grey9
+  angle: 0.053
+  file: figures/ed-de-a/ef/def00098-00085.png
+- id: DEF00099-00086
+  kind: figure
+  page: 126
+  box: [1551, 2148, 2379, 2696]
+  mode: grey9
+  angle: 0.109
+  file: figures/ed-de-a/ef/def00099-00086.png
+- id: DEF00100-00087
+  kind: figure
+  page: 127
+  box: [1677, 345, 2504, 895]
+  mode: grey9
+  angle: -0.184
+  file: figures/ed-de-a/ef/def00100-00087.png
+- id: DEF00102-00089
+  kind: figure
+  page: 127
+  box: [1677, 945, 2506, 1498]
+  mode: grey9
+  angle: -0.111
+  file: figures/ed-de-a/ef/def00102-00089.png
+- id: DEF00103-00090
+  kind: figure
+  page: 128
+  box: [177, 480, 2379, 2103]
+  mode: grey9
+  angle: 0.239
+  file: figures/ed-de-a/ef/def00103-00090.png
+- id: DEF00104-00091
+  kind: figure
+  page: 128
+  box: [1543, 2150, 2371, 2701]
+  mode: grey9
+  angle: 0.262
+  file: figures/ed-de-a/ef/def00104-00091.png
+- id: DEF00105-00092
+  kind: figure
+  page: 128
+  box: [1540, 2749, 2371, 3293]
+  mode: grey9
+  angle: 0.202
+  file: figures/ed-de-a/ef/def00105-00092.png
+- id: DEF00106-00093
+  kind: figure
+  page: 129
+  box: [318, 466, 2518, 2091]
+  mode: grey9
+  angle: -0.037
+  file: figures/ed-de-a/ef/def00106-00093.png
+- id: DEF00107-00094
+  kind: figure
+  page: 129
+  box: [1689, 2140, 2518, 2686]
+  mode: grey9
+  angle: 0.221
+  file: figures/ed-de-a/ef/def00107-00094.png
+- id: DEF00108-00095
+  kind: figure
+  page: 130
+  box: [1543, 347, 2371, 898]
+  mode: grey9
+  angle: -0.052
+  file: figures/ed-de-a/ef/def00108-00095.png
+- id: DEF00109-00096
+  kind: figure
+  page: 130
+  box: [1541, 1550, 2368, 2097]
+  mode: grey9
+  angle: 0.045
+  file: figures/ed-de-a/ef/def00109-00096.png
+- id: DEF00110-00097
+  kind: figure
+  page: 131
+  box: [302, 472, 2500, 2101]
+  mode: grey9
+  angle: 0.042
+  file: figures/ed-de-a/ef/def00110-00097.png
+- id: DEF00111-00098
+  kind: figure
+  page: 131
+  box: [1668, 2150, 2498, 2694]
+  mode: grey9
+  angle: 0.222
+  file: figures/ed-de-a/ef/def00111-00098.png
+- id: DEF00112-00099
+  kind: figure
+  page: 132
+  box: [1559, 347, 2387, 900]
+  mode: grey9
+  angle: -0.264
+  file: figures/ed-de-a/ef/def00112-00099.png
+- id: DEF00113-00000
+  kind: table
+  page: 132
+  box: [355, 769, 1459, 1030]
+  angle: -0.052
+- id: DEF00114-00100
+  kind: figure
+  page: 133
+  box: [312, 490, 2512, 2115]
+  mode: grey9
+  angle: 0.231
+  file: figures/ed-de-a/ef/def00114-00100.png
+- id: DEF00115-00101
+  kind: figure
+  page: 133
+  box: [1679, 2160, 2510, 2707]
+  mode: grey9
+  angle: 0.317
+  file: figures/ed-de-a/ef/def00115-00101.png
+- id: DEF00116-00102
+  kind: figure
+  page: 134
+  box: [1549, 357, 2379, 913]
+  mode: grey9
+  angle: -0.306
+  file: figures/ed-de-a/ef/def00116-00102.png
+- id: DEF00117-00103
+  kind: figure
+  page: 134
+  box: [1550, 960, 2377, 1511]
+  mode: grey9
+  angle: -0.256
+  file: figures/ed-de-a/ef/def00117-00103.png
+- id: DEF00118-00104
+  kind: figure
+  page: 135
+  box: [316, 474, 2518, 2096]
+  mode: grey9
+  angle: -0.047
+  file: figures/ed-de-a/ef/def00118-00104.png
+- id: DEF00119-00105
+  kind: figure
+  page: 135
+  box: [1688, 2146, 2520, 2689]
+  mode: grey9
+  angle: 0.064
+  file: figures/ed-de-a/ef/def00119-00105.png
+- id: DEF00120-00106
+  kind: figure
+  page: 135
+  box: [1689, 2741, 2520, 3287]
+  mode: grey9
+  angle: 0.057
+  file: figures/ed-de-a/ef/def00120-00106.png
+- id: DEF00121-00107
+  kind: figure
+  page: 136
+  box: [1543, 348, 2371, 900]
+  mode: grey9
+  angle: 0.029
+  file: figures/ed-de-a/ef/def00121-00107.png
+- id: DEF00122-00108
+  kind: figure
+  page: 136
+  box: [1542, 951, 2369, 1500]
+  mode: grey9
+  angle: -0.033
+  file: figures/ed-de-a/ef/def00122-00108.png
+- id: DEF00123-00109
+  kind: figure
+  page: 136
+  box: [1541, 1550, 2369, 2099]
+  mode: grey9
+  angle: 0.058
+  file: figures/ed-de-a/ef/def00123-00109.png
+- id: DEF00124-00110
+  kind: figure
+  page: 136
+  box: [1539, 2148, 2367, 2697]
+  mode: grey9
+  angle: 0.16
+  file: figures/ed-de-a/ef/def00124-00110.png
+- id: DEF00125-00111
+  kind: figure
+  page: 137
+  box: [303, 478, 2505, 2100]
+  mode: grey9
+  angle: 0.056
+  file: figures/ed-de-a/ef/def00125-00111.png
+- id: EF-P0137-F2
+  kind: figure
+  page: 137
+  box: [1677, 2150, 2507, 2694]
+  synthetic: true
+  mode: grey9
+  angle: 0.127
+  file: figures/ed-de-a/ef/ef-p0137-f2.png
+- id: EF-P0138-F1
+  kind: figure
+  page: 138
+  box: [1482, 1157, 2272, 1683]
+  synthetic: true
+  mode: grey9
+  angle: 0.128
+  notes: [figure number not read; verify against the page]
+  file: figures/ed-de-a/ef/ef-p0138-f1.png
+- id: EF-P0138-F2
+  kind: figure
+  page: 138
+  box: [1481, 1934, 2270, 2457]
+  synthetic: true
+  mode: grey9
+  angle: 0.135
+  notes: [figure number not read; verify against the page]
+  file: figures/ed-de-a/ef/ef-p0138-f2.png
+- id: EF-P0138-F3
+  kind: figure
+  page: 138
+  box: [1480, 2517, 2268, 3037]
+  synthetic: true
+  mode: grey9
+  angle: 0.164
+  file: figures/ed-de-a/ef/ef-p0138-f3.png
+- id: DEF00128-00114
+  kind: figure
+  page: 139
+  box: [1690, 341, 2518, 892]
+  mode: grey9
+  angle: -0.103
+  file: figures/ed-de-a/ef/def00128-00114.png
+- id: DEF00135-00120
+  kind: figure
+  page: 140
+  box: [1531, 1551, 2361, 2103]
+  mode: grey9
+  angle: 0.283
+  file: figures/ed-de-a/ef/def00135-00120.png
+- id: DEF00136-0000
+  kind: table
+  page: 142
+  box: [179, 346, 2378, 2370]
+  angle: 0.101
+- id: DEF00138-00121
+  kind: figure
+  page: 143
+  box: [1679, 343, 2509, 897]
+  mode: grey9
+  angle: -0.297
+  file: figures/ed-de-a/ef/def00138-00121.png
+- id: DEF00139-00122
+  kind: figure
+  page: 143
+  box: [1681, 944, 2512, 1498]
+  mode: grey9
+  angle: -0.261
+  file: figures/ed-de-a/ef/def00139-00122.png
+- id: DEF00141-00123
+  kind: figure
+  page: 144
+  box: [172, 519, 2377, 2100]
+  mode: grey9
+  angle: 0.011
+  file: figures/ed-de-a/ef/def00141-00123.png
+- id: DEF00142-00124
+  kind: figure
+  page: 144
+  box: [1546, 2148, 2374, 2698]
+  mode: grey9
+  angle: 0.059
+  file: figures/ed-de-a/ef/def00142-00124.png
+- id: DEF00144-00125
+  kind: figure
+  page: 145
+  box: [1693, 341, 2522, 891]
+  mode: grey9
+  angle: -0.058
+  file: figures/ed-de-a/ef/def00144-00125.png
+- id: DEF00145-00126
+  kind: figure
+  page: 145
+  box: [1693, 940, 2522, 1492]
+  mode: grey9
+  angle: -0.036
+  file: figures/ed-de-a/ef/def00145-00126.png
+- id: DEF00146-00127
+  kind: figure
+  page: 145
+  box: [1694, 1544, 2525, 2093]
+  mode: grey9
+  angle: 0.128
+  file: figures/ed-de-a/ef/def00146-00127.png
+- id: DEF00000-00128
+  kind: figure
+  page: 145
+  box: [1695, 2141, 2526, 2687]
+  mode: grey9
+  angle: 0.17
+  file: figures/ed-de-a/ef/def00000-00128.png
+- id: DEF00146-00129
+  kind: figure
+  page: 145
+  box: [1695, 2737, 2526, 3283]
+  mode: grey9
+  angle: 0.046
+  file: figures/ed-de-a/ef/def00146-00129.png
+- id: DEF00147-00130
+  kind: figure
+  page: 146
+  box: [1543, 348, 2374, 899]
+  mode: grey9
+  angle: -0.046
+  file: figures/ed-de-a/ef/def00147-00130.png
+- id: DEF00148-00131
+  kind: figure
+  page: 146
+  box: [1541, 950, 2371, 1500]
+  mode: grey9
+  angle: 0.031
+  file: figures/ed-de-a/ef/def00148-00131.png
+- id: DEF00149-00132
+  kind: figure
+  page: 146
+  box: [1540, 1550, 2369, 2100]
+  mode: grey9
+  angle: 0.233
+  file: figures/ed-de-a/ef/def00149-00132.png
+- id: DEF00150-00133
+  kind: figure
+  page: 146
+  box: [1537, 2148, 2367, 2698]
+  mode: grey9
+  angle: 0.265
+  file: figures/ed-de-a/ef/def00150-00133.png
+- id: DEF00151-00134
+  kind: figure
+  page: 146
+  box: [1537, 2748, 2366, 3291]
+  mode: grey9
+  angle: 0.179
+  file: figures/ed-de-a/ef/def00151-00134.png
+- id: DEF00152-00135
+  kind: figure
+  page: 147
+  box: [306, 511, 2510, 2095]
+  mode: grey9
+  angle: -0.051
+  file: figures/ed-de-a/ef/def00152-00135.png
+- id: DEF00153-00136
+  kind: figure
+  page: 147
+  box: [1679, 2143, 2510, 2688]
+  mode: grey9
+  angle: 0.066
+  file: figures/ed-de-a/ef/def00153-00136.png
+- id: DEF00154-00137
+  kind: figure
+  page: 147
+  box: [1680, 2737, 2512, 3283]
+  mode: grey9
+  angle: 0.044
+  file: figures/ed-de-a/ef/def00154-00137.png
+- id: DEF00155-00138
+  kind: figure
+  page: 148
+  box: [1558, 345, 2387, 897]
+  mode: grey9
+  angle: 0.004
+  file: figures/ed-de-a/ef/def00155-00138.png
+- id: DEF00156-00139
+  kind: figure
+  page: 148
+  box: [1557, 948, 2385, 1497]
+  mode: grey9
+  angle: -0.007
+  file: figures/ed-de-a/ef/def00156-00139.png
+- id: DEF00157-00140
+  kind: figure
+  page: 148
+  box: [1555, 1547, 2383, 2096]
+  mode: grey9
+  angle: 0.207
+  file: figures/ed-de-a/ef/def00157-00140.png
+- id: DEF00158-00141
+  kind: figure
+  page: 148
+  box: [1553, 2145, 2381, 2695]
+  mode: grey9
+  angle: 0.151
+  file: figures/ed-de-a/ef/def00158-00141.png
+- id: DEF00159-00142
+  kind: figure
+  page: 148
+  box: [1552, 2744, 2382, 3287]
+  mode: grey9
+  angle: 0.108
+  file: figures/ed-de-a/ef/def00159-00142.png
+- id: DEF00160-00143
+  kind: figure
+  page: 149
+  box: [1681, 346, 2508, 898]
+  mode: grey9
+  angle: -0.048
+  file: figures/ed-de-a/ef/def00160-00143.png
+- id: DEF00162-00000
+  kind: table
+  page: 150
+  box: [175, 429, 2387, 3016]
+  angle: -0.145
+- id: DEF00163-00144
+  kind: table
+  page: 151
+  box: [300, 431, 2504, 1757]
+  angle: 0.075
+- id: DEF00164-00000
+  kind: table
+  page: 151
+  box: [300, 2225, 2500, 2939]
+  angle: 0.098
+- id: DEF00015-00000
+  kind: figure
+  page: 104
+  box: [250, 930, 2200, 3180]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00015-00000.png
+- id: DEF00025-00020
+  kind: figure
+  page: 107
+  box: [1683, 341, 2516, 897]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00025-00020.png
+- id: DEF00047-00042
+  kind: figure
+  page: 111
+  box: [1679, 1551, 2512, 2698]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00047-00042.png
+- id: DEF00035-00030
+  kind: figure
+  page: 109
+  box: [1673, 341, 2506, 895]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00035-00030.png
+- id: DEF00058-00052
+  kind: figure
+  page: 114
+  box: [1543, 345, 2374, 902]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00058-00052.png
+- id: DEF00070-00059-R2C2
+  kind: figure
+  page: 118
+  box: [311, 722, 653, 879]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r2c2.png
+- id: DEF00070-00059-R3C2
+  kind: figure
+  page: 118
+  box: [311, 889, 653, 1043]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r3c2.png
+- id: DEF00070-00059-R4C2
+  kind: figure
+  page: 118
+  box: [311, 1053, 653, 1207]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r4c2.png
+- id: DEF00070-00059-R5C2
+  kind: figure
+  page: 118
+  box: [311, 1217, 653, 1373]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r5c2.png
+- id: DEF00070-00059-R6C2
+  kind: figure
+  page: 118
+  box: [311, 1383, 653, 1537]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r6c2.png
+- id: DEF00070-00059-R7C2
+  kind: figure
+  page: 118
+  box: [311, 1547, 653, 1722]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r7c2.png
+- id: DEF00070-00059-R8C2
+  kind: figure
+  page: 118
+  box: [311, 1732, 653, 1908]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r8c2.png
+- id: DEF00070-00059-R9C2
+  kind: figure
+  page: 118
+  box: [311, 1918, 653, 2082]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r9c2.png
+- id: DEF00070-00059-R10C2
+  kind: figure
+  page: 118
+  box: [311, 2092, 653, 2265]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r10c2.png
+- id: DEF00070-00059-R11C2
+  kind: figure
+  page: 118
+  box: [311, 2275, 653, 2577]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r11c2.png
+- id: DEF00070-00059-R12C2
+  kind: figure
+  page: 118
+  box: [311, 2587, 653, 2751]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00070-00059-r12c2.png
+- id: DEF00163-00144-R2C1
+  kind: figure
+  page: 151
+  box: [312, 506, 925, 743]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00163-00144-r2c1.png
+- id: DEF00163-00144-R3C1
+  kind: figure
+  page: 151
+  box: [312, 755, 925, 992]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00163-00144-r3c1.png
+- id: DEF00163-00144-R4C1
+  kind: figure
+  page: 151
+  box: [312, 1004, 925, 1241]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00163-00144-r4c1.png
+- id: DEF00163-00144-R5C1
+  kind: figure
+  page: 151
+  box: [312, 1253, 925, 1492]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00163-00144-r5c1.png
+- id: DEF00163-00144-R6C1
+  kind: figure
+  page: 151
+  box: [312, 1503, 925, 1739]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ef/def00163-00144-r6c1.png

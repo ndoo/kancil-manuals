@@ -1,0 +1,89 @@
+- id: DBE00029-00026
+  kind: figure
+  page: 173
+  box: [177, 516, 2336, 1809]
+  mode: grey9
+  angle: 0.045
+  file: figures/ed-de-a/be/dbe00029-00026.png
+- id: DBE00029-00026-B
+  kind: figure
+  page: 173
+  box: [175, 1940, 2333, 3363]
+  mode: grey9
+  angle: -0.013
+  file: figures/ed-de-a/be/dbe00029-00026-b.png
+- id: DBE00026-99999
+  kind: figure
+  page: 174
+  box: [353, 446, 2508, 3382]
+  mode: grey9
+  angle: -0.004
+  file: figures/ed-de-a/be/dbe00026-99999.png
+- id: DBE00026-99999-B
+  kind: figure
+  page: 175
+  box: [185, 458, 2341, 3294]
+  mode: grey9
+  angle: -0.189
+  file: figures/ed-de-a/be/dbe00026-99999-b.png
+- id: DBE00027-99999
+  kind: table
+  page: 176
+  box: [344, 449, 2487, 1490]
+  angle: 0.0
+- id: DBE00030-00000
+  kind: figure
+  page: 176
+  box: [1659, 1541, 2489, 2091]
+  mode: grey9
+  angle: 0.121
+  file: figures/ed-de-a/be/dbe00030-00000.png
+- id: DBE00032-99999
+  kind: figure
+  page: 176
+  box: [1657, 2144, 2487, 2689]
+  mode: grey9
+  angle: 0.17
+  file: figures/ed-de-a/be/dbe00032-99999.png
+- id: DBE00027-99999-R2C3A
+  kind: figure
+  page: 176
+  box: [1125, 560, 1280, 662]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/be/dbe00027-99999-r2c3a.png
+- id: DBE00027-99999-R2C3B
+  kind: figure
+  page: 176
+  box: [1113, 693, 1307, 836]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/be/dbe00027-99999-r2c3b.png
+- id: DBE00027-99999-R3C3A
+  kind: figure
+  page: 176
+  box: [1132, 862, 1280, 988]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/be/dbe00027-99999-r3c3a.png
+- id: DBE00027-99999-R3C3B
+  kind: figure
+  page: 176
+  box: [1128, 1012, 1277, 1128]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/be/dbe00027-99999-r3c3b.png
+- id: DBE00027-99999-R3C3C
+  kind: figure
+  page: 176
+  box: [1114, 1178, 1296, 1272]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/be/dbe00027-99999-r3c3c.png
+- id: DBE00027-99999-R3C3D
+  kind: figure
+  page: 176
+  box: [1114, 1320, 1300, 1458]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/be/dbe00027-99999-r3c3d.png

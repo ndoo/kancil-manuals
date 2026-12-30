@@ -1,0 +1,112 @@
+- id: DGI00001-00000
+  kind: table
+  page: 5
+  box: [196, 342, 2342, 3323]
+  angle: -0.123
+- id: DGI00004-00000
+  kind: table
+  page: 6
+  box: [351, 463, 2484, 682]
+  angle: -0.019
+- id: DGI00016-00000
+  kind: table
+  page: 7
+  box: [195, 527, 2338, 1577]
+  angle: -0.098
+- id: DGI00017-00000
+  kind: table
+  page: 8
+  box: [355, 406, 2495, 1963]
+  angle: -0.123
+- id: DGI00018-00000
+  kind: table
+  page: 9
+  box: [191, 330, 2337, 1315]
+  angle: 0.179
+- id: DGI00019-99999
+  kind: figure
+  page: 10
+  box: [352, 536, 2500, 3369]
+  mode: grey9
+  angle: -0.017
+  file: figures/ed-de-a/gi/dgi00019-99999.png
+- id: DGI00024-99999
+  kind: figure
+  page: 11
+  box: [189, 1128, 2333, 2384]
+  mode: grey9
+  angle: 0.029
+  file: figures/ed-de-a/gi/dgi00024-99999.png
+- id: DGI00023-99999
+  kind: table
+  page: 11
+  box: [187, 2474, 2336, 3375]
+  angle: 0.033
+- id: DGI00006-99999
+  kind: figure
+  page: 12
+  box: [1473, 345, 2499, 895]
+  mode: grey9
+  angle: 0.006
+  file: figures/ed-de-a/gi/dgi00006-99999.png
+- id: DGI00069-00067
+  kind: figure
+  page: 12
+  box: [360, 946, 2501, 2103]
+  mode: grey9
+  angle: 0.016
+  file: figures/ed-de-a/gi/dgi00069-00067.png
+- id: DGI00018-00008
+  kind: figure
+  page: 12
+  box: [1474, 2151, 2501, 2694]
+  mode: grey9
+  angle: 0.052
+  file: figures/ed-de-a/gi/dgi00018-00008.png
+- id: DGI00010-00000
+  kind: table
+  page: 12
+  box: [362, 2746, 1576, 3317]
+  angle: -0.0
+- id: DGI00026-00027
+  kind: figure
+  page: 13
+  box: [184, 794, 2330, 3356]
+  mode: grey9
+  angle: -0.104
+  file: figures/ed-de-a/gi/dgi00026-00027.png
+- id: DGI00025-99999
+  kind: figure
+  page: 14
+  box: [348, 920, 2493, 3361]
+  mode: grey9
+  angle: 0.145
+  file: figures/ed-de-a/gi/dgi00025-99999.png
+- id: GI-P0015-D14
+  kind: figure
+  page: 15
+  box: [194, 436, 2336, 3365]
+  mode: grey9
+  angle: 0.032
+  file: figures/ed-de-a/gi/gi-p0015-d14.png
+  synthetic: true
+  notes: [figure number read the same as another figure's; verify against the page]
+- id: DGI00002-00000
+  kind: table
+  page: 16
+  box: [373, 506, 2566, 1686]
+  angle: -0.093
+- id: DGI00026-99999
+  kind: figure
+  page: 17
+  box: [180, 622, 2324, 3361]
+  mode: grey9
+  angle: 0.031
+  file: figures/ed-de-a/gi/dgi00026-99999.png
+- id: DGI00005-00000
+  kind: figure
+  page: 6
+  box: [350, 895, 2360, 2400]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/gi/dgi00005-00000.png
