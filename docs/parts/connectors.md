@@ -51,8 +51,8 @@ Wiring connectors on the car, by the maker's number of the housing and of the cr
 
 \* Not confirmed
 
-1. MN-FPC16AY-GR, 3.0mm pitch, unsealed; blue version is 6158-8616. Matched to the Sumitomo drawing by shape and by the housing colour seen on a Kancil 850. Sumitomo "old series", production status unconfirmed. Not 6158-0001 (brown, latch on opposite side). [Drawing](https://prd.sws.co.jp/components/products/draw_img/61589616.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
-2. MN-FPC10AY-L, 3.0mm pitch, unsealed. Matched to the Sumitomo drawing by shape and by the housing colour seen on a Kancil 850. Sumitomo "old series", production status unconfirmed. [Drawing](https://prd.sws.co.jp/components/products/draw_img/61588610.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
+1. MN-FPC16AY-GR, 3.0mm pitch, unsealed. Light gray is the factory colour; 6158-8616 is the same housing in blue. Matched to the Sumitomo drawing by shape and by the housing colour seen on a Kancil 850. Sumitomo "old series", production status unconfirmed. Not 6158-0001 (brown, latch on opposite side). [Drawing](https://prd.sws.co.jp/components/products/draw_img/61589616.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
+2. MN-FPC10AY-L, 3.0mm pitch, unsealed. Blue is the factory colour. Matched to the Sumitomo drawing by shape and by the housing colour seen on a Kancil 850. Sumitomo "old series", production status unconfirmed. [Drawing](https://prd.sws.co.jp/components/products/draw_img/61588610.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
 
 ## Sources
 
