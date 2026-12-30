@@ -44,8 +44,11 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 - A fastener's size carries its basis: `number` (decoded from the part number as on EM-119), `catalogue` or `measured`.
 - A fastener's generic specification is derived on the page from its thread, the pitch in the manual's torque table (EM-120) and the ISO 898-1 class that covers its strength division. The `generic_spec` column holds a value only where that derivation is wrong or incomplete.
 - Generic components that replace part of an assembly (connector housings, pins, bulbs) have their own tables. A number that was matched from a drawing or photograph and never read from a part is marked `*`. The mark is left off when the connector's shape identifies it: no other connector family is close enough in shape to be mistaken for it or to mate in its place. Prose longer than a few words goes in a footnote under the table.
-- A catalogue page names its sources in a Sources section at its foot, never beside a figure or in the page prose; the caution box of a figure from another market is the exception. The catalogue carries no link to a parts seller or shop: a source read on a seller's page is named without its URL.
+- A catalogue page names its sources in a Sources section at its foot, never beside a figure or in the page prose; the caution box of a figure from another market is the exception. The catalogue carries no link to a parts seller or shop: a source read on a seller's page is named without its URL. The service page is the exception: it may link to a shop listed in `data/parts/shops.csv`, which holds brands' official stores and sellers the maintainer has approved.
 - An interchange row carries its basis: `same-number` only when the number was found in the other maker's catalogue, `supersession`, or `dimensional`.
+- The service page covers every model in the manuals, and each specification links to the page it came from. An equivalent backed only by a seller's listing is marked `*`. The page prints no prices or sales figures and does not mention products that were left out.
+- Engine oils are listed only in a grade the manual's viscosity chart shows. An oil under another car maker's name is left out, except Perodua's and Toyota's.
+- Batteries are maintenance-free only, with the factory terminal layout (a size code ending in L).
 
 ## Workflow
 

@@ -19,6 +19,13 @@ FAMILIES = {"91": "bolt", "92": "stud", "941": "nut"}
 PITCH = {6: "1.0", 8: "1.25", 10: "1.25", 12: "1.25"}
 # ISO 898-1 property class whose minimum tensile strength covers each strength division.
 CLASS = {"4": "4.8", "5": "5.8", "6": "6.8", "7": "8.8"}
+# Engine oil columns: base in engine_oils.csv, and the change interval printed under its heading.
+OIL_BASES = {
+    "mineral": "5,000 km or 3 months",
+    "semi-synthetic": "7,000 km or 6 months",
+    "fully synthetic": "10,000 km or 6 months",
+}
+SHOP_LINK = re.compile(r"\]\(shop:([0-9]+)/([0-9]+)\)")
 EM119 = {
     "91111-40620": ("bolt", "4T", 6, 20),
     "92132-40620": ("stud", "4T", 6, 20),
@@ -96,6 +103,17 @@ def validate(schema: dict, tables: dict[str, list[dict]]) -> list[str]:
     for n, row in enumerate(tables["figures"], start=2):
         if row["figure_id"] != f"{row['source_id']}:{row['fig_no']}":
             errors.append(f"data/parts/figures.csv:{n}: figure_id is not <source_id>:<fig_no>")
+    shops = {s["shop_id"] for s in tables["shops"]}
+    linked = {"intro/service.md": _intro("service")}
+    for name in ("service_items", "engine_oils", "batteries"):
+        linked[f"{name}.csv"] = "\n".join(" ".join(map(str, row.values())) for row in tables[name])
+    for name, text in linked.items():
+        found = SHOP_LINK.findall(text)
+        errors += [
+            f"data/parts/{name}: shop {shop} is not in shops.csv" for shop, _ in found if shop not in shops
+        ]
+        if len(found) != text.count("shop:") or "shopee." in text:
+            errors.append(f"data/parts/{name}: a shop link is not written as [text](shop:<shop>/<item>)")
     return errors
 
 
@@ -158,6 +176,57 @@ def _size(f: dict) -> str:
     if f["length_mm"]:
         size += f" x {f['length_mm']}"
     return size
+
+
+def _noted(rows: list[tuple[list[str], int, str]]) -> tuple[list[list[str]], str]:
+    """Rows with a footnote mark added to the given column, and the numbered footnotes under them."""
+    notes: list[str] = []
+    out = []
+    for cells, col, note in rows:
+        if note:
+            if note not in notes:
+                notes.append(note)
+            cells[col] += f" <sup>{notes.index(note) + 1}</sup>"
+        out.append(cells)
+    return out, "".join(f"\n\n{n}. {t}." if n == 1 else f"\n{n}. {t}." for n, t in enumerate(notes, start=1))
+
+
+def _service(tables: dict[str, list[dict]]) -> str:
+    def cell(text: str) -> str:
+        text = re.sub(r"[0-9]+W-[0-9]+", r'<span class="whole">\g<0></span>', text)
+        return text.replace("; ", "<br />").replace("*", "&#42;")
+
+    def whole(text: str) -> str:
+        return "<br />".join(f'<span class="whole">{x}</span>' for x in text.split("; "))
+
+    text = _intro("service")
+    head = ["Item", "Specification and interval", "Genuine number", "Aftermarket", "Reference"]
+    for group in dict.fromkeys(r["group"] for r in tables["service_items"]):
+        rows, notes = _noted(
+            [
+                (
+                    [f"**{r['item']}**, {r['model']}"]
+                    + [cell(r[k]) for k in ("spec", "genuine", "aftermarket")]
+                    + [whole(r["reference"])],
+                    2,
+                    r["footnote"],
+                )
+                for r in tables["service_items"]
+                if r["group"] == group
+            ]
+        )
+        text = text.replace(f"[[{group}]]", _table(head, rows) + notes)
+
+    oils = [[o["brand"], o["base"], cell(o["product"])] for o in tables["engine_oils"]]
+    rows = [["**Change at**", *OIL_BASES.values()]]
+    for brand in dict.fromkeys(o[0] for o in oils):
+        rows.append([brand] + ["<br />".join(o[2] for o in oils if o[:2] == [brand, b]) for b in OIL_BASES])
+    text = text.replace("[[oils]]", _table(["", *(b.capitalize() for b in OIL_BASES)], rows))
+
+    rows = [[b["brand"], b["model"], b["size"]] for b in tables["batteries"]]
+    text = text.replace("[[batteries]]", _table(["Brand", "Model", "Size code"], rows))
+    text = re.sub("[ⓉⒹⓅ]", r'<span class="origin">\g<0></span>', text + _footer("service"))
+    return SHOP_LINK.sub(r"](https://shopee.com.my/product/\1/\2)", text)
 
 
 def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
@@ -387,6 +456,13 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     head = ["Function", "Location", "Qty", "Bulb", "Watts", "LED colour"]
     body = f"{_intro('bulbs')}\n\n{_table(head, rows)}{_footer('bulbs')}"
     out["bulbs.md"] = _page("Bulbs", 3, "Bulb type for each lamp position", body)
+
+    out["service.md"] = _page(
+        "Service Items",
+        6,
+        "Engine Oil, Coolant, Spark Plugs, Filters, Belts, Battery, Other Fluids",
+        _service(tables),
+    )
 
     rows = [
         [
