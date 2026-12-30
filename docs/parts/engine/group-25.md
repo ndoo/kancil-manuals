@@ -27,6 +27,34 @@ Applies to `(9003-9501) EFCL,EFXL,EFHL`.
 |  | 90041-79052 | Nut | 10 |  |  | EFCL··SED; EFXL; EFCL··VAN (9003-9107); EFCL··VAN (9107- ); EFHL; Printed 5 times |
 |  | 91511-40610 | Bolt, M6 x 10, 4T | 1 |  |  | EFHL |
 
+<a id="fig-25-01-amayama-jdm"></a>
+
+## Fig. 25-01 Exhaust Gas Recirculation System (660 Five-Speed)
+
+Applies to `(9003-9501) EFCL,EFXL,EFHL`.
+
+![113-2501-01](../../figures/parts/25/113-2501-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 69 | 25690-87204 | Modulator assy, egr vacuum | 1 | 03.1990 - 01.1995 |  |  |
+| 31 | 25620-87220 | Valve assy, egr | 1 | 03.1990 - 09.1992 |  | Superseded by 25620-87231 |
+| 31 | 25620-87231 | Valve assy, egr | 1 | 09.1992 - 01.1995 |  |  |
+| 14 | 96132-41000 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 10 S 8 T 0.7 |
+| 20 | 90044-62148 | Clamp, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 73 | 90044-48310 | Hose (for egr vacuum modulator) | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-48207 |
+| 37 | 25627-87201 | Gasket, egr valve | 1 | 03.1990 - 01.1995 |  | T 0.25 |
+|  | 91511-40612 | Bolt, M6 x 12, 4T | 1 |  |  | EFCL··SED |
+|  | 90041-79052 | Nut | 10 |  |  | EFCL··SED; EFXL; EFCL··VAN (9003-9107); EFCL··VAN (9107- ); EFHL; Printed 5 times |
+|  | 91511-40610 | Bolt, M6 x 10, 4T | 1 |  |  | EFHL |
+
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [25-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2501).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [25-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/2501).

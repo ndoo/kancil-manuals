@@ -106,6 +106,59 @@ Applies to `(9003-9501) L2#`.
 | *G | 93510-13510 |  | 2 |  |  | W/POWER WINDOW |
 | *J | 90041-19608 | Bolt | 5 |  |  |  |
 
+<a id="fig-84-01-amayama-jdm"></a>
+
+## Fig. 84-01 Switch & Relay (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8401-01](../../figures/parts/84/113-8401-01.png)
+
+![113-8401-21](../../figures/parts/84/113-8401-21.png)
+
+![113-8401-30](../../figures/parts/84/113-8401-30.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 3 of the 32 rows are absent from the Asia-market catalogue's Fig. 84-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 24 | 83430-87210 | Switch assy, radiator thermo control | 1 | 03.1990 - 05.1994 |  | or-terminal outlet to trick; Superseded by 83430-87215 |
+| 24 | 83430-87215 | Switch assy, radiator thermo control | 1 | 05.1994 - 01.1995 |  | or-terminal outlet around trick |
+| 24 | 83430-87216 | Switch assy, radiator thermo control | 1 | 05.1994 - 01.1995 |  | or-terminal outlet around trick;cold-region specification for; Not in the Asia-market figure |
+| 23 | 83420-87702 | Gage assy, water temperature sender | 1 | 03.1990 - 01.1995 |  | brown |
+| 80 | 89425-87211 | Sensor, exhaust gas temperature | 1 | 03.1990 - 01.1995 |  |  |
+| 27 | 83530-87205 | Switch assy, oil pressure (for engine) | 1 | 03.1990 - 01.1995 |  | TOKAIRIKA; Superseded by 83530-97401 |
+| 102 | 90044-30178 | Gasket (for screw plug) | 1 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0; Not in the Asia-market figure |
+| 36 | 84210-87209 | Switch assy, back-up lamp | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+|  | 90041-19771 |  |  |  |  |  |
+|  | 90041-79138 |  |  |  |  |  |
+|  | 90041-79059 |  |  |  |  |  |
+|  | 93385-15014 | Screw (for steering tilt lever) |  |  |  | Printed 2 times |
+|  | 91651-60616 | Bolt, M6 x 16, 6T |  |  |  |  |
+|  | 90041-19587 |  |  |  |  |  |
+|  | 90041-19556 |  |  |  |  | Printed 2 times |
+|  | 91652-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
+|  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | Printed 3 times |
+|  | 93315-14008 | Screw |  |  |  |  |
+|  | 94120-41000 | Nut, M10, 4T |  |  |  | Printed 2 times |
+|  | 90041-68064 |  |  |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T |  |  |  |  |
+|  | 90041-70214 |  |  |  |  |  |
+|  | 90041-70298 |  |  |  |  |  |
+| *1 | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
+|  | 91651-40614 | Bolt, M6 x 14, 4T | 2 |  |  | Printed 2 times |
+|  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
+|  | 90041-19450 |  | 2 |  |  | (5D) |
+|  | 90041-59361 |  | 1 |  |  | (5D) |
+|  | 93510-13510 |  | 2 |  |  |  |
+| *F | 91651-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
+| *G | 93510-13510 |  | 2 |  |  | W/POWER WINDOW |
+| *J | 90041-19608 | Bolt | 5 |  |  |  |
+
 <a id="fig-84-01-amayama-eur"></a>
 
 ## Fig. 84-01 Switch & Relay (850 Five-Speed)
@@ -120,7 +173,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 35 rows are absent from the Asia-market catalogue's Fig. 84-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 35 rows are absent from the Asia-market catalogue's Fig. 84-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -165,4 +218,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [84-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8401).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [84-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8401).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [84-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8401).

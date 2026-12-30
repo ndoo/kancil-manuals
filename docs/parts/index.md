@@ -21,11 +21,14 @@ Each model sold in Malaysia is read from the one catalogue variant closest to it
 | Model | Malaysian model code | Catalogue variant read |
 |---|---|---|
 | 660 four-speed | `L200RS-GKRSM` | `L200RSGKDS`, Asia and Middle East edition |
+| 660 five-speed | `L200RS-GMDSM` | `L200S-GMDS`, Japan edition |
 | 850 five-speed | `L201RS-GMDSM` | `L201RSGMDSW`, Europe edition |
 
-A figure number that both models have appears twice on its group page, once for each model, with the model named in the heading. The 660 five-speed (`L200RS-GMDSM`) and the automatic and fuel-injected 850 have no variant read yet.
+A figure number that several models have appears once for each on its group page, with the model named in the heading. The automatic and fuel-injected 850 have no variant read.
 
-The 850 five-speed comes from the Europe edition, the only one with a five-speed 850, so it carries equipment a Malaysian car lacks, such as an oxygen sensor, a charcoal canister and a rear fog lamp. Each of its figures has a box saying so. Where the box is a warning, it counts the rows that the Asia-market catalogue does not list under the same figure number, and the Notes column marks those rows. Figures of the transaxle group are exempt from that comparison, because the Asia-market cars have the four-speed transaxle.
+The two five-speed models come from the Japan and Europe editions, the only ones with a five-speed car, so they carry equipment a Malaysian car lacks: Japanese trim grades and options on the Japan car, and an oxygen sensor, a charcoal canister and a rear fog lamp on the Europe car. Each of their figures has a box saying so. Where the box is a warning, it counts the rows that the Asia-market catalogue does not list under the same figure number, and the Notes column marks those rows. Figures of the transaxle group are exempt from that comparison, because the Asia-market cars have the four-speed transaxle. The Japan edition's dealer accessory groups (91 to 95) are left out.
+
+A Japan-edition drawing that the other editions also print is shown from their larger scan. Part numbers read off a Japan-edition drawing with nothing in the catalogue's text to check them against carry the note "Read from the drawing alone".
 
 The Period column gives the production months the catalogue prints for the row.
 

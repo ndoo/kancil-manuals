@@ -30,6 +30,37 @@ Applies to `(9003-9501) EF ED`.
 |  | 91622-60610 | Bolt, M6 x 10, 6T | 4 |  |  |  |
 |  | 91512-60828 | Bolt, M8 x 28, 6T | 3 |  |  |  |
 
+<a id="fig-16-01-amayama-jdm"></a>
+
+## Fig. 16-01 Water Pump (660 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1601-01](../../figures/parts/16/113-1601-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 14 rows are absent from the Asia-market catalogue's Fig. 16-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 16100-87287 | Pump assy, water | 1 | 03.1990 - 01.1995 |  | Superseded by 16100-B9210 |
+| 71 | 16271-87201 | Gasket, water pump | 1 | 03.1990 - 08.1992 |  | T 0.5; Superseded by 16271-87203 |
+| 71 | 16271-87203 | Gasket, water pump | 1 | 08.1992 - 01.1995 |  |  |
+| 92 | 96761-24021 | Ring, o | 1 | 09.1990 - 01.1995 |  | ID 20.8 OD 25.6 H 2.4; Not in the Asia-market figure |
+| 73 | 16371-87206 | Pulley, water pump | 1 | 03.1990 - 01.1995 |  | OD 118(p-rear-mounting surface to belt groove tonneau offset: 23.5MM) |
+| 41 | 90043-69017 | Bearing, water pump | 1 | 07.1990 - 01.1995 |  | KOYO |
+| 21 | 16104-87207 | Seal set, water pump | 1 | 03.1990 - 01.1995 |  | Superseded by 16104-87214 |
+| 25 | 04162-87206 | Rotor kit, water pump | 1 | 07.1990 - 01.1995 |  | Superseded by 04162-87216 |
+| 55 | 16171-87201 | Seat, water pump pulley | 1 | 03.1990 - 01.1995 |  | ID 12 OD 54 S 14 W/4hose-ru(M6 P 1) |
+| 26 | 96411-43500 | Plug, tight | 1 | 03.1990 - 01.1995 |  | OD 35 H 10 |
+| 77 | 90043-03093 | Seal, dust | 1 | 03.1990 - 01.1995 |  | ID 28 OD 62 S 11.5 |
+|  | 90041-79052 | Nut | 2 |  |  |  |
+|  | 91622-60610 | Bolt, M6 x 10, 6T | 4 |  |  |  |
+|  | 91512-60828 | Bolt, M8 x 28, 6T | 3 |  |  |  |
+
 <a id="fig-16-01-amayama-eur"></a>
 
 ## Fig. 16-01 Water Pump (850 Five-Speed)
@@ -135,6 +166,82 @@ Applies to `(9003-9501) EFCL(2VALVE··NTBO); (9006-9408) ED#··GEN,AUS`.
 |  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 | (9006-9408) ED#··GEN,AUS |  |  |
 |  | 91656-60616 | Bolt, M6 x 16, 6T | 2 | (9006-9408) ED#··GEN,AUS |  |  |
 
+<a id="fig-16-03-amayama-jdm"></a>
+
+## Fig. 16-03 Radiator & Fan (660 Five-Speed)
+
+Applies to `(9003-9501) EFCL(2VALVE··NTBO)`.
+
+![113-1603-10](../../figures/parts/16/113-1603-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 5 of the 59 rows are absent from the Asia-market catalogue's Fig. 16-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 69 | 16571-87217 | Hose, radiator, inlet | 1 | 03.1990 - 01.1995 |  |  |
+| 110 | 90044-67247 | Clip | 2 | 03.1990 - 01.1995 |  | ID 28 S 15 T 1.3; Superseded by 90044-67626 |
+| 55 | 16470-87205 | Tank assy, radiator reserve | 1 | 09.1991 - 01.1995 |  |  |
+| 133 | 90044-67332 | Clip | 2 | 07.1991 - 01.1995 |  | ID 28.3 S 15T 1.3; Superseded by 90044-67626 |
+| 27 | 16341-87283 | Thermostat | 1 | 03.1990 - 01.1995 |  | 82ﾟC; Superseded by 16341-87209 |
+| 27 | 16341-87285 | Thermostat | 1 | 05.1994 - 01.1995 |  | 88ﾟ C;cold-region specification for; Not in the Asia-market figure |
+| 23 | 16331-87207 | Outlet, water | 1 | 03.1990 - 01.1995 |  |  |
+| 104 | 90043-39068 | Plug | 1 | 07.1990 - 01.1995 |  | OD 12 ID 5.8 L 21 |
+| 58 | 16471-87201 | Cap sub-assy, reserve tank | 1 | 09.1991 - 01.1995 |  |  |
+| 72 | 90044-46468 | Hose | 1 | 09.1991 - 01.1995 |  | L 150 OD 7 ID 5; Superseded by 90044-46474 |
+| 25 | 16341-87203 | Gasket, water outlet | 1 | 03.1990 - 10.1992 |  | T 1.0 joint sheet-to; Superseded by 16341-87709 |
+| 25 | 16341-87709 | Gasket, water outlet | 1 | 03.1990 - 01.1995 |  |  |
+| 182 | 90044-13062 | Way, 3 | 1 | 07.1990 - 01.1995 |  |  |
+| 74 | 90044-67104 | Clip | 8 | 03.1990 - 01.1995 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
+| 166 | 96135-41100 | Clip | 1 | 07.1990 - 01.1995 |  | ID 11.3 T 0.6 S 10 |
+| 171 | 90044-48369 | Hose | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-44069 |
+| 170 | 90044-67231 | Clip | 2 | 03.1990 - 01.1995 |  | ID 19.7,T 1.0-1.2; Superseded by 90044-67244 |
+| 91 | 90044-48382 | Hose, intake manifold water | 1 | 07.1990 - 01.1995 |  |  |
+| 150 | 90044-14023 | Way, 4 | 1 | 03.1990 - 01.1995 |  |  |
+| 174 | 99556-20141 | Hose | 1 | 03.1990 - 01.1995 |  | OD 21,ID 13,L 140; Superseded by 90044-44068 |
+| 70 | 16572-87212 | Hose, radiator, outlet | 1 | 03.1990 - 01.1995 |  | Superseded by 16572-87213 |
+| 46 | 16381-87205 | Bar, fan belt adjusting | 1 | 03.1990 - 01.1995 |  |  |
+| 177 | 90044-67219 | Clip | 2 | 03.1990 - 01.1995 |  | ID 12.5 S 8 stamp mark:125 |
+| 115 | 90044-48380 | Hose | 1 | 03.1990 - 01.1995 |  | L 450 |
+| 165 | 90044-67301 | Clip | 4 | 03.1990 - 01.1995 |  | ID 13.1 OD 14.3 S 10 T 0.6 |
+| 37 | 16680-87201 | Motor, cooling fan | 1 | 03.1990 - 01.1995 |  | Superseded by 16680-87502 |
+| 149 | 90044-13052 | Way, 3 | 1 | 03.1990 - 01.1995 |  | resin (material) |
+| 141 | 90044-48370 | Hose, water, no.2 | 1 | 03.1990 - 01.1995 |  | OD 21 ID 13 L 60; Superseded by 90044-44067 |
+| 140 | 99555-10351 | Hose, water | 1 | 03.1990 - 01.1995 |  | L 350; Superseded by 90044-44060 |
+| 60 | 90044-48297 | Hose (for radiator reserve tank) | 1 | 09.1991 - 01.1995 |  |  |
+| 84 | 16700-87206 | Shroud sub-assy, fan | 1 | 03.1990 - 01.1995 |  | Superseded by 16700-87204 |
+| 114 | 90099-04117 | Screw | 3 | 06.1992 - 01.1995 |  | DENSO 949048-0930 |
+| 54 | 16401-87209 | Cap sub-assy, radiator | 1 | 03.1990 - 01.1995 |  | TOYO RADIATOR |
+| 31 | 16690-87201 | Fan | 1 | 03.1990 - 01.1995 |  | (4leaf spring) |
+| 92 | 96761-24021 | Ring, o | 1 | 09.1990 - 01.1995 |  | ID 20.8 OD 25.6 H 2.4 |
+| 34 | 16670-87210 | Motor assy, fan w/shroud | 1 | 03.1990 - 01.1995 |  |  |
+| 44 | 90041-79141 | Nut | 1 | 03.1990 - 01.1995 |  | DENSO 949056-2230 |
+| 11 | 90048-32076 | Belt, v (fan) | 1 | 08.1991 - 01.1995 |  | MITSUBOSHI; Not in the Asia-market figure |
+| 81 | 16602-87207 | Pipe sub-assy, water inlet | 1 | 03.1990 - 03.1994 |  | Superseded by 16602-87225 |
+| 81 | 16602-87218 | Pipe sub-assy, water inlet | 1 | 03.1994 - 07.1994 |  | Superseded by 16602-87225 |
+| 81 | 16602-87221 | Pipe sub-assy, water inlet | 1 | 08.1994 - 12.1994 |  | Not in the Asia-market figure; Superseded by 16602-87225 |
+| 81 | 16602-87225 | Pipe sub-assy, water inlet | 1 | 12.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 49 | 16400-87253 | Radiator assy | 1 | 03.1990 - 01.1995 |  | TOYO RADIATOR |
+| 94 | 90044-41056 | Tube | 1 | 03.1990 - 01.1995 |  | OD 15.5 L 60; Not in the Asia-market figure |
+| 51 | 16185-87204 | Plug, radiator drain cock | 1 | 03.1990 - 01.1995 |  | TOYO RADIATOR; Superseded by 16185-87502 |
+| 51 | 23322-87101 | Plug, radiator drain cock | 1 | 03.1990 - 01.1995 |  | DENSO |
+| 52 | 16442-87101 | Gasket (for radiator drain plug) | 1 | 03.1990 - 01.1995 |  | DENSO; Superseded by 16442-97201 |
+| 52 | 90044-30162 | Gasket (for radiator drain plug) | 1 | 03.1990 - 01.1995 |  | TOYO RADIATOR |
+| 103 | 90044-80474 | Grommet | 1 | 03.1990 - 01.1995 |  | ID 14 OD 34 S 18.5 |
+|  | 91656-60616 | Bolt, M6 x 16, 6T |  |  |  |  |
+|  | 91651-40612 | Bolt, M6 x 12, 4T | 7 |  |  | (2WD··MTM); (2WD··ATM)(4WD); Printed 2 times |
+|  | 90041-19429 | Bolt | 2 |  |  |  |
+|  | 90041-19743 |  | 1 |  |  |  |
+|  | 90041-05146 | Bolt | 1 |  |  |  |
+|  | 91511-60812 | Bolt, M8 x 12, 6T | 1 |  |  |  |
+|  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 |  |  |  |
+|  | 91656-40818 | Clamp or clip, hose (for radiator outlet, no.1), M8 x 18, 4T | 2 |  |  |  |
+|  | 90041-81024 |  | 2 |  |  |  |
+| *D | 90041-68029 |  | 1 |  |  |  |
+
 <a id="fig-16-03-amayama-eur"></a>
 
 ## Fig. 16-03 Radiator & Fan (850 Five-Speed)
@@ -145,7 +252,7 @@ Applies to `(9008-9408) ED··EUR`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 12 of the 44 rows are absent from the Asia-market catalogue's Fig. 16-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 12 of the 44 rows are absent from the Asia-market catalogue's Fig. 16-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -211,6 +318,26 @@ Applies to `(9003- ) EF#`.
 | 13 | 99331-50665 | Belt, v (cooler) | 1 | 03.1990 - 08.1992 |  | Superseded by 99331-50666 |
 | 13 | 99331-50666 | Belt, v (cooler) | 1 | 08.1992 - 07.1993 |  |  |
 
+<a id="fig-16-05-amayama-jdm"></a>
+
+## Fig. 16-05 V Belt (660 Five-Speed)
+
+Applies to `(9003- ) EF#`.
+
+![113-1605-01](../../figures/parts/16/113-1605-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 99331-50666 | Belt, v (cooler) | 1 | 03.1990 - 07.1993 |  | BANDO |
+| 13 | 90048-32082 | Belt, v (cooler) | 1 | 08.1993 - 01.1995 |  |  |
+| 11 | 90048-32076 | Belt, v (fan) | 1 | 08.1991 - 01.1995 |  | MITSUBOSHI |
+
 <a id="fig-16-05-amayama-eur"></a>
 
 ## Fig. 16-05 V Belt (850 Five-Speed)
@@ -232,4 +359,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [16-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1601), [16-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1603), [16-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1605).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [16-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1601), [16-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1603), [16-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1605).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [16-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1601), [16-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1603), [16-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1605).

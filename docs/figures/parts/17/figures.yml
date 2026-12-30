@@ -22,12 +22,18 @@
 - id: 113-1708-22
   kind: figure
   file: figures/parts/17/113-1708-22.png
+- id: 113-1708-27
+  kind: figure
+  file: figures/parts/17/113-1708-27.png
 - id: 113-1708-70
   kind: figure
   file: figures/parts/17/113-1708-70.png
 - id: 113-1708-80
   kind: figure
   file: figures/parts/17/113-1708-80.png
+- id: 113-1708-95
+  kind: figure
+  file: figures/parts/17/113-1708-95.png
 - id: 113-1708-96
   kind: figure
   file: figures/parts/17/113-1708-96.png

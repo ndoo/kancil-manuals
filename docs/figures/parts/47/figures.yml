@@ -16,6 +16,12 @@
 - id: 113-4705-02
   kind: figure
   file: figures/parts/47/113-4705-02.png
+- id: 113-4706-01
+  kind: figure
+  file: figures/parts/47/113-4706-01.png
+- id: 113-4706-10
+  kind: figure
+  file: figures/parts/47/113-4706-10.png
 - id: 113-4706-20
   kind: figure
   file: figures/parts/47/113-4706-20.png
@@ -25,3 +31,12 @@
 - id: 113-4708-53
   kind: figure
   file: figures/parts/47/113-4708-53.png
+- id: 113-4708-60
+  kind: figure
+  file: figures/parts/47/113-4708-60.png
+- id: 113-4708-65
+  kind: figure
+  file: figures/parts/47/113-4708-65.png
+- id: 113-4708-70
+  kind: figure
+  file: figures/parts/47/113-4708-70.png

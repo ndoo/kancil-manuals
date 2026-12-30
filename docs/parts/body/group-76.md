@@ -30,6 +30,36 @@ Applies to `(9003-9501) 3D`.
 | *B | 90041-89021 | Grommet | 2 |  |  |  |
 |  | 90041-59271 | Screw | 1 |  |  | 5D |
 
+<a id="fig-76-01-amayama-jdm"></a>
+
+## Fig. 76-01 Mudguard & Aero-Parts (660 Five-Speed)
+
+
+![113-7601-10](../../figures/parts/76/113-7601-10.png)
+
+![113-7601-11](../../figures/parts/76/113-7601-11.png)
+
+![113-7601-20](../../figures/parts/76/113-7601-20.png)
+
+![113-7601-21](../../figures/parts/76/113-7601-21.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 7 of the 8 rows are absent from the Asia-market catalogue's Fig. 76-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+|  | 90041-89044 |  | 16 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 90041-59271 | Screw | 16 |  |  | Printed 4 times |
+|  | 90041-79125 |  | 24 |  |  | (9003-9208); Read from the drawing alone; (9208- ); Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 90041-79135 |  | 3 |  |  | (9208- ); Read from the drawing alone; Not in the Asia-market figure |
+| *A | 90041-89030 |  |  |  |  | (9003-9301); Read from the drawing alone; Not in the Asia-market figure |
+| *A | 90041-89046 |  |  |  |  | (9301- ); Read from the drawing alone; Not in the Asia-market figure |
+| *B | 90041-59300 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93385-55010 |  | 2 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+
 <a id="fig-76-01-amayama-eur"></a>
 
 ## Fig. 76-01 Mudguard & Aero-Parts (850 Five-Speed)
@@ -61,4 +91,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [76-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7601).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [76-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7601).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [76-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7601).

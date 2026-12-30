@@ -30,6 +30,36 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-19450 |  | 1 |  |  |  |
 | *A | 94110-40800 | Nut, M8, 4T |  |  |  |  |
 
+<a id="fig-85-01-amayama-jdm"></a>
+
+## Fig. 85-01 Front Windshield Wiper (660 Five-Speed)
+
+
+![113-8501-02](../../figures/parts/85/113-8501-02.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 14 rows are absent from the Asia-market catalogue's Fig. 85-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 72 | 85212-87201 | Blade assy, wiper, rh | 1 | 03.1990 - 01.1995 |  | L 450; Superseded by 85212-97203 |
+| 60 | 85190-87228 | Arm assy, windshield wiper, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 75 | 85221-87205 | Rubber, wiper blade, rh | 1 | 03.1990 - 01.1995 |  | L 450; Superseded by 85221-97203 |
+| 68 | 85187-87710 | Cover, windshield wiper arm | 2 | 03.1990 - 01.1995 |  | Superseded by 85187-87712 |
+| 73 | 85212-87202 | Blade assy, wiper, lh | 1 | 03.1990 - 01.1995 |  | L 400; Superseded by 85212-87210 |
+| 76 | 85221-87206 | Rubber, wiper blade, lh | 1 | 05.1990 - 01.1995 |  | L 400; Superseded by 85221-87209 |
+| 61 | 85210-87206 | Arm assy, windshield wiper, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 35 | 85150-87201 | Link assy, windshield wiper | 1 | 03.1990 - 01.1995 |  |  |
+| 85 | 85667-87201 | Cover, wiper motor | 1 | 03.1990 - 01.1995 |  |  |
+| 29 | 85120-87241 | Motor & bracket assy, windshield wiper | 1 | 03.1990 - 01.1995 |  | Superseded by 85120-87243 |
+| 29 | 85120-87243 | Motor & bracket assy, windshield wiper | 1 | 03.1990 - 01.1995 |  | cold-region specification for; Not in the Asia-market figure |
+| *1 | 94110-40800 | Nut, M8, 4T |  |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 8 |  |  | Printed 3 times |
+|  | 90041-19450 |  |  |  |  |  |
+
 <a id="fig-85-01-amayama-eur"></a>
 
 ## Fig. 85-01 Front Windshield Wiper (850 Five-Speed)
@@ -40,7 +70,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 13 rows are absent from the Asia-market catalogue's Fig. 85-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 13 rows are absent from the Asia-market catalogue's Fig. 85-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -81,6 +111,36 @@ Applies to `(9003-9501) L2#`.
 | 44 | 85186-87202 | Washer | 1 | 07.1991 - 01.1995 |  |  |
 | 26 | 85176-87203 | Cap, shield | 1 | 07.1991 - 01.1995 |  |  |
 | 36 | 85243-87201 | Rubber, rear wiper blade | 1 | 07.1991 - 01.1995 |  |  |
+|  | 90041-70185 |  | 1 |  |  |  |
+|  | 94110-40600 | Nut, M6, 4T | 1 |  |  |  |
+
+<a id="fig-85-02-amayama-jdm"></a>
+
+## Fig. 85-02 Rear Windshield Wiper (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8502-01](../../figures/parts/85/113-8502-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 85120-87244 | Motor & bracket assy, rear wiper | 1 | 07.1991 - 01.1995 |  | rear wiper-& washer with |
+| 45 | 85185-87205 | Gasket | 1 | 07.1991 - 01.1995 |  | rear wiper-& washer with |
+| 44 | 85186-87202 | Washer | 1 | 07.1991 - 01.1995 |  | rear wiper-& washer with |
+| 26 | 85176-87203 | Cap, shield | 1 | 07.1991 - 01.1995 |  | rear wiper-& washer with |
+| 36 | 85243-87201 | Rubber, rear wiper blade | 1 | 07.1991 - 01.1995 |  | L 325;rear wiper-& washer with |
+| 35 | 85242-87201 | Blade assy, rear wiper | 1 | 07.1991 - 01.1995 |  | rear wiper-& washer with |
+| 35 | 85291-87201 | Blade assy, rear wiper | 1 | 08.1992 - 01.1995 |  | L 425;winter-brake-door; Superseded by 85291-B2290 |
+| 35 | 85291-87202 | Blade assy, rear wiper | 1 | 08.1992 - 01.1995 |  | L 380;winter-brake-door |
+| 35 | 85291-87203 | Blade assy, rear wiper | 1 | 08.1992 - 01.1995 |  | L 330;winter-brake-door; Superseded by 85291-B2260 |
+| 32 | 85187-87707 | Cover, rear wiper arm | 1 | 07.1991 - 01.1995 |  | rear wiper-& washer with; Superseded by 85187-87502 |
+| 29 | 85190-87232 | Arm assy, rear wiper | 1 | 07.1991 - 01.1995 |  | rear wiper-& washer with |
 |  | 90041-70185 |  | 1 |  |  |  |
 |  | 94110-40600 | Nut, M6, 4T | 1 |  |  |  |
 
@@ -132,6 +192,33 @@ Applies to `(9003-9501) NTBO`.
 | 23 | 85330-87701 | Jar assy, windshield washer | 1 | 08.1992 - 01.1995 |  | Superseded by 85330-87213 |
 | 11 | 85310-87704 | Motor & pump assy, windshield washer | 1 | 03.1990 - 01.1995 |  |  |
 
+<a id="fig-85-03-amayama-jdm"></a>
+
+## Fig. 85-03 Front Windshield Washer (660 Five-Speed)
+
+Applies to `(9003-9501) NTBO; (9003-9408) TBO EC··RHD`.
+
+![113-8503-10](../../figures/parts/85/113-8503-10.png)
+
+![113-8503-20A](../../figures/parts/85/113-8503-20a.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 1 of the 8 rows are absent from the Asia-market catalogue's Fig. 85-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 35 | 85035-87210 | Nozzle, windshield washer | 1 | 08.1992 - 01.1995 |  | Superseded by 85391-87204 |
+| 53 | 90044-64072 | Clamp (for hose) | 2 | 03.1990 - 01.1995 |  | black L 58 |
+| 59 | 85376-87202 | Hose, no.2 | 1 | 03.1990 - 01.1995 |  | L 1000(4X6) transparent required to length cut please use |
+| 56 | 85376-87201 | Hose, no.1 | 1 | 03.1990 - 01.1995 |  | L 2000(4X6)required to length cut specification |
+| 11 | 85310-87704 | Motor & pump assy, windshield washer | 1 | 03.1990 - 01.1995 |  | mounting screw2including front/rear |
+| 26 | 85332-87203 | Cap, windshield washer jar | 1 | 08.1992 - 01.1995 |  |  |
+| 23 | 85330-87701 | Jar assy, windshield washer | 1 | 08.1992 - 01.1995 |  | Superseded by 85330-87213 |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 3 | (9003-9408) TBO EC··RHD |  | Not in the Asia-market figure |
+
 <a id="fig-85-03-amayama-eur"></a>
 
 ## Fig. 85-03 Front Windshield Washer (850 Five-Speed)
@@ -144,7 +231,7 @@ Applies to `(9003-9501) NTBO; (9003-9408) TBO EC··RHD`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 11 rows are absent from the Asia-market catalogue's Fig. 85-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 11 rows are absent from the Asia-market catalogue's Fig. 85-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -179,6 +266,32 @@ Applies to `(9003-9501) L2#`.
 | 14 | 85375-87502 | Hose, no.1 | 1 | 07.1991 - 01.1995 |  | L 1000(4X7)CUT TO REQUIRED LENGTH |
 | 33 | 90044-80364 | Grommet | 1 | 07.1991 - 01.1995 |  | OD 20 ID 5 |
 | 26 | 85035-87212 | Nozzle assy, rear washer | 1 | 07.1991 - 01.1995 |  | Superseded by 85391-97211 |
+|  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 |  |  |  |
+
+<a id="fig-85-04-amayama-jdm"></a>
+
+## Fig. 85-04 Rear Windshield Washer (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8504-01](../../figures/parts/85/113-8504-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 7 of the 9 rows are absent from the Asia-market catalogue's Fig. 85-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 207 | 82184-87209 | Wire, back door, no.1 | 1 | 08.1990 - 08.1992 |  | rear wiper-& washer with; Not in the Asia-market figure; Superseded by 82184-87224 |
+| 207 | 82184-87218 | Wire, back door, no.1 | 1 | 04.1991 - 01.1995 |  | Not in the Asia-market figure; Superseded by 82184-87212 |
+| 207 | 82184-87223 | Wire, back door, no.1 | 1 | 08.1992 - 01.1995 |  | rear wiper-& washer with; Not in the Asia-market figure; Superseded by 82184-87224 |
+| 207 | 82184-87212 | Wire, back door, no.1 | 1 | 11.1992 - 01.1995 |  | with defogger,without wiper;limited edition car pit limited(D1); Not in the Asia-market figure |
+| 207 | 82184-87224 | Wire, back door, no.1 | 1 | 11.1992 - 01.1995 |  | with defogger,with wiper;limited edition car pit limited(D1); Not in the Asia-market figure |
+| 207 | 82184-87212 | Wire, back door, no.1 | 1 | 10.1993 - 01.1995 |  | with defogger,without wiper;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 207 | 82184-87224 | Wire, back door, no.1 | 1 | 10.1993 - 01.1995 |  | with defogger,with wiper;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 33 | 90044-80364 | Grommet | 1 | 08.1992 - 01.1995 |  | OD 20 ID 5 slit;rear wiper-& washer with |
 |  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 |  |  |  |
 
 <a id="fig-85-04-amayama-eur"></a>
@@ -226,7 +339,32 @@ Applies to `(9003-9501) L2#`.
 | *B | 90041-89043 | Grommet, screw | 1 |  |  | (9208- ) RR |
 | *C | 90041-89019 | Grommet | 2 |  |  | (9208- ) RR |
 
+<a id="fig-85-11-amayama-jdm"></a>
+
+## Fig. 85-11 Power Window Motor (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8511-01](../../figures/parts/85/113-8511-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 85740-87201 | Motor assy, power window regulator rear, lh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
+| 13 | 85730-87203 | Motor assy, power window regulator rear, rh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
+| 12 | 85720-87205 | Motor assy, power window regulator, front, lh | 1 | 10.1993 - 01.1995 |  | tapping screw de threading specification parts des;mirapico(F1),PICO-EX; Superseded by 85740-97202 |
+| 11 | 85710-87205 | Motor assy, power window regulator, front, rh | 1 | 10.1993 - 01.1995 |  | tapping screw de threading specification parts des;mirapico(F1),PICO-EX; Superseded by 85730-97202 |
+| *A | 93540-56012 | Screw | 3 |  |  | (9208- ) RR |
+| *B | 90041-89043 | Grommet, screw | 1 |  |  | (9208- ) RR |
+| *C | 90041-89019 | Grommet | 2 |  |  | (9208- ) RR |
+
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [85-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8501), [85-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8502), [85-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8503), [85-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8504), [85-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8511).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [85-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8501), [85-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8502), [85-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8503), [85-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8504), [85-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8511).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [85-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8501), [85-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8502), [85-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8503), [85-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8504).

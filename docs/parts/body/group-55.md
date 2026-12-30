@@ -105,6 +105,96 @@ Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
 | *O | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
 | *P | 93510-54010 |  | 2 | (9208-9501) L2#··RHD |  |  |
 
+<a id="fig-55-01-amayama-jdm"></a>
+
+## Fig. 55-01 Instrument Panel & Glove Compartment (660 Five-Speed)
+
+Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
+
+![113-5501-10](../../figures/parts/55/113-5501-10.png)
+
+![113-5501-20](../../figures/parts/55/113-5501-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 2 of the 71 rows are absent from the Asia-market catalogue's Fig. 55-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 31 | 55404-87209 | Panel sub-assy, instrument cluster finish | 1 | 03.1990 - 01.1995 |  |  |
+| 99 | 55670-87202-130 | Register assy, instrument panel center | 2 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 55670-87202-010 |
+| 99 | 55670-87202-010 | Register assy, instrument panel center | 2 | 08.1993 - 01.1995 |  | black (R263) |
+| 45 | 55533-87204-130 | Cover, clock hole | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 45 | 55533-87204-010 | Cover, clock hole | 1 | 08.1993 - 01.1995 |  | black (R263); Superseded by 55533-87204-130 |
+| 15 | 55311-87240-130 | Panel sub-assy, instrument | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 15 | 55311-87240-010 | Panel sub-assy, instrument | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| 73 | 55650-87203-130 | Register assy, instrument panel, n0.1 | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 55650-87203-010 |
+| 73 | 55650-87203-010 | Register assy, instrument panel, n0.1 | 2 | 08.1993 - 01.1995 |  | black (R263) |
+| 152 | 55374-87203 | Bracket, instrument panel lower, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 153 | 55375-87203 | Bracket, instrument panel lower, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 18 | 55331-87213 | Reinforcement, instrument panel | 1 | 08.1992 - 01.1995 |  |  |
+| 89 | 90044-62288 | Clamp | 1 | 08.1992 - 01.1995 |  |  |
+| 94 | 55309-87202 | Reinforcement, instrument panel, center | 1 | 03.1990 - 08.1992 |  |  |
+| 134 | 55405-87243-130 | Panel assy, instrument cluster finish, upper | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 134 | 55405-87243-010 | Panel assy, instrument cluster finish, upper | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| 76 | 55519-87238 | Plate, heater control name | 1 | 01.1992 - 01.1995 |  |  |
+| 76 | 55519-87231 | Plate, heater control name | 1 | 08.1992 - 01.1995 |  | grease-n;o-air conditioner de-relay-OPT; Not in the Asia-market figure |
+| 76 | 55519-87242 | Plate, heater control name | 1 | 08.1992 - 08.1994 |  | red;o-air conditioning-relay-OPT; Not in the Asia-market figure |
+| 252 | 81935-87201 | Socket & wire | 1 | 08.1992 - 01.1995 |  |  |
+| 151 | 90049-51036 | Bulb | 1 | 03.1990 - 01.1995 |  |  |
+| 43 | 55522-87207 | Cover, radio tuner opening | 2 | 08.1992 - 01.1995 |  |  |
+| 81 | 90044-68091 | Clip (for cluster finish) | 4 | 08.1992 - 01.1995 |  | T 0.5 L 17 S 7.5 |
+| 124 | 55306-87206 | Brace sub-assy, instrument panel, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 215 | 55406-87201-130 | Panel sub-assy, instrument cluster finish, center lower | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 55406-87201-010 |
+| 215 | 55406-87201-010 | Panel sub-assy, instrument cluster finish, center lower | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 19 | 55611-87210-130 | Tray sub-assy, instrument panel under | 1 | 08.1992 - 07.1993 |  | gray-(RS20),fog lamp bracket included |
+| 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 08.1993 - 01.1995 |  | black (R263),fog lamp bracket included |
+|  | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  | Printed 2 times |
+|  | 93567-15014 | Screw, speaker | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
+|  | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93567-55014 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
+|  | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
+|  | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
+|  | 93568-55014 | Direct | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93510-54010 |  | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
+| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9208) L2#··RHD |  |  |
+| *B | 90041-19352 |  | 1 | (9003-9208) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt | 4 | (9003-9208) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *E | 90041-79138 |  | 4 | (9003-9208) L2#··RHD |  |  |
+| *F | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
+| *G | 90041-89036 |  | 2 | (9003-9208) L2#··RHD |  | (9202- ) |
+| *H | 90041-59276 |  | 3 | (9003-9208) L2#··RHD |  | (9003-9203) |
+| *H | 90041-59386 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9203- ) |
+| *J | 93567-15014 | Screw, speaker | 1 | (9003-9208) L2#··RHD |  |  |
+| *K | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
+| *L | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  |  |
+| *M | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *N | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
+| *O | 93510-54010 |  | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 90041-09117 |  | 2 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
+|  | 93568-55014 | Direct | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 93510-54010 |  | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
+| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9208-9501) L2#··RHD |  |  |
+| *B | 90041-19462 |  | 1 | (9208-9501) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt | 4 | (9208-9501) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker | 2 | (9208-9501) L2#··RHD |  |  |
+| *E | 90041-79138 |  | 4 | (9208-9501) L2#··RHD |  |  |
+| *F | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *G | 90041-83036 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *H | 90041-59386 | Bolt | 3 | (9208-9501) L2#··RHD |  |  |
+| *K | 93567-55014 | Bolt |  | (9208-9501) L2#··RHD |  |  |
+| *L | 90041-83025 | Nut | 2 | (9208-9501) L2#··RHD |  |  |
+| *M | 93610-15012 | Screw | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
+| *N | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  |  |
+| *O | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
+| *P | 93510-54010 |  | 2 | (9208-9501) L2#··RHD |  |  |
+
 <a id="fig-55-01-amayama-eur"></a>
 
 ## Fig. 55-01 Instrument Panel & Glove Compartment (850 Five-Speed)
@@ -117,7 +207,7 @@ Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 69 rows are absent from the Asia-market catalogue's Fig. 55-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 69 rows are absent from the Asia-market catalogue's Fig. 55-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -209,6 +299,28 @@ Applies to `(9003-9501) L2#`.
 | 40 | 55843-87203 | Dust, heater to register, no.1 | 1 | 03.1990 - 01.1995 |  |  |
 |  | 93567-15014 | Screw, speaker | 3 |  |  |  |
 
+<a id="fig-55-02-amayama-jdm"></a>
+
+## Fig. 55-02 Cowl Ventilator (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5502-01](../../figures/parts/55/113-5502-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 40 | 55843-87203 | Dust, heater to register, no.1 | 1 | 03.1990 - 01.1995 |  | ma-section RH-R |
+| 42 | 55844-87204 | Duct, heater to register, no.2 | 1 | 03.1990 - 01.1995 |  | ma-section RH-L |
+| 36 | 90044-68083 | Clip | 2 | 03.1990 - 01.1995 |  |  |
+| 11 | 55086-87205 | Duct sub-assy, heater to register, center | 1 | 03.1990 - 01.1995 |  |  |
+|  | 93567-15014 | Screw, speaker | 3 |  |  |  |
+
 <a id="fig-55-02-amayama-eur"></a>
 
 ## Fig. 55-02 Cowl Ventilator (850 Five-Speed)
@@ -270,6 +382,49 @@ Applies to `(9003-9501) L2#`.
 |  | 91651-60816 | Bolt, M8 x 16, 6T |  |  |  |  |
 |  | 93567-15014 | Screw, speaker | 8 |  |  | Printed 4 times |
 
+<a id="fig-55-03-amayama-jdm"></a>
+
+## Fig. 55-03 Cowl Panel & Windshield Glass (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5503-01](../../figures/parts/55/113-5503-01.png)
+
+![113-5503-03](../../figures/parts/55/113-5503-03.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 4 of the 24 rows are absent from the Asia-market catalogue's Fig. 55-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 65 | 56111-87245 | Glass, windshield | 1 | 08.1992 - 07.1993 |  | clear- matching |
+| 65 | 56111-87242 | Glass, windshield | 1 | 08.1993 - 01.1995 |  | clear-matching; Superseded by 56111-87243 |
+| 68 | 56121-87215 | Weatherstrip, windshield | 1 | 03.1990 - 01.1995 |  |  |
+| 88 | 90044-68196 | Clip | 11 | 03.1990 - 01.1995 |  | pin & grommet black L 22 OD 11 |
+| 15 | 55753-87206 | Cover, windshield, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 83 | 55961-87203-130 | Nozzle, side defroster, rh (or no.1) | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 83 | 55961-87203-010 | Nozzle, side defroster, rh (or no.1) | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 38 | 53383-87209 | Weatherstrip, hood to cowl top | 1 | 08.1992 - 01.1995 |  |  |
+| 16 | 55754-87206 | Cover, windshield, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 70 | 90044-67273-010 | Clip | 2 | 03.1990 - 01.1995 |  | black (R263); Superseded by 90044-67273-C0 |
+| 85 | 55971-87203 | Duct, side defroster nozzle, no.1 | 2 | 03.1990 - 01.1995 |  |  |
+| 17 | 55700-87239 | Panel sub-assy, cowl top | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 53 | 55950-87208 | Nozzle sub-assy, defroster, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 84 | 55962-87202-130 | Nozzle, side defroster, lh (or no.2) | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 84 | 55962-87202-010 | Nozzle, side defroster, lh (or no.2) | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 56 | 55960-87208 | Nozzle sub-assy, defroster, lh | 1 | 03.1990 - 01.1995 |  |  |
+|  | 91656-40816 | Bolt, M8 x 16, 4T |  |  |  |  |
+|  | 91651-60816 | Bolt, M8 x 16, 6T |  |  |  |  |
+|  | 93567-15014 | Screw, speaker | 8 |  |  | Printed 4 times |
+| *A | 90041-19448 |  | 7 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *B | 94180-40800 | Nut, M8, 4T | 4 |  |  |  |
+| *C | 90041-19462 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *D | 91656-40820 | Bolt, M8 x 20, 4T | 17 |  |  |  |
+| *E | 90041-79075 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+
 <a id="fig-55-03-amayama-eur"></a>
 
 ## Fig. 55-03 Cowl Panel & Windshield Glass (850 Five-Speed)
@@ -280,7 +435,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 26 rows are absent from the Asia-market catalogue's Fig. 55-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 26 rows are absent from the Asia-market catalogue's Fig. 55-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -316,4 +471,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [55-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5501), [55-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5502), [55-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5503).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [55-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5501), [55-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5502), [55-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5503).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [55-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5501), [55-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5502), [55-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5503).

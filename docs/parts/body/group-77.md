@@ -69,6 +69,78 @@ Applies to `(9003-9501) 2WD`.
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
 |  | 91661-60820 | Bolt, M8 x 20, 6T | 1 |  |  |  |
 
+<a id="fig-77-01-amayama-jdm"></a>
+
+## Fig. 77-01 Fuel Tank & Tube (660 Five-Speed)
+
+Applies to `(9003-9501) 2WD`.
+
+![113-7701-10](../../figures/parts/77/113-7701-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 3 of the 55 rows are absent from the Asia-market catalogue's Fig. 77-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 47 | 90045-40129 | Cushion (for fuel inlet box cover) | 2 | 03.1990 - 01.1995 |  | OD 10 |
+| 137 | 77037-87201 | Lock sub assembly, winter-l filler o-printing lid | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 145 | 77234-87206 | Protector, fuel tank | 1 | 03.1990 - 01.1995 |  |  |
+| 140 | 61726-87205 | Plate, fuel inlet box cover | 1 | 08.1992 - 01.1995 |  |  |
+| 70 | 96132-30600 | Clip, hose | 2 | 08.1992 - 01.1995 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
+| 136 | 77366-87203 | Spring, winter-l filler o-printing lid hinge | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 28 | 95332-06095 | Hose, fuel, no.1 | 1 | 03.1990 - 01.1995 |  | Superseded by 95333-06100 |
+| 108 | 77350-87204 | Lid sub-assy, fuel filler opening | 1 | 08.1992 - 09.1993 |  | o-pneumatic- without; Superseded by 77350-87207 |
+| 108 | 77350-87207 | Lid sub-assy, fuel filler opening | 1 | 10.1993 - 01.1995 |  | o-pneumatic- without |
+| 108 | 77350-87208 | Lid sub-assy, fuel filler opening | 1 | 10.1993 - 01.1995 |  | o-pneumatic- included;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 147 | 96132-30400 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 10,T 0.7; Superseded by 96132-41000 |
+| 147 | 96132-30600 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
+| 113 | 90044-67025 | Clip, no.1 (for vapour valve) | 2 | 03.1990 - 01.1995 |  | ID 7.8,S 6 & 2.5; Superseded by 90044-67229 |
+| 14 | 77310-87701 | Cap assy, fuel tank | 1 | 03.1990 - 01.1995 |  | Superseded by 77310-87703 |
+| 98 | 90044-48285 | Hose, fuel, no.6 | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-44032 |
+| 82 | 90044-80493 | Grommet | 1 | 03.1990 - 01.1995 |  |  |
+| 71 | 90044-67300 | Clip, fuel hose, no.2 | 2 | 01.1991 - 01.1995 |  | ID 15.5,S 10,T 0.7 |
+| 182 | 90044-46583 | Hose, breather | 1 | 03.1990 - 01.1995 |  |  |
+| 34 | 77291-87204 | Shield, fuel tank inlet pipe | 1 | 03.1990 - 01.1995 |  |  |
+| 134 | 77141-87201 | Reinforcement, fuel tank flange | 1 | 10.1991 - 01.1995 |  | Superseded by 77141-87701 |
+| 72 | 90044-67201 | Clip, fuel hose, no.3 | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-67246 |
+| 100 | 90044-80479 | Grommet (for breather hose) | 1 | 01.1991 - 01.1995 |  |  |
+| 16 | 77001-87240 | Tank assy, fuel | 1 | 03.1992 - 01.1995 |  | H 229.5 (tank capacity:30L); Superseded by 77001-87251 |
+| 18 | 90044-30120 | Gasket (for fuel tank drain) | 1 | 03.1990 - 01.1995 |  | OD 20 ID 12.5 T 1.5 |
+| 74 | 96111-30480 | Clamp, inlet hose | 2 | 03.1990 - 01.1995 |  | Superseded by 96111-10490 |
+| 29 | 90044-48346 | Hose, fuel, no.2 | 1 | 01.1991 - 01.1995 |  |  |
+| 17 | 90043-41011 | Plug, drain | 1 | 03.1990 - 01.1995 |  | L 20,M12X1.25 |
+| 96 | 77213-87214 | Hose, fuel, no.4 | 1 | 03.1990 - 01.1995 |  |  |
+| 111 | 90044-48287 | Hose, fuel, no.2 (for vapour valve) | 1 | 03.1990 - 01.1995 |  | ikeda type; Superseded by 90044-45799 |
+| 111 | 90044-48576 | Hose, fuel, no.2 (for vapour valve) | 1 | 08.1992 - 08.1994 |  | shiga type (gray-) |
+| 148 | 90044-80501 | Grommet | 1 | 01.1991 - 01.1995 |  |  |
+| 159 | 90044-80476 | Grommet | 1 | 03.1990 - 01.1995 |  |  |
+| 89 | 90044-80496 | Grommet | 1 | 03.1990 - 01.1995 |  |  |
+| 21 | 77161-87203 | Protector sub-assy, fuel tank | 1 | 09.1991 - 01.1995 |  |  |
+| 184 | 77710-87207 | Valve assy, fuel shut | 1 | 06.1990 - 01.1995 |  |  |
+| 93 | 90044-64443 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 77201-87219 | Pipe sub-assy, fuel tank inlet | 1 | 03.1990 - 01.1995 |  |  |
+| 123 | 90044-48392 | Hose, fuel, no.8 | 1 | 08.1992 - 01.1995 |  |  |
+| 35 | 77263-87218 | Tube, fuel emission, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 151 | 96132-30400 | Clip, hose | 2 | 08.1992 - 01.1994 |  | ID 10,T 0.7; Superseded by 96132-41000 |
+| 151 | 96132-41000 | Clip, hose | 2 | 02.1994 - 01.1995 |  | ID 10 S 8 T 0.7 |
+| 31 | 77241-87224 | Tube, fuel front | 1 | 08.1992 - 01.1995 |  |  |
+| 62 | 77740-87205 | Canister assy, charcoal | 1 | 07.1991 - 01.1995 |  | Superseded by 77740-87207 |
+| 42 | 77256-87217 | Tube, fuel return, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 65 | 90044-45893 | Hose, charcoal canister | 1 | 03.1990 - 01.1993 |  | Superseded by 90044-45803 |
+| 65 | 90044-47043 | Hose, charcoal canister | 1 | 01.1993 - 01.1995 |  | L 120 ID 7.5 OD 11.5 with spring |
+|  | 90041-70299 | Nut, fuel lid lock | 1 |  |  |  |
+|  | 91621-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
+|  | 90041-19451 |  | 5 |  |  | Printed 2 times |
+|  | 91651-40614 | Bolt, M6 x 14, 4T | 4 |  |  |  |
+|  | 93319-15014 | Screw, cover set, no.1 | 2 |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 1 |  |  |  |
+|  | 90041-68034 |  | 1 |  |  |  |
+|  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
+|  | 91661-60820 | Bolt, M8 x 20, 6T | 1 |  |  |  |
+
 <a id="fig-77-01-amayama-eur"></a>
 
 ## Fig. 77-01 Fuel Tank & Tube (850 Five-Speed)
@@ -79,7 +151,7 @@ Applies to `(9003-9501) 2WD`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 5 of the 50 rows are absent from the Asia-market catalogue's Fig. 77-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 5 of the 50 rows are absent from the Asia-market catalogue's Fig. 77-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -139,4 +211,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [77-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7701).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [77-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7701).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [77-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7701).

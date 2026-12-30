@@ -1,6 +1,9 @@
 - id: 113-8101-01
   kind: figure
   file: figures/parts/81/113-8101-01.png
+- id: 113-8102-01
+  kind: figure
+  file: figures/parts/81/113-8102-01.png
 - id: 113-8102-20
   kind: figure
   file: figures/parts/81/113-8102-20.png
@@ -19,9 +22,15 @@
 - id: 113-8111-12
   kind: figure
   file: figures/parts/81/113-8111-12.png
+- id: 113-8113-01
+  kind: figure
+  file: figures/parts/81/113-8113-01.png
 - id: 113-8113-10
   kind: figure
   file: figures/parts/81/113-8113-10.png
+- id: 113-8115-01
+  kind: figure
+  file: figures/parts/81/113-8115-01.png
 - id: 113-8115-10
   kind: figure
   file: figures/parts/81/113-8115-10.png

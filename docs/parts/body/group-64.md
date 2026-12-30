@@ -49,6 +49,37 @@ description: "Figures 64-01 Inside Trimboard & Door Opening Trim Moulding, 64-02
 | 12 | 62112-87216-010 | Board sub-assy, cowl side trim, lh | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
 | 12 | 62112-87216-130 | Board sub-assy, cowl side trim, lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
 
+<a id="fig-64-01-amayama-jdm"></a>
+
+## Fig. 64-01 Inside Trimboard & Door Opening Trim Moulding (660 Five-Speed)
+
+
+![113-6401-30](../../figures/parts/64/113-6401-30.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 19 | 62343-87205-130 | Moulding, rear door opening trim, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 62313-87210-030 |
+| 19 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 08.1993 - 01.1995 |  | black(R263); Superseded by 62313-87210-030 |
+| 17 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 62313-87210-030 |
+| 17 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 08.1993 - 01.1995 |  | black(R263); Superseded by 62313-87210-030 |
+| 98 | 90044-68013 | Clip | 2 | 08.1992 - 01.1995 |  | T 0.4 |
+| 110 | 62413-87209-130 | Garnish, center pillar, lower rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 110 | 62413-87209-010 | Garnish, center pillar, lower rh | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 11 | 62111-87221-130 | Board sub-assy, cowl side trim, rh | 1 | 08.1992 - 07.1993 |  | gray- (RS20); Superseded by 62111-87221-010 |
+| 11 | 62111-87221-010 | Board sub-assy, cowl side trim, rh | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 20 | 62343-87205-130 | Moulding, rear door opening trim, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 62313-87210-030 |
+| 20 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 08.1993 - 01.1995 |  | black(R263); Superseded by 62313-87210-030 |
+| 18 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 62313-87210-030 |
+| 18 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 08.1993 - 01.1995 |  | black(R263); Superseded by 62313-87210-030 |
+| 111 | 62414-87209-130 | Garnish, center pillar, lower lh | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 111 | 62414-87209-010 | Garnish, center pillar, lower lh | 1 | 08.1993 - 01.1995 |  | black (R263) |
+
 <a id="fig-64-01-amayama-eur"></a>
 
 ## Fig. 64-01 Inside Trimboard & Door Opening Trim Moulding (850 Five-Speed)
@@ -60,7 +91,7 @@ description: "Figures 64-01 Inside Trimboard & Door Opening Trim Moulding, 64-02
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 12 rows are absent from the Asia-market catalogue's Fig. 64-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 12 rows are absent from the Asia-market catalogue's Fig. 64-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -97,6 +128,40 @@ Applies to `(9003-9501) L2#`.
 | 74 | 63393-87208-010 | Trim, roof headlining | 2 | 08.1993 - 01.1995 |  | BLACK (R263) |
 | 74 | 63393-87208-130 | Trim, roof headlining | 2 | 08.1992 - 07.1993 |  | GRAY (RS19); Superseded by 63393-87208-010 |
 |  | 93540-14012 | Screw | 4 |  |  | SUSPENDED |
+
+<a id="fig-64-02-amayama-jdm"></a>
+
+## Fig. 64-02 Roof Headlining & Silencer Pad (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6402-10](../../figures/parts/64/113-6402-10.png)
+
+![113-6402-20](../../figures/parts/64/113-6402-20.png)
+
+![113-6402-30](../../figures/parts/64/113-6402-30.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 7 of the 13 rows are absent from the Asia-market catalogue's Fig. 64-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 63311-87222-130 | Headlining assy, roof | 1 | 08.1992 - 07.1993 |  | gray-(LS56), adhesion type; Superseded by 63311-87222-010 |
+| 14 | 63311-87222-010 | Headlining assy, roof | 1 | 08.1993 - 01.1995 |  | black(L268),adhesion type |
+| 37 | 63351-87203 | Pad, roof headlining | 1 | 07.1990 - 01.1995 |  |  |
+| 74 | 63393-87208-130 | Trim, roof headlining | 2 | 08.1992 - 07.1993 |  | gray-(RS19); Superseded by 63393-87208-010 |
+| 74 | 63393-87208-010 | Trim, roof headlining | 2 | 08.1993 - 01.1995 |  | black (R263) |
+|  | 93540-14012 | Screw | 4 |  |  | SUSPENDED |
+|  | 93219-15008 |  | 2 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 91651-40612 | Bolt, M6 x 12, 4T | 6 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 94243-10500 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93385-16014 |  | 8 |  |  | Read from the drawing alone; Printed 4 times; Not in the Asia-market figure |
+|  | 90041-59339 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93219-14010 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93566-54514 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 
 <a id="fig-64-02-amayama-eur"></a>
 
@@ -160,6 +225,56 @@ Applies to `(9003-9501) L2#`.
 |  | 91661-40620 | Bolt, M6 x 20, 4T | 4 |  |  | Printed 2 times |
 | *1 | 90041-68067 |  | 2 |  |  |  |
 
+<a id="fig-64-03-amayama-jdm"></a>
+
+## Fig. 64-03 Package Tray Panel & Deck Side Trim (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6403-01](../../figures/parts/64/113-6403-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 12 of the 33 rows are absent from the Asia-market catalogue's Fig. 64-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 23 | 64321-87205-130 | Trim, package tray side, rh | 1 | 08.1992 - 07.1993 |  | gray- (RS20) |
+| 23 | 64321-87205-010 | Trim, package tray side, rh | 1 | 08.1993 - 03.1994 |  | black (R263); Superseded by 64321-87214-010 |
+| 77 | 90045-41210 | Cushion | 2 | 03.1990 - 01.1995 |  | black 10X24 H 16 |
+| 26 | 64330-87204-130 | Panel assy, package tray trim | 1 | 08.1992 - 07.1993 |  | gray-(CS41) |
+| 26 | 64330-87204-010 | Panel assy, package tray trim | 1 | 08.1993 - 01.1995 |  | black (CN15) |
+| 26 | 64330-87214-010 | Panel assy, package tray trim | 1 | 04.1994 - 01.1995 |  | black(CN15);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 41 | 64373-87205 | Stopper, package tray trim | 2 | 03.1990 - 01.1995 |  |  |
+| 56 | 64322-87205-130 | Trim, package tray side, lh | 1 | 08.1992 - 07.1993 |  | gray- (RS20) |
+| 56 | 64322-87205-010 | Trim, package tray side, lh | 1 | 08.1993 - 03.1994 |  | black (R263); Superseded by 64322-87212-010 |
+| 33 | 90044-68040-A30 | Clip | 6 | 08.1992 - 07.1993 |  | gray-(RS20); Superseded by 90044-68040-C0 |
+| 33 | 90044-68040-110 | Clip | 6 | 08.1993 - 01.1995 |  | black (R263); Superseded by 90044-68040-C0 |
+| 48 | 90044-68100 | Clip | 2 | 01.1992 - 01.1995 |  |  |
+| 22 | 64739-87204-130 | Cover, deck side trim washer | 1 | 08.1992 - 07.1993 |  | gray-(RS20);rear wiper-& washer with; Superseded by 64739-87204-010 |
+| 22 | 64739-87204-010 | Cover, deck side trim washer | 1 | 08.1993 - 01.1995 |  | black (R263);rear wiper-& washer with |
+| 92 | 64718-87201-010 | Cover, deck trim service hole, rh | 1 | 03.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 93 | 64719-87201-010 | Cover, deck trim service hole, lh | 1 | 03.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 18 | 64702-87208-130 | Trim, deck side, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20);rear wiper-& washer with |
+| 18 | 64714-87224-130 | Trim, deck side, rh | 1 | 08.1992 - 07.1993 |  | gray- (RS20); Superseded by 64702-87208-130 |
+| 18 | 64702-87208-010 | Trim, deck side, rh | 1 | 08.1993 - 03.1994 |  | black (R263);rear wiper-& washer with |
+| 18 | 64714-87224-010 | Trim, deck side, rh | 1 | 08.1993 - 03.1994 |  | black (R263); Superseded by 64702-87208-010 |
+| 18 | 64702-87229-010 | Trim, deck side, rh | 1 | 03.1994 - 01.1995 |  | black (R263);rear wiper-& washer with; Not in the Asia-market figure |
+| 18 | 64714-87256-010 | Trim, deck side, rh | 1 | 03.1994 - 01.1995 |  | black (R263); Not in the Asia-market figure; Superseded by 64702-87229-010 |
+| 19 | 64715-87217-130 | Trim, deck side, lh | 1 | 08.1992 - 07.1993 |  | gray- (RS20); Superseded by 64715-87217-010 |
+| 19 | 64715-87217-010 | Trim, deck side, lh | 1 | 08.1993 - 03.1994 |  | black (R263) |
+| 19 | 64715-87225-010 | Trim, deck side, lh | 1 | 03.1994 - 01.1995 |  | black (R263); Not in the Asia-market figure |
+| 75 | 64770-87213 | Cover assy, spare wheel | 1 | 08.1992 - 07.1993 |  | Not in the Asia-market figure |
+| 97 | 45818-87204 | Bracket, connector | 1 | 04.1994 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 94 | 58139-87204 | Bracket, valve-harness clamp | 3 | 04.1994 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 290 | 82561-87201 |  | 1 | 08.1992 - 12.1993 |  | component for sedan; Not in the Asia-market figure |
+| 290 | 82561-87202 |  | 1 | 12.1993 - 01.1995 |  | component for sedan; Not in the Asia-market figure |
+| 290 | 82561-87202 |  | 1 | 04.1994 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+|  | 91661-40620 | Bolt, M6 x 20, 4T | 4 |  |  | Printed 2 times |
+| *1 | 90041-68067 |  | 2 |  |  |  |
+
 <a id="fig-64-03-amayama-eur"></a>
 
 ## Fig. 64-03 Package Tray Panel & Deck Side Trim (850 Five-Speed)
@@ -170,7 +285,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 10 of the 20 rows are absent from the Asia-market catalogue's Fig. 64-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 10 of the 20 rows are absent from the Asia-market catalogue's Fig. 64-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -200,4 +315,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [64-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6401), [64-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6402), [64-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6403).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [64-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6401), [64-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6402), [64-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/6403).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [64-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6401), [64-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6402), [64-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6403).

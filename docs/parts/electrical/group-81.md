@@ -37,6 +37,46 @@ Applies to `(9003-9501) L2#`.
 | 41 | 90049-51102 | Bulb (for head lamp) | 2 | 08.1991 - 10.1991 |  | KOITO 12V-65/60W |
 |  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 6 |  |  | Printed 2 times |
 
+<a id="fig-81-01-amayama-jdm"></a>
+
+## Fig. 81-01 Head Lamp (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8101-01](../../figures/parts/81/113-8101-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 8 of the 23 rows are absent from the Asia-market catalogue's Fig. 81-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 29 | 81110-87B97 | Headlamp assy, rh | 1 | 08.1992 - 01.1995 |  | KOITO(H4,YELLOW)12V-60/55W;halogen lamp yellow- lamp; Not in the Asia-market figure |
+| 29 | 81110-87B95 | Headlamp assy, rh | 1 | 08.1992 - 01.1995 |  | KOITO(D4)12V-65/60W; Not in the Asia-market figure |
+| 29 | 81110-87B96 | Headlamp assy, rh | 1 | 08.1992 - 01.1995 |  | KOITO(H4)12V-60/55W;halogen lamp lamp |
+| 29 | 81110-87B96 | Headlamp assy, rh | 1 | 10.1993 - 01.1995 |  | KOITO(H4)12V-60/55W;mirapico(F1),PICO-EX |
+| 86 | 81150-87B88 | Headlamp assy, lh | 1 | 08.1992 - 01.1995 |  | KOITO(H4,YELLOW)12V-60/55W;halogen lamp yellow- lamp; Not in the Asia-market figure |
+| 86 | 81150-87B86 | Headlamp assy, lh | 1 | 08.1992 - 01.1995 |  | KOITO(D4)12V-65/60W; Not in the Asia-market figure |
+| 86 | 81150-87B87 | Headlamp assy, lh | 1 | 08.1992 - 01.1995 |  | KOITO(H4)12V-60/55W;halogen lamp lamp |
+| 86 | 81150-87B87 | Headlamp assy, lh | 1 | 10.1993 - 01.1995 |  | KOITO(H4)12V-60/55W;mirapico(F1),PICO-EX |
+| 97 | 81139-87204 | Cover, headlamp | 2 | 03.1990 - 01.1995 |  | KOITO |
+| 66 | 90049-51098 | Bulb | 2 | 08.1992 - 01.1995 |  | yellow-;halogen lamp yellow- lamp; Not in the Asia-market figure; Superseded by 90981-11013-760 |
+| 66 | 99132-12050 | Bulb | 2 | 08.1992 - 01.1995 |  | IKI 12V-5W clearance; Superseded by 90981-11013 |
+| 95 | 81130-87208 | Lens & body, headlamp, rh | 1 | 08.1992 - 01.1995 |  | KOITO(H4);halogen lamp yellow- lamp; KOITO(H4);halogen lamp lamp |
+| 95 | 81130-87207 | Lens & body, headlamp, rh | 1 | 08.1992 - 01.1995 |  | KOITO(D4); Not in the Asia-market figure |
+| 95 | 81130-87208 | Lens & body, headlamp, rh | 1 | 10.1993 - 01.1995 |  | KOITO(H4);mirapico(F1),PICO-EX |
+| 41 | 90049-51071 | Bulb (for head lamp) | 2 | 10.1991 - 01.1995 |  | KOITO 12V-60/55W halogen bulb(H4);halogen lamp lamp; Superseded by 90049-51088 |
+| 41 | 90049-51102 | Bulb (for head lamp) | 2 | 10.1991 - 01.1995 |  | KOITO 12V-65/60W |
+| 41 | 90049-51070 | Bulb (for head lamp) | 2 | 08.1992 - 01.1995 |  | KOITO(H4,yellow-)12V-60/55W;halogen lamp yellow- lamp; Not in the Asia-market figure |
+| 41 | 90049-51071 | Bulb (for head lamp) | 2 | 10.1993 - 01.1995 |  | KOITO 12V-60/55W halogen bulb(H4);mirapico(F1),PICO-EX; Superseded by 90049-51088 |
+| 96 | 81170-87208 | Lens & body, headlamp, lh | 1 | 08.1992 - 01.1995 |  | KOITO(H4);halogen lamp yellow- lamp; KOITO(H4);halogen lamp lamp |
+| 96 | 81170-87207 | Lens & body, headlamp, lh | 1 | 08.1992 - 01.1995 |  | KOITO(D4); Not in the Asia-market figure |
+| 96 | 81170-87208 | Lens & body, headlamp, lh | 1 | 10.1993 - 01.1995 |  | KOITO(H4);mirapico(F1),PICO-EX |
+| 84 | 81125-87201 | Cord assy | 2 | 08.1992 - 01.1995 |  |  |
+|  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 6 |  |  | Printed 2 times |
+
 <a id="fig-81-01-amayama-eur"></a>
 
 ## Fig. 81-01 Head Lamp (850 Five-Speed)
@@ -47,7 +87,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 9 rows are absent from the Asia-market catalogue's Fig. 81-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 9 rows are absent from the Asia-market catalogue's Fig. 81-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -63,6 +103,23 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 41 | 90049-51071 | Bulb (for head lamp) | 2 | 08.1992 - 01.1995 |  | 12V-60/55W HALOGEN BULB(KOITO); Superseded by 90049-51088 |
 |  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 6 |  |  | Printed 2 times |
 
+<a id="fig-81-02-amayama-jdm"></a>
+
+## Fig. 81-02 Fog Lamp (660 Five-Speed)
+
+
+![113-8102-01](../../figures/parts/81/113-8102-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 81-02, so every row may be specific to the Japan market.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 17 | 90049-51119 | Bulb, fog lamp | 2 | 08.1992 - 01.1995 |  | KOITO 12V-35W(H3).W/valve-harness:L 100; Superseded by 90981-13040 |
+
 <a id="fig-81-02-amayama-eur"></a>
 
 ## Fig. 81-02 Fog Lamp (850 Five-Speed)
@@ -73,7 +130,7 @@ Applies to `(9008-9408) L201`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 81-02, so every row may be European specification.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 81-02, so every row may be specific to the Europe market.
 
 :::
 
@@ -118,6 +175,34 @@ Applies to `(9003-9208) L2#; (9208-9501) L2# Ⓓ標準型 ⒼⒺⒶL2#`.
 | 33 | 81512-87208 | Gasket, front turn signal | 1 | 08.1992 - 01.1995 |  |  |
 | 22 | 82719-87701 | Protector | 1 | 08.1992 - 01.1995 |  |  |
 
+<a id="fig-81-03-amayama-jdm"></a>
+
+## Fig. 81-03 Front Turn Signal Lamp (660 Five-Speed)
+
+Applies to `(9003-9208) L2#; (9208-9501) L2# Ⓓ標準型 ⒼⒺⒶL2#`.
+
+![113-8103-01](../../figures/parts/81/113-8103-01.png)
+
+![113-8103-02](../../figures/parts/81/113-8103-02.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 6 of the 9 rows are absent from the Asia-market catalogue's Fig. 81-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 81510-87223 | Lamp assy, front turn signal, rh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 81510-87226 |
+| 11 | 81510-87224 | Lamp assy, front turn signal, rh | 1 | 08.1992 - 01.1995 |  | KOITO 210-51530(outer lens:clear,inner lens:orange);TRXX paint & with stripe; Not in the Asia-market figure |
+| 26 | 81520-87223 | Lamp assy, front turn signal, lh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 81520-87226 |
+| 26 | 81520-87224 | Lamp assy, front turn signal, lh | 1 | 08.1992 - 01.1995 |  | KOITO 210-51530(outer lens:clear,inner lens:orange);TRXX paint & with stripe; Not in the Asia-market figure |
+| 44 | 99132-11210 | Bulb (for front turn) | 2 | 09.1991 - 01.1995 |  | STANLEY 12V-21W clear; Superseded by 99132-11210-760 |
+| 41 | 93510-25030 | Screw | 2 | 08.1992 - 01.1993 |  |  |
+| 41 | 81559-87211 | Screw | 2 | 01.1993 - 01.1995 |  |  |
+| 14 | 81511-87218 | Lens, front turn signal lamp, rh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 81511-87219 |
+| 29 | 81521-87218 | Lens, front turn signal lamp, lh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 81521-87219 |
+
 <a id="fig-81-03-amayama-eur"></a>
 
 ## Fig. 81-03 Front Turn Signal Lamp (850 Five-Speed)
@@ -157,6 +242,27 @@ Applies to `(9003-9501) L2#`.
 | 12 | 81730-87215 | Lamp assy, side turn signal | 2 | 03.1990 - 08.1994 |  | STANLAY 12V-5W |
 | 53 | 99132-12050 | Bulb | 2 | 03.1990 - 01.1995 |  | 12V 5W; Superseded by 90981-11013 |
 | 13 | 81731-87210 | Lens, side turn signal lamp | 2 | 03.1990 - 08.1994 |  |  |
+
+<a id="fig-81-06-amayama-jdm"></a>
+
+## Fig. 81-06 Side Turn Signal Lamp (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8106-01](../../figures/parts/81/113-8106-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 3 of the 4 rows are absent from the Asia-market catalogue's Fig. 81-06 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 12 | 81730-87217 | Lamp assy, side turn signal | 1 | 08.1992 - 01.1995 |  | right for; Not in the Asia-market figure |
+| 12 | 81740-87209 | Lamp assy, side turn signal | 1 | 08.1992 - 01.1995 |  | left for; Not in the Asia-market figure |
+| 53 | 99132-12050 | Bulb | 2 | 03.1990 - 01.1995 |  | IKI 12V-5W clearance; Superseded by 90981-11013 |
+| 13 | 81731-87211 | Lens, side turn signal lamp | 2 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
 
 <a id="fig-81-06-amayama-eur"></a>
 
@@ -218,6 +324,38 @@ Applies to `(9003-9208) L2#; (9208-9501) L2#`.
 |  | 90041-59367 |  | 1 | (9003-9208) L2# |  |  |
 |  | 90041-59367 |  | 1 | (9208-9501) L2# |  |  |
 
+<a id="fig-81-11-amayama-jdm"></a>
+
+## Fig. 81-11 Rear Combination Lamp (660 Five-Speed)
+
+Applies to `(9003-9208) L2#; (9208-9501) L2#`.
+
+![113-8111-10](../../figures/parts/81/113-8111-10.png)
+
+![113-8111-12](../../figures/parts/81/113-8111-12.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 31 | 81550-87291 | Lamp assy, rear combination, rh | 1 | 08.1992 - 01.1995 |  | IKI |
+| 51 | 81560-87291 | Lamp assy, rear combination, lh | 1 | 08.1992 - 01.1995 |  | IKI |
+| 87 | 90044-80348 | Grommet, screw | 4 | 03.1990 - 01.1995 |  |  |
+| 83 | 81559-87205 | Screw | 5 | 08.1992 - 01.1995 |  | IKI |
+| 37 | 81552-87215 | Gasket, rear combination lamp lens, rh | 1 | 08.1992 - 01.1995 |  | IKI |
+| 57 | 81552-87215 | Gasket, rear combination lamp lens, rh | 1 | 08.1992 - 01.1995 |  | IKI |
+| 79 | 99132-21210 | Bulb (for stop & tail lamp) | 2 | 03.1990 - 01.1995 |  | STANLEY 12V-21/5W |
+| 35 | 81551-87234 | Lens, rear combination lamp, rh | 1 | 08.1992 - 01.1995 |  | IKI |
+| 55 | 81561-87234 | Lens, rear combination lamp, lh | 1 | 08.1992 - 01.1995 |  | IKI |
+| 81 | 99132-11210 | Bulb (for front turn) | 2 | 03.1990 - 01.1995 |  | STANLEY 12V-21W clear; Superseded by 99132-11210-760 |
+| 77 | 99132-11210 | Bulb (for front turn) | 2 | 03.1990 - 01.1995 |  | STANLEY 12V-21W clear; Superseded by 99132-11210-760 |
+|  | 90041-59367 |  | 1 | (9003-9208) L2# |  |  |
+|  | 90041-59367 |  | 1 | (9208-9501) L2# |  |  |
+
 <a id="fig-81-11-amayama-eur"></a>
 
 ## Fig. 81-11 Rear Combination Lamp (850 Five-Speed)
@@ -230,7 +368,7 @@ Applies to `(9003-9208) L2#; (9208-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 13 rows are absent from the Asia-market catalogue's Fig. 81-11 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 13 rows are absent from the Asia-market catalogue's Fig. 81-11 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -263,6 +401,26 @@ Applies to `(9006-9408) L2#`.
 | 11 | 81270-87211 | Lamp assy, licence plate | 2 | 06.1990 - 08.1994 |  | 12V 5W(KOITO) |
 | 59 | 99132-12050 | Bulb | 2 | 06.1990 - 01.1995 |  | 12V 5W; Superseded by 90981-11013 |
 | 14 | 81271-87206 | Lens, licence plate lamp | 2 | 06.1990 - 08.1994 |  | KOITO |
+
+<a id="fig-81-13-amayama-jdm"></a>
+
+## Fig. 81-13 Rear License Plate Lamp (660 Five-Speed)
+
+
+![113-8113-01](../../figures/parts/81/113-8113-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 81-13, so every row may be specific to the Japan market.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 81270-87213 | Lamp assy, licence plate | 1 | 03.1990 - 01.1995 |  | KOITO 12V-10W |
+| 59 | 99132-11100 | Bulb (for licence plate lamp) | 1 | 08.1992 - 01.1995 |  | 12V-10W |
+| 14 | 81271-87506 | Lens, licence plate lamp | 1 | 08.1992 - 01.1995 |  | Superseded by 81271-B5010 |
+| 38 | 81278-87701 | Cover-, license plate plate-to lamp | 1 | 08.1992 - 01.1995 |  |  |
 
 <a id="fig-81-13-amayama-eur"></a>
 
@@ -310,7 +468,35 @@ Applies to `(9003-9501) L2# 標準型`.
 | 25 | 81574-87203-010 | Cover assy, stop center lamp | 1 | 03.1990 - 01.1995 |  | BLACK (R263) |
 |  | 91651-40612 | Bolt, M6 x 12, 4T | 3 |  |  |  |
 
+<a id="fig-81-15-amayama-jdm"></a>
+
+## Fig. 81-15 Center Stop Lamp (660 Five-Speed)
+
+Applies to `(9003-9501) L2# 標準型`.
+
+![113-8115-01](../../figures/parts/81/113-8115-01.png)
+
+![113-8115-10](../../figures/parts/81/113-8115-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 3 of the 8 rows are absent from the Asia-market catalogue's Fig. 81-15 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 81570-87206-010 | Lamp assy, stop center | 1 | 11.1992 - 01.1995 |  | black (R263);limited edition car pit limited(D1) |
+| 11 | 81570-87206-010 | Lamp assy, stop center | 1 | 10.1993 - 01.1995 |  | black (R263);mirapico(F1),PICO-EX |
+| 30 | 99132-11210 | Bulb (for front turn) | 1 | 11.1992 - 01.1995 |  | STANLEY 12V-21W clear;limited edition car pit limited(D1); Superseded by 99132-11210-760 |
+| 30 | 99132-11210 | Bulb (for front turn) | 1 | 10.1993 - 01.1995 |  | STANLEY 12V-21W clear;mirapico(F1),PICO-EX; Superseded by 99132-11210-760 |
+|  | 90041-59210 |  | 3 |  |  | Not in the Asia-market figure |
+|  | 90041-67025 |  | 3 |  |  | Not in the Asia-market figure |
+|  | 90041-59381 |  | 2 |  |  | Not in the Asia-market figure |
+|  | 91651-40612 | Bolt, M6 x 12, 4T | 3 |  |  |  |
+
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [81-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8101), [81-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8103), [81-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8106), [81-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8111), [81-13](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8113), [81-15](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8115).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [81-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8101), [81-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8102), [81-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8103), [81-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8106), [81-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8111), [81-13](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8113), [81-15](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8115).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [81-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8101), [81-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8102), [81-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8103), [81-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8106), [81-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8111), [81-13](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8113).

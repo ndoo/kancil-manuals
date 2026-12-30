@@ -15,118 +15,173 @@ The group names are this site's summaries of the figures in each group, and the 
 | Group | Fig. | Title | Model | Drawings | Rows |
 |---|---|---|---|---|---|
 | [09 Tools](engine/group-09.md) | [09-01](engine/group-09.md#fig-09-01-amayama-gen) | Standard Tool | 660 four-speed | 1 | 6 |
+|  | [09-01](engine/group-09.md#fig-09-01-amayama-jdm) | Standard Tool | 660 five-speed | 1 | 8 |
 |  | [09-01](engine/group-09.md#fig-09-01-amayama-eur) | Standard Tool | 850 five-speed | 1 | 6 |
 | [11 Engine Assembly, Cylinder Head & Block](engine/group-11.md) | [11-01](engine/group-11.md#fig-11-01-amayama-gen) | Partial Engine Assy | 660 four-speed | 1 | 2 |
+|  | [11-01](engine/group-11.md#fig-11-01-amayama-jdm) | Partial Engine Assy | 660 five-speed | 1 | 1 |
 |  | [11-01](engine/group-11.md#fig-11-01-amayama-eur) | Partial Engine Assy | 850 five-speed | 1 | 1 |
 |  | [11-02](engine/group-11.md#fig-11-02-amayama-gen) | Short Block Assy | 660 four-speed | 1 | 1 |
+|  | [11-02](engine/group-11.md#fig-11-02-amayama-jdm) | Short Block Assy | 660 five-speed | 1 | 2 |
 |  | [11-02](engine/group-11.md#fig-11-02-amayama-eur) | Short Block Assy | 850 five-speed | 1 | 1 |
 |  | [11-03](engine/group-11.md#fig-11-03-amayama-gen) | Engine Overhaul Gasket Kit | 660 four-speed | 1 | 6 |
+|  | [11-03](engine/group-11.md#fig-11-03-amayama-jdm) | Engine Overhaul Gasket Kit | 660 five-speed | 1 | 4 |
 |  | [11-03](engine/group-11.md#fig-11-03-amayama-eur) | Engine Overhaul Gasket Kit | 850 five-speed | 1 | 4 |
 |  | [11-04](engine/group-11.md#fig-11-04-amayama-gen) | Cylinder Head | 660 four-speed | 1 | 23 |
+|  | [11-04](engine/group-11.md#fig-11-04-amayama-jdm) | Cylinder Head | 660 five-speed | 1 | 22 |
 |  | [11-04](engine/group-11.md#fig-11-04-amayama-eur) | Cylinder Head | 850 five-speed | 1 | 23 |
 |  | [11-05](engine/group-11.md#fig-11-05-amayama-gen) | Cylinder Block & Oil Pan | 660 four-speed | 1 | 19 |
+|  | [11-05](engine/group-11.md#fig-11-05-amayama-jdm) | Cylinder Block & Oil Pan | 660 five-speed | 1 | 19 |
 |  | [11-05](engine/group-11.md#fig-11-05-amayama-eur) | Cylinder Block & Oil Pan | 850 five-speed | 1 | 19 |
 |  | [11-06](engine/group-11.md#fig-11-06-amayama-gen) | Timing Chain Cover | 660 four-speed | 1 | 22 |
+|  | [11-06](engine/group-11.md#fig-11-06-amayama-jdm) | Timing Chain Cover | 660 five-speed | 1 | 22 |
 |  | [11-06](engine/group-11.md#fig-11-06-amayama-eur) | Timing Chain Cover | 850 five-speed | 1 | 22 |
 |  | [11-07](engine/group-11.md#fig-11-07-amayama-gen) | Mounting | 660 four-speed | 1 | 20 |
+|  | [11-07](engine/group-11.md#fig-11-07-amayama-jdm) | Mounting | 660 five-speed | 1 | 19 |
 |  | [11-07](engine/group-11.md#fig-11-07-amayama-eur) | Mounting | 850 five-speed | 1 | 19 |
 | [12 Crankcase Ventilation](engine/group-12.md) | [12-01](engine/group-12.md#fig-12-01-amayama-gen) | Ventilation Hose | 660 four-speed | 1 | 2 |
+|  | [12-01](engine/group-12.md#fig-12-01-amayama-jdm) | Ventilation Hose | 660 five-speed | 1 | 2 |
 |  | [12-01](engine/group-12.md#fig-12-01-amayama-eur) | Ventilation Hose | 850 five-speed | 1 | 2 |
 | [13 Crankshaft, Camshaft & Timing Belt](engine/group-13.md) | [13-01](engine/group-13.md#fig-13-01-amayama-gen) | Crankshaft & Piston | 660 four-speed | 1 | 71 |
+|  | [13-01](engine/group-13.md#fig-13-01-amayama-jdm) | Crankshaft & Piston | 660 five-speed | 1 | 63 |
 |  | [13-01](engine/group-13.md#fig-13-01-amayama-eur) | Crankshaft & Piston | 850 five-speed | 1 | 45 |
 |  | [13-02](engine/group-13.md#fig-13-02-amayama-gen) | Camshaft & Valve | 660 four-speed | 1 | 33 |
+|  | [13-02](engine/group-13.md#fig-13-02-amayama-jdm) | Camshaft & Valve | 660 five-speed | 1 | 33 |
 |  | [13-02](engine/group-13.md#fig-13-02-amayama-eur) | Camshaft & Valve | 850 five-speed | 1 | 31 |
 |  | [13-04](engine/group-13.md#fig-13-04-amayama-gen) | Timing Belt | 660 four-speed | 1 | 6 |
+|  | [13-04](engine/group-13.md#fig-13-04-amayama-jdm) | Timing Belt | 660 five-speed | 1 | 5 |
 |  | [13-04](engine/group-13.md#fig-13-04-amayama-eur) | Timing Belt | 850 five-speed | 1 | 4 |
 | [15 Lubrication](engine/group-15.md) | [15-01](engine/group-15.md#fig-15-01-amayama-gen) | Oil Pump | 660 four-speed | 1 | 27 |
+|  | [15-01](engine/group-15.md#fig-15-01-amayama-jdm) | Oil Pump | 660 five-speed | 1 | 27 |
 |  | [15-01](engine/group-15.md#fig-15-01-amayama-eur) | Oil Pump | 850 five-speed | 1 | 25 |
 |  | [15-02](engine/group-15.md#fig-15-02-amayama-gen) | Oil Filter | 660 four-speed | 1 | 3 |
+|  | [15-02](engine/group-15.md#fig-15-02-amayama-jdm) | Oil Filter | 660 five-speed | 1 | 3 |
 |  | [15-02](engine/group-15.md#fig-15-02-amayama-eur) | Oil Filter | 850 five-speed | 1 | 3 |
 | [16 Cooling](engine/group-16.md) | [16-01](engine/group-16.md#fig-16-01-amayama-gen) | Water Pump | 660 four-speed | 1 | 13 |
+|  | [16-01](engine/group-16.md#fig-16-01-amayama-jdm) | Water Pump | 660 five-speed | 1 | 14 |
 |  | [16-01](engine/group-16.md#fig-16-01-amayama-eur) | Water Pump | 850 five-speed | 1 | 13 |
 |  | [16-03](engine/group-16.md#fig-16-03-amayama-gen) | Radiator & Fan | 660 four-speed | 2 | 62 |
+|  | [16-03](engine/group-16.md#fig-16-03-amayama-jdm) | Radiator & Fan | 660 five-speed | 1 | 59 |
 |  | [16-03](engine/group-16.md#fig-16-03-amayama-eur) | Radiator & Fan | 850 five-speed | 1 | 44 |
 |  | [16-05](engine/group-16.md#fig-16-05-amayama-gen) | V Belt | 660 four-speed | 1 | 4 |
+|  | [16-05](engine/group-16.md#fig-16-05-amayama-jdm) | V Belt | 660 five-speed | 1 | 3 |
 |  | [16-05](engine/group-16.md#fig-16-05-amayama-eur) | V Belt | 850 five-speed | 1 | 1 |
 | [17 Intake, Exhaust & Air Cleaner](engine/group-17.md) | [17-01](engine/group-17.md#fig-17-01-amayama-gen) | Manifold | 660 four-speed | 2 | 40 |
+|  | [17-01](engine/group-17.md#fig-17-01-amayama-jdm) | Manifold | 660 five-speed | 1 | 29 |
 |  | [17-01](engine/group-17.md#fig-17-01-amayama-eur) | Manifold | 850 five-speed | 1 | 34 |
 |  | [17-02](engine/group-17.md#fig-17-02-amayama-gen) | Exhaust Pipe | 660 four-speed | 2 | 24 |
+|  | [17-02](engine/group-17.md#fig-17-02-amayama-jdm) | Exhaust Pipe | 660 five-speed | 2 | 18 |
 |  | [17-02](engine/group-17.md#fig-17-02-amayama-eur) | Exhaust Pipe | 850 five-speed | 2 | 18 |
 |  | [17-03](engine/group-17.md#fig-17-03-amayama-gen) | Air Cleaner | 660 four-speed | 1 | 30 |
+|  | [17-03](engine/group-17.md#fig-17-03-amayama-jdm) | Air Cleaner | 660 five-speed | 1 | 30 |
 |  | [17-03](engine/group-17.md#fig-17-03-amayama-eur) | Air Cleaner | 850 five-speed | 1 | 29 |
 |  | [17-06](engine/group-17.md#fig-17-06-amayama-gen) | Manifold Air Injection | 660 four-speed | 1 | 10 |
+|  | [17-06](engine/group-17.md#fig-17-06-amayama-jdm) | Manifold Air Injection | 660 five-speed | 1 | 11 |
 |  | [17-08](engine/group-17.md#fig-17-08-amayama-gen) | Vacuum Hose Piping | 660 four-speed | 3 | 74 |
+|  | [17-08](engine/group-17.md#fig-17-08-amayama-jdm) | Vacuum Hose Piping | 660 five-speed | 2 | 85 |
 |  | [17-08](engine/group-17.md#fig-17-08-amayama-eur) | Vacuum Hose Piping | 850 five-speed | 2 | 52 |
 | [19 Ignition, Charging & Starting](engine/group-19.md) | [19-01](engine/group-19.md#fig-19-01-amayama-gen) | Ignition Coil & Cord | 660 four-speed | 1 | 15 |
+|  | [19-01](engine/group-19.md#fig-19-01-amayama-jdm) | Ignition Coil & Cord | 660 five-speed | 1 | 9 |
 |  | [19-01](engine/group-19.md#fig-19-01-amayama-eur) | Ignition Coil & Cord | 850 five-speed | 1 | 8 |
 |  | [19-02](engine/group-19.md#fig-19-02-amayama-gen) | Distributor | 660 four-speed | 2 | 34 |
+|  | [19-02](engine/group-19.md#fig-19-02-amayama-jdm) | Distributor | 660 five-speed | 1 | 28 |
 |  | [19-02](engine/group-19.md#fig-19-02-amayama-eur) | Distributor | 850 five-speed | 1 | 27 |
 |  | [19-03](engine/group-19.md#fig-19-03-amayama-gen) | Alternator | 660 four-speed | 1 | 32 |
+|  | [19-03](engine/group-19.md#fig-19-03-amayama-jdm) | Alternator | 660 five-speed | 1 | 31 |
 |  | [19-03](engine/group-19.md#fig-19-03-amayama-eur) | Alternator | 850 five-speed | 1 | 31 |
 |  | [19-04](engine/group-19.md#fig-19-04-amayama-gen) | Starter | 660 four-speed | 1 | 23 |
+|  | [19-04](engine/group-19.md#fig-19-04-amayama-jdm) | Starter | 660 five-speed | 2 | 47 |
 |  | [19-04](engine/group-19.md#fig-19-04-amayama-eur) | Starter | 850 five-speed | 1 | 29 |
 | [21 Fuel Pipe & Carburetor](engine/group-21.md) | [21-01](engine/group-21.md#fig-21-01-amayama-gen) | Fuel Pipe & Clamp | 660 four-speed | 1 | 15 |
+|  | [21-01](engine/group-21.md#fig-21-01-amayama-jdm) | Fuel Pipe & Clamp | 660 five-speed | 1 | 14 |
 |  | [21-01](engine/group-21.md#fig-21-01-amayama-eur) | Fuel Pipe & Clamp | 850 five-speed | 1 | 15 |
 |  | [21-02](engine/group-21.md#fig-21-02-amayama-gen) | Carburetor Assy | 660 four-speed | 2 | 9 |
+|  | [21-02](engine/group-21.md#fig-21-02-amayama-jdm) | Carburetor Assy | 660 five-speed | 1 | 8 |
 |  | [21-02](engine/group-21.md#fig-21-02-amayama-eur) | Carburetor Assy | 850 five-speed | 1 | 4 |
 |  | [21-03](engine/group-21.md#fig-21-03-amayama-gen) | Carburetor | 660 four-speed | 2 | 45 |
+|  | [21-03](engine/group-21.md#fig-21-03-amayama-jdm) | Carburetor | 660 five-speed | 1 | 49 |
 |  | [21-03](engine/group-21.md#fig-21-03-amayama-eur) | Carburetor | 850 five-speed | 1 | 46 |
 | [23 Fuel Pump & Filter](engine/group-23.md) | [23-01](engine/group-23.md#fig-23-01-amayama-gen) | Fuel Pump | 660 four-speed | 1 | 8 |
+|  | [23-01](engine/group-23.md#fig-23-01-amayama-jdm) | Fuel Pump | 660 five-speed | 1 | 8 |
 |  | [23-01](engine/group-23.md#fig-23-01-amayama-eur) | Fuel Pump | 850 five-speed | 1 | 19 |
 |  | [23-02](engine/group-23.md#fig-23-02-amayama-gen) | Fuel Filter | 660 four-speed | 2 | 10 |
+|  | [23-02](engine/group-23.md#fig-23-02-amayama-jdm) | Fuel Filter | 660 five-speed | 1 | 8 |
 |  | [23-02](engine/group-23.md#fig-23-02-amayama-eur) | Fuel Filter | 850 five-speed | 1 | 7 |
 | [25 Exhaust Gas Recirculation](engine/group-25.md) | [25-01](engine/group-25.md#fig-25-01-amayama-gen) | Exhaust Gas Recirculation System | 660 four-speed | 1 | 10 |
+|  | [25-01](engine/group-25.md#fig-25-01-amayama-jdm) | Exhaust Gas Recirculation System | 660 five-speed | 1 | 10 |
 
 ## Chassis
 
 | Group | Fig. | Title | Model | Drawings | Rows |
 |---|---|---|---|---|---|
 | [31 Clutch](chassis/group-31.md) | [31-01](chassis/group-31.md#fig-31-01-amayama-gen) | Clutch & Release Fork | 660 four-speed | 1 | 16 |
+|  | [31-01](chassis/group-31.md#fig-31-01-amayama-jdm) | Clutch & Release Fork | 660 five-speed | 1 | 16 |
 |  | [31-01](chassis/group-31.md#fig-31-01-amayama-eur) | Clutch & Release Fork | 850 five-speed | 1 | 15 |
 |  | [31-02](chassis/group-31.md#fig-31-02-amayama-gen) | Clutch Pedal | 660 four-speed | 1 | 18 |
+|  | [31-02](chassis/group-31.md#fig-31-02-amayama-jdm) | Clutch Pedal | 660 five-speed | 1 | 18 |
 |  | [31-02](chassis/group-31.md#fig-31-02-amayama-eur) | Clutch Pedal | 850 five-speed | 1 | 17 |
 | [32 Manual Transaxle](chassis/group-32.md) | [32-01](chassis/group-32.md#fig-32-01-amayama-gen) | Transaxle Assy (MTM) | 660 four-speed | 1 | 2 |
+|  | [32-01](chassis/group-32.md#fig-32-01-amayama-jdm) | Transaxle Assy (MTM) | 660 five-speed | 1 | 2 |
 |  | [32-01](chassis/group-32.md#fig-32-01-amayama-eur) | Transaxle Assy (MTM) | 850 five-speed | 1 | 1 |
 |  | [32-02](chassis/group-32.md#fig-32-02-amayama-gen) | Transaxle Case (MTM) | 660 four-speed | 1 | 39 |
+|  | [32-02](chassis/group-32.md#fig-32-02-amayama-jdm) | Transaxle Case (MTM) | 660 five-speed | 1 | 40 |
 |  | [32-02](chassis/group-32.md#fig-32-02-amayama-eur) | Transaxle Case (MTM) | 850 five-speed | 1 | 38 |
 |  | [32-02](chassis/group-32.md#fig-32-02-perodua-book) | Transaxle Case (MTM) (photograph) |  | 0 | 6 |
 |  | [32-03](chassis/group-32.md#fig-32-03-amayama-gen) | Transmission Case Cover & Driven Gear (MTM) | 660 four-speed | 1 | 15 |
+|  | [32-03](chassis/group-32.md#fig-32-03-amayama-jdm) | Transmission Case Cover & Driven Gear (MTM) | 660 five-speed | 1 | 18 |
 |  | [32-03](chassis/group-32.md#fig-32-03-amayama-eur) | Transmission Case Cover & Driven Gear (MTM) | 850 five-speed | 1 | 14 |
 |  | [32-04](chassis/group-32.md#fig-32-04-amayama-gen) | Transmission Gear (MTM) | 660 four-speed | 1 | 48 |
+|  | [32-04](chassis/group-32.md#fig-32-04-amayama-jdm) | Transmission Gear (MTM) | 660 five-speed | 1 | 79 |
 |  | [32-04](chassis/group-32.md#fig-32-04-amayama-eur) | Transmission Gear (MTM) | 850 five-speed | 1 | 60 |
 |  | [32-05](chassis/group-32.md#fig-32-05-amayama-gen) | Gear Shift Fork & Shaft (MTM) | 660 four-speed | 1 | 30 |
+|  | [32-05](chassis/group-32.md#fig-32-05-amayama-jdm) | Gear Shift Fork & Shaft (MTM) | 660 five-speed | 1 | 43 |
 |  | [32-05](chassis/group-32.md#fig-32-05-amayama-eur) | Gear Shift Fork & Shaft (MTM) | 850 five-speed | 1 | 35 |
 |  | [32-06](chassis/group-32.md#fig-32-06-amayama-gen) | Shift Lever & Shifting Selecting Rod (MTM) | 660 four-speed | 2 | 54 |
+|  | [32-06](chassis/group-32.md#fig-32-06-amayama-jdm) | Shift Lever & Shifting Selecting Rod (MTM) | 660 five-speed | 2 | 47 |
 |  | [32-06](chassis/group-32.md#fig-32-06-amayama-eur) | Shift Lever & Shifting Selecting Rod (MTM) | 850 five-speed | 1 | 40 |
 |  | [32-10](chassis/group-32.md#fig-32-10-amayama-gen) | Differential (MTM) | 660 four-speed | 1 | 14 |
+|  | [32-10](chassis/group-32.md#fig-32-10-amayama-jdm) | Differential (MTM) | 660 five-speed | 1 | 16 |
 |  | [32-10](chassis/group-32.md#fig-32-10-amayama-eur) | Differential (MTM) | 850 five-speed | 1 | 14 |
 | [41 Wheels](chassis/group-41.md) | [41-03](chassis/group-41.md#fig-41-03-amayama-gen) | Disc Wheel & Wheel Cap | 660 four-speed | 1 | 30 |
+|  | [41-03](chassis/group-41.md#fig-41-03-amayama-jdm) | Disc Wheel & Wheel Cap | 660 five-speed | 2 | 25 |
 |  | [41-03](chassis/group-41.md#fig-41-03-amayama-eur) | Disc Wheel & Wheel Cap | 850 five-speed | 1 | 14 |
 | [43 Drive Shaft & Front Hub](chassis/group-43.md) | [43-01](chassis/group-43.md#fig-43-01-amayama-gen) | Front Drive Shaft & Front Axle Hub & Front Differential | 660 four-speed | 2 | 63 |
+|  | [43-01](chassis/group-43.md#fig-43-01-amayama-jdm) | Front Drive Shaft & Front Axle Hub & Front Differential | 660 five-speed | 3 | 41 |
 |  | [43-01](chassis/group-43.md#fig-43-01-amayama-eur) | Front Drive Shaft & Front Axle Hub & Front Differential | 850 five-speed | 2 | 33 |
 | [45 Steering](chassis/group-45.md) | [45-01](chassis/group-45.md#fig-45-01-amayama-gen) | Steering Column & Gear Housing | 660 four-speed | 2 | 60 |
+|  | [45-01](chassis/group-45.md#fig-45-01-amayama-jdm) | Steering Column & Gear Housing | 660 five-speed | 4 | 52 |
 |  | [45-01](chassis/group-45.md#fig-45-01-amayama-eur) | Steering Column & Gear Housing | 850 five-speed | 3 | 40 |
 |  | [45-04](chassis/group-45.md#fig-45-04-amayama-gen) | Steering Wheel | 660 four-speed | 3 | 43 |
+|  | [45-04](chassis/group-45.md#fig-45-04-amayama-jdm) | Steering Wheel | 660 five-speed | 6 | 38 |
 |  | [45-04](chassis/group-45.md#fig-45-04-amayama-eur) | Steering Wheel | 850 five-speed | 3 | 27 |
 | [46 Parking Brake](chassis/group-46.md) | [46-01](chassis/group-46.md#fig-46-01-amayama-gen) | Parking Brake & Cable | 660 four-speed | 1 | 26 |
+|  | [46-01](chassis/group-46.md#fig-46-01-amayama-jdm) | Parking Brake & Cable | 660 five-speed | 1 | 24 |
 |  | [46-01](chassis/group-46.md#fig-46-01-amayama-eur) | Parking Brake & Cable | 850 five-speed | 1 | 20 |
 | [47 Brakes](chassis/group-47.md) | [47-01](chassis/group-47.md#fig-47-01-amayama-gen) | Brake Pedal & Bracket | 660 four-speed | 1 | 14 |
+|  | [47-01](chassis/group-47.md#fig-47-01-amayama-jdm) | Brake Pedal & Bracket | 660 five-speed | 1 | 14 |
 |  | [47-01](chassis/group-47.md#fig-47-01-amayama-eur) | Brake Pedal & Bracket | 850 five-speed | 1 | 14 |
 |  | [47-02](chassis/group-47.md#fig-47-02-amayama-gen) | Brake Master Cylinder | 660 four-speed | 1 | 19 |
+|  | [47-02](chassis/group-47.md#fig-47-02-amayama-jdm) | Brake Master Cylinder | 660 five-speed | 1 | 18 |
 |  | [47-02](chassis/group-47.md#fig-47-02-amayama-eur) | Brake Master Cylinder | 850 five-speed | 1 | 17 |
 |  | [47-03](chassis/group-47.md#fig-47-03-amayama-gen) | Brake Booster | 660 four-speed | 2 | 20 |
+|  | [47-03](chassis/group-47.md#fig-47-03-amayama-jdm) | Brake Booster | 660 five-speed | 2 | 17 |
 |  | [47-03](chassis/group-47.md#fig-47-03-amayama-eur) | Brake Booster | 850 five-speed | 2 | 17 |
 |  | [47-05](chassis/group-47.md#fig-47-05-amayama-gen) | Front Disc Brake Caliper | 660 four-speed | 2 | 32 |
+|  | [47-05](chassis/group-47.md#fig-47-05-amayama-jdm) | Front Disc Brake Caliper | 660 five-speed | 2 | 30 |
 |  | [47-05](chassis/group-47.md#fig-47-05-amayama-eur) | Front Disc Brake Caliper | 850 five-speed | 1 | 10 |
 |  | [47-06](chassis/group-47.md#fig-47-06-amayama-gen) | Rear Backing Plate & Wheel Cylinder | 660 four-speed | 1 | 57 |
+|  | [47-06](chassis/group-47.md#fig-47-06-amayama-jdm) | Rear Backing Plate & Wheel Cylinder | 660 five-speed | 2 | 59 |
 |  | [47-06](chassis/group-47.md#fig-47-06-amayama-eur) | Rear Backing Plate & Wheel Cylinder | 850 five-speed | 1 | 29 |
 |  | [47-08](chassis/group-47.md#fig-47-08-amayama-gen) | Brake Tube & Clamp | 660 four-speed | 1 | 31 |
+|  | [47-08](chassis/group-47.md#fig-47-08-amayama-jdm) | Brake Tube & Clamp | 660 five-speed | 4 | 42 |
 |  | [47-08](chassis/group-47.md#fig-47-08-amayama-eur) | Brake Tube & Clamp | 850 five-speed | 1 | 36 |
 | [48 Suspension](chassis/group-48.md) | [48-02](chassis/group-48.md#fig-48-02-amayama-gen) | Front Axle Arm | 660 four-speed | 1 | 16 |
+|  | [48-02](chassis/group-48.md#fig-48-02-amayama-jdm) | Front Axle Arm | 660 five-speed | 1 | 16 |
 |  | [48-02](chassis/group-48.md#fig-48-02-amayama-eur) | Front Axle Arm | 850 five-speed | 1 | 16 |
 |  | [48-03](chassis/group-48.md#fig-48-03-amayama-gen) | Front Spring & Shock Absorber | 660 four-speed | 2 | 29 |
+|  | [48-03](chassis/group-48.md#fig-48-03-amayama-jdm) | Front Spring & Shock Absorber | 660 five-speed | 2 | 17 |
 |  | [48-03](chassis/group-48.md#fig-48-03-amayama-eur) | Front Spring & Shock Absorber | 850 five-speed | 2 | 15 |
 |  | [48-04](chassis/group-48.md#fig-48-04-amayama-gen) | Rear Spring & Shock Absorber | 660 four-speed | 1 | 37 |
+|  | [48-04](chassis/group-48.md#fig-48-04-amayama-jdm) | Rear Spring & Shock Absorber | 660 five-speed | 1 | 36 |
 |  | [48-04](chassis/group-48.md#fig-48-04-amayama-eur) | Rear Spring & Shock Absorber | 850 five-speed | 1 | 31 |
 
 ## Body
@@ -134,91 +189,136 @@ The group names are this site's summaries of the figures in each group, and the 
 | Group | Fig. | Title | Model | Drawings | Rows |
 |---|---|---|---|---|---|
 | [51 Frame & Spare Wheel Carrier](body/group-51.md) | [51-01](body/group-51.md#fig-51-01-amayama-gen) | Frame | 660 four-speed | 1 | 16 |
+|  | [51-01](body/group-51.md#fig-51-01-amayama-jdm) | Frame | 660 five-speed | 1 | 15 |
 |  | [51-01](body/group-51.md#fig-51-01-amayama-eur) | Frame | 850 five-speed | 1 | 15 |
 |  | [51-04](body/group-51.md#fig-51-04-amayama-gen) | Spare Wheel Carrier | 660 four-speed | 1 | 1 |
+|  | [51-04](body/group-51.md#fig-51-04-amayama-jdm) | Spare Wheel Carrier | 660 five-speed | 1 | 1 |
 |  | [51-04](body/group-51.md#fig-51-04-amayama-eur) | Spare Wheel Carrier | 850 five-speed | 1 | 1 |
 | [52 Bumpers](body/group-52.md) | [52-01](body/group-52.md#fig-52-01-amayama-gen) | Front Bumper | 660 four-speed | 2 | 38 |
+|  | [52-01](body/group-52.md#fig-52-01-amayama-jdm) | Front Bumper | 660 five-speed | 5 | 50 |
 |  | [52-01](body/group-52.md#fig-52-01-amayama-eur) | Front Bumper | 850 five-speed | 2 | 26 |
 |  | [52-02](body/group-52.md#fig-52-02-amayama-gen) | Rear Bumper | 660 four-speed | 2 | 24 |
+|  | [52-02](body/group-52.md#fig-52-02-amayama-jdm) | Rear Bumper | 660 five-speed | 5 | 25 |
 |  | [52-02](body/group-52.md#fig-52-02-amayama-eur) | Rear Bumper | 850 five-speed | 2 | 13 |
 | [53 Hood, Fender & Front Body](body/group-53.md) | [53-02](body/group-53.md#fig-53-02-amayama-gen) | Hood & Front Fender | 660 four-speed | 1 | 14 |
+|  | [53-02](body/group-53.md#fig-53-02-amayama-jdm) | Hood & Front Fender | 660 five-speed | 1 | 12 |
 |  | [53-02](body/group-53.md#fig-53-02-amayama-eur) | Hood & Front Fender | 850 five-speed | 1 | 10 |
 |  | [53-03](body/group-53.md#fig-53-03-amayama-gen) | Hood Lock & Hinge | 660 four-speed | 1 | 12 |
+|  | [53-03](body/group-53.md#fig-53-03-amayama-jdm) | Hood Lock & Hinge | 660 five-speed | 1 | 11 |
 |  | [53-03](body/group-53.md#fig-53-03-amayama-eur) | Hood Lock & Hinge | 850 five-speed | 1 | 11 |
 |  | [53-04](body/group-53.md#fig-53-04-amayama-gen) | Front Fender Appron & Dash Panel | 660 four-speed | 1 | 32 |
+|  | [53-04](body/group-53.md#fig-53-04-amayama-jdm) | Front Fender Appron & Dash Panel | 660 five-speed | 1 | 27 |
 |  | [53-04](body/group-53.md#fig-53-04-amayama-eur) | Front Fender Appron & Dash Panel | 850 five-speed | 1 | 26 |
 |  | [53-05](body/group-53.md#fig-53-05-amayama-gen) | Floor Side Member | 660 four-speed | 1 | 19 |
+|  | [53-05](body/group-53.md#fig-53-05-amayama-jdm) | Floor Side Member | 660 five-speed | 1 | 18 |
 |  | [53-05](body/group-53.md#fig-53-05-amayama-eur) | Floor Side Member | 850 five-speed | 1 | 16 |
 | [55 Instrument Panel & Cowl](body/group-55.md) | [55-01](body/group-55.md#fig-55-01-amayama-gen) | Instrument Panel & Glove Compartment | 660 four-speed | 2 | 86 |
+|  | [55-01](body/group-55.md#fig-55-01-amayama-jdm) | Instrument Panel & Glove Compartment | 660 five-speed | 2 | 71 |
 |  | [55-01](body/group-55.md#fig-55-01-amayama-eur) | Instrument Panel & Glove Compartment | 850 five-speed | 2 | 69 |
 |  | [55-02](body/group-55.md#fig-55-02-amayama-gen) | Cowl Ventilator | 660 four-speed | 1 | 5 |
+|  | [55-02](body/group-55.md#fig-55-02-amayama-jdm) | Cowl Ventilator | 660 five-speed | 1 | 5 |
 |  | [55-02](body/group-55.md#fig-55-02-amayama-eur) | Cowl Ventilator | 850 five-speed | 1 | 5 |
 |  | [55-03](body/group-55.md#fig-55-03-amayama-gen) | Cowl Panel & Windshield Glass | 660 four-speed | 1 | 28 |
+|  | [55-03](body/group-55.md#fig-55-03-amayama-jdm) | Cowl Panel & Windshield Glass | 660 five-speed | 2 | 24 |
 |  | [55-03](body/group-55.md#fig-55-03-amayama-eur) | Cowl Panel & Windshield Glass | 850 five-speed | 1 | 26 |
 | [58 Floor](body/group-58.md) | [58-01](body/group-58.md#fig-58-01-amayama-gen) | Floor Panel & Lower Back Panel | 660 four-speed | 1 | 21 |
+|  | [58-01](body/group-58.md#fig-58-01-amayama-jdm) | Floor Panel & Lower Back Panel | 660 five-speed | 1 | 20 |
 |  | [58-01](body/group-58.md#fig-58-01-amayama-eur) | Floor Panel & Lower Back Panel | 850 five-speed | 1 | 18 |
 |  | [58-02](body/group-58.md#fig-58-02-amayama-gen) | Floor Insulator | 660 four-speed | 1 | 2 |
+|  | [58-02](body/group-58.md#fig-58-02-amayama-jdm) | Floor Insulator | 660 five-speed | 1 | 2 |
 |  | [58-02](body/group-58.md#fig-58-02-amayama-eur) | Floor Insulator | 850 five-speed | 1 | 2 |
 |  | [58-03](body/group-58.md#fig-58-03-amayama-gen) | Floor Mat & Carpet | 660 four-speed | 2 | 15 |
+|  | [58-03](body/group-58.md#fig-58-03-amayama-jdm) | Floor Mat & Carpet | 660 five-speed | 2 | 11 |
 |  | [58-03](body/group-58.md#fig-58-03-amayama-eur) | Floor Mat & Carpet | 850 five-speed | 2 | 14 |
 |  | [58-05](body/group-58.md#fig-58-05-amayama-gen) | Dash Silencer Board & Floor Silencer Pad | 660 four-speed | 1 | 12 |
+|  | [58-05](body/group-58.md#fig-58-05-amayama-jdm) | Dash Silencer Board & Floor Silencer Pad | 660 five-speed | 1 | 13 |
 |  | [58-05](body/group-58.md#fig-58-05-amayama-eur) | Dash Silencer Board & Floor Silencer Pad | 850 five-speed | 1 | 12 |
+|  | [58-06](body/group-58.md#fig-58-06-amayama-jdm) | Console Box & Bracket | 660 five-speed | 1 | 8 |
 | [61 Side & Roof Panels](body/group-61.md) | [61-01](body/group-61.md#fig-61-01-amayama-gen) | Side Panel | 660 four-speed | 1 | 55 |
+|  | [61-01](body/group-61.md#fig-61-01-amayama-jdm) | Side Panel | 660 five-speed | 1 | 52 |
 |  | [61-01](body/group-61.md#fig-61-01-amayama-eur) | Side Panel | 850 five-speed | 2 | 34 |
 |  | [61-02](body/group-61.md#fig-61-02-amayama-gen) | Roof Side Ventilator | 660 four-speed | 1 | 8 |
+|  | [61-02](body/group-61.md#fig-61-02-amayama-jdm) | Roof Side Ventilator | 660 five-speed | 1 | 9 |
 |  | [61-02](body/group-61.md#fig-61-02-amayama-eur) | Roof Side Ventilator | 850 five-speed | 1 | 8 |
 |  | [61-03](body/group-61.md#fig-61-03-amayama-eur) | Quarter Window | 850 five-speed | 1 | 6 |
 |  | [61-04](body/group-61.md#fig-61-04-amayama-gen) | Roof Panel | 660 four-speed | 1 | 5 |
+|  | [61-04](body/group-61.md#fig-61-04-amayama-jdm) | Roof Panel | 660 five-speed | 3 | 13 |
 |  | [61-04](body/group-61.md#fig-61-04-amayama-eur) | Roof Panel | 850 five-speed | 1 | 4 |
 | [64 Interior Trim](body/group-64.md) | [64-01](body/group-64.md#fig-64-01-amayama-gen) | Inside Trimboard & Door Opening Trim Moulding | 660 four-speed | 1 | 33 |
+|  | [64-01](body/group-64.md#fig-64-01-amayama-jdm) | Inside Trimboard & Door Opening Trim Moulding | 660 five-speed | 1 | 15 |
 |  | [64-01](body/group-64.md#fig-64-01-amayama-eur) | Inside Trimboard & Door Opening Trim Moulding | 850 five-speed | 2 | 12 |
 |  | [64-02](body/group-64.md#fig-64-02-amayama-gen) | Roof Headlining & Silencer Pad | 660 four-speed | 1 | 8 |
+|  | [64-02](body/group-64.md#fig-64-02-amayama-jdm) | Roof Headlining & Silencer Pad | 660 five-speed | 3 | 13 |
 |  | [64-02](body/group-64.md#fig-64-02-amayama-eur) | Roof Headlining & Silencer Pad | 850 five-speed | 1 | 6 |
 |  | [64-03](body/group-64.md#fig-64-03-amayama-gen) | Package Tray Panel & Deck Side Trim | 660 four-speed | 1 | 28 |
+|  | [64-03](body/group-64.md#fig-64-03-amayama-jdm) | Package Tray Panel & Deck Side Trim | 660 five-speed | 1 | 33 |
 |  | [64-03](body/group-64.md#fig-64-03-amayama-eur) | Package Tray Panel & Deck Side Trim | 850 five-speed | 1 | 20 |
 | [67 Doors](body/group-67.md) | [67-01](body/group-67.md#fig-67-01-amayama-gen) | Front Door Panel & Glass | 660 four-speed | 1 | 44 |
+|  | [67-01](body/group-67.md#fig-67-01-amayama-jdm) | Front Door Panel & Glass | 660 five-speed | 1 | 54 |
 |  | [67-01](body/group-67.md#fig-67-01-amayama-eur) | Front Door Panel & Glass | 850 five-speed | 1 | 39 |
 |  | [67-03](body/group-67.md#fig-67-03-amayama-gen) | Front Door Lock & Handle | 660 four-speed | 1 | 51 |
+|  | [67-03](body/group-67.md#fig-67-03-amayama-jdm) | Front Door Lock & Handle | 660 five-speed | 1 | 27 |
 |  | [67-03](body/group-67.md#fig-67-03-amayama-eur) | Front Door Lock & Handle | 850 five-speed | 1 | 39 |
 |  | [67-04](body/group-67.md#fig-67-04-amayama-gen) | Front Door Window Regulator & Hinge | 660 four-speed | 1 | 21 |
+|  | [67-04](body/group-67.md#fig-67-04-amayama-jdm) | Front Door Window Regulator & Hinge | 660 five-speed | 1 | 19 |
 |  | [67-04](body/group-67.md#fig-67-04-amayama-eur) | Front Door Window Regulator & Hinge | 850 five-speed | 1 | 16 |
 |  | [67-05](body/group-67.md#fig-67-05-amayama-gen) | Rear Door Panel & Glass | 660 four-speed | 1 | 50 |
+|  | [67-05](body/group-67.md#fig-67-05-amayama-jdm) | Rear Door Panel & Glass | 660 five-speed | 1 | 41 |
 |  | [67-05](body/group-67.md#fig-67-05-amayama-eur) | Rear Door Panel & Glass | 850 five-speed | 1 | 35 |
 |  | [67-06](body/group-67.md#fig-67-06-amayama-gen) | Rear Door Lock & Handle | 660 four-speed | 1 | 54 |
+|  | [67-06](body/group-67.md#fig-67-06-amayama-jdm) | Rear Door Lock & Handle | 660 five-speed | 1 | 31 |
 |  | [67-06](body/group-67.md#fig-67-06-amayama-eur) | Rear Door Lock & Handle | 850 five-speed | 1 | 43 |
 |  | [67-07](body/group-67.md#fig-67-07-amayama-gen) | Rear Door Window Regulator & Hinge | 660 four-speed | 1 | 21 |
+|  | [67-07](body/group-67.md#fig-67-07-amayama-jdm) | Rear Door Window Regulator & Hinge | 660 five-speed | 1 | 19 |
 |  | [67-07](body/group-67.md#fig-67-07-amayama-eur) | Rear Door Window Regulator & Hinge | 850 five-speed | 1 | 15 |
 |  | [67-08](body/group-67.md#fig-67-08-amayama-gen) | Back Door Panel & Glass | 660 four-speed | 1 | 12 |
+|  | [67-08](body/group-67.md#fig-67-08-amayama-jdm) | Back Door Panel & Glass | 660 five-speed | 1 | 15 |
 |  | [67-08](body/group-67.md#fig-67-08-amayama-eur) | Back Door Panel & Glass | 850 five-speed | 1 | 10 |
 |  | [67-09](body/group-67.md#fig-67-09-amayama-gen) | Back Door Lock & Handle | 660 four-speed | 1 | 22 |
+|  | [67-09](body/group-67.md#fig-67-09-amayama-jdm) | Back Door Lock & Handle | 660 five-speed | 1 | 23 |
 |  | [67-09](body/group-67.md#fig-67-09-amayama-eur) | Back Door Lock & Handle | 850 five-speed | 1 | 20 |
 |  | [67-12](body/group-67.md#fig-67-12-amayama-gen) | Lock Cylinder | 660 four-speed | 1 | 17 |
+|  | [67-12](body/group-67.md#fig-67-12-amayama-jdm) | Lock Cylinder | 660 five-speed | 1 | 16 |
 |  | [67-12](body/group-67.md#fig-67-12-amayama-eur) | Lock Cylinder | 850 five-speed | 1 | 10 |
 | [71 Seats & Seat Belts](body/group-71.md) | [71-01](body/group-71.md#fig-71-01-amayama-gen) | Front Seat | 660 four-speed | 1 | 50 |
+|  | [71-01](body/group-71.md#fig-71-01-amayama-jdm) | Front Seat | 660 five-speed | 3 | 58 |
 |  | [71-01](body/group-71.md#fig-71-01-amayama-eur) | Front Seat | 850 five-speed | 1 | 38 |
 |  | [71-02](body/group-71.md#fig-71-02-amayama-gen) | Rear Seat | 660 four-speed | 1 | 38 |
+|  | [71-02](body/group-71.md#fig-71-02-amayama-jdm) | Rear Seat | 660 five-speed | 1 | 31 |
 |  | [71-02](body/group-71.md#fig-71-02-amayama-eur) | Rear Seat | 850 five-speed | 1 | 34 |
 |  | [71-03](body/group-71.md#fig-71-03-amayama-gen) | Seat Track | 660 four-speed | 1 | 6 |
+|  | [71-03](body/group-71.md#fig-71-03-amayama-jdm) | Seat Track | 660 five-speed | 1 | 4 |
 |  | [71-03](body/group-71.md#fig-71-03-amayama-eur) | Seat Track | 850 five-speed | 1 | 6 |
 |  | [71-04](body/group-71.md#fig-71-04-amayama-gen) | Seat Belt | 660 four-speed | 1 | 22 |
+|  | [71-04](body/group-71.md#fig-71-04-amayama-jdm) | Seat Belt | 660 five-speed | 1 | 19 |
 |  | [71-04](body/group-71.md#fig-71-04-amayama-eur) | Seat Belt | 850 five-speed | 1 | 21 |
 | [74 Interior Fittings](body/group-74.md) | [74-01](body/group-74.md#fig-74-01-amayama-gen) | Arm Rest & Visor | 660 four-speed | 1 | 49 |
+|  | [74-01](body/group-74.md#fig-74-01-amayama-jdm) | Arm Rest & Visor | 660 five-speed | 1 | 36 |
 |  | [74-01](body/group-74.md#fig-74-01-amayama-eur) | Arm Rest & Visor | 850 five-speed | 1 | 39 |
 |  | [74-02](body/group-74.md#fig-74-02-amayama-gen) | Battery Carrier | 660 four-speed | 1 | 10 |
+|  | [74-02](body/group-74.md#fig-74-02-amayama-jdm) | Battery Carrier | 660 five-speed | 1 | 10 |
 |  | [74-02](body/group-74.md#fig-74-02-amayama-eur) | Battery Carrier | 850 five-speed | 1 | 10 |
 |  | [74-03](body/group-74.md#fig-74-03-amayama-gen) | Caution Plate | 660 four-speed | 1 | 6 |
+|  | [74-03](body/group-74.md#fig-74-03-amayama-jdm) | Caution Plate | 660 five-speed | 1 | 9 |
 |  | [74-03](body/group-74.md#fig-74-03-amayama-eur) | Caution Plate | 850 five-speed | 1 | 5 |
 |  | [74-04](body/group-74.md#fig-74-04-amayama-gen) | Ash Receptacle | 660 four-speed | 1 | 10 |
+|  | [74-04](body/group-74.md#fig-74-04-amayama-jdm) | Ash Receptacle | 660 five-speed | 1 | 19 |
 |  | [74-04](body/group-74.md#fig-74-04-amayama-eur) | Ash Receptacle | 850 five-speed | 1 | 9 |
 | [75 Emblems & Mouldings](body/group-75.md) | [75-01](body/group-75.md#fig-75-01-amayama-gen) | Emblem & Name Plate | 660 four-speed | 2 | 5 |
+|  | [75-01](body/group-75.md#fig-75-01-amayama-jdm) | Emblem & Name Plate | 660 five-speed | 12 | 2 |
 |  | [75-01](body/group-75.md#fig-75-01-amayama-eur) | Emblem & Name Plate | 850 five-speed | 2 | 3 |
 |  | [75-03](body/group-75.md#fig-75-03-amayama-gen) | Side Moulding | 660 four-speed | 1 | 6 |
+|  | [75-03](body/group-75.md#fig-75-03-amayama-jdm) | Side Moulding | 660 five-speed | 1 | 6 |
 |  | [75-03](body/group-75.md#fig-75-03-amayama-eur) | Side Moulding | 850 five-speed | 1 | 6 |
+|  | [75-07](body/group-75.md#fig-75-07-amayama-jdm) | Body Stripe | 660 five-speed | 6 | 5 |
 | [76 Mudguards & Aero Parts](body/group-76.md) | [76-01](body/group-76.md#fig-76-01-amayama-gen) | Mudguard & Aero-Parts | 660 four-speed | 1 | 13 |
+|  | [76-01](body/group-76.md#fig-76-01-amayama-jdm) | Mudguard & Aero-Parts | 660 five-speed | 4 | 8 |
 |  | [76-01](body/group-76.md#fig-76-01-amayama-eur) | Mudguard & Aero-Parts | 850 five-speed | 1 | 11 |
 | [77 Fuel Tank](body/group-77.md) | [77-01](body/group-77.md#fig-77-01-amayama-gen) | Fuel Tank & Tube | 660 four-speed | 1 | 52 |
+|  | [77-01](body/group-77.md#fig-77-01-amayama-jdm) | Fuel Tank & Tube | 660 five-speed | 1 | 55 |
 |  | [77-01](body/group-77.md#fig-77-01-amayama-eur) | Fuel Tank & Tube | 850 five-speed | 1 | 50 |
 | [78 Accelerator Link](body/group-78.md) | [78-01](body/group-78.md#fig-78-01-amayama-gen) | Accelerator Link | 660 four-speed | 1 | 10 |
+|  | [78-01](body/group-78.md#fig-78-01-amayama-jdm) | Accelerator Link | 660 five-speed | 1 | 9 |
 |  | [78-01](body/group-78.md#fig-78-01-amayama-eur) | Accelerator Link | 850 five-speed | 1 | 9 |
 
 ## Electrical
@@ -226,46 +326,71 @@ The group names are this site's summaries of the figures in each group, and the 
 | Group | Fig. | Title | Model | Drawings | Rows |
 |---|---|---|---|---|---|
 | [81 Lamps](electrical/group-81.md) | [81-01](electrical/group-81.md#fig-81-01-amayama-gen) | Head Lamp | 660 four-speed | 1 | 20 |
+|  | [81-01](electrical/group-81.md#fig-81-01-amayama-jdm) | Head Lamp | 660 five-speed | 1 | 23 |
 |  | [81-01](electrical/group-81.md#fig-81-01-amayama-eur) | Head Lamp | 850 five-speed | 1 | 9 |
+|  | [81-02](electrical/group-81.md#fig-81-02-amayama-jdm) | Fog Lamp | 660 five-speed | 1 | 1 |
 |  | [81-02](electrical/group-81.md#fig-81-02-amayama-eur) | Fog Lamp | 850 five-speed | 1 | 10 |
 |  | [81-03](electrical/group-81.md#fig-81-03-amayama-gen) | Front Turn Signal Lamp | 660 four-speed | 2 | 15 |
+|  | [81-03](electrical/group-81.md#fig-81-03-amayama-jdm) | Front Turn Signal Lamp | 660 five-speed | 2 | 9 |
 |  | [81-03](electrical/group-81.md#fig-81-03-amayama-eur) | Front Turn Signal Lamp | 850 five-speed | 2 | 7 |
 |  | [81-06](electrical/group-81.md#fig-81-06-amayama-gen) | Side Turn Signal Lamp | 660 four-speed | 1 | 3 |
+|  | [81-06](electrical/group-81.md#fig-81-06-amayama-jdm) | Side Turn Signal Lamp | 660 five-speed | 1 | 4 |
 |  | [81-06](electrical/group-81.md#fig-81-06-amayama-eur) | Side Turn Signal Lamp | 850 five-speed | 1 | 3 |
 |  | [81-11](electrical/group-81.md#fig-81-11-amayama-gen) | Rear Combination Lamp | 660 four-speed | 2 | 27 |
+|  | [81-11](electrical/group-81.md#fig-81-11-amayama-jdm) | Rear Combination Lamp | 660 five-speed | 2 | 13 |
 |  | [81-11](electrical/group-81.md#fig-81-11-amayama-eur) | Rear Combination Lamp | 850 five-speed | 2 | 13 |
 |  | [81-13](electrical/group-81.md#fig-81-13-amayama-gen) | Rear License Plate Lamp | 660 four-speed | 1 | 3 |
+|  | [81-13](electrical/group-81.md#fig-81-13-amayama-jdm) | Rear License Plate Lamp | 660 five-speed | 1 | 4 |
 |  | [81-13](electrical/group-81.md#fig-81-13-amayama-eur) | Rear License Plate Lamp | 850 five-speed | 1 | 3 |
 |  | [81-15](electrical/group-81.md#fig-81-15-amayama-gen) | Center Stop Lamp | 660 four-speed | 1 | 15 |
+|  | [81-15](electrical/group-81.md#fig-81-15-amayama-jdm) | Center Stop Lamp | 660 five-speed | 2 | 8 |
 | [82 Battery & Wiring](electrical/group-82.md) | [82-01](electrical/group-82.md#fig-82-01-amayama-gen) | Battery & Battery Cable | 660 four-speed | 1 | 10 |
+|  | [82-01](electrical/group-82.md#fig-82-01-amayama-jdm) | Battery & Battery Cable | 660 five-speed | 2 | 18 |
 |  | [82-01](electrical/group-82.md#fig-82-01-amayama-eur) | Battery & Battery Cable | 850 five-speed | 1 | 12 |
 |  | [82-02](electrical/group-82.md#fig-82-02-amayama-gen) | Wiring Harness & Clamp | 660 four-speed | 2 | 60 |
+|  | [82-02](electrical/group-82.md#fig-82-02-amayama-jdm) | Wiring Harness & Clamp | 660 five-speed | 2 | 58 |
 |  | [82-02](electrical/group-82.md#fig-82-02-amayama-eur) | Wiring Harness & Clamp | 850 five-speed | 2 | 38 |
 | [83 Meter](electrical/group-83.md) | [83-01](electrical/group-83.md#fig-83-01-amayama-gen) | Meter | 660 four-speed | 3 | 26 |
+|  | [83-01](electrical/group-83.md#fig-83-01-amayama-jdm) | Meter | 660 five-speed | 5 | 31 |
 |  | [83-01](electrical/group-83.md#fig-83-01-amayama-eur) | Meter | 850 five-speed | 3 | 32 |
 | [84 Switches & Relays](electrical/group-84.md) | [84-01](electrical/group-84.md#fig-84-01-amayama-gen) | Switch & Relay | 660 four-speed | 3 | 85 |
+|  | [84-01](electrical/group-84.md#fig-84-01-amayama-jdm) | Switch & Relay | 660 five-speed | 3 | 32 |
 |  | [84-01](electrical/group-84.md#fig-84-01-amayama-eur) | Switch & Relay | 850 five-speed | 3 | 35 |
 | [85 Wipers, Washers & Power Windows](electrical/group-85.md) | [85-01](electrical/group-85.md#fig-85-01-amayama-gen) | Front Windshield Wiper | 660 four-speed | 1 | 13 |
+|  | [85-01](electrical/group-85.md#fig-85-01-amayama-jdm) | Front Windshield Wiper | 660 five-speed | 1 | 14 |
 |  | [85-01](electrical/group-85.md#fig-85-01-amayama-eur) | Front Windshield Wiper | 850 five-speed | 1 | 13 |
 |  | [85-02](electrical/group-85.md#fig-85-02-amayama-gen) | Rear Windshield Wiper | 660 four-speed | 1 | 13 |
+|  | [85-02](electrical/group-85.md#fig-85-02-amayama-jdm) | Rear Windshield Wiper | 660 five-speed | 1 | 13 |
 |  | [85-02](electrical/group-85.md#fig-85-02-amayama-eur) | Rear Windshield Wiper | 850 five-speed | 1 | 10 |
 |  | [85-03](electrical/group-85.md#fig-85-03-amayama-gen) | Front Windshield Washer | 660 four-speed | 1 | 10 |
+|  | [85-03](electrical/group-85.md#fig-85-03-amayama-jdm) | Front Windshield Washer | 660 five-speed | 2 | 8 |
 |  | [85-03](electrical/group-85.md#fig-85-03-amayama-eur) | Front Windshield Washer | 850 five-speed | 2 | 11 |
 |  | [85-04](electrical/group-85.md#fig-85-04-amayama-gen) | Rear Windshield Washer | 660 four-speed | 1 | 8 |
+|  | [85-04](electrical/group-85.md#fig-85-04-amayama-jdm) | Rear Windshield Washer | 660 five-speed | 1 | 9 |
 |  | [85-04](electrical/group-85.md#fig-85-04-amayama-eur) | Rear Windshield Washer | 850 five-speed | 1 | 8 |
 |  | [85-11](electrical/group-85.md#fig-85-11-amayama-gen) | Power Window Motor | 660 four-speed | 1 | 9 |
+|  | [85-11](electrical/group-85.md#fig-85-11-amayama-jdm) | Power Window Motor | 660 five-speed | 1 | 7 |
 | [86 Audio & Horn](electrical/group-86.md) | [86-01](electrical/group-86.md#fig-86-01-amayama-gen) | Radio & Antenna | 660 four-speed | 1 | 17 |
+|  | [86-01](electrical/group-86.md#fig-86-01-amayama-jdm) | Radio & Antenna | 660 five-speed | 2 | 52 |
 |  | [86-01](electrical/group-86.md#fig-86-01-amayama-eur) | Radio & Antenna | 850 five-speed | 1 | 15 |
 |  | [86-02](electrical/group-86.md#fig-86-02-amayama-gen) | Car Stereo | 660 four-speed | 1 | 7 |
+|  | [86-02](electrical/group-86.md#fig-86-02-amayama-jdm) | Car Stereo | 660 five-speed | 1 | 6 |
 |  | [86-02](electrical/group-86.md#fig-86-02-amayama-eur) | Car Stereo | 850 five-speed | 1 | 6 |
+|  | [86-03](electrical/group-86.md#fig-86-03-amayama-jdm) | Navigation & Front Monitor Display | 660 five-speed | 2 | 7 |
 |  | [86-11](electrical/group-86.md#fig-86-11-amayama-gen) | Horn | 660 four-speed | 1 | 4 |
+|  | [86-11](electrical/group-86.md#fig-86-11-amayama-jdm) | Horn | 660 five-speed | 1 | 4 |
 |  | [86-11](electrical/group-86.md#fig-86-11-amayama-eur) | Horn | 850 five-speed | 1 | 4 |
 | [87 Mirrors & Heater](electrical/group-87.md) | [87-01](electrical/group-87.md#fig-87-01-amayama-gen) | Mirror | 660 four-speed | 1 | 38 |
+|  | [87-01](electrical/group-87.md#fig-87-01-amayama-jdm) | Mirror | 660 five-speed | 1 | 34 |
 |  | [87-01](electrical/group-87.md#fig-87-01-amayama-eur) | Mirror | 850 five-speed | 1 | 15 |
 |  | [87-12](electrical/group-87.md#fig-87-12-amayama-gen) | Front Heater Assy | 660 four-speed | 1 | 19 |
+|  | [87-12](electrical/group-87.md#fig-87-12-amayama-jdm) | Front Heater Assy | 660 five-speed | 1 | 17 |
 |  | [87-12](electrical/group-87.md#fig-87-12-amayama-eur) | Front Heater Assy | 850 five-speed | 1 | 17 |
 |  | [87-15](electrical/group-87.md#fig-87-15-amayama-gen) | Heater Control & Air Duct | 660 four-speed | 1 | 18 |
+|  | [87-15](electrical/group-87.md#fig-87-15-amayama-jdm) | Heater Control & Air Duct | 660 five-speed | 1 | 13 |
 |  | [87-15](electrical/group-87.md#fig-87-15-amayama-eur) | Heater Control & Air Duct | 850 five-speed | 1 | 14 |
 |  | [87-16](electrical/group-87.md#fig-87-16-amayama-gen) | Heater Water Piping | 660 four-speed | 1 | 7 |
+|  | [87-16](electrical/group-87.md#fig-87-16-amayama-jdm) | Heater Water Piping | 660 five-speed | 1 | 5 |
 |  | [87-16](electrical/group-87.md#fig-87-16-amayama-eur) | Heater Water Piping | 850 five-speed | 1 | 5 |
 | [88 Air Conditioner](electrical/group-88.md) | [88-02](electrical/group-88.md#fig-88-02-amayama-gen) | Car Air Conditioner | 660 four-speed | 7 | 223 |
+|  | [88-02](electrical/group-88.md#fig-88-02-amayama-jdm) | Car Air Conditioner | 660 five-speed | 9 | 134 |

@@ -32,6 +32,32 @@ Applies to `(9003-9501)`.
 | 58 | 90044-64524 | Clamp | 1 | 01.1992 - 01.1995 |  |  |
 |  | 90041-19450 |  | 2 |  |  |  |
 
+<a id="fig-19-01-amayama-jdm"></a>
+
+## Fig. 19-01 Ignition Coil & Cord (660 Five-Speed)
+
+Applies to `(9003-9501)`.
+
+![113-1901-02](../../figures/parts/19/113-1901-02.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 15 | 90048-52101 | Coil, ignition | 1 | 08.1992 - 01.1995 |  | resistor without |
+| 41 | 19901-87B81 | Cord set, coil & plug, w/resistive | 1 | 01.1992 - 06.1994 |  | cover-door:L 650(NO.1).L 525(NO.2).L 485(NO.3) |
+| 41 | 19901-87205 | Cord set, coil & plug, w/resistive | 1 | 07.1994 - 01.1995 |  |  |
+| 52 | 90044-64525 | Clamp (for spark plug cord) | 1 | 08.1992 - 01.1995 |  |  |
+| 54 | 90044-64523 | Clamp (for spark plug cord) | 1 | 01.1992 - 11.1994 |  |  |
+| 11 | 90048-51044 | Plug, spark | 3 | 03.1990 - 01.1995 |  | ($)DENSO W16EXR-U |
+| 11 | 90048-51114 | Plug, spark | 3 | 03.1990 - 01.1995 |  | ($)NGK BPR5ES |
+| 58 | 90044-64524 | Clamp | 1 | 08.1992 - 01.1995 |  |  |
+|  | 90041-19450 |  | 2 |  |  |  |
+
 <a id="fig-19-01-amayama-eur"></a>
 
 ## Fig. 19-01 Ignition Coil & Cord (850 Five-Speed)
@@ -103,6 +129,51 @@ Applies to `(9003-9107)EFCL..VAN (9003-9208)ED..GEN; (9003-9501)EFHL,EFCL..SED(9
 | 105 | 19232-87204 | Bolt, w/washer | 2 | 01.1992 - 01.1995 |  | DENSO |
 |  | 90041-10020 |  |  | (9003-9107)EFCL..VAN (9003-9208)ED..GEN |  | (M8,L=28) |
 |  | 90041-10020 |  |  | (9003-9501)EFHL,EFCL..SED(9208-9408)ED..GEN EFXL..VAN ED..EUR,AUS (9107-9501)EFCL..VAN |  | (M8,L=28) |
+
+<a id="fig-19-02-amayama-jdm"></a>
+
+## Fig. 19-02 Distributor (660 Five-Speed)
+
+Applies to `(9003-9501)EFHL,EFCL..SED(9208-9408)ED..GEN EFXL..VAN ED..EUR,AUS (9107-9501)EFCL..VAN`.
+
+![113-1902-12](../../figures/parts/19/113-1902-12.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 19060-87220 | Distributor assy | 1 | 01.1992 - 01.1995 |  |  |
+| 13 | 19101-87222 | Cap sub-assy, distributor | 1 | 01.1992 - 01.1995 |  | DENSO 1to3in between arrow to with tube bead |
+| 12 | 90919-24004 | Tape, sealing | 1 | 03.1990 - 12.1993 |  | L 70 silver-(seal red lettering present) |
+| 73 | 19225-87202 | Cap, rubber | 1 | 03.1990 - 01.1995 |  |  |
+| 105 | 19232-87204 | Bolt, w/washer | 2 | 01.1992 - 01.1995 |  |  |
+| 124 | 19191-87203 | Screw, w/washer | 2 | 03.1990 - 01.1995 |  |  |
+| 104 | 19196-87201 | Washer, steel plate | 2 | 03.1990 - 01.1995 |  |  |
+| 128 | 19122-87203 | Plate sub-assy, breaker, a | 1 | 07.1991 - 01.1995 |  |  |
+| 14 | 19102-87207 | Rotor sub-assy, distributor | 1 | 03.1990 - 01.1995 |  | Superseded by 19102-87208 |
+| 40 | 93319-14008 | Screw, w/washer | 3 | 03.1990 - 01.1995 |  | DENSO 91310-04081 |
+| 30 | 19121-87204 | Cover, dust proof distributor | 1 | 03.1990 - 01.1995 |  | distributor igniter type |
+| 106 | 19121-87207 | Cover, dust proof | 1 | 08.1992 - 01.1995 |  |  |
+| 22 | 19191-87201 | Screw, w/washer | 3 | 03.1990 - 01.1995 |  |  |
+| 117 | 19205-87216 | Igniter kit | 1 | 01.1992 - 01.1995 |  |  |
+| 129 | 19220-87215 | Controller sub-assy, vacuum | 1 | 07.1991 - 01.1995 |  |  |
+| 36 | 19127-87205 | Packing, dust proof | 1 | 07.1991 - 01.1995 |  |  |
+| 97 | 19192-87201 | Washer | 1 | 03.1990 - 01.1995 |  |  |
+| 122 | 19192-87202 | Washer, snap | 2 | 03.1990 - 01.1995 |  | Superseded by 90099-07122 |
+| 127 | 19152-87101 | Flyweight sub-assy | 2 | 08.1992 - 01.1995 |  |  |
+| 59 | 19154-87221 | Spring, governor, b | 1 | 07.1991 - 01.1995 |  |  |
+| 67 | 19181-87201 | Rotor sub-assy, signal | 1 | 08.1992 - 01.1995 |  |  |
+| 92 | 19169-87202 | Cap, cam | 1 | 03.1990 - 01.1995 |  |  |
+| 58 | 19153-87226 | Spring, governor, a | 1 | 07.1991 - 01.1995 |  |  |
+| 70 | 19191-87204 | Screw, w/washer | 1 | 08.1992 - 01.1995 |  |  |
+| 132 | 19121-87202 | Cover, dustproof, a | 1 | 08.1992 - 01.1995 |  |  |
+| 42 | 19194-87204 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
+| 130 | 19235-87223 | Housing kit | 1 | 07.1991 - 01.1995 |  |  |
+|  | 90041-10020 |  |  |  |  | (M8,L=28) |
 
 <a id="fig-19-02-amayama-eur"></a>
 
@@ -191,6 +262,54 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-19743 |  | 1 |  |  |  |
 |  | 91651-61065 | Bolt, M10 x 65, 6T | 1 |  |  |  |
 
+<a id="fig-19-03-amayama-jdm"></a>
+
+## Fig. 19-03 Alternator (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-1903-01](../../figures/parts/19/113-1903-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 56 | 27669-87201 | Cap, generator | 1 | 03.1990 - 01.1995 |  | L 44 H 25 S 21 nylon |
+| 31 | 27330-87206 | Rotor assy, alternator | 1 | 03.1990 - 01.1995 |  | Superseded by 27330-87210 |
+| 33 | 27791-87502 | Bearing, ball (for rotor) | 1 | 08.1992 - 01.1995 |  |  |
+| 20 | 27443-87501 | Cover, bearing | 1 | 08.1992 - 01.1995 |  |  |
+| 11 | 27060-87212 | Alternator assy | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 27310-87209 | Frame assy, drive end, alternator | 1 | 08.1992 - 01.1995 |  |  |
+| 27 | 27792-87501 | Screw, w/washer | 4 | 08.1992 - 01.1995 |  |  |
+| 30 | 27793-87501 | Bolt, stud | 2 | 08.1992 - 01.1995 |  |  |
+| 23 | 27791-87503 | Bearing, ball | 1 | 08.1992 - 01.1995 |  | Superseded by 27791-87702 |
+| 25 | 27312-87705 | Plate, retainer | 1 | 08.1992 - 01.1995 |  |  |
+| 64 | 27412-87209 | Collar, spacer (for pulley) | 1 | 08.1992 - 01.1995 |  |  |
+| 63 | 27411-87704 | Pulley, alternator | 1 | 08.1992 - 01.1995 |  |  |
+| 13 | 27314-87502 | Nut, pulley lock | 1 | 08.1992 - 01.1995 |  |  |
+| 66 | 27795-87701 | Bolt, w/washer | 2 | 08.1992 - 01.1995 |  |  |
+| 51 | 27370-87205 | Holder assy, alternator brush | 1 | 08.1992 - 01.1995 |  |  |
+| 24 | 27795-87501 | Bolt, w/washer | 3 | 08.1992 - 01.1995 |  |  |
+| 36 | 22383-87703 | Nut | 1 | 08.1992 - 01.1995 |  | DENSO M 6 |
+| 57 | 27372-87501 | Spring, alternator brush | 2 | 08.1992 - 01.1995 |  |  |
+| 68 | 27794-87502 | Screw, w/washer | 1 | 08.1992 - 01.1995 |  |  |
+| 60 | 27387-87204 | Insulator, terminal, no.2 | 1 | 08.1992 - 01.1995 |  |  |
+| 107 | 93319-14025 | Screw, w/washer | 2 | 08.1992 - 01.1995 |  | DENSO 91310-04251 |
+| 37 | 27314-87703 | Nut | 2 | 08.1992 - 01.1995 |  |  |
+| 39 | 27359-87207 | Frame assy, rectifier end | 1 | 08.1992 - 01.1995 |  |  |
+| 35 | 27039-87201 | Cover, rear end | 1 | 08.1992 - 01.1995 |  |  |
+| 53 | 27371-87501 | Brush, alternator | 2 | 08.1992 - 01.1995 |  |  |
+| 92 | 27794-87501 | Screw | 6 | 08.1992 - 01.1995 |  | Superseded by 90099-00197 |
+| 108 | 27700-87209 | Regulator assy, generator | 1 | 08.1992 - 01.1995 |  | Superseded by 27700-97502 |
+| 47 | 27357-87206 | Holder, w/rectifier, alternator (for negative and positive) | 1 | 08.1992 - 01.1995 |  |  |
+|  | 90041-79059 |  | 1 |  |  |  |
+|  | 90041-19743 |  | 1 |  |  |  |
+|  | 91651-61065 | Bolt, M10 x 65, 6T | 1 |  |  |  |
+
 <a id="fig-19-03-amayama-eur"></a>
 
 ## Fig. 19-03 Alternator (850 Five-Speed)
@@ -273,6 +392,72 @@ Applies to `(9003-9501) DMTM (OPT,カンレイチヨウ) (9006-9501) EGEN (9008-
 |  | 91611-61050 | Bolt, M10 x 50, 6T | 1 |  |  |  |
 |  | 90041-81004 |  | 1 |  |  |  |
 
+<a id="fig-19-04-amayama-jdm"></a>
+
+## Fig. 19-04 Starter (660 Five-Speed)
+
+Applies to `(9003-9501) DMTM (OPT,カンレイチヨウ) (9006-9501) EGEN (9008-9501) EAUS,EUR`.
+
+![113-1904-10](../../figures/parts/19/113-1904-10.png)
+
+![113-1904-20](../../figures/parts/19/113-1904-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 9 of the 47 rows are absent from the Asia-market catalogue's Fig. 19-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 15 | 28100-87216 | Starter assy | 1 | 03.1990 - 07.1994 |  | 0.6KW; Superseded by 28100-87222 |
+| 15 | 28100-87709 | Starter assy | 1 | 03.1990 - 07.1994 |  | 12V-0.8KW;cold-region specification for; Superseded by 28100-87222 |
+| 15 | 28100-87226 | Starter assy | 1 | 08.1994 - 01.1995 |  | 12V-0.6KW; Not in the Asia-market figure; Superseded by 28100-87227 |
+| 15 | 28100-87227 | Starter assy | 1 | 08.1994 - 01.1995 |  | 12V-0.8KW;cold-region specification for; Not in the Asia-market figure |
+| 60 | 28273-87502 | Nut (for magnet switch) | 1 | 08.1992 - 01.1995 |  |  |
+| 59 | 28150-87208 | Switch assy, magnet starter | 1 | 08.1992 - 08.1994 |  |  |
+| 59 | 28150-87704 | Switch assy, magnet starter | 1 | 08.1992 - 01.1995 |  | cold-region specification for |
+| 59 | 28150-87209 | Switch assy, magnet starter | 1 | 08.1994 - 01.1995 |  |  |
+| 102 | 90044-61638 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 102 | 90044-61649 | Clamp | 1 | 03.1990 - 01.1995 |  | cold-region specification for |
+| 61 | 28160-87204 | Armature assy, starter | 1 | 08.1992 - 01.1995 |  | cold-region specification for; Superseded by 28160-87702 |
+| 61 | 28160-87503 | Armature assy, starter | 1 | 08.1992 - 01.1995 |  |  |
+| 63 | 28274-87501 | Ring, snap | 1 | 08.1992 - 01.1995 |  |  |
+| 63 | 28274-87502 | Ring, snap | 1 | 08.1992 - 01.1995 |  | cold-region specification for |
+| 25 | 28113-87202 | Lever, starter pinion drive | 1 | 08.1992 - 01.1995 |  | cold-region specification for; Superseded by 28113-87701 |
+| 25 | 28113-87203 | Lever, starter pinion drive | 1 | 08.1992 - 01.1995 |  |  |
+| 69 | 28163-87501 | Nut or collar, pinion stop, starter | 1 | 08.1992 - 12.1994 |  | Superseded by 28142-87505 |
+| 69 | 28163-87702 | Nut or collar, pinion stop, starter | 1 | 08.1992 - 01.1995 |  | cold-region specification for |
+| 69 | 28142-87505 | Nut or collar, pinion stop, starter | 1 | 01.1995 - 01.1995 |  | Not in the Asia-market figure |
+| 11 | 28011-87208 | Clutch sub-assy, starter | 1 | 08.1992 - 01.1995 |  |  |
+| 11 | 28011-87706 | Clutch sub-assy, starter | 1 | 08.1992 - 01.1995 |  | cold-region specification for |
+| 62 | 28273-87501 | Nut (for magnet switch) | 2 | 08.1992 - 01.1995 |  |  |
+| 48 | 28275-87501 | Washer, plate-to | 1 | 08.1992 - 12.1994 |  | Not in the Asia-market figure |
+| 39 | 28130-87206 | Frame assy, starter commutator end | 1 | 08.1992 - 01.1995 |  |  |
+| 39 | 28130-87703 | Frame assy, starter commutator end | 1 | 08.1992 - 01.1995 |  | cold-region specification for |
+| 85 | 28199-87503 | Protector, starter dust | 1 | 08.1992 - 01.1995 |  |  |
+| 85 | 28199-87701 | Protector, starter dust | 1 | 08.1992 - 01.1995 |  | cold-region specification for |
+| 66 | 28131-87701 | Bearing (for armature rear) | 1 | 08.1992 - 01.1995 |  | cold-region specification for; Superseded by 28271-87503 |
+| 66 | 28271-87502 | Bearing (for armature rear) | 1 | 08.1992 - 01.1995 |  |  |
+| 30 | 28141-87501 | Insulate-terminal | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 53 | 28140-87702 | Holder assy, starter brush | 1 | 08.1992 - 01.1995 |  | W/ spring brush;cold-region specification for |
+| 53 | 28149-87501 | Holder assy, starter brush | 1 | 08.1992 - 01.1995 |  | L/ spring brush |
+| 83 | 28272-87501 | Bolt, through | 2 | 08.1992 - 01.1995 |  |  |
+| 83 | 90099-04921 | Bolt, through | 2 | 08.1992 - 01.1995 |  | DENSO 949042-2360;cold-region specification for |
+| 64 | 28271-87501 | Bearing (a-machiya front for) | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 21 | 28110-87209 | Housing assy, starter drive | 1 | 08.1992 - 01.1995 |  |  |
+| 21 | 28110-87708 | Housing assy, starter drive | 1 | 08.1992 - 01.1995 |  | cold-region specification for |
+| 55 | 28142-87504 | Brush, starter-terminal | 4 | 08.1992 - 01.1995 |  | supply for brush; Not in the Asia-market figure |
+| 33 | 28120-87208 | Yoke assy, starter | 1 | 08.1992 - 01.1995 |  | cold-region specification for; Superseded by 28120-87709 |
+| 33 | 28120-87506 | Yoke assy, starter | 1 | 08.1992 - 01.1995 |  | Superseded by 28120-87507 |
+|  | 91611-61040 | Bolt, M10 x 40, 6T |  |  |  | Not in the Asia-market figure |
+|  | 91611-61060 | Bolt, M10 x 60, 6T |  |  |  | Not in the Asia-market figure |
+|  | 90041-19442 |  | 1 |  |  | (MTM) |
+|  | 90041-79109 |  | 1 |  |  |  |
+|  | 90041-79110 |  | 1 |  |  |  |
+|  | 91611-61050 | Bolt, M10 x 50, 6T | 1 |  |  | (MTM) |
+|  | 90041-81004 |  | 1 |  |  | (MTM) |
+
 <a id="fig-19-04-amayama-eur"></a>
 
 ## Fig. 19-04 Starter (850 Five-Speed)
@@ -322,4 +507,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [19-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1901), [19-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1902), [19-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1903), [19-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1904).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [19-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1901), [19-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1902), [19-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1903), [19-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/1904).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [19-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1901), [19-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1902), [19-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1903), [19-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1904).

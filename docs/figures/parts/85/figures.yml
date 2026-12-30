@@ -1,6 +1,9 @@
 - id: 113-8501-01
   kind: figure
   file: figures/parts/85/113-8501-01.png
+- id: 113-8501-02
+  kind: figure
+  file: figures/parts/85/113-8501-02.png
 - id: 113-8502-01
   kind: figure
   file: figures/parts/85/113-8502-01.png

@@ -27,6 +27,42 @@ Applies to `(9003-9501) L2#`.
 |  | 94180-40800 | Nut, M8, 4T | 1 |  |  |  |
 |  | 90041-19450 |  | 1 |  |  |  |
 
+<a id="fig-82-01-amayama-jdm"></a>
+
+## Fig. 82-01 Battery & Battery Cable (660 Five-Speed)
+
+
+![113-8201-01](../../figures/parts/82/113-8201-01.png)
+
+![113-8201-02](../../figures/parts/82/113-8201-02.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 5 of the 18 rows are absent from the Asia-market catalogue's Fig. 82-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 38 | 90049-82040 | Fusible link | 1 | 10.1993 - 01.1995 |  | L 110,wire 2(red&grease-n);2WD without power steering |
+| 17 | 82122-87216 | Cable, battery to starter (for battery to main switch) | 1 | 06.1991 - 08.1992 |  | Not in the Asia-market figure |
+| 17 | 82122-87239 | Cable, battery to starter (for battery to main switch) | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 17 | 82122-87230 | Cable, battery to starter (for battery to main switch) | 1 | 10.1993 - 01.1995 |  | 2WD without power steering |
+| 14 | 82123-87205 | Cable, battery to ground | 1 | 03.1990 - 08.1992 |  |  |
+| 14 | 82123-87215 | Cable, battery to ground | 1 | 08.1992 - 01.1995 |  |  |
+| 11 | 28800-87233 | Battery | 1 | 03.1990 - 01.1995 |  | SHINKOBE 38B20L;cold-region specification for |
+| 11 | 28800-87234 | Battery | 1 | 03.1990 - 01.1995 |  | GS 38B20L;cold-region specification for |
+| 11 | 28800-87235 | Battery | 1 | 03.1990 - 01.1995 |  | YUASA 38B20L;cold-region specification for |
+| 11 | 28800-87237 | Battery | 1 | 03.1990 - 01.1995 |  | GS 26B17L |
+| 11 | 28800-87241 | Battery | 1 | 10.1990 - 08.1994 |  | MATSUSHITA 38B20L;cold-region specification for; Not in the Asia-market figure |
+| 11 | 28800-87238 | Battery | 1 | 08.1992 - 11.1992 |  | MATSUSHITA 26B17L |
+| 11 | 28800-87244 | Battery | 1 | 11.1992 - 08.1994 |  | MATSUSHITA 26B17L |
+| 11 | 28800-87246 | Battery | 1 | 09.1994 - 01.1995 |  | MATSUSHITA 26B17L; Not in the Asia-market figure |
+| 11 | 28800-87256 | Battery | 1 | 09.1994 - 01.1995 |  | MATSUSHITA 38B20L;cold-region specification for; Not in the Asia-market figure |
+|  | 91661-60814 | Bolt, M8 x 14, 6T |  |  |  |  |
+|  | 90041-19450 |  | 2 |  |  | Printed 2 times |
+|  | 94180-40800 | Nut, M8, 4T | 1 |  |  | Read from the drawing alone |
+
 <a id="fig-82-01-amayama-eur"></a>
 
 ## Fig. 82-01 Battery & Battery Cable (850 Five-Speed)
@@ -37,7 +73,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 12 rows are absent from the Asia-market catalogue's Fig. 82-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 12 rows are absent from the Asia-market catalogue's Fig. 82-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -129,6 +165,83 @@ Applies to `(9903-9501) L2#; (9208-9501) L2#`.
 |  | 91651-40614 | Bolt, M6 x 14, 4T | 1 | (9903-9501) L2# |  |  |
 | *A | 91651-40614 | Bolt, M6 x 14, 4T |  | (9208-9501) L2# |  |  |
 
+<a id="fig-82-02-amayama-jdm"></a>
+
+## Fig. 82-02 Wiring Harness & Clamp (660 Five-Speed)
+
+Applies to `(9903-9501) L2#; (9208-9501) L2#`.
+
+![113-8202-10](../../figures/parts/82/113-8202-10.png)
+
+![113-8202-20](../../figures/parts/82/113-8202-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 15 of the 58 rows are absent from the Asia-market catalogue's Fig. 82-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 67 | 82991-87206 | Protector, wiring harness | 4 | 03.1990 - 09.1993 |  |  |
+| 67 | 82991-87206 | Protector, wiring harness | 2 | 09.1993 - 01.1995 |  |  |
+| 207 | 82184-87209 | Wire, back door, no.1 | 1 | 08.1990 - 08.1992 |  | rear wiper-& washer with; Superseded by 82184-87224 |
+| 207 | 82184-87218 | Wire, back door, no.1 | 1 | 04.1991 - 01.1995 |  | Superseded by 82184-87212 |
+| 207 | 82184-87223 | Wire, back door, no.1 | 1 | 08.1992 - 01.1995 |  | rear wiper-& washer with; Superseded by 82184-87224 |
+| 207 | 82184-87212 | Wire, back door, no.1 | 1 | 11.1992 - 01.1995 |  | with defogger,without wiper;limited edition car pit limited(D1) |
+| 207 | 82184-87224 | Wire, back door, no.1 | 1 | 11.1992 - 01.1995 |  | with defogger,with wiper;limited edition car pit limited(D1) |
+| 207 | 82184-87212 | Wire, back door, no.1 | 1 | 10.1993 - 01.1995 |  | with defogger,without wiper;mirapico(F1),PICO-EX |
+| 207 | 82184-87224 | Wire, back door, no.1 | 1 | 10.1993 - 01.1995 |  | with defogger,with wiper;mirapico(F1),PICO-EX |
+| 91 | 82711-87210 | Clamp, no.11 | 2 | 03.1990 - 01.1995 |  |  |
+| 84 | 90044-64119 | Clamp, no.4 | 2 | 03.1990 - 01.1995 |  | blue- L 73 S 10 |
+| 194 | 82187-87204 | Wire, rear window, no.2 | 1 | 10.1991 - 01.1995 |  | L 125 deflector-a-switch; Superseded by 82187-87208 |
+| 83 | 90044-64120 | Clamp, no.3 | 1 | 11.1992 - 01.1995 |  | white L 103 S 10;limited edition car pit limited(D1) |
+| 83 | 90044-64120 | Clamp, no.3 | 1 | 10.1993 - 01.1995 |  | white L 103 S 10;mirapico(F1),PICO-EX |
+| 290 | 82561-87201 |  | 1 | 08.1992 - 12.1993 |  | component for sedan; Not in the Asia-market figure |
+| 290 | 82561-87202 |  | 1 | 12.1993 - 01.1995 |  | component for sedan; Not in the Asia-market figure |
+| 290 | 82561-87202 |  | 1 | 04.1994 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 271 | 45818-87205 | Bracket, connector | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 227 | 82171-87207 | Wire, roof | 1 | 08.1992 - 07.1993 |  |  |
+| 227 | 82171-87214 | Wire, roof | 1 | 08.1993 - 01.1995 |  |  |
+| 81 | 90044-61617 | Clamp, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 170 | 82153-87203 | Wiring sub-assy, rear door, rh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 82153-87204 |
+| 334 | 82231-87204 | Wire, brake lamp | 1 | 11.1992 - 01.1995 |  | limited edition car pit limited(D1) |
+| 334 | 82231-87204 | Wire, brake lamp | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
+| 193 | 82186-87203 | Wire, rear window, no.1 | 1 | 08.1992 - 01.1995 |  | L 410 deflector-back door |
+| 202 | 82137-87273 | Wire, cowl | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 82137-87277 |
+| 202 | 82137-87203 | Wire, cowl | 1 | 10.1993 - 01.1995 |  | 2WD without power steering; Not in the Asia-market figure |
+| 202 | 82137-87275 | Wire, cowl | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 82137-87277 |
+| 205 | 82161-87L40 | Wire, floor | 1 | 08.1992 - 07.1993 |  | Not in the Asia-market figure; Superseded by 82161-87L39 |
+| 205 | 82161-87L70 | Wire, floor | 1 | 08.1993 - 01.1994 |  | Not in the Asia-market figure; Superseded by 82161-87L69 |
+| 205 | 82164-87210 | Wire, floor | 1 | 01.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 226 | 82141-87B48 | Wire, instrument panel | 1 | 08.1992 - 01.1995 |  |  |
+| 226 | 82141-87B49 | Wire, instrument panel | 1 | 11.1992 - 01.1993 |  | limited edition car pit limited(D1); Superseded by 82141-87B54 |
+| 226 | 82141-87B54 | Wire, instrument panel | 1 | 01.1993 - 01.1995 |  | limited edition car pit limited(D1) |
+| 226 | 82141-87B54 | Wire, instrument panel | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
+| 19 | 90049-82054 | Fusible link | 1 | 08.1992 - 01.1995 |  |  |
+| 191 | 82154-87203 | Wiring sub-assy, rear door, lh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 82154-87204 |
+| 190 | 82152-87237 | Wiring sub-assy, front door, lh | 1 | 11.1992 - 01.1995 |  | limited edition car pit limited(D1) |
+| 190 | 82152-87238 | Wiring sub-assy, front door, lh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 95 | 82711-87214 | Clamp, no.12 | 2 | 03.1990 - 01.1995 |  |  |
+| 197 | 82121-87B06 | Wire, engine | 1 | 08.1992 - 01.1995 |  |  |
+| 189 | 82151-87242 | Wiring sub-assy, front door, rh | 1 | 11.1992 - 01.1995 |  | limited edition car pit limited(D1) |
+| 189 | 82151-87244 | Wiring sub-assy, front door, rh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure; Superseded by 82151-87250 |
+| 100 | 90044-80364 | Grommet | 1 | 03.1990 - 01.1995 |  | OD 20 ID 5 slit |
+| 265 | 90048-71220 | Plug, hole | 2 | 08.1992 - 01.1995 |  | black L 41 |
+| 215 | 82133-87210 | Wire, cowl, no.3 | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 97 | 90044-64117 | Clamp, no.14 | 1 | 05.1991 - 01.1995 |  |  |
+| 94 | 90048-71113 | Plug, hole, no.5 | 2 | 08.1992 - 01.1995 |  | OD 39,T 5.4 black |
+|  | 91651-60614 | Bolt (for rear differential breather plug oil deflector), M6 x 14, 6T | 1 | (9903-9501) L2# |  |  |
+|  | 90041-19450 |  | 3 | (9903-9501) L2# |  | (9208- ); Printed 3 times |
+|  | 90041-19223 |  |  | (9903-9501) L2# |  | EARTH BOLT(PILLAR) |
+|  | 91651-40612 | Bolt, M6 x 12, 4T | 1 | (9903-9501) L2# |  | ( -9208) |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 1 | (9903-9501) L2# |  | (9208- ) |
+|  | 90041-19748 |  | 5 | (9903-9501) L2# |  | Printed 4 times |
+|  | 90041-19779 |  | 1 | (9903-9501) L2# |  | ( -9208) |
+|  | 90041-19452 |  | 1 | (9903-9501) L2# |  |  |
+|  | 91651-40614 | Bolt, M6 x 14, 4T | 1 | (9903-9501) L2# |  |  |
+| *A | 91651-40614 | Bolt, M6 x 14, 4T |  | (9208-9501) L2# |  |  |
+
 <a id="fig-82-02-amayama-eur"></a>
 
 ## Fig. 82-02 Wiring Harness & Clamp (850 Five-Speed)
@@ -141,7 +254,7 @@ Applies to `(9903-9501) L2#; (9208-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 38 rows are absent from the Asia-market catalogue's Fig. 82-02 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 38 rows are absent from the Asia-market catalogue's Fig. 82-02 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -189,4 +302,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [82-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8201), [82-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8202).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [82-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8201), [82-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8202).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [82-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8201), [82-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8202).

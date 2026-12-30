@@ -33,6 +33,38 @@ Applies to `(9003-9501) 2WD··2WS`.
 |  | 90041-19719 |  | 2 |  |  |  |
 |  | 91651-61025 | Bolt, M10 x 25, 6T | 1 |  |  |  |
 
+<a id="fig-51-01-amayama-jdm"></a>
+
+## Fig. 51-01 Frame (660 Five-Speed)
+
+Applies to `(9003-9501)2WD..2WS`.
+
+![113-5101-11](../../figures/parts/51/113-5101-11.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 31 | 12327-87201 | Stay, engine mouting, rear rh | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 57105-87201 | Spacer | 4 | 03.1990 - 01.1995 |  |  |
+| 11 | 51001-87211 | Frame assy | 1 | 03.1990 - 01.1995 |  |  |
+| 20 | 52211-87207 | Cushion, front frame, upper | 2 | 03.1990 - 08.1994 |  | front ikeda production vehicle; Superseded by 52211-87208 |
+| 20 | 52211-87208 | Cushion, front frame, upper | 4 | 03.1990 - 01.1995 |  | ikeda rear(2) cigar front,rear(4) |
+| 23 | 52212-87204 | Cushion, front frame, lower | 4 | 03.1990 - 01.1995 |  | ID 15,OD 45,H 26 |
+| 28 | 51204-87203 | Member sub-assy, engine mounting center | 1 | 08.1992 - 01.1995 |  |  |
+|  | 90041-16303 |  | 2 |  |  |  |
+|  | 91651-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
+|  | 90041-70293 |  | 2 |  |  |  |
+|  | 90041-19719 |  | 2 |  |  |  |
+|  | 91651-61025 | Bolt, M10 x 25, 6T |  |  |  |  |
+| *1 | 90041-05136 |  | 6 |  |  | (9003-9106) (M12,L=90) |
+| *1 | 90041-05154 |  | 6 |  |  | (9106- ) (M12,L=87) |
+| *2 | 90042-01631 |  | 8 |  |  |  |
+
 <a id="fig-51-01-amayama-eur"></a>
 
 ## Fig. 51-01 Frame (850 Five-Speed)
@@ -77,6 +109,24 @@ Applies to `(9003-9501) L2#··(-RV4)`.
 |---|---|---|---|---|---|---|
 | 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 03.1990 - 01.1995 |  |  |
 
+<a id="fig-51-04-amayama-jdm"></a>
+
+## Fig. 51-04 Spare Wheel Carrier (660 Five-Speed)
+
+Applies to `(9003-9501) L2#··(-RV4)`.
+
+![113-5104-01](../../figures/parts/51/113-5104-01.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 03.1990 - 01.1995 |  | length under head:L 60 thread length:L 40 M8X1.25 |
+
 <a id="fig-51-04-amayama-eur"></a>
 
 ## Fig. 51-04 Spare Wheel Carrier (850 Five-Speed)
@@ -98,4 +148,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [51-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5101), [51-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5104).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [51-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5101), [51-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/5104).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [51-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5101), [51-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5104).

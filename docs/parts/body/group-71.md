@@ -67,6 +67,85 @@ Applies to `(9003-9501) ⒹJ,GRAN,MO EC,GEN,AUS`.
 | *C | 90041-19729 |  | 2 |  |  |  |
 | *D | 91612-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
 
+<a id="fig-71-01-amayama-jdm"></a>
+
+## Fig. 71-01 Front Seat (660 Five-Speed)
+
+Applies to `(9003-9501) ⒹJ,GRAN,MO EC,GEN,AUS`.
+
+![113-7101-10](../../figures/parts/71/113-7101-10.png)
+
+![113-7101-30](../../figures/parts/71/113-7101-30.png)
+
+![113-7101-40](../../figures/parts/71/113-7101-40.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 39 of the 58 rows are absent from the Asia-market catalogue's Fig. 71-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 35 | 71430-87L03-130 | Back assy, front seat, rh | 1 | 08.1992 - 07.1993 |  | gray-(GS25,LS55,LS65); Not in the Asia-market figure |
+| 35 | 71430-87L23-030 | Back assy, front seat, rh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 35 | 71430-87L31-030 | Back assy, front seat, rh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 35 | 71430-87L42-030 | Back assy, front seat, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 17 | 71061-87L06-130 | Cover, front seat back, rh | 1 | 08.1992 - 07.1993 |  | gray-(GS25,LS55,LS65); Not in the Asia-market figure |
+| 17 | 71061-87L23-030 | Cover, front seat back, rh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 17 | 71061-87L31-030 | Cover, front seat back, rh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 17 | 71061-87L41-030 | Cover, front seat back, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 41 | 71812-87201 | Ring, hog, small | 33 | 03.1990 - 01.1995 |  | copper plating |
+| 56 | 72510-87240 | Adjuster assy, reclining seat back, rh | 1 | 05.1991 - 01.1995 |  |  |
+| 38 | 71440-87L18-030 | Back assy, front seat, lh | 1 | 08.1992 - 07.1993 |  | gray- (GS25,LS55,LS65); Not in the Asia-market figure |
+| 38 | 71440-87L66-030 | Back assy, front seat, lh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 38 | 71440-87L74-030 | Back assy, front seat, lh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 38 | 71440-87L76-030 | Back assy, front seat, lh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 59 | 72525-87208-130 | Handle, reclining adjust, rh | 1 | 08.1992 - 07.1993 |  | gray- (RS20); Not in the Asia-market figure |
+| 59 | 72525-87208-010 | Handle, reclining adjust, rh | 1 | 08.1993 - 01.1995 |  | black (R263); Not in the Asia-market figure; Superseded by 72525-87208-130 |
+| 90 | 71811-87201-130 | Shield, front seat cushion, rh | 1 | 08.1992 - 07.1993 |  | gray- (RS20); Not in the Asia-market figure; Superseded by 71811-87201-010 |
+| 90 | 71811-87201-010 | Shield, front seat cushion, rh | 1 | 08.1993 - 01.1995 |  | black (R263); Not in the Asia-market figure |
+| 20 | 71062-87275-030 | Cover, front seat back, lh | 1 | 08.1992 - 07.1993 |  | gray- (GS25,LS55,LS65); Not in the Asia-market figure |
+| 20 | 71061-87L23-030 | Cover, front seat back, rh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 20 | 71061-87L31-030 | Cover, front seat back, rh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 20 | 71061-87L41-030 | Cover, front seat back, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 86 | 90043-86095 | Bush | 2 | 03.1990 - 01.1995 |  |  |
+| 87 | 90045-23035 | Ring, e | 2 | 03.1990 - 01.1995 |  |  |
+| 15 | 71831-87202 | Cover, front seat hinge, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 16 | 71832-87202 | Cover, front seat hinge, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 71063-87271-130 | Cover, front seat cushion, rh | 1 | 08.1992 - 07.1993 |  | gray-(GS25,LS55,LS65); Not in the Asia-market figure |
+| 11 | 71063-87B19-030 | Cover, front seat cushion, rh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 11 | 71063-87B26-030 | Cover, front seat cushion, rh | 2 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 11 | 71063-87B39-030 | Cover, front seat cushion, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 65 | 72520-87252 | Adjuster assy, reclining seat back, lh | 1 | 05.1991 - 01.1995 |  |  |
+| 29 | 71510-87B26-130 | Cushion assy, front seat, rh | 1 | 08.1992 - 07.1993 |  | gray-(GS25,LS55,LS65); Not in the Asia-market figure |
+| 29 | 71510-87B52-030 | Cushion assy, front seat, rh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 29 | 71510-87B62-030 | Cushion assy, front seat, rh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 29 | 71510-87B76-030 | Cushion assy, front seat, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 91 | 71812-87203-130 | Shield, front seat cushion, lh | 1 | 08.1992 - 07.1993 |  | gray- (RS20); Not in the Asia-market figure; Superseded by 71812-87203-010 |
+| 91 | 71812-87203-010 | Shield, front seat cushion, lh | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 14 | 71063-87271-130 | Cover, front seat cushion, rh | 1 | 08.1992 - 07.1993 |  | gray-(GS25,LS55,LS65); Not in the Asia-market figure |
+| 14 | 71063-87B19-030 | Cover, front seat cushion, rh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 14 | 71063-87B26-030 | Cover, front seat cushion, rh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 14 | 71063-87B39-030 | Cover, front seat cushion, rh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 62 | 72526-87204-130 | Handle, reclining adjust, lh | 1 | 08.1992 - 07.1993 |  | gray- (RS20); Not in the Asia-market figure; Superseded by 72526-87204-010 |
+| 62 | 72526-87204-010 | Handle, reclining adjust, lh | 1 | 08.1993 - 01.1995 |  | black (R263); Not in the Asia-market figure |
+| 32 | 71520-87B68-130 | Cushion assy, front seat, lh | 1 | 08.1992 - 07.1993 |  | gray-(GS25,LS55,LS65); Not in the Asia-market figure |
+| 32 | 71520-87L07-030 | Cushion assy, front seat, lh | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 32 | 71520-87L15-030 | Cushion assy, front seat, lh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) (F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 32 | 71520-87L27-030 | Cushion assy, front seat, lh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+|  | 90041-19591 |  | 6 |  |  | Printed 3 times |
+|  | 93269-54006 | Screw | 3 |  |  | Printed 3 times |
+|  | 90041-19729 |  | 2 |  |  | Printed 2 times |
+|  | 91612-60616 | Bolt, M6 x 16, 6T | 6 |  |  | Printed 3 times |
+| *A | 90041-19591 |  | 2 |  |  |  |
+| *B | 90041-19729 |  | 1 |  |  |  |
+| *C | 91612-60616 | Bolt, M6 x 16, 6T | 2 |  |  |  |
+| *E | 93269-54006 | Screw | 1 |  |  |  |
+| *B | 93269-54006 | Screw | 2 |  |  |  |
+| *C | 90041-19729 |  | 2 |  |  |  |
+| *D | 91612-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
+
 <a id="fig-71-01-amayama-eur"></a>
 
 ## Fig. 71-01 Front Seat (850 Five-Speed)
@@ -77,7 +156,7 @@ Applies to `(9003-9501) ⒹJ,GRAN,MO EC,GEN,AUS`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 6 of the 38 rows are absent from the Asia-market catalogue's Fig. 71-01 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 6 of the 38 rows are absent from the Asia-market catalogue's Fig. 71-01 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -171,6 +250,54 @@ Applies to `(9003-9501) SED`.
 |  | 91656-60820 | Bolt, M8 x 20, 6T | 4 |  |  | BENCH TYPE; SEPARATE TYPE; Printed 3 times |
 |  | 90041-19729 |  | 4 |  |  | BENCH TYPE; SEPARATE TYPE; Printed 2 times |
 
+<a id="fig-71-02-amayama-jdm"></a>
+
+## Fig. 71-02 Rear Seat (660 Five-Speed)
+
+Applies to `(9003-9501) SED`.
+
+![113-7102-30](../../figures/parts/71/113-7102-30.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 19 of the 31 rows are absent from the Asia-market catalogue's Fig. 71-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 31 | 71580-87275-130 | Back assy, rear seat (for bench type) | 1 | 08.1992 - 07.1993 |  | gray- (GS25,LS55,LS65); Not in the Asia-market figure |
+| 31 | 71580-87B43-030 | Back assy, rear seat (for bench type) | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 31 | 71580-87B57-030 | Back assy, rear seat (for bench type) | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 31 | 71580-87B63-030 | Back assy, rear seat (for bench type) | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 12 | 71083-87L06-030 | Cover, rear seat back (for bench type) | 1 | 07.1991 - 08.1992 |  | gray-(S-FAB)(GS25,LS55,LS55); Not in the Asia-market figure; Superseded by 71083-87L06-130 |
+| 12 | 71083-87L06-130 | Cover, rear seat back (for bench type) | 1 | 08.1992 - 07.1993 |  | gray- (GS25,LS55,LS65); Not in the Asia-market figure |
+| 12 | 71083-87L52-030 | Cover, rear seat back (for bench type) | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 12 | 71083-87L66-030 | Cover, rear seat back (for bench type) | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 12 | 71083-87L80-030 | Cover, rear seat back (for bench type) | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 44 | 71812-87201 | Ring, hog, small | 33 | 03.1990 - 01.1995 |  | copper plating |
+| 112 | 72630-87212-130 | Lock assy, rear seat back, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20); Not in the Asia-market figure |
+| 112 | 72630-87212-010 | Lock assy, rear seat back, rh | 1 | 08.1993 - 01.1995 |  | black (R263); Superseded by 72630-87212-130 |
+| 63 | 72641-87205 | Pin, rear seat back lock | 2 | 03.1990 - 01.1995 |  |  |
+| 113 | 72640-87209-130 | Lock assy, rear seat back, lh | 1 | 08.1992 - 07.1993 |  | Not in the Asia-market figure |
+| 113 | 72640-87209-010 | Lock assy, rear seat back, lh | 1 | 08.1993 - 01.1995 |  | black (R263); Superseded by 72640-87209-130 |
+| 11 | 71065-87L20-130 | Cover, rear seat cushion (for bench type) | 1 | 08.1992 - 07.1993 |  | gray- (GS25,LS55,LS65); Not in the Asia-market figure |
+| 11 | 71065-87L78-030 | Cover, rear seat cushion (for bench type) | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 11 | 71085-87238-030 | Cover, rear seat cushion (for bench type) | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) PICO(F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 11 | 71058-87242-030 | Cover, rear seat cushion (for bench type) | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 147 | 73949-87502 | Cap | 2 | 03.1990 - 04.1993 |  | OD 17, H 7.7 |
+| 30 | 71450-87B69-130 | Cushion assy, rear seat (for bench type) | 1 | 08.1992 - 07.1993 |  | gray- (GS25,LS55,LS65); Not in the Asia-market figure |
+| 30 | 71450-87L10-030 | Cushion assy, rear seat (for bench type) | 1 | 08.1993 - 01.1995 |  | gray-(HS08,LN11,LN11); Not in the Asia-market figure |
+| 30 | 71450-87L24-030 | Cushion assy, rear seat (for bench type) | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11);mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| 30 | 71450-87L30-030 | Cushion assy, rear seat (for bench type) | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
+| *A | 94531-00800 | Washer | 2 |  |  | BENCH TYPE; SEPARATE TYPE; Printed 2 times |
+| *B | 90041-19717 |  | 6 |  |  | BENCH TYPE; SEPARATE TYPE; Printed 2 times |
+| *C | 90041-19730 |  | 4 |  |  | BENCH TYPE |
+| *D | 94543-01000 |  | 2 |  |  | BENCH TYPE |
+| *E | 94185-60800 | Nut, lock(for parking lock lever), M8, 6T | 2 |  |  | BENCH TYPE |
+|  | 91656-60820 | Bolt, M8 x 20, 6T | 4 |  |  | BENCH TYPE; SEPARATE TYPE; Printed 3 times |
+|  | 90041-19729 |  | 4 |  |  | BENCH TYPE; SEPARATE TYPE; Printed 2 times |
+
 <a id="fig-71-02-amayama-eur"></a>
 
 ## Fig. 71-02 Rear Seat (850 Five-Speed)
@@ -239,6 +366,27 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-19729 |  | 4 |  |  | Printed 4 times |
 |  | 91611-60620 | Screw or bolt (for valve rocker shaft lock), M6 x 20, 6T | 4 |  |  | Printed 2 times |
 
+<a id="fig-71-03-amayama-jdm"></a>
+
+## Fig. 71-03 Seat Track (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-7103-10](../../figures/parts/71/113-7103-10.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 26 | 72140-87248 | Track assy, lh seat, inner | 1 | 08.1992 - 01.1995 |  |  |
+| 23 | 72130-87249 | Track assy, rh seat, inner | 1 | 08.1992 - 01.1995 |  |  |
+|  | 90041-19729 |  | 4 |  |  | Printed 4 times |
+|  | 91611-60620 | Screw or bolt (for valve rocker shaft lock), M6 x 20, 6T | 4 |  |  | Printed 2 times |
+
 <a id="fig-71-03-amayama-eur"></a>
 
 ## Fig. 71-03 Seat Track (850 Five-Speed)
@@ -249,7 +397,7 @@ Applies to `(9003-9501) L2#`.
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 6 rows are absent from the Asia-market catalogue's Fig. 71-03 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 6 rows are absent from the Asia-market catalogue's Fig. 71-03 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -294,6 +442,41 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 90041-68080 |  | 1 |  |  | 5D,ELR |
 | *A | 90041-68080 |  | 1 |  |  |  |
 
+<a id="fig-71-04-amayama-jdm"></a>
+
+## Fig. 71-04 Seat Belt (660 Five-Speed)
+
+
+![113-7104-10](../../figures/parts/71/113-7104-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 4 of the 19 rows are absent from the Asia-market catalogue's Fig. 71-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 29 | 73210-87B28-030 | Belt assy, front seat outer, rh | 1 | 08.1992 - 04.1993 |  | gray-(GS62,RS20) |
+| 29 | 73210-87B30-030 | Belt assy, front seat outer, rh | 1 | 05.1993 - 07.1993 |  | gray-(GS62,RS20) |
+| 29 | 73210-87B30-010 | Belt assy, front seat outer, rh | 1 | 08.1993 - 01.1995 |  | black(F202,R263) |
+| 35 | 73220-87B13-030 | Belt assy, front seat outer, lh | 1 | 08.1992 - 04.1993 |  | gray-(GS62,RS20) |
+| 35 | 73220-87B14-030 | Belt assy, front seat outer, lh | 1 | 05.1993 - 07.1993 |  | gray-(GS62,RS20) |
+| 35 | 73220-87B14-010 | Belt assy, front seat outer, lh | 1 | 08.1993 - 01.1995 |  | black(F202,R263) |
+| 38 | 73230-87224-030 | Belt assy, front seat inner, rh | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 38 | 73230-87224-010 | Belt assy, front seat inner, rh | 1 | 08.1993 - 01.1995 |  | black(R263) |
+| 41 | 73240-87210-130 | Belt assy, front seat inner, lh | 1 | 08.1992 - 07.1993 |  | gray-(RS20) |
+| 41 | 73240-87210-010 | Belt assy, front seat inner, lh | 1 | 08.1993 - 01.1995 |  | black (R263) |
+| 48 | 73360-87208-010 | Belt assy, rear seat outer, rh | 1 | 03.1994 - 01.1995 |  | black(F202,R263); Not in the Asia-market figure |
+| 49 | 73370-87208-010 | Belt assy, rear seat outer, lh | 1 | 03.1994 - 01.1995 |  | black(F202,R263); Not in the Asia-market figure |
+| 47 | 73330-87225-130 | Belt assy, rear seat lap type, rh | 1 | 08.1992 - 07.1993 |  | gray-(GS62,RS20) |
+| 47 | 73330-87225-010 | Belt assy, rear seat lap type, rh | 1 | 08.1993 - 03.1994 |  | black (F202,R263) |
+| 50 | 73330-87225-130 | Belt assy, rear seat lap type, rh | 1 | 08.1992 - 07.1993 |  | gray-(GS62,RS20) |
+| 50 | 73330-87225-010 | Belt assy, rear seat lap type, rh | 1 | 08.1993 - 03.1994 |  | black (F202,R263) |
+| 85 | 90044-67337 | Clip | 2 | 03.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 54 | 73380-87204-010 | Belt assy, rear seat, inner | 2 | 03.1994 - 01.1995 |  | black(F202,R263); Not in the Asia-market figure |
+|  | 90041-68080 |  | 3 |  |  | Printed 3 times |
+
 <a id="fig-71-04-amayama-eur"></a>
 
 ## Fig. 71-04 Seat Belt (850 Five-Speed)
@@ -303,7 +486,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 
 :::warning[Possible non-Malaysian parts]
 
-Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 15 of the 21 rows are absent from the Asia-market catalogue's Fig. 71-04 and may be European specification. The Notes column marks them.
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 15 of the 21 rows are absent from the Asia-market catalogue's Fig. 71-04 and may be specific to the Europe market. The Notes column marks them.
 
 :::
 
@@ -334,4 +517,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [71-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7101), [71-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7102), [71-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7103), [71-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7104).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [71-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7101), [71-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7102), [71-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7103), [71-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/body/7104).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [71-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7101), [71-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7102), [71-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7103), [71-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/7104).

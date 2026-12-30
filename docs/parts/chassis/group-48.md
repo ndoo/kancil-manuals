@@ -33,6 +33,39 @@ Applies to `(9003-9501) L2#`.
 |  | 94512-01000 | Washer, spring | 1 |  |  |  |
 |  | 90041-01525 | Bolt | 1 |  |  |  |
 
+<a id="fig-48-02-amayama-jdm"></a>
+
+## Fig. 48-02 Front Axle Arm (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-4802-10](../../figures/parts/48/113-4802-10.png)
+
+:::info
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 43211-87218 | Knuckle, steering, rh | 1 | 08.1992 - 01.1995 |  | 12extension |
+| 14 | 43212-87209 | Knuckle, steering, lh | 1 | 08.1992 - 01.1995 |  | 12extension |
+| 72 | 90043-11134 | Seal, type t oil, inner | 2 | 03.1990 - 01.1995 |  | OD 63,ID 43.5, T 13.5 |
+| 20 | 90043-63057 | Bearing | 4 | 03.1990 - 01.1995 |  | \NTN(ID 25 0D 62 S 17); Superseded by 90043-63087 |
+| 20 | 90043-63194 | Bearing | 4 | 03.1990 - 01.1995 |  | \KOYO(ID 25 OD 62 S 17) |
+| 21 | 90043-89055 | Collar | 2 | 03.1990 - 01.1995 |  |  |
+| 19 | 90043-11188 | Seal, type t oil | 2 | 03.1990 - 01.1995 |  |  |
+| 35 | 43345-87507 | Cover, lower ball joint dust | 2 | 03.1990 - 01.1995 |  |  |
+| 89 | 48068-87208 | Arm sub-assy, suspension lower w/bush | 2 | 03.1990 - 01.1995 |  |  |
+| 57 | 48654-87203 | Bush, lower arm | 2 | 03.1990 - 01.1995 |  | ID 10 OD 30.5 L 40 |
+|  | 90041-01531 |  | 1 |  |  |  |
+|  | 94512-01200 | Washer | 1 |  |  |  |
+|  | 94115-71200 | Nut, M12, 7T | 1 |  |  |  |
+|  | 90041-70250 | Nut | 1 |  |  |  |
+|  | 94512-01000 | Washer, spring | 1 |  |  |  |
+|  | 90041-01525 | Bolt | 1 |  |  |  |
+
 <a id="fig-48-02-amayama-eur"></a>
 
 ## Fig. 48-02 Front Axle Arm (850 Five-Speed)
@@ -101,6 +134,42 @@ Applies to `(9003-9501) L2#`.
 | 81 | 48811-87220 | Bar, stabilizer | 1 | 08.1992 - 08.1994 |  |  |
 | 87 | 48824-87203 | Bracket, stabilizer (for front) | 2 | 03.1990 - 01.1995 |  |  |
 | 131 | 90049-32003 | Cushion, stabilizer | 2 | 03.1990 - 01.1995 |  |  |
+|  | 94187-11200 | Nut | 1 |  |  |  |
+|  | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
+|  | 90041-01471 |  | 2 |  |  |  |
+|  | 90041-70293 |  | 2 |  |  |  |
+|  | 94184-01200 | Nut | 2 |  |  | Printed 2 times |
+|  | 90041-01526 | Bolt | 4 |  |  | Printed 2 times |
+
+<a id="fig-48-03-amayama-jdm"></a>
+
+## Fig. 48-03 Front Spring & Shock Absorber (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-4803-10](../../figures/parts/48/113-4803-10.png)
+
+![113-4803-20](../../figures/parts/48/113-4803-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 5 of the 17 rows are absent from the Asia-market catalogue's Fig. 48-03 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 80 | 48684-87202 | Cover, bearing dust | 2 | 08.1992 - 01.1995 |  | OD 42 H 19 |
+| 77 | 48609-87206 | Support assy, front suspension | 2 | 08.1992 - 01.1995 |  | Superseded by 48609-97202 |
+| 132 | 90043-69023 | Bearing | 1 | 08.1992 - 01.1995 |  | OD 37.6,ID 18, T 6.5 |
+| 43 | 48470-87202 | Seat, front spring upper | 2 | 08.1992 - 01.1995 |  |  |
+| 32 | 48331-87203 | Bumper, front spring | 2 | 08.1992 - 01.1995 |  | Superseded by 48331-87204 |
+| 19 | 48131-87224 | Spring, front | 2 | 08.1992 - 08.1993 |  | shiga plant manufactured by; Superseded by 48131-87238 |
+| 19 | 48131-87238 | Spring, front | 2 | 08.1992 - 01.1995 |  | ikeda plant manufactured by; Not in the Asia-market figure |
+| 50 | 48510-87B67 | Absorber assy, front shock, rh | 1 | 08.1992 - 01.1995 |  | kyb; Not in the Asia-market figure; Superseded by 48510-87B74 |
+| 50 | 48510-87B68 | Absorber assy, front shock, rh | 1 | 08.1992 - 01.1995 |  | showa; Not in the Asia-market figure |
+| 98 | 48520-87B67 | Absorber assy, front shock, lh | 1 | 08.1992 - 01.1995 |  | kyb; Not in the Asia-market figure; Superseded by 48520-87B74 |
+| 98 | 48520-87B68 | Absorber assy, front shock, lh | 1 | 08.1992 - 01.1995 |  | showa; Not in the Asia-market figure |
 |  | 94187-11200 | Nut | 1 |  |  |  |
 |  | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
 |  | 90041-01471 |  | 2 |  |  |  |
@@ -190,6 +259,59 @@ Applies to `(9003-9501) 2WD··2WS`.
 |  | 90042-01510 |  | 1 |  |  |  |
 |  | 90041-71061 | Nut | 1 |  |  |  |
 
+<a id="fig-48-04-amayama-jdm"></a>
+
+## Fig. 48-04 Rear Spring & Shock Absorber (660 Five-Speed)
+
+Applies to `(9003-9501) 2WD··2WS`.
+
+![113-4804-10](../../figures/parts/48/113-4804-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 7 of the 36 rows are absent from the Asia-market catalogue's Fig. 48-04 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 111 | 48481-87203 | Seat, rear spring, upper | 2 | 08.1992 - 01.1995 |  |  |
+| 32 | 48231-87245 | Spring, coil, rear | 2 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 113 | 48725-87205 | Bush | 2 | 03.1990 - 01.1995 |  |  |
+| 68 | 48531-87257 | Absorber, shock rear | 2 | 08.1992 - 01.1995 |  | tokico; Not in the Asia-market figure |
+| 41 | 48341-87212 | Bumper, rear spring | 2 | 02.1992 - 01.1995 |  |  |
+| 160 | 48409-87201 | Cam sub-assy, toe adjust | 2 | 03.1990 - 08.1994 |  |  |
+| 160 | 48409-87203 | Cam sub-assy, toe adjust | 2 | 08.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 161 | 48452-87201 | Plate, toe adjust | 2 | 03.1990 - 08.1994 |  |  |
+| 161 | 48452-87202 | Plate, toe adjust | 2 | 08.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 15 | 42901-87210 | Arm sub-assy, trailing rh | 1 | 02.1992 - 08.1994 |  | Superseded by 42901-87211 |
+| 15 | 42901-87211 | Arm sub-assy, trailing rh | 1 | 08.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 16 | 42902-87210 | Arm sub-assy, trailing lh | 1 | 02.1992 - 08.1994 |  | Superseded by 42902-87211 |
+| 16 | 42902-87211 | Arm sub-assy, trailing lh | 1 | 08.1994 - 01.1995 |  | Not in the Asia-market figure |
+| 33 | 48482-87203 | Seat, rear spring | 2 | 03.1990 - 01.1995 |  |  |
+| 12 | 42184-87201 | Bolt (for backing plate to rear axle housing setting) | 8 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
+| 17 | 42909-87204 | Bolt sub-assy, trailing arm set | 2 | 03.1990 - 01.1995 |  |  |
+| 79 | 48649-87205 | Bush, lower arm | 2 | 03.1990 - 01.1995 |  |  |
+| 89 | 90043-63012 | Bearing (for inner retainer) | 2 | 03.1990 - 01.1995 |  | NSK:OD 52,ID 20,S 15 |
+| 90 | 42424-87206 | Retainer, rear axle bearing, outer | 2 | 03.1990 - 01.1995 |  | OD 27.5 ID 17.5 L 31.7 |
+| 87 | 90049-12043 | Bolt, hub | 8 | 08.1992 - 01.1995 |  | M 12,P 1.5,L 37; Superseded by 90049-12044 |
+| 91 | 90043-63010 | Bearing (for outer retainer) | 2 | 03.1990 - 01.1995 |  | Superseded by 90043-63256 |
+| 86 | 42403-87217 | Drum, brake, rear | 2 | 08.1992 - 02.1994 |  | Superseded by 42403-87222 |
+| 86 | 42403-87222 | Drum, brake, rear | 2 | 03.1994 - 01.1995 |  |  |
+| 92 | 42441-87202 | Cap, rear hub grease | 2 | 03.1990 - 01.1995 |  |  |
+| *A | 90041-79259 |  | 2 |  |  |  |
+| *B | 94512-01000 | Washer, spring | 2 |  |  |  |
+| *C | 94611-11200 | Washer | 1 |  |  |  |
+| *D | 90041-01520 |  | 2 |  |  |  |
+| *E | 90042-52015 | Pin | 1 |  |  |  |
+|  | 94512-01200 | Washer | 2 |  |  | Printed 2 times |
+|  | 94115-51200 | Nut, M12, 5T | 1 |  |  |  |
+|  | 91611-60814 | Bolt, M8 x 14, 6T | 1 |  |  |  |
+|  | 90041-79052 | Nut | 1 |  |  |  |
+|  | 90042-01630 |  | 1 |  |  |  |
+|  | 90042-01510 |  | 1 |  |  |  |
+|  | 90041-71061 | Nut | 1 |  |  |  |
+
 <a id="fig-48-04-amayama-eur"></a>
 
 ## Fig. 48-04 Rear Spring & Shock Absorber (850 Five-Speed)
@@ -241,4 +363,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [48-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4802), [48-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4803), [48-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4804).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [48-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4802), [48-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4803), [48-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4804).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [48-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4802), [48-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4803), [48-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4804).

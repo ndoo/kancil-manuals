@@ -82,6 +82,68 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-71053 | Nut | 1 |  |  | (W/PIN) SIGA:9003- IKEDA:9003-9405 |
 |  | 90041-79255 |  | 1 |  |  | (L/PIN) IKEDA:9405-9408 |
 
+<a id="fig-43-01-amayama-jdm"></a>
+
+## Fig. 43-01 Front Drive Shaft & Front Axle Hub & Front Differential (660 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-4301-10](../../figures/parts/43/113-4301-10.png)
+
+![113-4301-12](../../figures/parts/43/113-4301-12.png)
+
+![113-4301-20](../../figures/parts/43/113-4301-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 3 of the 41 rows are absent from the Asia-market catalogue's Fig. 43-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 35 | 90045-20232 | Ring, shaft snap | 2 | 03.1990 - 01.1994 |  | TK |
+| 35 | 90045-20295 | Ring, shaft snap | 2 | 02.1994 - 01.1995 |  | TK |
+| 35 | 90045-20260 | Ring, shaft snap | 2 | 04.1994 - 04.1994 |  | NTN |
+| 44 | 90049-12035 | Bolt, hub | 8 | 07.1991 - 01.1995 |  | L 35MM,M12 P 1.5; Superseded by 90049-12030 |
+| 11 | 43410-87242 | Shaft assy, front drive, rh | 1 | 03.1992 - 01.1995 |  | TK b-assembly TK ma-section(pin type); Superseded by 43410-87280 |
+| 11 | 43410-87234 | Shaft assy, front drive, rh | 1 | 05.1994 - 08.1994 |  | NTN b-assembly NTN ma-section(pin type) |
+| 11 | 43410-87254 | Shaft assy, front drive, rh | 1 | 05.1994 - 08.1994 |  | TK caulking type(reflection which requirements)ikeda plant with only |
+| 11 | 43410-87255 | Shaft assy, front drive, rh | 1 | 05.1994 - 08.1994 |  | NTN caulking type(reflection which requirements)ikeda plant with only |
+| 14 | 43420-87242 | Shaft assy, front drive, lh | 1 | 03.1992 - 01.1995 |  | TK b-assembly TK ma-section; Superseded by 43420-87259 |
+| 14 | 43420-87234 | Shaft assy, front drive, lh | 1 | 04.1994 - 08.1994 |  | NTN b-assembly NTN ma-section(pin type); Superseded by 43420-87251 |
+| 14 | 43420-87248 | Shaft assy, front drive, lh | 1 | 05.1994 - 08.1994 |  | TK caulking type(reflection which requirements)ikeda plant with only |
+| 14 | 43420-87249 | Shaft assy, front drive, lh | 1 | 05.1994 - 08.1994 |  | NTN caulking type(reflection which requirements)ikeda plant with only; Superseded by 43420-87250 |
+| 45 | 43404-87293 | Joint set, front axle inboard, rh | 1 | 04.1994 - 04.1994 |  | TOCHO(LH for)&(RH,LH) NTN |
+| 46 | 43404-87293 | Joint set, front axle inboard, rh | 1 | 04.1994 - 04.1994 |  | TOCHO(LH for)&(RH,LH) NTN |
+| 48 | 04438-87218 | Boot set, front axle inboard joint, rh | 1 | 08.1992 - 01.1995 |  | TK; Superseded by 04437-B2280 |
+| 48 | 04438-87221 | Boot set, front axle inboard joint, rh | 1 | 04.1994 - 04.1994 |  | NTN; Superseded by 04437-B4060 |
+| 49 | 04438-87218 | Boot set, front axle inboard joint, rh | 1 | 08.1992 - 01.1995 |  | TK; Superseded by 04437-B2280 |
+| 49 | 04438-87221 | Boot set, front axle inboard joint, rh | 1 | 04.1994 - 04.1994 |  | NTN; Superseded by 04437-B4060 |
+| 57 | 04438-87226 | Boots set, front axle outboard joint, rh | 1 | 08.1992 - 01.1995 |  | TK b-assembly "TK"ma-section; Superseded by 04425-B2170 |
+| 57 | 99905-680X9-021 | Boots set, front axle outboard joint, rh | 1 | 08.1992 - 01.1995 |  | MJ b-assembly,drive shaft OD 68.5 NTN for; Not in the Asia-market figure |
+| 57 | 04438-87220 | Boots set, front axle outboard joint, rh | 1 | 04.1994 - 04.1994 |  | NTN b-assembly "NTN"ma-section |
+| 58 | 04438-87226 | Boots set, front axle outboard joint, rh | 1 | 08.1992 - 01.1995 |  | TK b-assembly "TK"ma-section; Superseded by 04425-B2170 |
+| 58 | 04438-87220 | Boots set, front axle outboard joint, rh | 1 | 04.1994 - 04.1994 |  | NTN b-assembly "NTN"ma-section |
+| 58 | 99905-680X9-021 | Boots set, front axle outboard joint, rh | 1 | 04.1994 - 04.1994 |  | MJ b-assembly,drive shaft OD 68.5 NTN for; Not in the Asia-market figure |
+| 20 | 43460-87B82 | Joint set, front axle outboard rh | 1 | 03.1992 - 01.1995 |  | standard TK(pin type) |
+| 20 | 43460-87297 | Joint set, front axle outboard rh | 1 | 04.1994 - 08.1994 |  | NTN b-assembly NTN ma-section(PIN TYPE) |
+| 20 | 43460-87208 | Joint set, front axle outboard rh | 1 | 05.1994 - 08.1994 |  | NTN caulking type(reflection which requirements)ikeda plant with only |
+| 20 | 43460-87209 | Joint set, front axle outboard rh | 1 | 05.1994 - 08.1994 |  | TK caulked type(reflection which requirements)ikeda plant with only |
+| 23 | 43470-87298 | Joint set, front axle outboard lh | 1 | 08.1992 - 01.1995 |  | TK(pin type) |
+| 23 | 43470-87296 | Joint set, front axle outboard lh | 1 | 04.1994 - 08.1994 |  | NTN b-assembly NTN ma-section(PIN TYPE) |
+| 23 | 43470-87204 | Joint set, front axle outboard lh | 1 | 05.1994 - 08.1994 |  | NTN caulking type(reflection which requirements)ikeda plant with only |
+| 23 | 43470-87205 | Joint set, front axle outboard lh | 1 | 05.1994 - 08.1994 |  | TK caulking type(reflection which requirements)ikeda plant with only |
+| 32 | 04438-87219 | Band set | 2 | 08.1992 - 01.1995 |  | TK b-assembly "TK"ma-section; Superseded by 04435-B2270 |
+| 32 | 04438-87222 | Band set | 2 | 04.1994 - 04.1994 |  | TOCHO(LH for)&(RH,LH)NTN b-assembly "NTN"ma-section with grease; Superseded by 04435-B2230 |
+|  | 91611-61040 | Bolt, M10 x 40, 6T | 2 |  |  | Not in the Asia-market figure |
+|  | 90041-71053 | Nut | 2 |  |  | ピン止メ タイプ; Printed 2 times; (W/PIN) SIGA:9003- IKEDA:9003-9405 |
+|  | 90041-79255 |  | 2 |  |  | カシメ タイプ (9405-9408); Printed 2 times; (L/PIN) IKEDA:9405-9408 |
+|  | 90042-01224 | Washer | 2 |  |  | Printed 2 times |
+|  | 90042-52016 | Pin | 2 |  |  | ピン止メ タイプ; Printed 2 times; (W/PIN) SIGA:9003- IKEDA:9003-9405 |
+|  | 90041-19437 |  | 4 |  |  |  |
+|  | 90041-19520 |  | 4 |  |  |  |
+
 <a id="fig-43-01-amayama-eur"></a>
 
 ## Fig. 43-01 Front Drive Shaft & Front Axle Hub & Front Differential (850 Five-Speed)
@@ -137,4 +199,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [43-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4301).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [43-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/chassis/4301).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [43-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/4301).

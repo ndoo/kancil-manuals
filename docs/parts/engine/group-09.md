@@ -23,6 +23,30 @@ Applies to `(9003-9501) L2#`.
 | 22 | 09111-87209 | Jack sub-assy, pantograph | 1 | 03.1990 - 01.1995 |  |  |
 | 23 | 09113-87207 | Handle, jack | 1 | 03.1990 - 01.1995 |  |  |
 
+<a id="fig-09-01-amayama-jdm"></a>
+
+## Fig. 09-01 Standard Tool (660 Five-Speed)
+
+
+![113-0901-01](../../figures/parts/09/113-0901-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 2 of the 8 rows are absent from the Asia-market catalogue's Fig. 09-01 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 09101-87211 | Tool set, standard l/jack | 1 | 08.1992 - 07.1993 |  |  |
+| 11 | 09101-87223 | Tool set, standard l/jack | 1 | 08.1993 - 01.1995 |  | Not in the Asia-market figure |
+| 71 | 09155-87205 | Wrench, spark plug | 1 | 03.1990 - 07.1993 |  |  |
+| 74 | 09158-87202 | Handle, spark plug wrench | 1 | 03.1990 - 07.1993 |  |  |
+| 65 | 09151-87702 | Wrench, hub nut box | 1 | 08.1992 - 01.1995 |  |  |
+| 22 | 09111-87209 | Jack sub-assy, pantograph | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 09113-87207 | Handle, jack | 1 | 03.1990 - 01.1995 |  |  |
+| 82 | 90044-68230 | Clip, jack handle | 3 | 06.1992 - 03.1994 |  | Not in the Asia-market figure |
+
 <a id="fig-09-01-amayama-eur"></a>
 
 ## Fig. 09-01 Standard Tool (850 Five-Speed)
@@ -49,4 +73,5 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [09-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/0901).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [09-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/engine/0901).
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [09-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/0901).

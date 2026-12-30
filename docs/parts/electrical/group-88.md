@@ -252,6 +252,174 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | *AB | 93381-15012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
 | *AC | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 
+<a id="fig-88-02-amayama-jdm"></a>
+
+## Fig. 88-02 Car Air Conditioner (660 Five-Speed)
+
+Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION; (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY; (9003-9501) L2# コンデンサ CONDENSER; (9003-9501) L2# クーリングユニット COOLING UNIT; (9003-9501) L2# コンプレッサ COMPRESSOR; (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT; (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY`.
+
+![113-8802-10](../../figures/parts/88/113-8802-10.png)
+
+![113-8802-50](../../figures/parts/88/113-8802-50.png)
+
+![113-8802-51](../../figures/parts/88/113-8802-51.png)
+
+![113-8802-52](../../figures/parts/88/113-8802-52.png)
+
+![113-8802-53A](../../figures/parts/88/113-8802-53a.png)
+
+![113-8802-54](../../figures/parts/88/113-8802-54.png)
+
+![113-8802-55](../../figures/parts/88/113-8802-55.png)
+
+![113-8802-60](../../figures/parts/88/113-8802-60.png)
+
+![113-8802-65](../../figures/parts/88/113-8802-65.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Japan edition, the closest variant to the Malaysian 660 five-speed. 6 of the 134 rows are absent from the Asia-market catalogue's Fig. 88-02 and may be specific to the Japan market. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 185 | 88463-87223 | Bracket, condenser | 1 | 08.1992 - 01.1995 |  |  |
+| 306 | 88578-87244 | Packing | 1 | 03.1990 - 01.1995 |  | condenser upper |
+| 41 | 88467-87504 | Bush | 1 | 08.1992 - 10.1992 |  | DENSO; Superseded by 88467-87503 |
+| 95 | 88578-87234 | Packing | 1 | 08.1992 - 01.1995 |  | f-door back side |
+| 158 | 88710-87219 | Hose & accessory assy, air conditioner | 1 | 08.1992 - 11.1992 |  |  |
+| 158 | 88710-87229 | Hose & accessory assy, air conditioner | 1 | 11.1992 - 07.1993 |  | Superseded by 88710-87250 |
+| 158 | 88710-87241 | Hose & accessory assy, air conditioner | 1 | 08.1993 - 01.1995 |  |  |
+| 32 | 88718-87208 | Clamp, piping | 1 | 08.1992 - 11.1992 |  | DENSO |
+| 32 | 88718-87230 | Clamp, piping | 1 | 11.1992 - 01.1995 |  |  |
+| 54 | 88892-87215 | Plate | 1 | 08.1992 - 01.1995 |  |  |
+| 267 | 88578-87255 | Packing | 1 | 08.1992 - 01.1995 |  | bumper |
+| 304 | 88578-87257 | Packing | 1 | 08.1992 - 01.1995 |  | bumper |
+| 98 | 88578-87235 | Packing | 1 | 08.1992 - 01.1995 |  | french-general upper |
+| 55 | 88460-87224 | Condenser assy | 1 | 08.1992 - 07.1993 |  |  |
+| 55 | 88460-87228 | Condenser assy | 1 | 08.1993 - 01.1995 |  |  |
+| 33 | 88718-87222 | Clamp, piping | 2 | 08.1992 - 01.1995 |  |  |
+| 21 | 88716-87223 | Tube, liquid | 1 | 08.1992 - 07.1993 |  |  |
+| 21 | 88716-87228 | Tube, liquid | 1 | 08.1993 - 01.1995 |  | Superseded by 88716-87229 |
+| 39 | 88688-87219 | Bracket | 1 | 08.1992 - 01.1995 |  |  |
+| 38 | 88718-87220 | Clamp, piping | 1 | 08.1992 - 11.1992 |  | DENSO; Superseded by 88718-87231 |
+| 38 | 88718-87231 | Clamp, piping | 1 | 11.1992 - 01.1995 |  | DENSO |
+| 125 | 88434-87209 | Bar, adjusting | 1 | 08.1992 - 01.1995 |  | DENSO 146270-1632 |
+| 30 | 88716-87218 | Tube, liquid | 1 | 08.1992 - 07.1993 |  |  |
+| 30 | 88716-87230 | Tube, liquid | 1 | 08.1993 - 01.1995 |  |  |
+| 37 | 88718-87227 | Clamp, piping | 1 | 08.1992 - 01.1995 |  |  |
+| 42 | 88712-87224 | Hose, suction | 1 | 08.1992 - 09.1992 |  | Superseded by 88712-87238 |
+| 46 | 88310-87218 | Compressor assy, w/magnet clutch | 1 | 08.1992 - 07.1993 |  |  |
+| 46 | 88310-87238 | Compressor assy, w/magnet clutch | 1 | 08.1993 - 01.1995 |  |  |
+| 13 | 99331-50666 | Belt, v (cooler) | 1 | 03.1990 - 07.1993 |  | BANDO; Not in the Asia-market figure |
+| 13 | 90048-32082 | Belt, v (cooler) | 1 | 08.1993 - 01.1995 |  | Not in the Asia-market figure |
+| 530 | 88712-87226 | Hose, suction | 1 | 08.1992 - 07.1993 |  | cigar factory manufactured by; Superseded by 88712-87240 |
+| 530 | 88712-87231 | Hose, suction | 1 | 08.1993 - 01.1995 |  |  |
+| 159 | 88710-87223 | Tube & accessory assy, air conditioner | 1 | 08.1992 - 07.1993 |  | pressure with switch |
+| 159 | 88710-87238 | Tube & accessory assy, air conditioner | 1 | 08.1993 - 01.1995 |  | pressure with switch |
+| 31 | 88717-87220 | Tube, suction | 1 | 08.1992 - 09.1992 |  | section-relay-unit from compressor to 2branch(hose-switch&intermediate-b)play (looseness) |
+| 272 | 90044-48316 | Hose, vaccum | 1 | 05.1991 - 01.1995 |  | Superseded by 90044-45886 |
+| 179 | 88610-87214 | Switch assy, control | 1 | 03.1990 - 01.1995 |  |  |
+| 29 | 88897-87212 | Grommet | 1 | 08.1992 - 01.1995 |  |  |
+| 62 | 88688-87202 | Bracket | 1 | 03.1990 - 01.1995 |  | DENSO |
+| 81 | 88690-87226 | Valve assy, magnet | 1 | 05.1991 - 01.1995 |  | Superseded by 88690-87240 |
+| 14 | 88510-87223 | Unit assy, cooling | 1 | 05.1991 - 07.1993 |  |  |
+| 14 | 88510-87237 | Unit assy, cooling | 1 | 08.1993 - 01.1995 |  |  |
+| 479 | 88891-87518 | Bolt, w/washer | 1 | 08.1992 - 01.1995 |  | DENSO |
+| 109 | 88431-87203 | Bracket, compressor mounting | 1 | 08.1992 - 07.1993 |  | DENSO 146260-9800 |
+| 109 | 88431-87212 | Bracket, compressor mounting | 1 | 08.1993 - 01.1995 |  |  |
+| 228 | 84660-87204 | Switch assy, cooler control | 1 | 08.1992 - 01.1995 |  | with clip connector- |
+| 228 | 84660-87203 | Switch assy, cooler control | 1 | 08.1992 - 01.1995 |  | PNC(8802-303)o-for air conditioner.ma-section:A/C;o-air conditioner de-relay-OPT; Not in the Asia-market figure |
+| 273 | 95411-10095 | Hose | 1 | 08.1992 - 01.1995 |  | Superseded by 95411-19995 |
+| 63 | 88471-87706 | Tank, receiver | 1 | 08.1992 - 07.1993 |  | DENSO 047810-1060 L 187; Superseded by 88471-87710 |
+| 63 | 88471-87707 | Tank, receiver | 1 | 08.1993 - 01.1995 |  | DENSO 447810-0020; Superseded by 88471-87602 |
+| 27 | 90044-64108 | Clamp, no.1 | 2 | 05.1991 - 01.1995 |  | black 2 clamp type |
+| 346 | 88611-87201 | Knob, control | 1 | 08.1992 - 01.1995 |  |  |
+| 106 | 88472-87204 | Bracket | 1 | 08.1992 - 07.1993 |  |  |
+| 106 | 88472-87207 | Bracket | 1 | 08.1993 - 01.1995 |  | Superseded by 88472-87210 |
+| 40 | 88539-87206 | Hose, drain | 1 | 05.1991 - 08.1992 |  | air conditioner sedan line OPT; Superseded by 88539-87401 |
+| 40 | 88539-87206 | Hose, drain | 1 | 08.1992 - 01.1995 |  | Superseded by 88539-87401 |
+| 28 | 88897-87210 | Grommet | 1 | 08.1992 - 01.1995 |  | OD 38,ID 13 |
+| *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *B | 93319-14006 | Screw | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *C | 91651-60820 | Bolt, M8 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *D | 94612-10701 | Washer | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *E | 90041-19750 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9003-9308) |
+| *E | 91652-G0635 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9308-9501) |
+| *F | 91651-40614 | Bolt, M6 x 14, 4T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *G | 93385-16016 | Bolt | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 90041-79111 | Nut, wing (for battery clamp bolt) | 4 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | ( -9208); Printed 4 times |
+|  | 93385-16020 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 93385-16016 | Bolt | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
+|  | 90041-79142 | Nut | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9208- ) |
+|  | 93385-16012 | Bolt | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 91651-40625 | Bolt, M6 x 25, 4T | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
+|  | 90041-19510 | Bolt, compressor | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 91611-60820 | Bolt, M8 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 91651-60835 | Bolt, M8 x 35, 6T | 3 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 91651-61020 | Bolt, M10 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 93381-15010 | Bolt | 7 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 3 times |
+|  | 90041-79192 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 90041-19184 |  | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 85322-87201 |  | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *A | 91651-60835 | Bolt, M8 x 35, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *B | 91651-60840 | Bolt, M8 x 40, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *C | 90042-01652 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *D | 90041-19510 | Bolt, compressor |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *E | 90041-79063 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *F | 91611-60820 | Bolt, M8 x 20, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *G | 91651-61020 | Bolt, M10 x 20, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *H | 90041-59182 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *J | 93385-16016 | Bolt |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *K | 90041-19184 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *L | 90041-79154 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *M | 93385-16012 | Bolt |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *N | 90041-19750 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *P | 91651-40625 | Bolt, M6 x 25, 4T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *Q | 90041-79192 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *R | 90042-01646 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *S | 90041-79114 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *T | 90041-59268 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+|  | 93385-16012 | Bolt | 1 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  |  |
+|  | 93381-15010 | Bolt | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
+|  | 90041-19750 |  | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
+|  | 93540-54010 |  | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93580-14012 |  | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93315-15016 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93385-16012 | Bolt | 1 |  |  |  |
+|  | 93381-15010 | Bolt | 1 |  |  |  |
+|  | 90041-19750 |  | 1 |  |  |  |
+| *A | 88895-87215 | Washer |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *B | 90044-70247 | Nut |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *C | 95411-00800 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *D | 91651-60835 | Bolt, M8 x 35, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *E | 90042-01652 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *F | 90041-19510 | Bolt, compressor |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *G | 90041-79063 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *H | 91651-60835 | Bolt, M8 x 35, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *J | 91611-60820 | Bolt, M8 x 20, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *K | 91651-61020 | Bolt, M10 x 20, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *L | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *M | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *N | 90041-59182 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *P | 93385-16016 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *Q | 90041-19184 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *R | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *S | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *T | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *U | 90041-19750 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *V | 91651-40625 | Bolt, M6 x 25, 4T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *W | 90041-79192 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *X | 94612-10701 | Washer |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *Y | 90041-79114 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *Z | 90041-59268 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *AA | 91611-60812 | Bolt, M8 x 12, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
+| *AA | 93385-16012 | Bolt | 1 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹPIT) |
+| *AB | 93381-15012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
+| *AC | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [88-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8802).
+- Amayama genuine catalogue, Daihatsu Mira L200S, read 2026-12-30: Fig. [88-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-japan/mira/l200s/481/electrical/8802).
