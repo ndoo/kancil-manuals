@@ -107,6 +107,7 @@
       "location": {"required": true},
       "qty": {"required": true, "pattern": "^[0-9]+$"},
       "bulb": {},
+      "watts": {"pattern": "^[0-9]+(/[0-9]+)?$"},
       "led_colour": {}
     }
   }

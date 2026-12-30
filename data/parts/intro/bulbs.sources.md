@@ -1,1 +1,2 @@
 - The maintainer's [lamp notes](https://ndoo.sg/projects:automotive:kancil:k4_660_upgrades:lamps).
+- Wattage: the owner's manual, [Bulb Specifications](../2002-2009/owners-manual/s14.md#bulb-specifications).

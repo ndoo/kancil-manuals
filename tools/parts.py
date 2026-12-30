@@ -333,8 +333,11 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     body = f"{_intro('connectors')}\n\n{_table(head, rows)}{_footer('connectors')}"
     out["connectors.md"] = _page("Connectors", 2, "Connector housings and terminals by maker's number", body)
 
-    rows = [[b["function"], b["location"], b["qty"], b["bulb"], b["led_colour"]] for b in tables["bulbs"]]
-    head = ["Function", "Location", "Qty", "Bulb", "LED colour"]
+    rows = [
+        [b["function"], b["location"], b["qty"], b["bulb"], b["watts"], b["led_colour"]]
+        for b in tables["bulbs"]
+    ]
+    head = ["Function", "Location", "Qty", "Bulb", "Watts", "LED colour"]
     body = f"{_intro('bulbs')}\n\n{_table(head, rows)}{_footer('bulbs')}"
     out["bulbs.md"] = _page("Bulbs", 3, "Bulb type for each lamp position", body)
 
