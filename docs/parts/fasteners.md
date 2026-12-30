@@ -37,5 +37,118 @@ The manual's [tightening torque table](../1990-2001/l200/em.md#em-120) gives the
 
 | Part number | Type | Size | Strength | Form | Basis | Interchange | Generic specification | Figures |
 |---|---|---|---|---|---|---|---|---|
-| 91611-60612 | Bolt | M6 x 12 | 6T |  | number |  | M6 x 1.0 x 12, class 6.8 or higher | [32-02 perodua-book](group-32.md#fig-32-02-perodua-book) |
-| 91619-61265 | Bolt | M12 x 65 | 6T |  | number |  | M12 x 1.25 x 65, class 6.8 or higher | [32-02 perodua-book](group-32.md#fig-32-02-perodua-book) |
+| 91511-60610 | Bolt | M6 x 10 | 6T | flange | number |  | M6 x 1.0 x 10, class 6.8 or higher | [15-01 amayama-gen](group-15.md#fig-15-01-amayama-gen) |
+| 91622-60610 | Bolt | M6 x 10 | 6T | with washer | number |  | M6 x 1.0 x 10, class 6.8 or higher | [16-01 amayama-gen](group-16.md#fig-16-01-amayama-gen) |
+| 91511-40610 | Bolt | M6 x 10 | 4T | flange | number |  | M6 x 1.0 x 10, class 4.8 or higher | [17-03 amayama-gen](group-17.md#fig-17-03-amayama-gen), [25-01 amayama-gen](group-25.md#fig-25-01-amayama-gen) |
+| 91621-40610 | Bolt | M6 x 10 | 4T | with washer | number |  | M6 x 1.0 x 10, class 4.8 or higher | [67-01 amayama-gen](group-67.md#fig-67-01-amayama-gen), [67-04 amayama-gen](group-67.md#fig-67-04-amayama-gen), [67-05 amayama-gen](group-67.md#fig-67-05-amayama-gen), [67-07 amayama-gen](group-67.md#fig-67-07-amayama-gen) |
+| 91612-40610 | Bolt | M6 x 10 | 4T | with washer | number |  | M6 x 1.0 x 10, class 4.8 or higher | [67-06 amayama-gen](group-67.md#fig-67-06-amayama-gen) |
+| 91651-40610 | Bolt | M6 x 10 | 4T | with washer | number |  | M6 x 1.0 x 10, class 4.8 or higher | [77-01 amayama-gen](group-77.md#fig-77-01-amayama-gen), [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen) |
+| 91611-60612 | Bolt | M6 x 12 | 6T | with washer | number |  | M6 x 1.0 x 12, class 6.8 or higher | [32-02 perodua-book](group-32.md#fig-32-02-perodua-book), [11-05 amayama-gen](group-11.md#fig-11-05-amayama-gen), [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen), [32-03 amayama-gen](group-32.md#fig-32-03-amayama-gen), [46-01 amayama-gen](group-46.md#fig-46-01-amayama-gen), [67-09 amayama-gen](group-67.md#fig-67-09-amayama-gen) |
+| 91651-40612 | Bolt | M6 x 12 | 4T | with washer | number |  | M6 x 1.0 x 12, class 4.8 or higher | [16-03 amayama-gen](group-16.md#fig-16-03-amayama-gen), [74-02 amayama-gen](group-74.md#fig-74-02-amayama-gen), [81-15 amayama-gen](group-81.md#fig-81-15-amayama-gen), [82-02 amayama-gen](group-82.md#fig-82-02-amayama-gen), [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen) |
+| 91611-40612 | Bolt | M6 x 12 | 4T | with washer | number |  | M6 x 1.0 x 12, class 4.8 or higher | [16-03 amayama-gen](group-16.md#fig-16-03-amayama-gen) |
+| 91622-60612 | Bolt | M6 x 12 | 6T | with washer | number |  | M6 x 1.0 x 12, class 6.8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen) |
+| 91512-60612 | Bolt | M6 x 12 | 6T | flange | number |  | M6 x 1.0 x 12, class 6.8 or higher | [21-01 amayama-gen](group-21.md#fig-21-01-amayama-gen) |
+| 91511-40612 | Bolt | M6 x 12 | 4T | flange | number |  | M6 x 1.0 x 12, class 4.8 or higher | [25-01 amayama-gen](group-25.md#fig-25-01-amayama-gen) |
+| 91621-40612 | Bolt | M6 x 12 | 4T | with washer | number |  | M6 x 1.0 x 12, class 4.8 or higher | [53-04 amayama-gen](group-53.md#fig-53-04-amayama-gen), [58-02 amayama-gen](group-58.md#fig-58-02-amayama-gen), [67-09 amayama-gen](group-67.md#fig-67-09-amayama-gen), [77-01 amayama-gen](group-77.md#fig-77-01-amayama-gen) |
+| 91651-60612 | Bolt | M6 x 12 | 6T | with washer | number |  | M6 x 1.0 x 12, class 6.8 or higher | [67-04 amayama-gen](group-67.md#fig-67-04-amayama-gen) |
+| 91651-40614 | Bolt | M6 x 14 | 4T | with washer | number |  | M6 x 1.0 x 14, class 4.8 or higher | [17-02 amayama-gen](group-17.md#fig-17-02-amayama-gen), [47-03 amayama-gen](group-47.md#fig-47-03-amayama-gen), [47-08 amayama-gen](group-47.md#fig-47-08-amayama-gen), [77-01 amayama-gen](group-77.md#fig-77-01-amayama-gen), [82-02 amayama-gen](group-82.md#fig-82-02-amayama-gen), [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen), [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91651-60614 | Bolt | M6 x 14 | 6T | with washer | number |  | M6 x 1.0 x 14, class 6.8 or higher | [17-03 amayama-gen](group-17.md#fig-17-03-amayama-gen), [82-02 amayama-gen](group-82.md#fig-82-02-amayama-gen) |
+| 91611-60614 | Bolt | M6 x 14 | 6T | with washer | number |  | M6 x 1.0 x 14, class 6.8 or higher | [21-01 amayama-gen](group-21.md#fig-21-01-amayama-gen) |
+| 91631-40614 | Bolt | M6 x 14 | 4T | with washer | number |  | M6 x 1.0 x 14, class 4.8 or higher | [53-02 amayama-gen](group-53.md#fig-53-02-amayama-gen), [53-03 amayama-gen](group-53.md#fig-53-03-amayama-gen) |
+| 91621-40614 | Bolt | M6 x 14 | 4T | with washer | number |  | M6 x 1.0 x 14, class 4.8 or higher | [53-03 amayama-gen](group-53.md#fig-53-03-amayama-gen), [53-04 amayama-gen](group-53.md#fig-53-04-amayama-gen) |
+| 91661-40614 | Bolt | M6 x 14 | 4T | with washer | number |  | M6 x 1.0 x 14, class 4.8 or higher | [67-09 amayama-gen](group-67.md#fig-67-09-amayama-gen) |
+| 91631-60616 | Bolt | M6 x 16 | 6T | with washer | number |  | M6 x 1.0 x 16, class 6.8 or higher | [11-06 amayama-gen](group-11.md#fig-11-06-amayama-gen) |
+| 91656-60616 | Bolt | M6 x 16 | 6T | with washer | number |  | M6 x 1.0 x 16, class 6.8 or higher | [16-03 amayama-gen](group-16.md#fig-16-03-amayama-gen) |
+| 91631-40616 | Bolt | M6 x 16 | 4T | with washer | number |  | M6 x 1.0 x 16, class 4.8 or higher | [16-03 amayama-gen](group-16.md#fig-16-03-amayama-gen), [52-01 amayama-gen](group-52.md#fig-52-01-amayama-gen), [74-02 amayama-gen](group-74.md#fig-74-02-amayama-gen), [81-01 amayama-gen](group-81.md#fig-81-01-amayama-gen), [85-04 amayama-gen](group-85.md#fig-85-04-amayama-gen) |
+| 91666-40616 | Bolt | M6 x 16 | 4T | with washer | number |  | M6 x 1.0 x 16, class 4.8 or higher | [23-02 amayama-gen](group-23.md#fig-23-02-amayama-gen) |
+| 91651-40616 | Bolt | M6 x 16 | 4T | with washer | number |  | M6 x 1.0 x 16, class 4.8 or higher | [23-02 amayama-gen](group-23.md#fig-23-02-amayama-gen), [67-03 amayama-gen](group-67.md#fig-67-03-amayama-gen), [67-06 amayama-gen](group-67.md#fig-67-06-amayama-gen), [74-02 amayama-gen](group-74.md#fig-74-02-amayama-gen), [77-01 amayama-gen](group-77.md#fig-77-01-amayama-gen), [82-02 amayama-gen](group-82.md#fig-82-02-amayama-gen), [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen), [85-01 amayama-gen](group-85.md#fig-85-01-amayama-gen) |
+| 91651-60616 | Bolt | M6 x 16 | 6T | with washer | number |  | M6 x 1.0 x 16, class 6.8 or higher | [46-01 amayama-gen](group-46.md#fig-46-01-amayama-gen), [53-03 amayama-gen](group-53.md#fig-53-03-amayama-gen), [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen) |
+| 91616-60616 | Bolt | M6 x 16 | 6T | with washer | number |  | M6 x 1.0 x 16, class 6.8 or higher | [47-08 amayama-gen](group-47.md#fig-47-08-amayama-gen) |
+| 91612-60616 | Bolt | M6 x 16 | 6T | with washer | number |  | M6 x 1.0 x 16, class 6.8 or higher | [71-01 amayama-gen](group-71.md#fig-71-01-amayama-gen) |
+| 91652-60616 | Bolt | M6 x 16 | 6T | with washer | number |  | M6 x 1.0 x 16, class 6.8 or higher | [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen) |
+| 91656-40618 | Bolt | M6 x 18 | 4T | with washer | number |  | M6 x 1.0 x 18, class 4.8 or higher | [45-01 amayama-gen](group-45.md#fig-45-01-amayama-gen) |
+| 91651-40618 | Bolt | M6 x 18 | 4T | with washer | number |  | M6 x 1.0 x 18, class 4.8 or higher | [47-08 amayama-gen](group-47.md#fig-47-08-amayama-gen) |
+| 91631-60620 | Bolt | M6 x 20 | 6T | with washer | number |  | M6 x 1.0 x 20, class 6.8 or higher | [11-06 amayama-gen](group-11.md#fig-11-06-amayama-gen), [46-01 amayama-gen](group-46.md#fig-46-01-amayama-gen) |
+| 91665-40620 | Bolt | M6 x 20 | 4T | with washer | number |  | M6 x 1.0 x 20, class 4.8 or higher | [46-01 amayama-gen](group-46.md#fig-46-01-amayama-gen) |
+| 91651-40620 | Bolt | M6 x 20 | 4T | with washer | number |  | M6 x 1.0 x 20, class 4.8 or higher | [47-08 amayama-gen](group-47.md#fig-47-08-amayama-gen), [86-02 amayama-gen](group-86.md#fig-86-02-amayama-gen) |
+| 91666-60620 | Bolt | M6 x 20 | 6T | with washer | number |  | M6 x 1.0 x 20, class 6.8 or higher | [58-01 amayama-gen](group-58.md#fig-58-01-amayama-gen) |
+| 91661-40620 | Bolt | M6 x 20 | 4T | with washer | number |  | M6 x 1.0 x 20, class 4.8 or higher | [64-03 amayama-gen](group-64.md#fig-64-03-amayama-gen) |
+| 91611-60620 | Bolt | M6 x 20 | 6T | with washer | number |  | M6 x 1.0 x 20, class 6.8 or higher | [71-03 amayama-gen](group-71.md#fig-71-03-amayama-gen) |
+| 91666-40620 | Bolt | M6 x 20 | 4T | with washer | number |  | M6 x 1.0 x 20, class 4.8 or higher | [87-15 amayama-gen](group-87.md#fig-87-15-amayama-gen) |
+| 91631-60622 | Bolt | M6 x 22 | 6T | with washer | number |  | M6 x 1.0 x 22, class 6.8 or higher | [17-03 amayama-gen](group-17.md#fig-17-03-amayama-gen) |
+| 91651-40625 | Bolt | M6 x 25 | 4T | with washer | number |  | M6 x 1.0 x 25, class 4.8 or higher | [78-01 amayama-gen](group-78.md#fig-78-01-amayama-gen), [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91616-40630 | Bolt | M6 x 30 | 4T | with washer | number |  | M6 x 1.0 x 30, class 4.8 or higher | [78-01 amayama-gen](group-78.md#fig-78-01-amayama-gen) |
+| 91661-60635 | Bolt | M6 x 35 | 6T | with washer | number |  | M6 x 1.0 x 35, class 6.8 or higher | [17-03 amayama-gen](group-17.md#fig-17-03-amayama-gen) |
+| 91666-40635 | Bolt | M6 x 35 | 4T | with washer | number |  | M6 x 1.0 x 35, class 4.8 or higher | [87-15 amayama-gen](group-87.md#fig-87-15-amayama-gen) |
+| 91515-60645 | Bolt | M6 x 45 | 6T | flange | number |  | M6 x 1.0 x 45, class 6.8 or higher | [13-02 amayama-gen](group-13.md#fig-13-02-amayama-gen) |
+| 91511-60812 | Bolt | M8 x 12 | 6T | flange | number |  | M8 x 1.25 x 12, class 6.8 or higher | [11-06 amayama-gen](group-11.md#fig-11-06-amayama-gen), [16-03 amayama-gen](group-16.md#fig-16-03-amayama-gen) |
+| 91611-60812 | Bolt | M8 x 12 | 6T | with washer | number |  | M8 x 1.25 x 12, class 6.8 or higher | [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91611-60814 | Bolt | M8 x 14 | 6T | with washer | number |  | M8 x 1.25 x 14, class 6.8 or higher | [48-04 amayama-gen](group-48.md#fig-48-04-amayama-gen) |
+| 91611-40814 | Bolt | M8 x 14 | 4T | with washer | number |  | M8 x 1.25 x 14, class 4.8 or higher | [67-09 amayama-gen](group-67.md#fig-67-09-amayama-gen) |
+| 91661-60814 | Bolt | M8 x 14 | 6T | with washer | number |  | M8 x 1.25 x 14, class 6.8 or higher | [82-01 amayama-gen](group-82.md#fig-82-01-amayama-gen) |
+| 91651-40814 | Bolt | M8 x 14 | 4T | with washer | number |  | M8 x 1.25 x 14, class 4.8 or higher | [86-11 amayama-gen](group-86.md#fig-86-11-amayama-gen) |
+| 91611-60816 | Bolt | M8 x 16 | 6T | with washer | number |  | M8 x 1.25 x 16, class 6.8 or higher | [11-07 amayama-gen](group-11.md#fig-11-07-amayama-gen), [16-03 amayama-gen](group-16.md#fig-16-03-amayama-gen), [31-01 amayama-gen](group-31.md#fig-31-01-amayama-gen), [46-01 amayama-gen](group-46.md#fig-46-01-amayama-gen) |
+| 91651-40816 | Bolt | M8 x 16 | 4T | with washer | number |  | M8 x 1.25 x 16, class 4.8 or higher | [15-01 amayama-gen](group-15.md#fig-15-01-amayama-gen), [32-06 amayama-gen](group-32.md#fig-32-06-amayama-gen) |
+| 91515-40816 | Bolt | M8 x 16 | 4T | flange | number |  | M8 x 1.25 x 16, class 4.8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen) |
+| 91515-60816 | Bolt | M8 x 16 | 6T | flange | number |  | M8 x 1.25 x 16, class 6.8 or higher | [17-06 amayama-gen](group-17.md#fig-17-06-amayama-gen) |
+| 91656-40816 | Bolt | M8 x 16 | 4T | with washer | number |  | M8 x 1.25 x 16, class 4.8 or higher | [55-01 amayama-gen](group-55.md#fig-55-01-amayama-gen), [55-03 amayama-gen](group-55.md#fig-55-03-amayama-gen) |
+| 91651-60816 | Bolt | M8 x 16 | 6T | with washer | number |  | M8 x 1.25 x 16, class 6.8 or higher | [55-03 amayama-gen](group-55.md#fig-55-03-amayama-gen) |
+| 91656-40818 | Bolt | M8 x 18 | 4T | with washer | number |  | M8 x 1.25 x 18, class 4.8 or higher | [16-03 amayama-gen](group-16.md#fig-16-03-amayama-gen) |
+| 91611-60818 | Bolt | M8 x 18 | 6T | with washer | number |  | M8 x 1.25 x 18, class 6.8 or higher | [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen), [32-05 amayama-gen](group-32.md#fig-32-05-amayama-gen), [32-06 amayama-gen](group-32.md#fig-32-06-amayama-gen) |
+| 91611-40820 | Bolt | M8 x 20 | 4T | with washer | number |  | M8 x 1.25 x 20, class 4.8 or higher | [11-06 amayama-gen](group-11.md#fig-11-06-amayama-gen) |
+| 91611-60820 | Bolt | M8 x 20 | 6T | with washer | number |  | M8 x 1.25 x 20, class 6.8 or higher | [11-07 amayama-gen](group-11.md#fig-11-07-amayama-gen), [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91512-60820 | Bolt | M8 x 20 | 6T | flange | number |  | M8 x 1.25 x 20, class 6.8 or higher | [15-02 amayama-gen](group-15.md#fig-15-02-amayama-gen) |
+| 91661-60820 | Bolt | M8 x 20 | 6T | with washer | number |  | M8 x 1.25 x 20, class 6.8 or higher | [46-01 amayama-gen](group-46.md#fig-46-01-amayama-gen), [77-01 amayama-gen](group-77.md#fig-77-01-amayama-gen) |
+| 91666-40820 | Bolt | M8 x 20 | 4T | with washer | number |  | M8 x 1.25 x 20, class 4.8 or higher | [47-01 amayama-gen](group-47.md#fig-47-01-amayama-gen) |
+| 91651-60820 | Bolt | M8 x 20 | 6T | with washer | number |  | M8 x 1.25 x 20, class 6.8 or higher | [51-01 amayama-gen](group-51.md#fig-51-01-amayama-gen), [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91656-40820 | Bolt | M8 x 20 | 4T | with washer | number |  | M8 x 1.25 x 20, class 4.8 or higher | [55-03 amayama-gen](group-55.md#fig-55-03-amayama-gen) |
+| 91656-60820 | Bolt | M8 x 20 | 6T | with washer | number |  | M8 x 1.25 x 20, class 6.8 or higher | [71-02 amayama-gen](group-71.md#fig-71-02-amayama-gen) |
+| 91611-60822 | Bolt | M8 x 22 | 6T | with washer | number |  | M8 x 1.25 x 22, class 6.8 or higher | [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen) |
+| 91661-40825 | Bolt | M8 x 25 | 4T | with washer | number |  | M8 x 1.25 x 25, class 4.8 or higher | [32-06 amayama-gen](group-32.md#fig-32-06-amayama-gen) |
+| 91611-60828 | Bolt | M8 x 28 | 6T | with washer | number |  | M8 x 1.25 x 28, class 6.8 or higher | [15-01 amayama-gen](group-15.md#fig-15-01-amayama-gen) |
+| 91512-60828 | Bolt | M8 x 28 | 6T | flange | number |  | M8 x 1.25 x 28, class 6.8 or higher | [16-01 amayama-gen](group-16.md#fig-16-01-amayama-gen) |
+| 91611-40828 | Bolt | M8 x 28 | 4T | with washer | number |  | M8 x 1.25 x 28, class 4.8 or higher | [17-06 amayama-gen](group-17.md#fig-17-06-amayama-gen) |
+| 91656-60828 | Bolt | M8 x 28 | 6T | with washer | number |  | M8 x 1.25 x 28, class 6.8 or higher | [45-01 amayama-gen](group-45.md#fig-45-01-amayama-gen) |
+| 91611-40830 | Bolt | M8 x 30 | 4T | with washer | number |  | M8 x 1.25 x 30, class 4.8 or higher | [31-02 amayama-gen](group-31.md#fig-31-02-amayama-gen) |
+| 91611-60830 | Bolt | M8 x 30 | 6T | with washer | number |  | M8 x 1.25 x 30, class 6.8 or higher | [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen), [32-03 amayama-gen](group-32.md#fig-32-03-amayama-gen) |
+| 91665-60830 | Bolt | M8 x 30 | 6T | with washer | number |  | M8 x 1.25 x 30, class 6.8 or higher | [87-01 amayama-gen](group-87.md#fig-87-01-amayama-gen) |
+| 91611-60835 | Bolt | M8 x 35 | 6T | with washer | number |  | M8 x 1.25 x 35, class 6.8 or higher | [47-08 amayama-gen](group-47.md#fig-47-08-amayama-gen) |
+| 91651-60835 | Bolt | M8 x 35 | 6T | with washer | number |  | M8 x 1.25 x 35, class 6.8 or higher | [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91611-60840 | Bolt | M8 x 40 | 6T | with washer | number |  | M8 x 1.25 x 40, class 6.8 or higher | [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen), [32-03 amayama-gen](group-32.md#fig-32-03-amayama-gen) |
+| 91651-60840 | Bolt | M8 x 40 | 6T | with washer | number |  | M8 x 1.25 x 40, class 6.8 or higher | [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91611-60865 | Bolt | M8 x 65 | 6T | with washer | number |  | M8 x 1.25 x 65, class 6.8 or higher | [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen) |
+| 91121-50885 | Bolt | M8 x 85 | 5T |  | number |  | M8 x 1.25 x 85, class 5.8 or higher | [47-01 amayama-gen](group-47.md#fig-47-01-amayama-gen) |
+| 91612-61016 | Bolt | M10 x 16 | 6T | with washer | number |  | M10 x 1.25 x 16, class 6.8 or higher | [32-05 amayama-gen](group-32.md#fig-32-05-amayama-gen) |
+| 91611-61018 | Bolt | M10 x 18 | 6T | with washer | number |  | M10 x 1.25 x 18, class 6.8 or higher | [11-07 amayama-gen](group-11.md#fig-11-07-amayama-gen), [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen) |
+| 91651-61020 | Bolt | M10 x 20 | 6T | with washer | number |  | M10 x 1.25 x 20, class 6.8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen), [88-02 amayama-gen](group-88.md#fig-88-02-amayama-gen) |
+| 91656-61025 | Bolt | M10 x 25 | 6T | with washer | number |  | M10 x 1.25 x 25, class 6.8 or higher | [11-07 amayama-gen](group-11.md#fig-11-07-amayama-gen) |
+| 91611-61025 | Bolt | M10 x 25 | 6T | with washer | number |  | M10 x 1.25 x 25, class 6.8 or higher | [45-01 amayama-gen](group-45.md#fig-45-01-amayama-gen) |
+| 91651-61025 | Bolt | M10 x 25 | 6T | with washer | number |  | M10 x 1.25 x 25, class 6.8 or higher | [51-01 amayama-gen](group-51.md#fig-51-01-amayama-gen) |
+| 91112-41030 | Bolt | M10 x 30 | 4T | hexagon | number |  | M10 x 1.25 x 30, class 4.8 or higher | [31-02 amayama-gen](group-31.md#fig-31-02-amayama-gen) |
+| 91612-61040 | Bolt | M10 x 40 | 6T | with washer | number |  | M10 x 1.25 x 40, class 6.8 or higher | [13-04 amayama-gen](group-13.md#fig-13-04-amayama-gen) |
+| 91611-61050 | Bolt | M10 x 50 | 6T | with washer | number |  | M10 x 1.25 x 50, class 6.8 or higher | [19-04 amayama-gen](group-19.md#fig-19-04-amayama-gen) |
+| 91651-61065 | Bolt | M10 x 65 | 6T | with washer | number |  | M10 x 1.25 x 65, class 6.8 or higher | [11-07 amayama-gen](group-11.md#fig-11-07-amayama-gen), [19-03 amayama-gen](group-19.md#fig-19-03-amayama-gen) |
+| 91619-61260 | Bolt | M12 x 60 | 6T | with washer | number |  | M12 x 1.25 x 60, class 6.8 or higher | [32-02 amayama-gen](group-32.md#fig-32-02-amayama-gen) |
+| 91619-61265 | Bolt | M12 x 65 | 6T | with washer | number |  | M12 x 1.25 x 65, class 6.8 or higher | [32-02 perodua-book](group-32.md#fig-32-02-perodua-book) |
+| 94180-40600 | Nut | M6 | 4T | lock | number |  | M6 x 1.0, class 4 or higher | [31-02 amayama-gen](group-31.md#fig-31-02-amayama-gen), [53-04 amayama-gen](group-53.md#fig-53-04-amayama-gen) |
+| 94110-40600 | Nut | M6 | 4T | hexagon | number |  | M6 x 1.0, class 4 or higher | [45-04 amayama-gen](group-45.md#fig-45-04-amayama-gen), [85-02 amayama-gen](group-85.md#fig-85-02-amayama-gen) |
+| 94110-40800 | Nut | M8 | 4T | hexagon | number |  | M8 x 1.25, class 4 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen), [21-02 amayama-gen](group-21.md#fig-21-02-amayama-gen), [31-02 amayama-gen](group-31.md#fig-31-02-amayama-gen), [85-01 amayama-gen](group-85.md#fig-85-01-amayama-gen) |
+| 94110-70800 | Nut | M8 | 7T | hexagon | number |  | M8 x 1.25, class 8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen) |
+| 94130-60800 | Nut | M8 | 6T |  | number |  | M8 x 1.25, class 6 or higher | [17-06 amayama-gen](group-17.md#fig-17-06-amayama-gen), [21-02 amayama-gen](group-21.md#fig-21-02-amayama-gen) |
+| 94192-60800 | Nut | M8 | 6T |  | number |  | M8 x 1.25, class 6 or higher | [32-06 amayama-gen](group-32.md#fig-32-06-amayama-gen) |
+| 94120-40800 | Nut | M8 | 4T |  | number |  | M8 x 1.25, class 4 or higher | [47-03 amayama-gen](group-47.md#fig-47-03-amayama-gen) |
+| 94180-40800 | Nut | M8 | 4T | lock | number |  | M8 x 1.25, class 4 or higher | [48-03 amayama-gen](group-48.md#fig-48-03-amayama-gen), [55-03 amayama-gen](group-55.md#fig-55-03-amayama-gen), [82-01 amayama-gen](group-82.md#fig-82-01-amayama-gen), [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen) |
+| 94185-60800 | Nut | M8 | 6T | lock | number |  | M8 x 1.25, class 6 or higher | [71-02 amayama-gen](group-71.md#fig-71-02-amayama-gen) |
+| 94120-41000 | Nut | M10 | 4T |  | number |  | M10 x 1.25, class 4 or higher | [31-02 amayama-gen](group-31.md#fig-31-02-amayama-gen), [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen) |
+| 94110-41000 | Nut | M10 | 4T | hexagon | number |  | M10 x 1.25, class 4 or higher | [84-01 amayama-gen](group-84.md#fig-84-01-amayama-gen) |
+| 94125-41200 | Nut | M12 | 4T |  | number |  | M12 x 1.25, class 4 or higher | [45-01 amayama-gen](group-45.md#fig-45-01-amayama-gen) |
+| 94115-71200 | Nut | M12 | 7T | hexagon | number |  | M12 x 1.25, class 8 or higher | [48-02 amayama-gen](group-48.md#fig-48-02-amayama-gen) |
+| 94115-51200 | Nut | M12 | 5T | hexagon | number |  | M12 x 1.25, class 5 or higher | [48-04 amayama-gen](group-48.md#fig-48-04-amayama-gen) |
+| 92122-60610 | Stud | M6 x 10 | 6T |  | number |  | M6 x 1.0 x 10, class 6.8 or higher | [11-05 amayama-gen](group-11.md#fig-11-05-amayama-gen) |
+| 92112-60614 | Stud | M6 x 14 | 6T |  | number |  | M6 x 1.0 x 14, class 6.8 or higher | [15-01 amayama-gen](group-15.md#fig-15-01-amayama-gen) |
+| 92122-40814 | Stud | M8 x 14 | 4T |  | number |  | M8 x 1.25 x 14, class 4.8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen) |
+| 92112-60818 | Stud | M8 x 18 | 6T |  | number |  | M8 x 1.25 x 18, class 6.8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen) |
+| 92112-40820 | Stud | M8 x 20 | 4T |  | number |  | M8 x 1.25 x 20, class 4.8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen) |
+| 92132-60822 | Stud | M8 x 22 | 6T |  | number |  | M8 x 1.25 x 22, class 6.8 or higher | [11-04 amayama-gen](group-11.md#fig-11-04-amayama-gen) |
+| 92122-60822 | Stud | M8 x 22 | 6T |  | number |  | M8 x 1.25 x 22, class 6.8 or higher | [11-05 amayama-gen](group-11.md#fig-11-05-amayama-gen) |
+| 92112-40870 | Stud | M8 x 70 | 4T |  | number |  | M8 x 1.25 x 70, class 4.8 or higher | [17-01 amayama-gen](group-17.md#fig-17-01-amayama-gen) |
