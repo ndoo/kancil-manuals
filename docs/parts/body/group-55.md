@@ -10,13 +10,11 @@ description: "Figures 55-01 Instrument Panel & Glove Compartment, 55-02 Cowl Ven
 
 ## Fig. 55-01 Instrument Panel & Glove Compartment
 
-Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD; (9006-9408) LHD`.
+Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
 
 ![113-5501-10](../../figures/parts/55/113-5501-10.png)
 
 ![113-5501-20](../../figures/parts/55/113-5501-20.png)
-
-![113-5501-30](../../figures/parts/55/113-5501-30.png)
 
 | Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|---|
@@ -66,6 +64,7 @@ Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD; (9006-9408) LHD`.
 | 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
 | 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 660 850 | 08.1993 - 01.1995 |  | BLACK (R263) |
 | 19 | 55611-87210-130 | Tray sub-assy, instrument panel under | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+|  | 90041-19736 |  |  | 660 850 |  |  |  |
 | 45 | 55533-87204-030 | Cover, clock hole | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55533-87204-130 |
 | 73 | 55650-87203-030 | Register assy, instrument panel, n0.1 | 2 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55650-87203-010 |
 | 99 | 55670-87202-030 | Register assy, instrument panel center | 2 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55670-87202-010 |
@@ -127,19 +126,6 @@ Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD; (9006-9408) LHD`.
 | *N | 90041-83025 | Nut | 4 | 660 850 | (9208-9501) L2#··RHD |  |  |
 | *O | 90041-19462 |  | 4 | 660 850 | (9208-9501) L2#··RHD |  |  |
 | *P | 93510-54010 |  | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
-|  | 90041-83025 | Nut | 4 | 660 850 | (9006-9408) LHD |  | Printed 2 times |
-|  | 93567-15014 | Screw, speaker | 6 | 660 850 | (9006-9408) LHD |  | Printed 2 times |
-|  | 90041-59276 |  | 3 | 660 850 | (9006-9408) LHD |  |  |
-|  | 90041-09117 |  | 2 | 660 850 | (9006-9408) LHD |  | Printed 2 times |
-|  | 90041-19462 |  | 3 | 660 850 | (9006-9408) LHD |  |  |
-|  | 90041-19736 |  | 1 | 660 850 | (9006-9408) LHD |  |  |
-| *A | 93382-16016 | Bolt | 4 | 660 850 | (9006-9408) LHD |  |  |
-| *B | 93567-15014 | Screw, speaker | 2 | 660 850 | (9006-9408) LHD |  |  |
-| *C | 90041-79138 |  | 4 | 660 850 | (9006-9408) LHD |  |  |
-| *D | 90041-19438 |  | 2 | 660 850 | (9006-9408) LHD |  |  |
-| *E | 93567-15014 | Screw, speaker | 1 | 660 850 | (9006-9408) LHD |  |  |
-| *F | 93567-15014 | Screw, speaker | 1 | 660 850 | (9006-9408) LHD |  |  |
-| *G | 90041-83025 | Nut | 2 | 660 850 | (9006-9408) LHD |  |  |
 
 <a id="fig-55-02-amayama-gen"></a>
 
@@ -194,14 +180,14 @@ Applies to `(9003-9501) L2#`.
 | 17 | 55700-87233 | Panel sub-assy, cowl top | 1 | 660 | 08.1991 - 08.1992 |  | Superseded by 55700-87235 |
 | 17 | 55700-87233 | Panel sub-assy, cowl top | 1 | 850 | 05.1991 - 08.1992 |  | Superseded by 55700-87235 |
 | 17 | 55700-87238 | Panel sub-assy, cowl top | 1 | 660 850 | 08.1992 - 01.1995 |  | Superseded by 55700-87239 |
+|  | 91656-40820 | Bolt, M8 x 20, 4T |  | 660 850 |  |  |  |
+|  | 91656-40816 | Bolt, M8 x 16, 4T |  | 660 850 |  |  |  |
+|  | 94180-40800 | Nut, M8, 4T |  | 660 850 |  |  |  |
+|  | 91651-60816 | Bolt, M8 x 16, 6T |  | 660 850 |  |  |  |
 | 83 | 55961-87203-030 | Nozzle, side defroster, rh (or no.1) | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55961-87203-130 |
 | 84 | 55962-87202-030 | Nozzle, side defroster, lh (or no.2) | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55962-87202-130 |
 | 17 | 55700-87228 | Panel sub-assy, cowl top | 1 | 850 | 03.1990 - 05.1991 |  | Superseded by 55700-87235 |
 |  | 93567-15014 | Screw, speaker | 8 | 660 850 |  |  | Printed 4 times |
-|  | 91656-40820 | Bolt, M8 x 20, 4T | 6 | 660 850 |  |  | LHD,EUR; Printed 2 times |
-|  | 91656-40816 | Bolt, M8 x 16, 4T | 2 | 660 850 |  |  | LHD,EUR |
-|  | 94180-40800 | Nut, M8, 4T | 1 | 660 850 |  |  | LHD,EUR |
-|  | 91651-60816 | Bolt, M8 x 16, 6T | 1 | 660 850 |  |  | LHD,EUR |
 
 ## Sources
 
