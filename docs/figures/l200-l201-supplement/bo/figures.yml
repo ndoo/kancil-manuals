@@ -1,0 +1,1712 @@
+- id: LBO00002-00001
+  kind: figure
+  page: 62
+  box: [196, 509, 2380, 2102]
+  mode: grey9
+  angle: -0.033
+  file: figures/l200-l201-supplement/bo/lbo00002-00001.png
+- id: LBO00003-00002
+  kind: figure
+  page: 62
+  box: [1558, 2151, 2381, 2699]
+  mode: grey9
+  angle: -0.238
+  file: figures/l200-l201-supplement/bo/lbo00003-00002.png
+- id: LBO00004-00003
+  kind: figure
+  page: 62
+  box: [1560, 2744, 2386, 3286]
+  mode: grey9
+  angle: -0.18
+  file: figures/l200-l201-supplement/bo/lbo00004-00003.png
+- id: LBO00006-00005
+  kind: figure
+  page: 63
+  box: [1664, 350, 2489, 902]
+  mode: grey9
+  angle: 0.015
+  file: figures/l200-l201-supplement/bo/lbo00006-00005.png
+- id: LBO00007-00006
+  kind: figure
+  page: 63
+  box: [1666, 953, 2490, 1505]
+  mode: grey9
+  angle: 0.045
+  file: figures/l200-l201-supplement/bo/lbo00007-00006.png
+- id: LBO00008-00007
+  kind: figure
+  page: 63
+  box: [1664, 1553, 2491, 2105]
+  mode: grey9
+  angle: 0.26
+  file: figures/l200-l201-supplement/bo/lbo00008-00007.png
+- id: LBO00009-00008
+  kind: figure
+  page: 63
+  box: [1663, 2152, 2489, 2697]
+  mode: grey9
+  angle: 0.285
+  file: figures/l200-l201-supplement/bo/lbo00009-00008.png
+- id: LBO00010-00009
+  kind: figure
+  page: 63
+  box: [1662, 2746, 2487, 3292]
+  mode: grey9
+  angle: 0.234
+  file: figures/l200-l201-supplement/bo/lbo00010-00009.png
+- id: LBO00011-00010
+  kind: figure
+  page: 64
+  box: [1560, 351, 2388, 903]
+  mode: grey9
+  angle: -0.107
+  file: figures/l200-l201-supplement/bo/lbo00011-00010.png
+- id: LBO00013-00012
+  kind: figure
+  page: 64
+  box: [1560, 952, 2386, 1502]
+  mode: grey9
+  angle: -0.178
+  file: figures/l200-l201-supplement/bo/lbo00013-00012.png
+- id: LBO00015-00014
+  kind: figure
+  page: 64
+  box: [1561, 1552, 2387, 2099]
+  mode: grey9
+  angle: -0.097
+  file: figures/l200-l201-supplement/bo/lbo00015-00014.png
+- id: LBO00017-00015
+  kind: figure
+  page: 65
+  box: [304, 514, 2500, 2108]
+  mode: grey9
+  angle: 0.038
+  file: figures/l200-l201-supplement/bo/lbo00017-00015.png
+- id: LBO00018-00016
+  kind: figure
+  page: 65
+  box: [1670, 2153, 2499, 2697]
+  mode: grey9
+  angle: 0.058
+  file: figures/l200-l201-supplement/bo/lbo00018-00016.png
+- id: LBO00019-00017
+  kind: figure
+  page: 65
+  box: [1670, 2745, 2497, 3291]
+  mode: grey9
+  angle: 0.082
+  file: figures/l200-l201-supplement/bo/lbo00019-00017.png
+- id: LBO00020-00018
+  kind: figure
+  page: 66
+  box: [1557, 348, 2387, 901]
+  mode: grey9
+  angle: -0.003
+  file: figures/l200-l201-supplement/bo/lbo00020-00018.png
+- id: LBO00021-00019
+  kind: figure
+  page: 66
+  box: [1555, 952, 2384, 1501]
+  mode: grey9
+  angle: 0.11
+  file: figures/l200-l201-supplement/bo/lbo00021-00019.png
+- id: LBO00022-00020
+  kind: figure
+  page: 66
+  box: [1553, 1551, 2381, 2099]
+  mode: grey9
+  angle: 0.112
+  file: figures/l200-l201-supplement/bo/lbo00022-00020.png
+- id: LBO00023-00021
+  kind: figure
+  page: 66
+  box: [1552, 2150, 2381, 2698]
+  mode: grey9
+  angle: 0.091
+  file: figures/l200-l201-supplement/bo/lbo00023-00021.png
+- id: LBO00024-00022
+  kind: figure
+  page: 66
+  box: [1552, 2749, 2379, 3291]
+  mode: grey9
+  angle: 0.071
+  file: figures/l200-l201-supplement/bo/lbo00024-00022.png
+- id: LBO00027-00025
+  kind: figure
+  page: 67
+  box: [1669, 343, 2498, 894]
+  mode: grey9
+  angle: -0.212
+  file: figures/l200-l201-supplement/bo/lbo00027-00025.png
+- id: BO-P0067-F2
+  kind: figure
+  page: 67
+  box: [1671, 943, 2500, 1496]
+  synthetic: true
+  mode: grey9
+  angle: -0.194
+  file: figures/l200-l201-supplement/bo/bo-p0067-f2.png
+- id: LBO00026-00024
+  kind: figure
+  page: 67
+  box: [1673, 1546, 2504, 2094]
+  mode: grey9
+  angle: -0.12
+  file: figures/l200-l201-supplement/bo/lbo00026-00024.png
+- id: LBO00028-00026
+  kind: figure
+  page: 67
+  box: [1677, 2144, 2504, 2689]
+  mode: grey9
+  angle: -0.019
+  file: figures/l200-l201-supplement/bo/lbo00028-00026.png
+- id: LBO00029-00027
+  kind: figure
+  page: 67
+  box: [1679, 2739, 2506, 3285]
+  mode: grey9
+  angle: -0.101
+  file: figures/l200-l201-supplement/bo/lbo00029-00027.png
+- id: LBO00030-00028
+  kind: figure
+  page: 68
+  box: [1553, 346, 2384, 901]
+  mode: grey9
+  angle: 0.108
+  file: figures/l200-l201-supplement/bo/lbo00030-00028.png
+- id: LBO00031-00029
+  kind: figure
+  page: 68
+  box: [1551, 950, 2381, 1501]
+  mode: grey9
+  angle: 0.104
+  file: figures/l200-l201-supplement/bo/lbo00031-00029.png
+- id: LBO00032-00030
+  kind: figure
+  page: 68
+  box: [1549, 1551, 2380, 2101]
+  mode: grey9
+  angle: 0.232
+  file: figures/l200-l201-supplement/bo/lbo00032-00030.png
+- id: LBO00033-00031
+  kind: figure
+  page: 68
+  box: [1547, 2149, 2376, 2699]
+  mode: grey9
+  angle: 0.24
+  file: figures/l200-l201-supplement/bo/lbo00033-00031.png
+- id: LBO00034-00032
+  kind: figure
+  page: 68
+  box: [1545, 2747, 2377, 3293]
+  mode: grey9
+  angle: 0.182
+  file: figures/l200-l201-supplement/bo/lbo00034-00032.png
+- id: LBO00035-00033
+  kind: figure
+  page: 69
+  box: [1671, 347, 2500, 897]
+  mode: grey9
+  angle: -0.085
+  file: figures/l200-l201-supplement/bo/lbo00035-00033.png
+- id: LBO00036-00034
+  kind: figure
+  page: 69
+  box: [1673, 949, 2502, 1498]
+  mode: grey9
+  angle: -0.0
+  file: figures/l200-l201-supplement/bo/lbo00036-00034.png
+- id: LBO00037-00035
+  kind: figure
+  page: 69
+  box: [1675, 1550, 2502, 2096]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/bo/lbo00037-00035.png
+- id: LBO00038-00036
+  kind: figure
+  page: 69
+  box: [1675, 2147, 2502, 2691]
+  mode: grey9
+  angle: 0.08
+  file: figures/l200-l201-supplement/bo/lbo00038-00036.png
+- id: LBO00039-00037
+  kind: figure
+  page: 69
+  box: [1675, 2742, 2502, 3287]
+  mode: grey9
+  angle: 0.127
+  file: figures/l200-l201-supplement/bo/lbo00039-00037.png
+- id: LBO00040-00038
+  kind: figure
+  page: 70
+  box: [1555, 357, 2388, 908]
+  mode: grey9
+  angle: 0.05
+  file: figures/l200-l201-supplement/bo/lbo00040-00038.png
+- id: LBO00041-00039
+  kind: figure
+  page: 70
+  box: [1553, 959, 2384, 1508]
+  mode: grey9
+  angle: 0.026
+  file: figures/l200-l201-supplement/bo/lbo00041-00039.png
+- id: LBO00042-00040
+  kind: figure
+  page: 70
+  box: [1552, 1558, 2381, 2106]
+  mode: grey9
+  angle: 0.185
+  file: figures/l200-l201-supplement/bo/lbo00042-00040.png
+- id: LBO00043-00041
+  kind: figure
+  page: 70
+  box: [1550, 2155, 2380, 2703]
+  mode: grey9
+  angle: 0.201
+  file: figures/l200-l201-supplement/bo/lbo00043-00041.png
+- id: LBO00044-00042
+  kind: figure
+  page: 70
+  box: [1549, 2753, 2378, 3295]
+  mode: grey9
+  angle: 0.125
+  file: figures/l200-l201-supplement/bo/lbo00044-00042.png
+- id: LBO00045-00043
+  kind: figure
+  page: 71
+  box: [1673, 347, 2500, 897]
+  mode: grey9
+  angle: -0.0
+  file: figures/l200-l201-supplement/bo/lbo00045-00043.png
+- id: LBO00046-00044
+  kind: figure
+  page: 71
+  box: [1673, 950, 2502, 1499]
+  mode: grey9
+  angle: -0.0
+  file: figures/l200-l201-supplement/bo/lbo00046-00044.png
+- id: LBO00047-00045
+  kind: figure
+  page: 71
+  box: [1673, 1551, 2502, 2097]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/bo/lbo00047-00045.png
+- id: LBO00048-00046
+  kind: figure
+  page: 71
+  box: [1675, 2148, 2504, 2692]
+  mode: grey9
+  angle: 0.127
+  file: figures/l200-l201-supplement/bo/lbo00048-00046.png
+- id: LBO00049-00047
+  kind: figure
+  page: 71
+  box: [1675, 2743, 2502, 3289]
+  mode: grey9
+  angle: 0.148
+  file: figures/l200-l201-supplement/bo/lbo00049-00047.png
+- id: LBO00050-00048
+  kind: figure
+  page: 72
+  box: [1550, 352, 2380, 903]
+  mode: grey9
+  angle: -0.108
+  file: figures/l200-l201-supplement/bo/lbo00050-00048.png
+- id: LBO00051-00049
+  kind: figure
+  page: 72
+  box: [1550, 954, 2378, 1504]
+  mode: grey9
+  angle: -0.107
+  file: figures/l200-l201-supplement/bo/lbo00051-00049.png
+- id: LBO00052-00050
+  kind: figure
+  page: 72
+  box: [1550, 1554, 2378, 2102]
+  mode: grey9
+  angle: -0.042
+  file: figures/l200-l201-supplement/bo/lbo00052-00050.png
+- id: LBO00053-00051
+  kind: figure
+  page: 72
+  box: [1550, 2152, 2379, 2702]
+  mode: grey9
+  angle: -0.019
+  file: figures/l200-l201-supplement/bo/lbo00053-00051.png
+- id: LBO00054-00052
+  kind: figure
+  page: 72
+  box: [1552, 2752, 2381, 3294]
+  mode: grey9
+  angle: -0.056
+  file: figures/l200-l201-supplement/bo/lbo00054-00052.png
+- id: LBO00055-00053
+  kind: figure
+  page: 73
+  box: [309, 450, 2508, 2087]
+  mode: grey9
+  angle: 0.046
+  file: figures/l200-l201-supplement/bo/lbo00055-00053.png
+- id: LBO00056-00054
+  kind: figure
+  page: 73
+  box: [1679, 2135, 2509, 2680]
+  mode: grey9
+  angle: 0.184
+  file: figures/l200-l201-supplement/bo/lbo00056-00054.png
+- id: LBO00057-00055
+  kind: figure
+  page: 73
+  box: [1679, 2731, 2507, 3278]
+  mode: grey9
+  angle: 0.054
+  file: figures/l200-l201-supplement/bo/lbo00057-00055.png
+- id: LBO00058-00056
+  kind: figure
+  page: 74
+  box: [176, 526, 2379, 2089]
+  mode: grey9
+  angle: -0.017
+  file: figures/l200-l201-supplement/bo/lbo00058-00056.png
+- id: LBO00059-00057
+  kind: figure
+  page: 74
+  box: [1550, 2140, 2378, 2687]
+  mode: grey9
+  angle: 0.012
+  file: figures/l200-l201-supplement/bo/lbo00059-00057.png
+- id: LBO00060-00058
+  kind: figure
+  page: 74
+  box: [1550, 2738, 2382, 3281]
+  mode: grey9
+  angle: 0.011
+  file: figures/l200-l201-supplement/bo/lbo00060-00058.png
+- id: LBO00061-00059
+  kind: figure
+  page: 75
+  box: [1668, 334, 2495, 887]
+  mode: grey9
+  angle: -0.343
+  file: figures/l200-l201-supplement/bo/lbo00061-00059.png
+- id: LBO00062-00060
+  kind: figure
+  page: 75
+  box: [1670, 936, 2499, 1488]
+  mode: grey9
+  angle: -0.082
+  file: figures/l200-l201-supplement/bo/lbo00062-00060.png
+- id: LBO00064-00062
+  kind: figure
+  page: 75
+  box: [1672, 1538, 2501, 2087]
+  mode: grey9
+  angle: -0.192
+  file: figures/l200-l201-supplement/bo/lbo00064-00062.png
+- id: LBO00066-00063
+  kind: figure
+  page: 75
+  box: [1674, 2733, 2501, 3277]
+  mode: grey9
+  angle: -0.064
+  file: figures/l200-l201-supplement/bo/lbo00066-00063.png
+- id: LBO00068-00066
+  kind: figure
+  page: 76
+  box: [1552, 343, 2380, 895]
+  mode: grey9
+  angle: -0.085
+  file: figures/l200-l201-supplement/bo/lbo00068-00066.png
+- id: LBO00067-00065
+  kind: figure
+  page: 76
+  box: [1553, 942, 2380, 1490]
+  mode: grey9
+  angle: -0.022
+  file: figures/l200-l201-supplement/bo/lbo00067-00065.png
+- id: LBO00069-00067
+  kind: figure
+  page: 76
+  box: [1550, 1545, 2378, 2093]
+  mode: grey9
+  angle: 0.02
+  file: figures/l200-l201-supplement/bo/lbo00069-00067.png
+- id: LBO00070-00068
+  kind: figure
+  page: 76
+  box: [1550, 2144, 2378, 2689]
+  mode: grey9
+  angle: 0.046
+  file: figures/l200-l201-supplement/bo/lbo00070-00068.png
+- id: LBO00071-00069
+  kind: figure
+  page: 76
+  box: [1550, 2741, 2380, 3283]
+  mode: grey9
+  angle: -0.031
+  file: figures/l200-l201-supplement/bo/lbo00071-00069.png
+- id: LBO00072-00070
+  kind: figure
+  page: 77
+  box: [1665, 344, 2491, 895]
+  mode: grey9
+  angle: -0.122
+  file: figures/l200-l201-supplement/bo/lbo00072-00070.png
+- id: LBO00073-00071
+  kind: figure
+  page: 77
+  box: [1665, 946, 2493, 1496]
+  mode: grey9
+  angle: 0.024
+  file: figures/l200-l201-supplement/bo/lbo00073-00071.png
+- id: LBO00074-00072
+  kind: figure
+  page: 77
+  box: [1667, 1548, 2493, 2096]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/bo/lbo00074-00072.png
+- id: LBO00075-00073
+  kind: figure
+  page: 77
+  box: [1667, 2147, 2493, 2690]
+  mode: grey9
+  angle: -0.063
+  file: figures/l200-l201-supplement/bo/lbo00075-00073.png
+- id: LBO00076-00074
+  kind: figure
+  page: 77
+  box: [1667, 2741, 2493, 3285]
+  mode: grey9
+  angle: 0.076
+  file: figures/l200-l201-supplement/bo/lbo00076-00074.png
+- id: LBO00082-00080
+  kind: figure
+  page: 78
+  box: [1558, 350, 2384, 900]
+  mode: grey9
+  angle: 0.054
+  file: figures/l200-l201-supplement/bo/lbo00082-00080.png
+- id: LBO00077-00075
+  kind: figure
+  page: 78
+  box: [1560, 952, 2386, 1500]
+  mode: grey9
+  angle: -0.0
+  file: figures/l200-l201-supplement/bo/lbo00077-00075.png
+- id: LBO00080-00078
+  kind: figure
+  page: 78
+  box: [1558, 1551, 2384, 2097]
+  mode: grey9
+  angle: 0.011
+  file: figures/l200-l201-supplement/bo/lbo00080-00078.png
+- id: LBO00078-00076
+  kind: figure
+  page: 78
+  box: [1558, 2149, 2384, 2697]
+  mode: grey9
+  angle: 0.023
+  file: figures/l200-l201-supplement/bo/lbo00078-00076.png
+- id: LBO00079-00077
+  kind: figure
+  page: 78
+  box: [1558, 2746, 2384, 3287]
+  mode: grey9
+  angle: 0.034
+  file: figures/l200-l201-supplement/bo/lbo00079-00077.png
+- id: LBO00083-00081
+  kind: figure
+  page: 79
+  box: [1662, 344, 2489, 895]
+  mode: grey9
+  angle: -0.02
+  file: figures/l200-l201-supplement/bo/lbo00083-00081.png
+- id: LBO00084-00082
+  kind: figure
+  page: 79
+  box: [1663, 946, 2491, 1495]
+  mode: grey9
+  angle: -0.118
+  file: figures/l200-l201-supplement/bo/lbo00084-00082.png
+- id: LBO00086-00084
+  kind: figure
+  page: 79
+  box: [1664, 1547, 2491, 2095]
+  mode: grey9
+  angle: 0.158
+  file: figures/l200-l201-supplement/bo/lbo00086-00084.png
+- id: LBO00087-00085
+  kind: figure
+  page: 79
+  box: [1664, 2146, 2491, 2689]
+  mode: grey9
+  angle: 0.057
+  file: figures/l200-l201-supplement/bo/lbo00087-00085.png
+- id: LBO00088-00086
+  kind: figure
+  page: 79
+  box: [1664, 2740, 2490, 3285]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/lbo00088-00086.png
+- id: LBO00089-00087
+  kind: figure
+  page: 80
+  box: [191, 423, 2385, 1500]
+  mode: grey9
+  angle: -0.035
+  file: figures/l200-l201-supplement/bo/lbo00089-00087.png
+- id: LBO00090-00088
+  kind: figure
+  page: 80
+  box: [1557, 1549, 2385, 2097]
+  mode: grey9
+  angle: -0.014
+  file: figures/l200-l201-supplement/bo/lbo00090-00088.png
+- id: LBO00091-00089
+  kind: figure
+  page: 80
+  box: [1558, 2148, 2385, 2697]
+  mode: grey9
+  angle: -0.012
+  file: figures/l200-l201-supplement/bo/lbo00091-00089.png
+- id: LBO00092-00090
+  kind: figure
+  page: 80
+  box: [1559, 2747, 2387, 3288]
+  mode: grey9
+  angle: -0.061
+  file: figures/l200-l201-supplement/bo/lbo00092-00090.png
+- id: LBO00093-00091
+  kind: figure
+  page: 81
+  box: [301, 520, 2498, 2104]
+  mode: grey9
+  angle: 0.074
+  file: figures/l200-l201-supplement/bo/lbo00093-00091.png
+- id: LBO00094-00092
+  kind: figure
+  page: 81
+  box: [1669, 2152, 2497, 2695]
+  mode: grey9
+  angle: 0.066
+  file: figures/l200-l201-supplement/bo/lbo00094-00092.png
+- id: LBO00095-00093
+  kind: figure
+  page: 81
+  box: [1668, 2746, 2495, 3292]
+  mode: grey9
+  angle: 0.088
+  file: figures/l200-l201-supplement/bo/lbo00095-00093.png
+- id: LBO00096-00094
+  kind: figure
+  page: 82
+  box: [1553, 352, 2380, 905]
+  mode: grey9
+  angle: 0.039
+  file: figures/l200-l201-supplement/bo/lbo00096-00094.png
+- id: LBO00097-00095
+  kind: figure
+  page: 82
+  box: [1553, 956, 2379, 1505]
+  mode: grey9
+  angle: 0.137
+  file: figures/l200-l201-supplement/bo/lbo00097-00095.png
+- id: LBO00098-00096
+  kind: figure
+  page: 82
+  box: [1551, 1555, 2378, 2104]
+  mode: grey9
+  angle: 0.269
+  file: figures/l200-l201-supplement/bo/lbo00098-00096.png
+- id: LBO00099-00097
+  kind: figure
+  page: 82
+  box: [1549, 2152, 2377, 2702]
+  mode: grey9
+  angle: 0.115
+  file: figures/l200-l201-supplement/bo/lbo00099-00097.png
+- id: LBO00220-00205
+  kind: figure
+  page: 82
+  box: [1549, 2753, 2376, 3295]
+  mode: grey9
+  angle: 0.111
+  file: figures/l200-l201-supplement/bo/lbo00220-00205.png
+- id: LBO00221-00206
+  kind: figure
+  page: 83
+  box: [1675, 347, 2502, 898]
+  mode: grey9
+  angle: -0.002
+  file: figures/l200-l201-supplement/bo/lbo00221-00206.png
+- id: LBO00100-00098
+  kind: figure
+  page: 83
+  box: [1675, 1549, 2502, 2099]
+  mode: grey9
+  angle: 0.166
+  file: figures/l200-l201-supplement/bo/lbo00100-00098.png
+- id: LBO00101-00099
+  kind: figure
+  page: 83
+  box: [1675, 2149, 2502, 2692]
+  mode: grey9
+  angle: 0.159
+  file: figures/l200-l201-supplement/bo/lbo00101-00099.png
+- id: LBO00102-00100
+  kind: figure
+  page: 83
+  box: [1675, 2743, 2501, 3288]
+  mode: grey9
+  angle: 0.14
+  file: figures/l200-l201-supplement/bo/lbo00102-00100.png
+- id: LBO00103-00101
+  kind: figure
+  page: 84
+  box: [1550, 347, 2379, 900]
+  mode: grey9
+  angle: 0.062
+  file: figures/l200-l201-supplement/bo/lbo00103-00101.png
+- id: LBO00104-00102
+  kind: figure
+  page: 84
+  box: [1548, 950, 2377, 1501]
+  mode: grey9
+  angle: -0.027
+  file: figures/l200-l201-supplement/bo/lbo00104-00102.png
+- id: LBO00105-00103
+  kind: figure
+  page: 84
+  box: [1546, 1551, 2375, 2099]
+  mode: grey9
+  angle: 0.138
+  file: figures/l200-l201-supplement/bo/lbo00105-00103.png
+- id: LBO00106-00104
+  kind: figure
+  page: 84
+  box: [1542, 2148, 2370, 2697]
+  mode: grey9
+  angle: 0.23
+  file: figures/l200-l201-supplement/bo/lbo00106-00104.png
+- id: BO-P0084-F4
+  kind: figure
+  page: 84
+  box: [1540, 2748, 2370, 3291]
+  synthetic: true
+  mode: grey9
+  angle: 0.111
+  file: figures/l200-l201-supplement/bo/bo-p0084-f4.png
+- id: LBO00108-00106
+  kind: figure
+  page: 85
+  box: [1671, 350, 2497, 901]
+  mode: grey9
+  angle: -0.127
+  file: figures/l200-l201-supplement/bo/lbo00108-00106.png
+- id: LBO00109-00107
+  kind: figure
+  page: 85
+  box: [1671, 952, 2499, 1502]
+  mode: grey9
+  angle: -0.038
+  file: figures/l200-l201-supplement/bo/lbo00109-00107.png
+- id: LBO00110-00108
+  kind: figure
+  page: 85
+  box: [1673, 1554, 2499, 2102]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/bo/lbo00110-00108.png
+- id: LBO00111-00109
+  kind: figure
+  page: 86
+  box: [1550, 351, 2378, 906]
+  mode: grey9
+  angle: -0.195
+  file: figures/l200-l201-supplement/bo/lbo00111-00109.png
+- id: LBO00112-00110
+  kind: figure
+  page: 86
+  box: [1552, 955, 2379, 1505]
+  mode: grey9
+  angle: -0.294
+  file: figures/l200-l201-supplement/bo/lbo00112-00110.png
+- id: LBO00113-00111
+  kind: figure
+  page: 86
+  box: [1552, 1555, 2380, 2103]
+  mode: grey9
+  angle: -0.119
+  file: figures/l200-l201-supplement/bo/lbo00113-00111.png
+- id: LBO00114-00112
+  kind: figure
+  page: 86
+  box: [1554, 2153, 2382, 2703]
+  mode: grey9
+  angle: -0.059
+  file: figures/l200-l201-supplement/bo/lbo00114-00112.png
+- id: LBO00115-00113
+  kind: figure
+  page: 86
+  box: [1554, 2752, 2386, 3295]
+  mode: grey9
+  angle: -0.214
+  file: figures/l200-l201-supplement/bo/lbo00115-00113.png
+- id: LBO00117-00114
+  kind: figure
+  page: 88
+  box: [180, 519, 2376, 1507]
+  mode: grey9
+  angle: -0.087
+  file: figures/l200-l201-supplement/bo/lbo00117-00114.png
+- id: LBO00118-00115
+  kind: figure
+  page: 88
+  box: [1548, 1557, 2377, 2104]
+  mode: grey9
+  angle: -0.083
+  file: figures/l200-l201-supplement/bo/lbo00118-00115.png
+- id: LBO00119-00116
+  kind: figure
+  page: 88
+  box: [1550, 2154, 2378, 2703]
+  mode: grey9
+  angle: -0.082
+  file: figures/l200-l201-supplement/bo/lbo00119-00116.png
+- id: LBO00120-00117
+  kind: figure
+  page: 88
+  box: [1550, 2754, 2380, 3296]
+  mode: grey9
+  angle: -0.074
+  file: figures/l200-l201-supplement/bo/lbo00120-00117.png
+- id: LBO00121-00118
+  kind: figure
+  page: 89
+  box: [1672, 339, 2501, 892]
+  mode: grey9
+  angle: -0.256
+  file: figures/l200-l201-supplement/bo/lbo00121-00118.png
+- id: LBO00122-00119
+  kind: figure
+  page: 89
+  box: [1674, 941, 2501, 1493]
+  mode: grey9
+  angle: -0.178
+  file: figures/l200-l201-supplement/bo/lbo00122-00119.png
+- id: LBO00123-00120
+  kind: figure
+  page: 90
+  box: [1549, 345, 2379, 898]
+  mode: grey9
+  angle: -0.072
+  file: figures/l200-l201-supplement/bo/lbo00123-00120.png
+- id: LBO00124-00121
+  kind: figure
+  page: 90
+  box: [1549, 949, 2376, 1498]
+  mode: grey9
+  angle: -0.089
+  file: figures/l200-l201-supplement/bo/lbo00124-00121.png
+- id: LBO00126-00122
+  kind: figure
+  page: 90
+  box: [1548, 2148, 2375, 2697]
+  mode: grey9
+  angle: 0.046
+  file: figures/l200-l201-supplement/bo/lbo00126-00122.png
+- id: LBO00127-00123
+  kind: figure
+  page: 90
+  box: [1548, 2748, 2378, 3289]
+  mode: grey9
+  angle: 0.047
+  file: figures/l200-l201-supplement/bo/lbo00127-00123.png
+- id: LBO00129-00125
+  kind: figure
+  page: 91
+  box: [304, 516, 2498, 1495]
+  mode: grey9
+  angle: -0.053
+  file: figures/l200-l201-supplement/bo/lbo00129-00125.png
+- id: LBO00130-00126
+  kind: figure
+  page: 91
+  box: [1672, 1545, 2498, 2093]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/bo/lbo00130-00126.png
+- id: LBO00131-00127
+  kind: figure
+  page: 91
+  box: [1672, 2144, 2500, 2688]
+  mode: grey9
+  angle: 0.126
+  file: figures/l200-l201-supplement/bo/lbo00131-00127.png
+- id: LBO00133-00128
+  kind: figure
+  page: 92
+  box: [182, 513, 2384, 2099]
+  mode: grey9
+  angle: 0.048
+  file: figures/l200-l201-supplement/bo/lbo00133-00128.png
+- id: LBO00134-00129
+  kind: figure
+  page: 92
+  box: [1554, 2147, 2382, 2696]
+  mode: grey9
+  angle: -0.006
+  file: figures/l200-l201-supplement/bo/lbo00134-00129.png
+- id: LBO00135-00130
+  kind: figure
+  page: 92
+  box: [1554, 2747, 2385, 3287]
+  mode: grey9
+  angle: -0.043
+  file: figures/l200-l201-supplement/bo/lbo00135-00130.png
+- id: LBO00136-00131
+  kind: figure
+  page: 93
+  box: [1660, 350, 2487, 902]
+  mode: grey9
+  angle: -0.007
+  file: figures/l200-l201-supplement/bo/lbo00136-00131.png
+- id: LBO00137-00132
+  kind: figure
+  page: 94
+  box: [194, 588, 2384, 1503]
+  mode: grey9
+  angle: -0.067
+  file: figures/l200-l201-supplement/bo/lbo00137-00132.png
+- id: LBO00138-00133
+  kind: figure
+  page: 94
+  box: [1559, 1553, 2384, 2099]
+  mode: grey9
+  angle: -0.076
+  file: figures/l200-l201-supplement/bo/lbo00138-00133.png
+- id: LBO00139-00134
+  kind: figure
+  page: 94
+  box: [1561, 2150, 2386, 2698]
+  mode: grey9
+  angle: -0.038
+  file: figures/l200-l201-supplement/bo/lbo00139-00134.png
+- id: LBO00140-00135
+  kind: figure
+  page: 94
+  box: [1561, 2748, 2390, 3289]
+  mode: grey9
+  angle: -0.09
+  file: figures/l200-l201-supplement/bo/lbo00140-00135.png
+- id: LBO00141-00136
+  kind: figure
+  page: 95
+  box: [1664, 353, 2492, 905]
+  mode: grey9
+  angle: 0.194
+  file: figures/l200-l201-supplement/bo/lbo00141-00136.png
+- id: BO00207-99999
+  kind: figure
+  page: 95
+  box: [1659, 1558, 2488, 2108]
+  mode: grey9
+  angle: 0.267
+  file: figures/l200-l201-supplement/bo/bo00207-99999.png
+- id: BO00208-99999
+  kind: figure
+  page: 95
+  box: [1656, 2157, 2486, 2703]
+  mode: grey9
+  angle: 0.356
+  file: figures/l200-l201-supplement/bo/bo00208-99999.png
+- id: BO00209-99999
+  kind: figure
+  page: 95
+  box: [1655, 2752, 2484, 3299]
+  mode: grey9
+  angle: 0.364
+  file: figures/l200-l201-supplement/bo/bo00209-99999.png
+- id: LBO00150-00143
+  kind: figure
+  page: 96
+  box: [189, 520, 2389, 2112]
+  mode: grey9
+  angle: -0.198
+  file: figures/l200-l201-supplement/bo/lbo00150-00143.png
+- id: LBO00151-00144
+  kind: figure
+  page: 96
+  box: [1562, 2155, 2391, 2705]
+  mode: grey9
+  angle: -0.199
+  file: figures/l200-l201-supplement/bo/lbo00151-00144.png
+- id: LBO00152-00145
+  kind: figure
+  page: 96
+  box: [1564, 2753, 2396, 3296]
+  mode: grey9
+  angle: -0.211
+  file: figures/l200-l201-supplement/bo/lbo00152-00145.png
+- id: LBO00153-00146
+  kind: figure
+  page: 97
+  box: [1673, 347, 2500, 897]
+  mode: grey9
+  angle: -0.0
+  file: figures/l200-l201-supplement/bo/lbo00153-00146.png
+- id: LBO00154-00147
+  kind: figure
+  page: 97
+  box: [1674, 949, 2502, 1500]
+  mode: grey9
+  angle: -0.001
+  file: figures/l200-l201-supplement/bo/lbo00154-00147.png
+- id: LBO00155-00148
+  kind: figure
+  page: 97
+  box: [1675, 1552, 2504, 2100]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/bo/lbo00155-00148.png
+- id: LBO00156-00149
+  kind: figure
+  page: 97
+  box: [1676, 2151, 2504, 2695]
+  mode: grey9
+  angle: 0.127
+  file: figures/l200-l201-supplement/bo/lbo00156-00149.png
+- id: LBO00157-00150
+  kind: figure
+  page: 97
+  box: [1675, 2746, 2502, 3291]
+  mode: grey9
+  angle: 0.127
+  file: figures/l200-l201-supplement/bo/lbo00157-00150.png
+- id: LBO00158-00151
+  kind: figure
+  page: 98
+  box: [1560, 353, 2388, 906]
+  mode: grey9
+  angle: 0.239
+  file: figures/l200-l201-supplement/bo/lbo00158-00151.png
+- id: BO00193-99999
+  kind: figure
+  page: 98
+  box: [1556, 1555, 2384, 2103]
+  mode: grey9
+  angle: 0.266
+  file: figures/l200-l201-supplement/bo/bo00193-99999.png
+- id: BO00191-99999
+  kind: figure
+  page: 99
+  box: [307, 522, 2504, 1509]
+  mode: grey9
+  angle: -0.098
+  file: figures/l200-l201-supplement/bo/bo00191-99999.png
+- id: LBO00160-00152
+  kind: figure
+  page: 100
+  box: [192, 519, 2389, 1506]
+  mode: grey9
+  angle: 0.197
+  file: figures/l200-l201-supplement/bo/lbo00160-00152.png
+- id: LBO00161-00153
+  kind: figure
+  page: 100
+  box: [1555, 1555, 2386, 2105]
+  mode: grey9
+  angle: 0.205
+  file: figures/l200-l201-supplement/bo/lbo00161-00153.png
+- id: LBO00163-00155
+  kind: figure
+  page: 100
+  box: [1553, 2154, 2382, 2703]
+  mode: grey9
+  angle: 0.17
+  file: figures/l200-l201-supplement/bo/lbo00163-00155.png
+- id: LBO00164-00156
+  kind: figure
+  page: 100
+  box: [1551, 2752, 2380, 3295]
+  mode: grey9
+  angle: 0.055
+  file: figures/l200-l201-supplement/bo/lbo00164-00156.png
+- id: LBO00165-00157
+  kind: figure
+  page: 101
+  box: [1672, 344, 2501, 895]
+  mode: grey9
+  angle: -0.284
+  file: figures/l200-l201-supplement/bo/lbo00165-00157.png
+- id: BO00096-99999
+  kind: figure
+  page: 101
+  box: [1672, 944, 2503, 1496]
+  mode: grey9
+  angle: -0.122
+  file: figures/l200-l201-supplement/bo/bo00096-99999.png
+- id: BO00098-99999
+  kind: figure
+  page: 101
+  box: [1674, 1550, 2507, 2690]
+  mode: grey9
+  angle: -0.224
+  file: figures/l200-l201-supplement/bo/bo00098-99999.png
+- id: BO00099-99999
+  kind: figure
+  page: 101
+  box: [1679, 2739, 2511, 3285]
+  mode: grey9
+  angle: -0.148
+  file: figures/l200-l201-supplement/bo/bo00099-99999.png
+- id: BO00100-99999
+  kind: figure
+  page: 102
+  box: [1547, 352, 2377, 1500]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo00100-99999.png
+- id: BO00101-99999
+  kind: figure
+  page: 102
+  box: [1546, 1555, 2377, 2103]
+  mode: grey9
+  angle: 0.046
+  file: figures/l200-l201-supplement/bo/bo00101-99999.png
+- id: BO00102-99999
+  kind: figure
+  page: 102
+  box: [1546, 2152, 2376, 3295]
+  mode: grey9
+  angle: 0.106
+  file: figures/l200-l201-supplement/bo/bo00102-99999.png
+- id: BO00103-99999
+  kind: figure
+  page: 103
+  box: [1669, 344, 2499, 896]
+  mode: grey9
+  angle: -0.317
+  file: figures/l200-l201-supplement/bo/bo00103-99999.png
+- id: LBO00188-00177
+  kind: figure
+  page: 104
+  box: [1550, 948, 2378, 1499]
+  mode: grey9
+  angle: -0.15
+  file: figures/l200-l201-supplement/bo/lbo00188-00177.png
+- id: LBO00189-00178
+  kind: figure
+  page: 104
+  box: [1550, 1550, 2378, 2099]
+  mode: grey9
+  angle: 0.006
+  file: figures/l200-l201-supplement/bo/lbo00189-00178.png
+- id: LBO00190-00179
+  kind: figure
+  page: 104
+  box: [1550, 2149, 2378, 2698]
+  mode: grey9
+  angle: -0.013
+  file: figures/l200-l201-supplement/bo/lbo00190-00179.png
+- id: BO00002-99999
+  kind: figure
+  page: 105
+  box: [311, 506, 2505, 2094]
+  mode: grey9
+  angle: -0.001
+  file: figures/l200-l201-supplement/bo/bo00002-99999.png
+- id: BO00003-99999
+  kind: figure
+  page: 105
+  box: [1675, 2144, 2505, 2689]
+  mode: grey9
+  angle: 0.117
+  file: figures/l200-l201-supplement/bo/bo00003-99999.png
+- id: BO00004-99999
+  kind: figure
+  page: 105
+  box: [1675, 2738, 2505, 3284]
+  mode: grey9
+  angle: 0.132
+  file: figures/l200-l201-supplement/bo/bo00004-99999.png
+- id: BO00005-99999
+  kind: figure
+  page: 106
+  box: [1545, 344, 2375, 896]
+  mode: grey9
+  angle: 0.066
+  file: figures/l200-l201-supplement/bo/bo00005-99999.png
+- id: BO00006-99999
+  kind: figure
+  page: 106
+  box: [1542, 946, 2373, 1497]
+  mode: grey9
+  angle: 0.027
+  file: figures/l200-l201-supplement/bo/bo00006-99999.png
+- id: BO000110-99999
+  kind: table
+  page: 107
+  box: [600, 569, 2446, 1084]
+  angle: -0.104
+- id: BO000111-99999
+  kind: figure
+  page: 107
+  box: [302, 1350, 2448, 2089]
+  mode: grey9
+  angle: -0.188
+  file: figures/l200-l201-supplement/bo/bo000111-99999.png
+- id: BO000112-99999
+  kind: figure
+  page: 107
+  box: [1622, 2134, 2454, 3275]
+  mode: grey9
+  angle: 0.004
+  file: figures/l200-l201-supplement/bo/bo000112-99999.png
+- id: BO00113-99999
+  kind: figure
+  page: 108
+  box: [1544, 344, 2379, 1493]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/bo/bo00113-99999.png
+- id: BO00115-99999
+  kind: figure
+  page: 109
+  box: [303, 514, 2499, 2472]
+  mode: grey9
+  angle: -0.077
+  file: figures/l200-l201-supplement/bo/bo00115-99999.png
+- id: BO00118-99999
+  kind: figure
+  page: 110
+  box: [193, 422, 2384, 1495]
+  mode: grey9
+  angle: 0.039
+  file: figures/l200-l201-supplement/bo/bo00118-99999.png
+- id: BO00120-99999
+  kind: figure
+  page: 111
+  box: [348, 557, 2497, 3277]
+  mode: grey9
+  angle: -0.023
+  file: figures/l200-l201-supplement/bo/bo00120-99999.png
+- id: BO00121-99999
+  kind: figure
+  page: 112
+  box: [1508, 338, 2340, 889]
+  mode: grey9
+  angle: -0.029
+  file: figures/l200-l201-supplement/bo/bo00121-99999.png
+- id: BO00122-99999
+  kind: figure
+  page: 112
+  box: [1508, 940, 2336, 1489]
+  mode: grey9
+  angle: 0.057
+  file: figures/l200-l201-supplement/bo/bo00122-99999.png
+- id: BO00123-99999
+  kind: figure
+  page: 112
+  box: [1506, 1539, 2336, 2086]
+  mode: grey9
+  angle: 0.073
+  file: figures/l200-l201-supplement/bo/bo00123-99999.png
+- id: BO00124-99999
+  kind: figure
+  page: 113
+  box: [346, 418, 2494, 2688]
+  mode: grey9
+  angle: -0.094
+  file: figures/l200-l201-supplement/bo/bo00124-99999.png
+- id: BO00126-99999
+  kind: figure
+  page: 114
+  box: [190, 515, 2333, 2093]
+  mode: grey9
+  angle: 0.141
+  file: figures/l200-l201-supplement/bo/bo00126-99999.png
+- id: BO00127-99999
+  kind: figure
+  page: 114
+  box: [1501, 2142, 2329, 2691]
+  mode: grey9
+  angle: 0.128
+  file: figures/l200-l201-supplement/bo/bo00127-99999.png
+- id: BO00128-99999
+  kind: figure
+  page: 114
+  box: [1500, 2742, 2330, 3283]
+  mode: grey9
+  angle: 0.163
+  file: figures/l200-l201-supplement/bo/bo00128-99999.png
+- id: BO00129-99999
+  kind: figure
+  page: 115
+  box: [1670, 330, 2501, 884]
+  mode: grey9
+  angle: -0.237
+  file: figures/l200-l201-supplement/bo/bo00129-99999.png
+- id: BO00130-99999
+  kind: figure
+  page: 115
+  box: [1674, 933, 2505, 1483]
+  mode: grey9
+  angle: -0.297
+  file: figures/l200-l201-supplement/bo/bo00130-99999.png
+- id: BO00131-99999
+  kind: figure
+  page: 115
+  box: [1676, 1533, 2507, 2084]
+  mode: grey9
+  angle: 0.061
+  file: figures/l200-l201-supplement/bo/bo00131-99999.png
+- id: BO00132-99999
+  kind: figure
+  page: 115
+  box: [1678, 2134, 2507, 2679]
+  mode: grey9
+  angle: -0.166
+  file: figures/l200-l201-supplement/bo/bo00132-99999.png
+- id: BO00133-99999
+  kind: figure
+  page: 115
+  box: [1680, 2728, 2511, 3273]
+  mode: grey9
+  angle: -0.146
+  file: figures/l200-l201-supplement/bo/bo00133-99999.png
+- id: BO00134-99999
+  kind: figure
+  page: 116
+  box: [181, 495, 2326, 2085]
+  mode: grey9
+  angle: -0.037
+  file: figures/l200-l201-supplement/bo/bo00134-99999.png
+- id: BO00135-99999
+  kind: figure
+  page: 116
+  box: [1498, 2134, 2327, 2686]
+  mode: grey9
+  angle: -0.01
+  file: figures/l200-l201-supplement/bo/bo00135-99999.png
+- id: BO00136-99999
+  kind: figure
+  page: 116
+  box: [1498, 2732, 2331, 3275]
+  mode: grey9
+  angle: -0.106
+  file: figures/l200-l201-supplement/bo/bo00136-99999.png
+- id: BO00137-99999
+  kind: figure
+  page: 117
+  box: [1670, 338, 2499, 888]
+  mode: grey9
+  angle: -0.084
+  file: figures/l200-l201-supplement/bo/bo00137-99999.png
+- id: BO00138-99999
+  kind: figure
+  page: 117
+  box: [1670, 940, 2501, 1490]
+  mode: grey9
+  angle: 0.002
+  file: figures/l200-l201-supplement/bo/bo00138-99999.png
+- id: BO00139-99999
+  kind: figure
+  page: 117
+  box: [1672, 1540, 2501, 2091]
+  mode: grey9
+  angle: 0.087
+  file: figures/l200-l201-supplement/bo/bo00139-99999.png
+- id: BO00140-99999
+  kind: figure
+  page: 117
+  box: [1672, 2141, 2501, 2686]
+  mode: grey9
+  angle: 0.006
+  file: figures/l200-l201-supplement/bo/bo00140-99999.png
+- id: BO00141-99999
+  kind: figure
+  page: 117
+  box: [1672, 2734, 2503, 3279]
+  mode: grey9
+  angle: 0.041
+  file: figures/l200-l201-supplement/bo/bo00141-99999.png
+- id: BO00142-99999
+  kind: figure
+  page: 118
+  box: [1501, 347, 2328, 898]
+  mode: grey9
+  angle: 0.083
+  file: figures/l200-l201-supplement/bo/bo00142-99999.png
+- id: BO00143-99999
+  kind: figure
+  page: 118
+  box: [1501, 948, 2326, 1496]
+  mode: grey9
+  angle: 0.115
+  file: figures/l200-l201-supplement/bo/bo00143-99999.png
+- id: BO00144-99999
+  kind: figure
+  page: 118
+  box: [1499, 1547, 2326, 2095]
+  mode: grey9
+  angle: 0.036
+  file: figures/l200-l201-supplement/bo/bo00144-99999.png
+- id: BO00145-99999
+  kind: figure
+  page: 118
+  box: [1499, 2144, 2326, 2692]
+  mode: grey9
+  angle: 0.07
+  file: figures/l200-l201-supplement/bo/bo00145-99999.png
+- id: BO00146-99999
+  kind: figure
+  page: 118
+  box: [1498, 2742, 2326, 3283]
+  mode: grey9
+  angle: 0.091
+  file: figures/l200-l201-supplement/bo/bo00146-99999.png
+- id: BO00147-99999
+  kind: figure
+  page: 119
+  box: [1675, 339, 2504, 889]
+  mode: grey9
+  angle: -0.134
+  file: figures/l200-l201-supplement/bo/bo00147-99999.png
+- id: BO00148-99999
+  kind: figure
+  page: 119
+  box: [1677, 941, 2506, 1490]
+  mode: grey9
+  angle: -0.0
+  file: figures/l200-l201-supplement/bo/bo00148-99999.png
+- id: BO00149-99999
+  kind: figure
+  page: 119
+  box: [1677, 1542, 2508, 2090]
+  mode: grey9
+  angle: 0.013
+  file: figures/l200-l201-supplement/bo/bo00149-99999.png
+- id: BO00150-99999
+  kind: table
+  page: 120
+  box: [173, 451, 2324, 3285]
+  mode: grey9
+  angle: 0.08
+  cells:
+  - {id: BO00150-99999-R9C1, row: 9, col: 1, file: figures/l200-l201-supplement/bo/bo00150-99999-r9c1.png}
+- id: BO00151-99999
+  kind: table
+  page: 121
+  box: [362, 339, 2506, 3275]
+  mode: grey9
+  angle: -0.068
+  cells:
+  - {id: BO00151-99999-R9C1, row: 9, col: 1, file: figures/l200-l201-supplement/bo/bo00151-99999-r9c1.png}
+- id: BO00152-99999
+  kind: table
+  page: 122
+  box: [182, 558, 2326, 3281]
+  mode: grey9
+  angle: 0.003
+  cells:
+  - {id: BO00152-99999-R1C1, row: 1, col: 1, file: figures/l200-l201-supplement/bo/bo00152-99999-r1c1.png}
+  - {id: BO00152-99999-R3C1, row: 3, col: 1, file: figures/l200-l201-supplement/bo/bo00152-99999-r3c1.png}
+  - {id: BO00152-99999-R3C2, row: 3, col: 2, file: figures/l200-l201-supplement/bo/bo00152-99999-r3c2.png}
+  - {id: BO00152-99999-R3C3, row: 3, col: 3, file: figures/l200-l201-supplement/bo/bo00152-99999-r3c3.png}
+- id: BO00153-99999
+  kind: table
+  page: 123
+  box: [352, 457, 2493, 3270]
+  mode: grey9
+  angle: -0.029
+  cells:
+  - {id: BO00153-99999-R2C1, row: 2, col: 1, file: figures/l200-l201-supplement/bo/bo00153-99999-r2c1.png}
+  - {id: BO00153-99999-R2C2, row: 2, col: 2, file: figures/l200-l201-supplement/bo/bo00153-99999-r2c2.png}
+  - {id: BO00153-99999-R2C3, row: 2, col: 3, file: figures/l200-l201-supplement/bo/bo00153-99999-r2c3.png}
+  - {id: BO00153-99999-R4C1, row: 4, col: 1, file: figures/l200-l201-supplement/bo/bo00153-99999-r4c1.png}
+  - {id: BO00153-99999-R4C2, row: 4, col: 2, file: figures/l200-l201-supplement/bo/bo00153-99999-r4c2.png}
+  - {id: BO00153-99999-R4C3, row: 4, col: 3, file: figures/l200-l201-supplement/bo/bo00153-99999-r4c3.png}
+  - {id: BO00153-99999-R6C1, row: 6, col: 1, file: figures/l200-l201-supplement/bo/bo00153-99999-r6c1.png}
+  - {id: BO00153-99999-R6C2, row: 6, col: 2, file: figures/l200-l201-supplement/bo/bo00153-99999-r6c2.png}
+  - {id: BO00153-99999-R6C3, row: 6, col: 3, file: figures/l200-l201-supplement/bo/bo00153-99999-r6c3.png}
+  - {id: BO00153-99999-R8C1, row: 8, col: 1, file: figures/l200-l201-supplement/bo/bo00153-99999-r8c1.png}
+  - {id: BO00153-99999-R8C2, row: 8, col: 2, file: figures/l200-l201-supplement/bo/bo00153-99999-r8c2.png}
+  - {id: BO00153-99999-R8C3, row: 8, col: 3, file: figures/l200-l201-supplement/bo/bo00153-99999-r8c3.png}
+- id: BO00154-99999
+  kind: figure
+  page: 124
+  box: [186, 557, 2332, 3283]
+  mode: grey9
+  angle: -0.112
+  file: figures/l200-l201-supplement/bo/bo00154-99999.png
+- id: BO00155-99999
+  kind: figure
+  page: 125
+  box: [353, 322, 2491, 2421]
+  mode: grey9
+  angle: 0.163
+  file: figures/l200-l201-supplement/bo/bo00155-99999.png
+- id: BO-P0126-F1
+  kind: table
+  page: 126
+  box: [187, 346, 2330, 3118]
+  synthetic: true
+  mode: grey9
+  angle: -0.019
+  cells:
+  - {id: BO-P0126-F1-R2C1, row: 2, col: 1, file: figures/l200-l201-supplement/bo/bo-p0126-f1-r2c1.png}
+  - {id: BO-P0126-F1-R2C2, row: 2, col: 2, file: figures/l200-l201-supplement/bo/bo-p0126-f1-r2c2.png}
+- id: BO00157-99999
+  kind: table
+  page: 127
+  box: [364, 1496, 2504, 3209]
+  mode: grey9
+  angle: 0.023
+  cells:
+  - {id: BO00157-99999-R2C1, row: 2, col: 1, file: figures/l200-l201-supplement/bo/bo00157-99999-r2c1.png}
+  - {id: BO00157-99999-R2C2, row: 2, col: 2, file: figures/l200-l201-supplement/bo/bo00157-99999-r2c2.png}
+  - {id: BO00157-99999-R2C3, row: 2, col: 3, file: figures/l200-l201-supplement/bo/bo00157-99999-r2c3.png}
+  - {id: BO00157-99999-R4C1, row: 4, col: 1, file: figures/l200-l201-supplement/bo/bo00157-99999-r4c1.png}
+  - {id: BO00157-99999-R4C2, row: 4, col: 2, file: figures/l200-l201-supplement/bo/bo00157-99999-r4c2.png}
+  - {id: BO00157-99999-R6C1, row: 6, col: 1, file: figures/l200-l201-supplement/bo/bo00157-99999-r6c1.png}
+  - {id: BO00157-99999-R6C2, row: 6, col: 2, file: figures/l200-l201-supplement/bo/bo00157-99999-r6c2.png}
+  - {id: BO00157-99999-R6C3, row: 6, col: 3, file: figures/l200-l201-supplement/bo/bo00157-99999-r6c3.png}
+- id: BO00195-99999
+  kind: figure
+  page: 128
+  box: [175, 505, 2326, 1486]
+  mode: grey9
+  angle: -0.103
+  file: figures/l200-l201-supplement/bo/bo00195-99999.png
+- id: BO00197-99999
+  kind: figure
+  page: 128
+  box: [1496, 2131, 2327, 2680]
+  mode: grey9
+  angle: -0.198
+  file: figures/l200-l201-supplement/bo/bo00197-99999.png
+- id: BO00198-99999
+  kind: figure
+  page: 128
+  box: [1496, 2730, 2328, 3272]
+  mode: grey9
+  angle: -0.16
+  file: figures/l200-l201-supplement/bo/bo00198-99999.png
+- id: BO00199-99999
+  kind: figure
+  page: 129
+  box: [1673, 337, 2502, 888]
+  mode: grey9
+  angle: -0.162
+  file: figures/l200-l201-supplement/bo/bo00199-99999.png
+- id: BO00200-99999
+  kind: figure
+  page: 129
+  box: [1675, 938, 2506, 1489]
+  mode: grey9
+  angle: -0.056
+  file: figures/l200-l201-supplement/bo/bo00200-99999.png
+- id: BO00201-99999
+  kind: figure
+  page: 129
+  box: [1677, 1541, 2508, 2089]
+  mode: grey9
+  angle: -0.077
+  file: figures/l200-l201-supplement/bo/bo00201-99999.png
+- id: BO00202-99999
+  kind: figure
+  page: 129
+  box: [1679, 2139, 2510, 2682]
+  mode: grey9
+  angle: 0.12
+  file: figures/l200-l201-supplement/bo/bo00202-99999.png
+- id: BO00210-99999
+  kind: figure
+  page: 130
+  box: [183, 510, 2340, 3281]
+  mode: grey9
+  angle: 0.183
+  file: figures/l200-l201-supplement/bo/bo00210-99999.png
+- id: BO00211-99999
+  kind: figure
+  page: 131
+  box: [350, 419, 2508, 3278]
+  mode: grey9
+  angle: -0.124
+  file: figures/l200-l201-supplement/bo/bo00211-99999.png
+- id: BO00212-99999
+  kind: figure
+  page: 132
+  box: [191, 504, 2344, 1491]
+  mode: grey9
+  angle: 0.114
+  file: figures/l200-l201-supplement/bo/bo00212-99999.png
+- id: BO00213-99999
+  kind: figure
+  page: 132
+  box: [1507, 1542, 2340, 2091]
+  mode: grey9
+  angle: 0.119
+  file: figures/l200-l201-supplement/bo/bo00213-99999.png
+- id: BO00214-99999
+  kind: figure
+  page: 132
+  box: [1506, 2139, 2338, 2689]
+  mode: grey9
+  angle: 0.198
+  file: figures/l200-l201-supplement/bo/bo00214-99999.png
+- id: BO00215-99999
+  kind: table
+  page: 132
+  box: [190, 2913, 2338, 3248]
+  angle: -0.396
+- id: BO00216-99999
+  kind: figure
+  page: 133
+  box: [348, 325, 2501, 1475]
+  mode: grey9
+  angle: -0.028
+  file: figures/l200-l201-supplement/bo/bo00216-99999.png
+- id: BO00217-99999
+  kind: figure
+  page: 133
+  box: [1668, 1526, 2502, 2075]
+  mode: grey9
+  angle: 0.137
+  file: figures/l200-l201-supplement/bo/bo00217-99999.png
+- id: BO00218-99999
+  kind: figure
+  page: 133
+  box: [1669, 2720, 2502, 3265]
+  mode: grey9
+  angle: 0.056
+  file: figures/l200-l201-supplement/bo/bo00218-99999.png
+- id: BO00220-99999
+  kind: figure
+  page: 134
+  box: [1508, 927, 2340, 1475]
+  mode: grey9
+  angle: -0.044
+  file: figures/l200-l201-supplement/bo/bo00220-99999.png
+- id: BO00221-99999
+  kind: figure
+  page: 134
+  box: [190, 1603, 2340, 2672]
+  mode: grey9
+  angle: -0.011
+  file: figures/l200-l201-supplement/bo/bo00221-99999.png
+- id: BO00223-99999
+  kind: figure
+  page: 135
+  box: [1667, 928, 2501, 2079]
+  mode: grey9
+  angle: 0.108
+  file: figures/l200-l201-supplement/bo/bo00223-99999.png
+- id: BO00224-99999
+  kind: figure
+  page: 136
+  box: [180, 408, 2337, 1480]
+  mode: grey9
+  angle: 0.087
+  file: figures/l200-l201-supplement/bo/bo00224-99999.png
+- id: BO00225-99999
+  kind: figure
+  page: 136
+  box: [1498, 1528, 2333, 2678]
+  mode: grey9
+  angle: 0.089
+  file: figures/l200-l201-supplement/bo/bo00225-99999.png
+- id: BO00226-00000
+  kind: table
+  page: 137
+  box: [351, 514, 2496, 2317]
+  angle: 0.07
+- id: BO000110-99999-R2C2
+  kind: figure
+  page: 107
+  box: [685, 615, 1475, 728]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo000110-99999-r2c2.png
+- id: BO-P0126-F1-L
+  kind: figure
+  page: 126
+  box: [200, 1118, 900, 1728]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-l.png
+- id: BO-P0126-F1-M
+  kind: figure
+  page: 126
+  box: [912, 1118, 1600, 1728]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-m.png
+- id: BO-P0126-F1-N
+  kind: figure
+  page: 126
+  box: [1612, 1118, 2312, 1728]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-n.png
+- id: BO-P0126-F1-REAR
+  kind: figure
+  page: 126
+  box: [200, 1805, 900, 2422]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-rear.png
+- id: BO-P0126-F1-O
+  kind: figure
+  page: 126
+  box: [910, 1805, 1372, 2422]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-o.png
+- id: BO-P0126-F1-P
+  kind: figure
+  page: 126
+  box: [1383, 1805, 1830, 2422]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-p.png
+- id: BO-P0126-F1-Q
+  kind: figure
+  page: 126
+  box: [1842, 1805, 2312, 2422]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-q.png
+- id: BO-P0126-F1-HOOD
+  kind: figure
+  page: 126
+  box: [200, 2496, 1260, 3107]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-hood.png
+- id: BO-P0126-F1-BACK
+  kind: figure
+  page: 126
+  box: [1272, 2496, 2312, 3107]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo-p0126-f1-back.png
+- id: BO00157-99999-R1C1
+  kind: figure
+  page: 127
+  box: [440, 670, 2420, 1405]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo00157-99999-r1c1.png
+- id: BO00215-99999-R2C1
+  kind: figure
+  page: 132
+  box: [330, 3010, 590, 3210]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/bo/bo00215-99999-r2c1.png

@@ -1,0 +1,810 @@
+- id: BE00003-99999
+  kind: figure
+  page: 139
+  box: [1495, 944, 2315, 2088]
+  mode: grey9
+  angle: -0.15
+  file: figures/l200-l201-supplement/be/be00003-99999.png
+- id: BE00004-99999
+  kind: figure
+  page: 139
+  box: [1496, 2141, 2319, 2690]
+  mode: grey9
+  angle: -0.105
+  file: figures/l200-l201-supplement/be/be00004-99999.png
+- id: BE00005-99999
+  kind: figure
+  page: 139
+  box: [1498, 2733, 2323, 3272]
+  mode: grey9
+  angle: -0.186
+  file: figures/l200-l201-supplement/be/be00005-99999.png
+- id: BE00006-99999
+  kind: figure
+  page: 140
+  box: [1645, 333, 2470, 884]
+  mode: grey9
+  angle: -0.062
+  file: figures/l200-l201-supplement/be/be00006-99999.png
+- id: BE00007-99999
+  kind: figure
+  page: 140
+  box: [1647, 935, 2474, 2086]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/be/be00007-99999.png
+- id: BE00008-99999
+  kind: figure
+  page: 140
+  box: [1649, 2135, 2475, 2676]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/be/be00008-99999.png
+- id: BE00009-99999
+  kind: figure
+  page: 141
+  box: [1519, 336, 2346, 888]
+  mode: grey9
+  angle: -0.0
+  file: figures/l200-l201-supplement/be/be00009-99999.png
+- id: BE00010-99999
+  kind: figure
+  page: 141
+  box: [1517, 940, 2342, 1487]
+  mode: grey9
+  angle: 0.018
+  file: figures/l200-l201-supplement/be/be00010-99999.png
+- id: BE00012-99999
+  kind: figure
+  page: 141
+  box: [1517, 2136, 2341, 2684]
+  mode: grey9
+  angle: -0.074
+  file: figures/l200-l201-supplement/be/be00012-99999.png
+- id: BE00013-99999
+  kind: figure
+  page: 141
+  box: [1517, 2728, 2344, 3268]
+  mode: grey9
+  angle: -0.061
+  file: figures/l200-l201-supplement/be/be00013-99999.png
+- id: BE00014-99999
+  kind: figure
+  page: 142
+  box: [1646, 341, 2472, 894]
+  mode: grey9
+  angle: -0.25
+  file: figures/l200-l201-supplement/be/be00014-99999.png
+- id: BE00015-99999
+  kind: figure
+  page: 142
+  box: [1648, 944, 2475, 1495]
+  mode: grey9
+  angle: -0.27
+  file: figures/l200-l201-supplement/be/be00015-99999.png
+- id: BE00017-99999
+  kind: figure
+  page: 142
+  box: [1652, 2146, 2478, 2688]
+  mode: grey9
+  angle: -0.108
+  file: figures/l200-l201-supplement/be/be00017-99999.png
+- id: BE00019-99999
+  kind: figure
+  page: 143
+  box: [1522, 355, 2349, 906]
+  mode: grey9
+  angle: 0.015
+  file: figures/l200-l201-supplement/be/be00019-99999.png
+- id: BE00021-00000
+  kind: table
+  page: 143
+  box: [1516, 1577, 2339, 2113]
+  angle: 0.039
+- id: BE00022-99999
+  kind: figure
+  page: 143
+  box: [1520, 2154, 2345, 2702]
+  mode: grey9
+  angle: -0.029
+  file: figures/l200-l201-supplement/be/be00022-99999.png
+- id: BE00023-99999
+  kind: figure
+  page: 144
+  box: [377, 523, 2511, 3276]
+  mode: grey9
+  angle: 0.053
+  file: figures/l200-l201-supplement/be/be00023-99999.png
+- id: BE00024-99999
+  kind: figure
+  page: 145
+  box: [178, 436, 2318, 1874]
+  mode: grey9
+  angle: 0.164
+  file: figures/l200-l201-supplement/be/be00024-99999.png
+- id: BE00025-99999
+  kind: figure
+  page: 145
+  box: [170, 1952, 2312, 3393]
+  mode: grey9
+  angle: 0.079
+  file: figures/l200-l201-supplement/be/be00025-99999.png
+- id: LBE00029-00026
+  kind: figure
+  page: 146
+  box: [342, 525, 2492, 1821]
+  mode: grey9
+  angle: 0.077
+  file: figures/l200-l201-supplement/be/lbe00029-00026.png
+- id: BE-P0146-F2
+  kind: figure
+  page: 146
+  box: [339, 1951, 2490, 3373]
+  synthetic: true
+  mode: grey9
+  angle: 0.092
+  notes: [figure number not read; verify against the page]
+  file: figures/l200-l201-supplement/be/be-p0146-f2.png
+- id: PBE00026-99999
+  kind: figure
+  page: 147
+  box: [193, 458, 2347, 3389]
+  mode: grey9
+  angle: -0.07
+  file: figures/l200-l201-supplement/be/pbe00026-99999.png
+- id: BE-P0148-D22
+  kind: figure
+  page: 148
+  box: [374, 466, 2514, 3299]
+  mode: grey9
+  angle: 0.007
+  file: figures/l200-l201-supplement/be/be-p0148-d22.png
+  synthetic: true
+  notes: [figure number read the same as another figure's; verify against the page]
+- id: BE00027-99999
+  kind: table
+  page: 149
+  box: [173, 472, 2315, 1337]
+  mode: grey9
+  angle: 0.005
+  cells:
+  - {id: BE00027-99999-R2C3, row: 2, col: 3, file: figures/l200-l201-supplement/be/be00027-99999-r2c3.png}
+- id: BE00030-00000
+  kind: figure
+  page: 149
+  box: [1487, 1562, 2314, 2109]
+  mode: grey9
+  angle: 0.02
+  file: figures/l200-l201-supplement/be/be00030-00000.png
+- id: BE00032-99999
+  kind: figure
+  page: 149
+  box: [1485, 2164, 2313, 2713]
+  mode: grey9
+  angle: 0.024
+  file: figures/l200-l201-supplement/be/be00032-99999.png
+- id: PBE00033-00000
+  kind: figure
+  page: 150
+  box: [1678, 340, 2511, 890]
+  mode: grey9
+  angle: 0.046
+  file: figures/l200-l201-supplement/be/pbe00033-00000.png
+- id: PBE00034-00000
+  kind: figure
+  page: 150
+  box: [1678, 940, 2513, 1490]
+  mode: grey9
+  angle: 0.013
+  file: figures/l200-l201-supplement/be/pbe00034-00000.png
+- id: BE00033-99999
+  kind: figure
+  page: 151
+  box: [170, 511, 2313, 2112]
+  mode: grey9
+  angle: -0.073
+  file: figures/l200-l201-supplement/be/be00033-99999.png
+- id: BE00034-99999
+  kind: figure
+  page: 151
+  box: [1486, 2144, 2313, 2693]
+  mode: grey9
+  angle: -0.119
+  file: figures/l200-l201-supplement/be/be00034-99999.png
+- id: BE00037-99999
+  kind: figure
+  page: 152
+  box: [1658, 942, 2487, 1490]
+  mode: grey9
+  angle: -0.063
+  file: figures/l200-l201-supplement/be/be00037-99999.png
+- id: BE00039-99999
+  kind: figure
+  page: 152
+  box: [1659, 1542, 2485, 2092]
+  mode: grey9
+  angle: 0.072
+  file: figures/l200-l201-supplement/be/be00039-99999.png
+- id: BE00040-99999
+  kind: figure
+  page: 153
+  box: [195, 514, 2338, 2682]
+  mode: grey9
+  angle: -0.104
+  file: figures/l200-l201-supplement/be/be00040-99999.png
+- id: BE00042-99999
+  kind: figure
+  page: 154
+  box: [352, 342, 2485, 3274]
+  mode: grey9
+  angle: 0.017
+  file: figures/l200-l201-supplement/be/be00042-99999.png
+- id: BE00043-99999
+  kind: figure
+  page: 155
+  box: [1505, 335, 2334, 890]
+  mode: grey9
+  angle: -0.288
+  file: figures/l200-l201-supplement/be/be00043-99999.png
+- id: BE00044-99999
+  kind: figure
+  page: 155
+  box: [1507, 940, 2337, 2088]
+  mode: grey9
+  angle: -0.24
+  file: figures/l200-l201-supplement/be/be00044-99999.png
+- id: BE00046-99999
+  kind: figure
+  page: 155
+  box: [1512, 2732, 2342, 3276]
+  mode: grey9
+  angle: -0.152
+  file: figures/l200-l201-supplement/be/be00046-99999.png
+- id: BE00047-00000
+  kind: figure
+  page: 156
+  box: [1653, 328, 2482, 881]
+  mode: grey9
+  angle: -0.246
+  file: figures/l200-l201-supplement/be/be00047-00000.png
+- id: BE00048-99999
+  kind: figure
+  page: 156
+  box: [1656, 930, 2483, 1480]
+  mode: grey9
+  angle: -0.305
+  file: figures/l200-l201-supplement/be/be00048-99999.png
+- id: BE00049-00000
+  kind: figure
+  page: 156
+  box: [1658, 1530, 2487, 2081]
+  mode: grey9
+  angle: 0.03
+  file: figures/l200-l201-supplement/be/be00049-00000.png
+- id: BE00050-99999
+  kind: figure
+  page: 156
+  box: [1660, 2131, 2489, 2675]
+  mode: grey9
+  angle: -0.036
+  file: figures/l200-l201-supplement/be/be00050-99999.png
+- id: BE00052-99999
+  kind: figure
+  page: 157
+  box: [189, 504, 2334, 2077]
+  mode: grey9
+  angle: -0.085
+  file: figures/l200-l201-supplement/be/be00052-99999.png
+- id: BE00053-99999
+  kind: figure
+  page: 157
+  box: [1506, 2127, 2334, 2676]
+  mode: grey9
+  angle: -0.089
+  file: figures/l200-l201-supplement/be/be00053-99999.png
+- id: BE00054-99999
+  kind: figure
+  page: 157
+  box: [1506, 2721, 2336, 3264]
+  mode: grey9
+  angle: -0.01
+  file: figures/l200-l201-supplement/be/be00054-99999.png
+- id: BE00055-99999
+  kind: figure
+  page: 158
+  box: [1658, 344, 2487, 897]
+  mode: grey9
+  angle: -0.293
+  file: figures/l200-l201-supplement/be/be00055-99999.png
+- id: BE00056-99999
+  kind: figure
+  page: 158
+  box: [1661, 946, 2489, 1498]
+  mode: grey9
+  angle: -0.249
+  file: figures/l200-l201-supplement/be/be00056-99999.png
+- id: BE00057-99999
+  kind: figure
+  page: 158
+  box: [1664, 1546, 2493, 2097]
+  mode: grey9
+  angle: -0.18
+  file: figures/l200-l201-supplement/be/be00057-99999.png
+- id: BE00058-99999
+  kind: figure
+  page: 159
+  box: [1505, 349, 2334, 902]
+  mode: grey9
+  angle: -0.036
+  file: figures/l200-l201-supplement/be/be00058-99999.png
+- id: BE00059-99999
+  kind: figure
+  page: 159
+  box: [1505, 952, 2332, 1502]
+  mode: grey9
+  angle: -0.026
+  file: figures/l200-l201-supplement/be/be00059-99999.png
+- id: BE00060-99999
+  kind: figure
+  page: 159
+  box: [187, 1618, 2331, 2700]
+  mode: grey9
+  angle: 0.082
+  file: figures/l200-l201-supplement/be/be00060-99999.png
+- id: BE00062-99999
+  kind: figure
+  page: 160
+  box: [1675, 336, 2503, 888]
+  mode: grey9
+  angle: -0.055
+  file: figures/l200-l201-supplement/be/be00062-99999.png
+- id: BE00063-99999
+  kind: figure
+  page: 160
+  box: [354, 1037, 2490, 2684]
+  mode: grey9
+  angle: 0.043
+  file: figures/l200-l201-supplement/be/be00063-99999.png
+- id: BE00064-99999
+  kind: figure
+  page: 160
+  box: [1674, 2728, 2502, 3275]
+  mode: grey9
+  angle: 0.093
+  file: figures/l200-l201-supplement/be/be00064-99999.png
+- id: BE00065-99999
+  kind: figure
+  page: 161
+  box: [1500, 342, 2332, 896]
+  mode: grey9
+  angle: 0.184
+  file: figures/l200-l201-supplement/be/be00065-99999.png
+- id: BE00066-99999
+  kind: figure
+  page: 161
+  box: [1498, 944, 2328, 1495]
+  mode: grey9
+  angle: 0.207
+  file: figures/l200-l201-supplement/be/be00066-99999.png
+- id: BE00067-99999
+  kind: figure
+  page: 161
+  box: [1496, 1545, 2325, 2094]
+  mode: grey9
+  angle: 0.311
+  file: figures/l200-l201-supplement/be/be00067-99999.png
+- id: BE00068-99999
+  kind: figure
+  page: 161
+  box: [1492, 2142, 2322, 2693]
+  mode: grey9
+  angle: 0.281
+  file: figures/l200-l201-supplement/be/be00068-99999.png
+- id: BE00069-99999
+  kind: figure
+  page: 161
+  box: [1491, 2735, 2321, 3280]
+  mode: grey9
+  angle: 0.219
+  file: figures/l200-l201-supplement/be/be00069-99999.png
+- id: BE00070-99999
+  kind: figure
+  page: 162
+  box: [350, 433, 2495, 2101]
+  mode: grey9
+  angle: 0.04
+  file: figures/l200-l201-supplement/be/be00070-99999.png
+- id: BE00071-99999
+  kind: figure
+  page: 162
+  box: [1666, 2150, 2495, 2694]
+  mode: grey9
+  angle: 0.181
+  file: figures/l200-l201-supplement/be/be00071-99999.png
+- id: BE00072-99999
+  kind: figure
+  page: 162
+  box: [1666, 2739, 2493, 3286]
+  mode: grey9
+  angle: 0.189
+  file: figures/l200-l201-supplement/be/be00072-99999.png
+- id: BE00073-99999
+  kind: figure
+  page: 163
+  box: [1502, 349, 2331, 902]
+  mode: grey9
+  angle: -0.269
+  file: figures/l200-l201-supplement/be/be00073-99999.png
+- id: BE00074-99999
+  kind: figure
+  page: 163
+  box: [1504, 951, 2332, 1503]
+  mode: grey9
+  angle: -0.204
+  file: figures/l200-l201-supplement/be/be00074-99999.png
+- id: BE00075-99999
+  kind: figure
+  page: 163
+  box: [1504, 1551, 2333, 2100]
+  mode: grey9
+  angle: -0.046
+  file: figures/l200-l201-supplement/be/be00075-99999.png
+- id: BE-P0164-F1
+  kind: figure
+  page: 164
+  box: [1672, 354, 2499, 904]
+  synthetic: true
+  mode: grey9
+  angle: -0.073
+  notes: [figure number not read; verify against the page]
+  file: figures/l200-l201-supplement/be/be-p0164-f1.png
+- id: BE-P0164-F2
+  kind: figure
+  page: 164
+  box: [1672, 951, 2499, 1501]
+  synthetic: true
+  mode: grey9
+  angle: -0.129
+  notes: [figure number not read; verify against the page]
+  file: figures/l200-l201-supplement/be/be-p0164-f2.png
+- id: BE-P0164-F3
+  kind: figure
+  page: 164
+  box: [1673, 1557, 2501, 2105]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/l200-l201-supplement/be/be-p0164-f3.png
+- id: BE00077-99999
+  kind: figure
+  page: 165
+  box: [1508, 359, 2336, 911]
+  mode: grey9
+  angle: -0.073
+  file: figures/l200-l201-supplement/be/be00077-99999.png
+- id: BE00078-99999
+  kind: figure
+  page: 166
+  box: [354, 530, 2501, 2091]
+  mode: grey9
+  angle: -0.101
+  file: figures/l200-l201-supplement/be/be00078-99999.png
+- id: BE00079-99999
+  kind: figure
+  page: 166
+  box: [1676, 2140, 2505, 2684]
+  mode: grey9
+  angle: -0.072
+  file: figures/l200-l201-supplement/be/be00079-99999.png
+- id: BE00080-99999
+  kind: figure
+  page: 167
+  box: [1509, 344, 2338, 894]
+  mode: grey9
+  angle: -0.016
+  file: figures/l200-l201-supplement/be/be00080-99999.png
+- id: BE00081-99999
+  kind: figure
+  page: 167
+  box: [1508, 946, 2336, 1495]
+  mode: grey9
+  angle: -0.011
+  file: figures/l200-l201-supplement/be/be00081-99999.png
+- id: BE00082-99999
+  kind: figure
+  page: 168
+  box: [352, 531, 2499, 2094]
+  mode: grey9
+  angle: -0.167
+  file: figures/l200-l201-supplement/be/be00082-99999.png
+- id: BE00083-99999
+  kind: figure
+  page: 168
+  box: [1676, 2142, 2505, 2689]
+  mode: grey9
+  angle: -0.119
+  file: figures/l200-l201-supplement/be/be00083-99999.png
+- id: BE00085-99999
+  kind: figure
+  page: 169
+  box: [1503, 342, 2332, 897]
+  mode: grey9
+  angle: 0.083
+  file: figures/l200-l201-supplement/be/be00085-99999.png
+- id: BE00086-99999
+  kind: figure
+  page: 169
+  box: [1501, 946, 2330, 1499]
+  mode: grey9
+  angle: -0.024
+  file: figures/l200-l201-supplement/be/be00086-99999.png
+- id: BE00087-99999
+  kind: figure
+  page: 169
+  box: [1501, 1547, 2330, 2096]
+  mode: grey9
+  angle: 0.086
+  file: figures/l200-l201-supplement/be/be00087-99999.png
+- id: BE00089-99999
+  kind: figure
+  page: 169
+  box: [1499, 2748, 2330, 3294]
+  mode: grey9
+  angle: 0.111
+  file: figures/l200-l201-supplement/be/be00089-99999.png
+- id: BE00090-99999
+  kind: figure
+  page: 170
+  box: [1665, 346, 2493, 899]
+  mode: grey9
+  angle: 0.045
+  file: figures/l200-l201-supplement/be/be00090-99999.png
+- id: BE00091-99999
+  kind: figure
+  page: 170
+  box: [1665, 948, 2491, 1498]
+  mode: grey9
+  angle: -0.058
+  file: figures/l200-l201-supplement/be/be00091-99999.png
+- id: BE00092-99999
+  kind: figure
+  page: 170
+  box: [1665, 1551, 2491, 2101]
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/be/be00092-99999.png
+- id: BE00093-99999
+  kind: figure
+  page: 170
+  box: [1665, 2151, 2491, 2698]
+  mode: grey9
+  angle: 0.139
+  file: figures/l200-l201-supplement/be/be00093-99999.png
+- id: BE00095-99999
+  kind: figure
+  page: 171
+  box: [1508, 343, 2336, 1490]
+  mode: grey9
+  angle: -0.079
+  file: figures/l200-l201-supplement/be/be00095-99999.png
+- id: BE00096-99999
+  kind: figure
+  page: 171
+  box: [1510, 1540, 2337, 2087]
+  mode: grey9
+  angle: -0.108
+  file: figures/l200-l201-supplement/be/be00096-99999.png
+- id: BE00097-99999
+  kind: figure
+  page: 171
+  box: [1510, 2137, 2338, 2687]
+  mode: grey9
+  angle: -0.092
+  file: figures/l200-l201-supplement/be/be00097-99999.png
+- id: BE00098-99999
+  kind: figure
+  page: 171
+  box: [1511, 2731, 2342, 3273]
+  mode: grey9
+  angle: -0.113
+  file: figures/l200-l201-supplement/be/be00098-99999.png
+- id: BE-P0172-F1
+  kind: figure
+  page: 172
+  box: [1665, 338, 2493, 889]
+  synthetic: true
+  mode: grey9
+  angle: -0.127
+  file: figures/l200-l201-supplement/be/be-p0172-f1.png
+- id: BE-P0172-F2
+  kind: figure
+  page: 172
+  box: [1667, 939, 2493, 1489]
+  synthetic: true
+  mode: grey9
+  angle: -0.118
+  file: figures/l200-l201-supplement/be/be-p0172-f2.png
+- id: BE-P0172-F3
+  kind: figure
+  page: 172
+  box: [1667, 1541, 2497, 2089]
+  synthetic: true
+  mode: grey9
+  angle: 0.063
+  file: figures/l200-l201-supplement/be/be-p0172-f3.png
+- id: BE00102-99999
+  kind: figure
+  page: 172
+  box: [1669, 2140, 2495, 2684]
+  mode: grey9
+  angle: 0.003
+  file: figures/l200-l201-supplement/be/be00102-99999.png
+- id: BE00103-99999
+  kind: figure
+  page: 173
+  box: [179, 505, 2338, 2083]
+  mode: grey9
+  angle: -0.142
+  file: figures/l200-l201-supplement/be/be00103-99999.png
+- id: BE00104-99999
+  kind: figure
+  page: 173
+  box: [183, 2226, 2342, 3272]
+  mode: grey9
+  angle: -0.155
+  file: figures/l200-l201-supplement/be/be00104-99999.png
+- id: BE00105-99999
+  kind: figure
+  page: 174
+  box: [1655, 329, 2483, 879]
+  mode: grey9
+  angle: -0.003
+  file: figures/l200-l201-supplement/be/be00105-99999.png
+- id: BE00106-99999
+  kind: figure
+  page: 174
+  box: [1656, 930, 2483, 1480]
+  mode: grey9
+  angle: -0.059
+  file: figures/l200-l201-supplement/be/be00106-99999.png
+- id: BE00107-99999
+  kind: figure
+  page: 174
+  box: [1656, 1530, 2483, 2080]
+  mode: grey9
+  angle: 0.111
+  file: figures/l200-l201-supplement/be/be00107-99999.png
+- id: BE00108-99999
+  kind: figure
+  page: 174
+  box: [1656, 2133, 2483, 3264]
+  mode: grey9
+  angle: 0.062
+  file: figures/l200-l201-supplement/be/be00108-99999.png
+- id: BE00118-99999
+  kind: figure
+  page: 175
+  box: [1507, 333, 2335, 887]
+  mode: grey9
+  angle: -0.279
+  file: figures/l200-l201-supplement/be/be00118-99999.png
+- id: BE00119-99999
+  kind: figure
+  page: 175
+  box: [1511, 1544, 2338, 2092]
+  mode: grey9
+  angle: -0.154
+  file: figures/l200-l201-supplement/be/be00119-99999.png
+- id: BE00120-99999
+  kind: figure
+  page: 175
+  box: [1512, 2144, 2340, 2694]
+  mode: grey9
+  angle: -0.153
+  file: figures/l200-l201-supplement/be/be00120-99999.png
+- id: BE00121-99999
+  kind: figure
+  page: 175
+  box: [1513, 2745, 2344, 3288]
+  mode: grey9
+  angle: -0.153
+  file: figures/l200-l201-supplement/be/be00121-99999.png
+- id: BE00122-99999
+  kind: figure
+  page: 176
+  box: [1667, 344, 2493, 896]
+  mode: grey9
+  angle: -0.018
+  file: figures/l200-l201-supplement/be/be00122-99999.png
+- id: BE00123-99999
+  kind: figure
+  page: 176
+  box: [1666, 948, 2493, 1497]
+  mode: grey9
+  angle: 0.032
+  file: figures/l200-l201-supplement/be/be00123-99999.png
+- id: BE00124-99999
+  kind: figure
+  page: 176
+  box: [1666, 1549, 2493, 2099]
+  mode: grey9
+  angle: 0.168
+  file: figures/l200-l201-supplement/be/be00124-99999.png
+- id: BE00110-99999
+  kind: figure
+  page: 177
+  box: [196, 510, 2334, 2690]
+  mode: grey9
+  angle: 0.011
+  file: figures/l200-l201-supplement/be/be00110-99999.png
+- id: BE00111-99999
+  kind: figure
+  page: 177
+  box: [1509, 2731, 2338, 3273]
+  mode: grey9
+  angle: 0.076
+  file: figures/l200-l201-supplement/be/be00111-99999.png
+- id: BE00112-99999
+  kind: figure
+  page: 178
+  box: [1660, 336, 2487, 886]
+  mode: grey9
+  angle: -0.118
+  file: figures/l200-l201-supplement/be/be00112-99999.png
+- id: BE00113-99999
+  kind: figure
+  page: 178
+  box: [1660, 937, 2487, 1487]
+  mode: grey9
+  angle: 0.009
+  file: figures/l200-l201-supplement/be/be00113-99999.png
+- id: BE00114-99999
+  kind: figure
+  page: 178
+  box: [1659, 1539, 2487, 2089]
+  mode: grey9
+  angle: 0.221
+  file: figures/l200-l201-supplement/be/be00114-99999.png
+- id: BE00115-99999
+  kind: figure
+  page: 178
+  box: [1658, 2138, 2485, 2683]
+  mode: grey9
+  angle: 0.101
+  file: figures/l200-l201-supplement/be/be00115-99999.png
+- id: BE00116-99999
+  kind: figure
+  page: 179
+  box: [1515, 337, 2341, 890]
+  mode: grey9
+  angle: -0.196
+  file: figures/l200-l201-supplement/be/be00116-99999.png
+- id: BE00027-99999-R4C3
+  kind: figure
+  page: 149
+  box: [950, 869, 1132, 1012]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/be/be00027-99999-r4c3.png
+- id: BE00027-99999-R5C3
+  kind: figure
+  page: 149
+  box: [950, 1022, 1132, 1165]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/be/be00027-99999-r5c3.png
+- id: BE00027-99999-R6C3
+  kind: figure
+  page: 149
+  box: [950, 1175, 1132, 1330]
+  mode: grey9
+  angle: 0.0
+  file: figures/l200-l201-supplement/be/be00027-99999-r6c3.png
+- id: BE00036-99999
+  kind: figure
+  page: 152
+  box: [1658, 340, 2485, 888]
+  mode: grey9
+  angle: -0.04
+  file: figures/l200-l201-supplement/be/be00036-99999.png
