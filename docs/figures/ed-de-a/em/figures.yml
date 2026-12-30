@@ -1,0 +1,1750 @@
+- id: DEM00002-00001
+  kind: figure
+  page: 33
+  box: [1560, 348, 2388, 899]
+  mode: grey9
+  angle: -0.059
+  file: figures/ed-de-a/em/dem00002-00001.png
+- id: DEM00003-00002
+  kind: figure
+  page: 33
+  box: [1559, 950, 2386, 1499]
+  mode: grey9
+  angle: -0.111
+  file: figures/ed-de-a/em/dem00003-00002.png
+- id: DEM00015-00013
+  kind: figure
+  page: 33
+  box: [1558, 1551, 2384, 2098]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00015-00013.png
+- id: DEM00201-00202
+  kind: figure
+  page: 33
+  box: [1558, 2150, 2386, 2698]
+  mode: grey9
+  angle: -0.043
+  file: figures/ed-de-a/em/dem00201-00202.png
+- id: DEM00005-00005
+  kind: figure
+  page: 34
+  box: [1668, 354, 2497, 904]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00005-00005.png
+- id: DEM00006-00006
+  kind: figure
+  page: 34
+  box: [1668, 1558, 2497, 2109]
+  mode: grey9
+  angle: 0.27
+  file: figures/ed-de-a/em/dem00006-00006.png
+- id: DEM00007-00007
+  kind: figure
+  page: 34
+  box: [1668, 2157, 2497, 2700]
+  mode: grey9
+  angle: 0.245
+  file: figures/ed-de-a/em/dem00007-00007.png
+- id: DEM00008-00008
+  kind: figure
+  page: 34
+  box: [1668, 2751, 2495, 3297]
+  mode: grey9
+  angle: 0.153
+  file: figures/ed-de-a/em/dem00008-00008.png
+- id: DEM00009-00009
+  kind: figure
+  page: 35
+  box: [1561, 355, 2388, 907]
+  mode: grey9
+  angle: -0.018
+  file: figures/ed-de-a/em/dem00009-00009.png
+- id: DEM00215-00203
+  kind: figure
+  page: 35
+  box: [1561, 957, 2386, 1506]
+  mode: grey9
+  angle: -0.099
+  file: figures/ed-de-a/em/dem00215-00203.png
+- id: DEM00011-00011
+  kind: figure
+  page: 35
+  box: [1561, 1558, 2386, 2106]
+  mode: grey9
+  angle: 0.049
+  file: figures/ed-de-a/em/dem00011-00011.png
+- id: DEM00216-00204
+  kind: figure
+  page: 35
+  box: [1561, 2155, 2386, 2704]
+  mode: grey9
+  angle: -0.03
+  file: figures/ed-de-a/em/dem00216-00204.png
+- id: DEM00013-00013
+  kind: figure
+  page: 35
+  box: [1561, 2754, 2390, 3295]
+  mode: grey9
+  angle: -0.124
+  file: figures/ed-de-a/em/dem00013-00013.png
+- id: DEM00014-00014
+  kind: figure
+  page: 36
+  box: [1672, 334, 2503, 890]
+  mode: grey9
+  angle: -0.275
+  file: figures/ed-de-a/em/dem00014-00014.png
+- id: DEM00217-00205
+  kind: figure
+  page: 36
+  box: [1679, 1543, 2509, 2092]
+  mode: grey9
+  angle: 0.061
+  file: figures/ed-de-a/em/dem00217-00205.png
+- id: DEM00016-00016
+  kind: figure
+  page: 36
+  box: [1680, 2142, 2509, 2687]
+  mode: grey9
+  angle: -0.057
+  file: figures/ed-de-a/em/dem00016-00016.png
+- id: DEM00017-00017
+  kind: figure
+  page: 36
+  box: [1682, 2736, 2509, 3281]
+  mode: grey9
+  angle: -0.066
+  file: figures/ed-de-a/em/dem00017-00017.png
+- id: DEM00018-00018
+  kind: figure
+  page: 37
+  box: [1550, 342, 2379, 895]
+  mode: grey9
+  angle: -0.152
+  file: figures/ed-de-a/em/dem00018-00018.png
+- id: EM-P0037-D18
+  kind: figure
+  page: 37
+  box: [1551, 1544, 2380, 2093]
+  mode: grey9
+  angle: -0.036
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0037-d18.png
+  synthetic: true
+- id: DEM00219-00207
+  kind: figure
+  page: 37
+  box: [1552, 2141, 2383, 2693]
+  mode: grey9
+  angle: -0.137
+  file: figures/ed-de-a/em/dem00219-00207.png
+- id: DEM00021-00021
+  kind: figure
+  page: 37
+  box: [1555, 2740, 2385, 3284]
+  mode: grey9
+  angle: -0.275
+  file: figures/ed-de-a/em/dem00021-00021.png
+- id: DEM00022-00022
+  kind: figure
+  page: 38
+  box: [1673, 343, 2501, 896]
+  mode: grey9
+  angle: -0.238
+  file: figures/ed-de-a/em/dem00022-00022.png
+- id: DEM00220-00208
+  kind: figure
+  page: 39
+  box: [182, 529, 2382, 3293]
+  mode: grey9
+  angle: 0.149
+  file: figures/ed-de-a/em/dem00220-00208.png
+- id: DEM00024-00024
+  kind: figure
+  page: 40
+  box: [1675, 348, 2504, 900]
+  mode: grey9
+  angle: -0.005
+  file: figures/ed-de-a/em/dem00024-00024.png
+- id: DEM00025-00025
+  kind: figure
+  page: 40
+  box: [1675, 950, 2504, 1501]
+  mode: grey9
+  angle: -0.007
+  file: figures/ed-de-a/em/dem00025-00025.png
+- id: DEM00026-00026
+  kind: figure
+  page: 40
+  box: [1676, 1553, 2504, 2103]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00026-00026.png
+- id: DEM00027-00027
+  kind: figure
+  page: 40
+  box: [1676, 2154, 2504, 2698]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00027-00027.png
+- id: DEM00028-00028
+  kind: figure
+  page: 40
+  box: [1676, 2748, 2504, 3295]
+  mode: grey9
+  angle: 0.096
+  file: figures/ed-de-a/em/dem00028-00028.png
+- id: DEM00223-002211
+  kind: figure
+  page: 41
+  box: [1551, 352, 2378, 904]
+  mode: grey9
+  angle: -0.008
+  file: figures/ed-de-a/em/dem00223-002211.png
+- id: DEM00224-00222
+  kind: figure
+  page: 41
+  box: [1553, 954, 2376, 1503]
+  mode: grey9
+  angle: -0.115
+  file: figures/ed-de-a/em/dem00224-00222.png
+- id: DEM00030-00030
+  kind: figure
+  page: 41
+  box: [1553, 1555, 2377, 2101]
+  mode: grey9
+  angle: 0.047
+  file: figures/ed-de-a/em/dem00030-00030.png
+- id: DEM00225-00223
+  kind: figure
+  page: 41
+  box: [1553, 2152, 2378, 2700]
+  mode: grey9
+  angle: 0.088
+  file: figures/ed-de-a/em/dem00225-00223.png
+- id: DEM00033-00032
+  kind: figure
+  page: 42
+  box: [1676, 349, 2506, 900]
+  mode: grey9
+  angle: 0.112
+  file: figures/ed-de-a/em/dem00033-00032.png
+- id: DEM00226-00224
+  kind: figure
+  page: 42
+  box: [1675, 950, 2504, 1501]
+  mode: grey9
+  angle: 0.02
+  file: figures/ed-de-a/em/dem00226-00224.png
+- id: DEM00035-00034
+  kind: figure
+  page: 42
+  box: [1675, 1553, 2504, 2104]
+  mode: grey9
+  angle: 0.107
+  file: figures/ed-de-a/em/dem00035-00034.png
+- id: DEM00036-00035
+  kind: figure
+  page: 42
+  box: [1674, 2154, 2504, 2698]
+  mode: grey9
+  angle: 0.152
+  file: figures/ed-de-a/em/dem00036-00035.png
+- id: DEM00037-00036
+  kind: figure
+  page: 42
+  box: [1673, 2746, 2502, 3295]
+  mode: grey9
+  angle: 0.135
+  file: figures/ed-de-a/em/dem00037-00036.png
+- id: DEM00227-00225
+  kind: figure
+  page: 43
+  box: [1554, 349, 2382, 903]
+  mode: grey9
+  angle: -0.108
+  file: figures/ed-de-a/em/dem00227-00225.png
+- id: DEM00039-00038
+  kind: figure
+  page: 44
+  box: [1673, 349, 2502, 900]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00039-00038.png
+- id: DEM00040-00039
+  kind: figure
+  page: 44
+  box: [1675, 949, 2504, 1502]
+  mode: grey9
+  angle: -0.172
+  file: figures/ed-de-a/em/dem00040-00039.png
+- id: DEM00041-00040
+  kind: figure
+  page: 44
+  box: [1677, 1553, 2508, 2102]
+  mode: grey9
+  angle: 0.064
+  file: figures/ed-de-a/em/dem00041-00040.png
+- id: DEM00042-00041
+  kind: figure
+  page: 44
+  box: [1679, 2153, 2508, 2697]
+  mode: grey9
+  angle: 0.092
+  file: figures/ed-de-a/em/dem00042-00041.png
+- id: DEM00000-00042
+  kind: figure
+  page: 45
+  box: [1552, 353, 2380, 907]
+  mode: grey9
+  angle: -0.162
+  file: figures/ed-de-a/em/dem00000-00042.png
+- id: DEM00043-00043
+  kind: figure
+  page: 45
+  box: [1552, 956, 2378, 1506]
+  mode: grey9
+  angle: -0.042
+  file: figures/ed-de-a/em/dem00043-00043.png
+- id: DEM00228-00226
+  kind: figure
+  page: 45
+  box: [1550, 1556, 2376, 2105]
+  mode: grey9
+  angle: 0.093
+  file: figures/ed-de-a/em/dem00228-00226.png
+- id: DEM00229-00227
+  kind: figure
+  page: 45
+  box: [1550, 2155, 2376, 2698]
+  mode: grey9
+  angle: 0.116
+  file: figures/ed-de-a/em/dem00229-00227.png
+- id: DEM0015-00013
+  kind: figure
+  page: 46
+  box: [1674, 948, 2502, 2099]
+  mode: grey9
+  angle: 0.151
+  file: figures/ed-de-a/em/dem0015-00013.png
+- id: DEM00230-00228
+  kind: figure
+  page: 47
+  box: [1553, 348, 2383, 900]
+  mode: grey9
+  angle: -0.127
+  file: figures/ed-de-a/em/dem00230-00228.png
+- id: DEM00048-00047
+  kind: figure
+  page: 47
+  box: [1554, 1550, 2382, 2099]
+  mode: grey9
+  angle: -0.072
+  file: figures/ed-de-a/em/dem00048-00047.png
+- id: DEM00050-00048
+  kind: figure
+  page: 47
+  box: [1555, 2149, 2384, 2699]
+  mode: grey9
+  angle: -0.119
+  file: figures/ed-de-a/em/dem00050-00048.png
+- id: DEM00051-00049
+  kind: figure
+  page: 47
+  box: [1555, 2748, 2385, 3290]
+  mode: grey9
+  angle: -0.136
+  file: figures/ed-de-a/em/dem00051-00049.png
+- id: DEM00052-00050
+  kind: figure
+  page: 48
+  box: [1673, 346, 2501, 898]
+  mode: grey9
+  angle: -0.04
+  file: figures/ed-de-a/em/dem00052-00050.png
+- id: DEM00053-00051
+  kind: figure
+  page: 48
+  box: [1673, 948, 2499, 1499]
+  mode: grey9
+  angle: -0.017
+  file: figures/ed-de-a/em/dem00053-00051.png
+- id: DEM00054-00052
+  kind: figure
+  page: 48
+  box: [1672, 1551, 2501, 2099]
+  mode: grey9
+  angle: 0.063
+  file: figures/ed-de-a/em/dem00054-00052.png
+- id: DEM00000-00053
+  kind: figure
+  page: 48
+  box: [1672, 2149, 2501, 2693]
+  mode: grey9
+  angle: 0.036
+  file: figures/ed-de-a/em/dem00000-00053.png
+- id: DEM00055-00054
+  kind: figure
+  page: 48
+  box: [1672, 2743, 2501, 3289]
+  mode: grey9
+  angle: 0.117
+  file: figures/ed-de-a/em/dem00055-00054.png
+- id: DEM00056-00055
+  kind: figure
+  page: 49
+  box: [1557, 347, 2382, 900]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00056-00055.png
+- id: DEM00057-00056
+  kind: figure
+  page: 49
+  box: [1557, 950, 2382, 1501]
+  mode: grey9
+  angle: -0.09
+  file: figures/ed-de-a/em/dem00057-00056.png
+- id: DEM00058-00057
+  kind: figure
+  page: 49
+  box: [1557, 1551, 2382, 2099]
+  mode: grey9
+  angle: 0.037
+  file: figures/ed-de-a/em/dem00058-00057.png
+- id: DEM00059-00058
+  kind: figure
+  page: 49
+  box: [1557, 2150, 2382, 2696]
+  mode: grey9
+  angle: 0.048
+  file: figures/ed-de-a/em/dem00059-00058.png
+- id: DEM00060-00059
+  kind: figure
+  page: 49
+  box: [1557, 2747, 2382, 3288]
+  mode: grey9
+  angle: 0.045
+  file: figures/ed-de-a/em/dem00060-00059.png
+- id: DEM00061-00060
+  kind: figure
+  page: 50
+  box: [1669, 349, 2498, 900]
+  mode: grey9
+  angle: 0.1
+  file: figures/ed-de-a/em/dem00061-00060.png
+- id: DEM00062-00061
+  kind: figure
+  page: 50
+  box: [1670, 950, 2496, 1501]
+  mode: grey9
+  angle: 0.044
+  file: figures/ed-de-a/em/dem00062-00061.png
+- id: DEM00064-00062
+  kind: figure
+  page: 50
+  box: [1670, 2152, 2498, 2696]
+  mode: grey9
+  angle: 0.126
+  file: figures/ed-de-a/em/dem00064-00062.png
+- id: DEM00065-00063
+  kind: figure
+  page: 50
+  box: [1670, 2747, 2498, 3293]
+  mode: grey9
+  angle: 0.191
+  file: figures/ed-de-a/em/dem00065-00063.png
+- id: DEM00066-00064
+  kind: figure
+  page: 51
+  box: [1559, 353, 2386, 906]
+  mode: grey9
+  angle: -0.112
+  file: figures/ed-de-a/em/dem00066-00064.png
+- id: DEM00067-00064
+  kind: figure
+  page: 51
+  box: [1559, 1557, 2385, 2104]
+  mode: grey9
+  angle: 0.097
+  file: figures/ed-de-a/em/dem00067-00064.png
+- id: DEM00068-00065
+  kind: figure
+  page: 51
+  box: [1559, 2154, 2386, 2702]
+  mode: grey9
+  angle: 0.111
+  file: figures/ed-de-a/em/dem00068-00065.png
+- id: DEM00000-00066
+  kind: figure
+  page: 51
+  box: [1557, 2752, 2386, 3295]
+  mode: grey9
+  angle: -0.017
+  file: figures/ed-de-a/em/dem00000-00066.png
+- id: DEM00069-00068
+  kind: figure
+  page: 52
+  box: [1671, 344, 2499, 897]
+  mode: grey9
+  angle: -0.169
+  file: figures/ed-de-a/em/dem00069-00068.png
+- id: DEM00070-00069
+  kind: figure
+  page: 52
+  box: [1672, 946, 2499, 1496]
+  mode: grey9
+  angle: -0.064
+  file: figures/ed-de-a/em/dem00070-00069.png
+- id: DEM00071-00070
+  kind: figure
+  page: 52
+  box: [1674, 1548, 2503, 2098]
+  mode: grey9
+  angle: 0.063
+  file: figures/ed-de-a/em/dem00071-00070.png
+- id: DEM00072-00071
+  kind: figure
+  page: 52
+  box: [1676, 2148, 2505, 2692]
+  mode: grey9
+  angle: -0.004
+  file: figures/ed-de-a/em/dem00072-00071.png
+- id: DEM00073-00072
+  kind: figure
+  page: 52
+  box: [1676, 2741, 2505, 3287]
+  mode: grey9
+  angle: 0.017
+  file: figures/ed-de-a/em/dem00073-00072.png
+- id: DEM00074-00073
+  kind: figure
+  page: 53
+  box: [1554, 348, 2383, 900]
+  mode: grey9
+  angle: 0.032
+  file: figures/ed-de-a/em/dem00074-00073.png
+- id: DEM00000-00229
+  kind: figure
+  page: 53
+  box: [1553, 950, 2381, 1501]
+  mode: grey9
+  angle: -0.048
+  file: figures/ed-de-a/em/dem00000-00229.png
+- id: DEM00075-00075
+  kind: figure
+  page: 53
+  box: [1551, 1551, 2381, 2101]
+  mode: grey9
+  angle: 0.168
+  file: figures/ed-de-a/em/dem00075-00075.png
+- id: DEM00076-00076
+  kind: figure
+  page: 53
+  box: [1551, 2150, 2379, 2699]
+  mode: grey9
+  angle: 0.16
+  file: figures/ed-de-a/em/dem00076-00076.png
+- id: DEM00077-00077
+  kind: figure
+  page: 53
+  box: [1550, 2751, 2379, 3292]
+  mode: grey9
+  angle: 0.056
+  file: figures/ed-de-a/em/dem00077-00077.png
+- id: DEM00231-00230
+  kind: figure
+  page: 54
+  box: [1680, 1546, 2511, 2096]
+  mode: grey9
+  angle: -0.183
+  file: figures/ed-de-a/em/dem00231-00230.png
+- id: DEM00080-00078
+  kind: figure
+  page: 54
+  box: [1682, 2146, 2512, 2690]
+  mode: grey9
+  angle: 0.006
+  file: figures/ed-de-a/em/dem00080-00078.png
+- id: DEM00081-00079
+  kind: figure
+  page: 54
+  box: [1684, 2741, 2514, 3286]
+  mode: grey9
+  angle: -0.051
+  file: figures/ed-de-a/em/dem00081-00079.png
+- id: DEM00083-00081
+  kind: figure
+  page: 55
+  box: [1552, 348, 2383, 902]
+  mode: grey9
+  angle: 0.042
+  file: figures/ed-de-a/em/dem00083-00081.png
+- id: DEM00084-00082
+  kind: figure
+  page: 55
+  box: [1550, 951, 2380, 1502]
+  mode: grey9
+  angle: -0.022
+  file: figures/ed-de-a/em/dem00084-00082.png
+- id: DEM00084-00083
+  kind: figure
+  page: 55
+  box: [1548, 1551, 2378, 2102]
+  mode: grey9
+  angle: 0.222
+  file: figures/ed-de-a/em/dem00084-00083.png
+- id: DEM00085-00084
+  kind: figure
+  page: 55
+  box: [1546, 2149, 2376, 2700]
+  mode: grey9
+  angle: 0.274
+  file: figures/ed-de-a/em/dem00085-00084.png
+- id: DEM00086-00085
+  kind: figure
+  page: 55
+  box: [1545, 2749, 2375, 3293]
+  mode: grey9
+  angle: 0.142
+  file: figures/ed-de-a/em/dem00086-00085.png
+- id: DEM00085-00232
+  kind: figure
+  page: 56
+  box: [1676, 948, 2504, 1499]
+  mode: grey9
+  angle: 0.086
+  file: figures/ed-de-a/em/dem00085-00232.png
+- id: DEM00088-00086
+  kind: figure
+  page: 56
+  box: [1676, 2148, 2506, 2694]
+  mode: grey9
+  angle: 0.194
+  file: figures/ed-de-a/em/dem00088-00086.png
+- id: DEM00089-00087
+  kind: figure
+  page: 56
+  box: [1676, 2743, 2506, 3291]
+  mode: grey9
+  angle: 0.244
+  file: figures/ed-de-a/em/dem00089-00087.png
+- id: DEM00090-00088
+  kind: figure
+  page: 57
+  box: [1554, 351, 2385, 902]
+  mode: grey9
+  angle: -0.047
+  file: figures/ed-de-a/em/dem00090-00088.png
+- id: DEM00091-00089
+  kind: figure
+  page: 57
+  box: [1553, 952, 2381, 1501]
+  mode: grey9
+  angle: -0.042
+  file: figures/ed-de-a/em/dem00091-00089.png
+- id: DEM00092-00090
+  kind: figure
+  page: 57
+  box: [1553, 1553, 2381, 2101]
+  mode: grey9
+  angle: 0.048
+  file: figures/ed-de-a/em/dem00092-00090.png
+- id: DEM00234-00233
+  kind: figure
+  page: 57
+  box: [1553, 2150, 2381, 2699]
+  mode: grey9
+  angle: 0.142
+  file: figures/ed-de-a/em/dem00234-00233.png
+- id: DEM00094-00092
+  kind: figure
+  page: 57
+  box: [1552, 2750, 2383, 3291]
+  mode: grey9
+  angle: 0.053
+  file: figures/ed-de-a/em/dem00094-00092.png
+- id: DEM00096-00093
+  kind: figure
+  page: 58
+  box: [1678, 948, 2506, 1497]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00096-00093.png
+- id: DEM00097-00094
+  kind: figure
+  page: 58
+  box: [1678, 1549, 2508, 2099]
+  mode: grey9
+  angle: 0.185
+  file: figures/ed-de-a/em/dem00097-00094.png
+- id: DEM00098-00095
+  kind: figure
+  page: 58
+  box: [1679, 2148, 2508, 2694]
+  mode: grey9
+  angle: 0.252
+  file: figures/ed-de-a/em/dem00098-00095.png
+- id: DEM00235-00234
+  kind: figure
+  page: 58
+  box: [1680, 2743, 2510, 3289]
+  mode: grey9
+  angle: 0.127
+  file: figures/ed-de-a/em/dem00235-00234.png
+- id: DEM00236-00235
+  kind: figure
+  page: 59
+  box: [1552, 350, 2382, 901]
+  mode: grey9
+  angle: -0.04
+  file: figures/ed-de-a/em/dem00236-00235.png
+- id: DEM00237-00236
+  kind: figure
+  page: 59
+  box: [1552, 952, 2380, 1501]
+  mode: grey9
+  angle: -0.05
+  file: figures/ed-de-a/em/dem00237-00236.png
+- id: DEM00102-00099
+  kind: figure
+  page: 59
+  box: [1551, 1552, 2379, 2100]
+  mode: grey9
+  angle: 0.02
+  file: figures/ed-de-a/em/dem00102-00099.png
+- id: DEM00238-00237
+  kind: figure
+  page: 59
+  box: [1550, 2150, 2379, 2698]
+  mode: grey9
+  angle: 0.047
+  file: figures/ed-de-a/em/dem00238-00237.png
+- id: DEM00239-00238
+  kind: figure
+  page: 59
+  box: [1550, 2750, 2381, 3291]
+  mode: grey9
+  angle: 0.042
+  file: figures/ed-de-a/em/dem00239-00238.png
+- id: DEM00240-00239
+  kind: figure
+  page: 60
+  box: [1678, 347, 2506, 897]
+  mode: grey9
+  angle: -0.005
+  file: figures/ed-de-a/em/dem00240-00239.png
+- id: DEM00241-00240
+  kind: figure
+  page: 60
+  box: [1679, 947, 2508, 1500]
+  mode: grey9
+  angle: -0.127
+  file: figures/ed-de-a/em/dem00241-00240.png
+- id: DEM00242-00241
+  kind: figure
+  page: 60
+  box: [1680, 1550, 2510, 2100]
+  mode: grey9
+  angle: -0.062
+  file: figures/ed-de-a/em/dem00242-00241.png
+- id: DEM00109-00105
+  kind: figure
+  page: 60
+  box: [1683, 2744, 2512, 3289]
+  mode: grey9
+  angle: 0.127
+  file: figures/ed-de-a/em/dem00109-00105.png
+- id: DEM00110-00106
+  kind: figure
+  page: 61
+  box: [1555, 350, 2383, 902]
+  mode: grey9
+  angle: -0.001
+  file: figures/ed-de-a/em/dem00110-00106.png
+- id: DEM00111-00107
+  kind: figure
+  page: 61
+  box: [1553, 952, 2382, 1502]
+  mode: grey9
+  angle: 0.024
+  file: figures/ed-de-a/em/dem00111-00107.png
+- id: DEM00112-00108
+  kind: figure
+  page: 61
+  box: [1552, 1553, 2380, 2101]
+  mode: grey9
+  angle: 0.058
+  file: figures/ed-de-a/em/dem00112-00108.png
+- id: DEM00113-00109
+  kind: figure
+  page: 61
+  box: [1551, 2151, 2379, 2699]
+  mode: grey9
+  angle: 0.047
+  file: figures/ed-de-a/em/dem00113-00109.png
+- id: DEM00114-00000
+  kind: table
+  page: 62
+  box: [306, 339, 2502, 1194]
+  angle: 0.025
+- id: DEM00115-00110
+  kind: figure
+  page: 62
+  box: [1675, 1546, 2506, 2097]
+  mode: grey9
+  angle: 0.138
+  file: figures/ed-de-a/em/dem00115-00110.png
+- id: DEM002116-00111
+  kind: figure
+  page: 62
+  box: [1675, 2146, 2506, 2691]
+  mode: grey9
+  angle: 0.201
+  file: figures/ed-de-a/em/dem002116-00111.png
+- id: DEM00243-00242
+  kind: figure
+  page: 62
+  box: [1676, 2742, 2506, 3289]
+  mode: grey9
+  angle: 0.125
+  file: figures/ed-de-a/em/dem00243-00242.png
+- id: DEM00244-00243
+  kind: figure
+  page: 63
+  box: [1555, 351, 2385, 903]
+  mode: grey9
+  angle: -0.097
+  file: figures/ed-de-a/em/dem00244-00243.png
+- id: DEM00245-00244
+  kind: figure
+  page: 63
+  box: [1555, 951, 2383, 1502]
+  mode: grey9
+  angle: -0.19
+  file: figures/ed-de-a/em/dem00245-00244.png
+- id: DEM00119-00114
+  kind: figure
+  page: 64
+  box: [298, 496, 2498, 3295]
+  mode: grey9
+  angle: 0.041
+  file: figures/ed-de-a/em/dem00119-00114.png
+- id: DEM00120-00115
+  kind: figure
+  page: 65
+  box: [1561, 352, 2391, 907]
+  mode: grey9
+  angle: -0.258
+  file: figures/ed-de-a/em/dem00120-00115.png
+- id: DEM00121-00116
+  kind: figure
+  page: 65
+  box: [1562, 954, 2391, 1506]
+  mode: grey9
+  angle: -0.22
+  file: figures/ed-de-a/em/dem00121-00116.png
+- id: DEM00122-00117
+  kind: figure
+  page: 65
+  box: [1564, 1554, 2393, 2103]
+  mode: grey9
+  angle: -0.157
+  file: figures/ed-de-a/em/dem00122-00117.png
+- id: DEM00123-00118
+  kind: figure
+  page: 65
+  box: [1565, 2153, 2395, 2702]
+  mode: grey9
+  angle: -0.171
+  file: figures/ed-de-a/em/dem00123-00118.png
+- id: DEM00124-00119
+  kind: figure
+  page: 65
+  box: [1566, 2752, 2397, 3296]
+  mode: grey9
+  angle: -0.162
+  file: figures/ed-de-a/em/dem00124-00119.png
+- id: DEM00125-00120
+  kind: figure
+  page: 66
+  box: [1674, 335, 2504, 886]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00125-00120.png
+- id: DEM00126-00121
+  kind: figure
+  page: 66
+  box: [1676, 934, 2504, 1487]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00126-00121.png
+- id: EM-P0066-D126
+  kind: figure
+  page: 66
+  box: [1678, 1537, 2510, 2086]
+  mode: grey9
+  angle: -0.165
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0066-d126.png
+  synthetic: true
+- id: LCO00017-00015
+  kind: table
+  page: 66
+  box: [379, 2668, 2508, 3282]
+  angle: -0.144
+- id: DEM00129-00124
+  kind: figure
+  page: 67
+  box: [1553, 342, 2381, 896]
+  mode: grey9
+  angle: 0.082
+  file: figures/ed-de-a/em/dem00129-00124.png
+- id: DEM00130-00125
+  kind: figure
+  page: 67
+  box: [1551, 944, 2379, 1495]
+  mode: grey9
+  angle: 0.092
+  file: figures/ed-de-a/em/dem00130-00125.png
+- id: DEM00131-00126
+  kind: figure
+  page: 67
+  box: [1549, 1544, 2377, 2095]
+  mode: grey9
+  angle: 0.166
+  file: figures/ed-de-a/em/dem00131-00126.png
+- id: DEM00132-00127
+  kind: figure
+  page: 67
+  box: [1547, 2142, 2375, 2693]
+  mode: grey9
+  angle: 0.136
+  file: figures/ed-de-a/em/dem00132-00127.png
+- id: DEM00134-00128
+  kind: figure
+  page: 68
+  box: [1670, 355, 2498, 906]
+  mode: grey9
+  angle: 0.014
+  file: figures/ed-de-a/em/dem00134-00128.png
+- id: DEM00135-00129
+  kind: figure
+  page: 68
+  box: [1672, 958, 2500, 1507]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00135-00129.png
+- id: DEM00136-00130
+  kind: figure
+  page: 68
+  box: [1672, 1561, 2502, 2109]
+  mode: grey9
+  angle: 0.063
+  file: figures/ed-de-a/em/dem00136-00130.png
+- id: DEM00138-00131
+  kind: figure
+  page: 69
+  box: [1553, 362, 2383, 914]
+  mode: grey9
+  angle: -0.025
+  file: figures/ed-de-a/em/dem00138-00131.png
+- id: DEM00139-00132
+  kind: figure
+  page: 69
+  box: [1553, 963, 2380, 1512]
+  mode: grey9
+  angle: -0.08
+  file: figures/ed-de-a/em/dem00139-00132.png
+- id: DEM00141-00134
+  kind: figure
+  page: 69
+  box: [1552, 2162, 2381, 2710]
+  mode: grey9
+  angle: -0.001
+  file: figures/ed-de-a/em/dem00141-00134.png
+- id: DEM00142-00135
+  kind: figure
+  page: 69
+  box: [1552, 2761, 2383, 3302]
+  mode: grey9
+  angle: -0.116
+  file: figures/ed-de-a/em/dem00142-00135.png
+- id: EM-P0070-D144
+  kind: figure
+  page: 70
+  box: [1679, 339, 2507, 889]
+  mode: grey9
+  angle: 0.013
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0070-d144.png
+  synthetic: true
+- id: DEM00143-00136
+  kind: figure
+  page: 70
+  box: [1680, 939, 2509, 1490]
+  mode: grey9
+  angle: -0.046
+  file: figures/ed-de-a/em/dem00143-00136.png
+- id: DEM00144-00137
+  kind: figure
+  page: 70
+  box: [1682, 2141, 2512, 2687]
+  mode: grey9
+  angle: 0.126
+  file: figures/ed-de-a/em/dem00144-00137.png
+- id: DEM00145-00138
+  kind: figure
+  page: 70
+  box: [1683, 2737, 2513, 3283]
+  mode: grey9
+  angle: 0.125
+  file: figures/ed-de-a/em/dem00145-00138.png
+- id: DEM00147-00139
+  kind: figure
+  page: 71
+  box: [1549, 943, 2379, 1492]
+  mode: grey9
+  angle: -0.041
+  file: figures/ed-de-a/em/dem00147-00139.png
+- id: DEM00148-00140
+  kind: figure
+  page: 71
+  box: [1549, 1544, 2377, 2093]
+  mode: grey9
+  angle: 0.025
+  file: figures/ed-de-a/em/dem00148-00140.png
+- id: DEM00149-00141
+  kind: figure
+  page: 71
+  box: [1548, 2142, 2377, 2691]
+  mode: grey9
+  angle: 0.053
+  file: figures/ed-de-a/em/dem00149-00141.png
+- id: DEM00150-00142
+  kind: figure
+  page: 72
+  box: [1677, 349, 2506, 902]
+  mode: grey9
+  angle: 0.101
+  file: figures/ed-de-a/em/dem00150-00142.png
+- id: DEM00151-00143
+  kind: figure
+  page: 72
+  box: [1677, 950, 2504, 1503]
+  mode: grey9
+  angle: 0.048
+  file: figures/ed-de-a/em/dem00151-00143.png
+- id: DEM00152-00144
+  kind: figure
+  page: 72
+  box: [1677, 1553, 2504, 2103]
+  mode: grey9
+  angle: 0.268
+  file: figures/ed-de-a/em/dem00152-00144.png
+- id: DEM00153-00145
+  kind: figure
+  page: 72
+  box: [1675, 2152, 2504, 2698]
+  mode: grey9
+  angle: 0.286
+  file: figures/ed-de-a/em/dem00153-00145.png
+- id: DEM00154-00146
+  kind: figure
+  page: 72
+  box: [1675, 2747, 2503, 3295]
+  mode: grey9
+  angle: 0.285
+  file: figures/ed-de-a/em/dem00154-00146.png
+- id: DEM00155-00147
+  kind: figure
+  page: 73
+  box: [1556, 354, 2384, 907]
+  mode: grey9
+  angle: -0.032
+  file: figures/ed-de-a/em/dem00155-00147.png
+- id: DEM00156-00148
+  kind: figure
+  page: 73
+  box: [1555, 956, 2383, 1506]
+  mode: grey9
+  angle: -0.001
+  file: figures/ed-de-a/em/dem00156-00148.png
+- id: DEM00157-00149
+  kind: figure
+  page: 74
+  box: [1675, 356, 2504, 906]
+  mode: grey9
+  angle: -0.056
+  file: figures/ed-de-a/em/dem00157-00149.png
+- id: EM-P0074-F1
+  kind: table
+  page: 74
+  box: [403, 1603, 1577, 2034]
+  synthetic: true
+  angle: -0.179
+- id: DEM00158-00150
+  kind: figure
+  page: 74
+  box: [1679, 2158, 2508, 2701]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00158-00150.png
+- id: DEM00159-00151
+  kind: figure
+  page: 74
+  box: [1681, 2752, 2510, 3298]
+  mode: grey9
+  angle: -0.062
+  file: figures/ed-de-a/em/dem00159-00151.png
+- id: EM-P0075-F1
+  kind: figure
+  page: 75
+  box: [1551, 359, 2380, 910]
+  synthetic: true
+  mode: grey9
+  angle: -0.095
+  notes: [figure number not read; verify against the page]
+  file: figures/ed-de-a/em/em-p0075-f1.png
+- id: EM-P0075-D168
+  kind: figure
+  page: 75
+  box: [1551, 961, 2379, 1511]
+  mode: grey9
+  angle: 0.017
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0075-d168.png
+  synthetic: true
+- id: EM-P0075-D169
+  kind: figure
+  page: 75
+  box: [1549, 1562, 2377, 2111]
+  mode: grey9
+  angle: 0.219
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0075-d169.png
+  synthetic: true
+- id: EM-P0075-D170
+  kind: figure
+  page: 75
+  box: [1547, 2160, 2375, 2709]
+  mode: grey9
+  angle: 0.224
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0075-d170.png
+  synthetic: true
+- id: EM-P0076-D171
+  kind: figure
+  page: 76
+  box: [1670, 345, 2500, 898]
+  mode: grey9
+  angle: 0.196
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0076-d171.png
+  synthetic: true
+- id: EM-P0076-F1
+  kind: table
+  page: 76
+  box: [306, 998, 2500, 1219]
+  synthetic: true
+  angle: 0.131
+- id: EM-P0076-D173
+  kind: figure
+  page: 76
+  box: [1668, 2148, 2498, 2694]
+  mode: grey9
+  angle: 0.219
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0076-d173.png
+  synthetic: true
+- id: EM-P0076-D174
+  kind: figure
+  page: 76
+  box: [1666, 2743, 2496, 3291]
+  mode: grey9
+  angle: 0.286
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0076-d174.png
+  synthetic: true
+- id: EM-P0077-F1
+  kind: table
+  page: 77
+  box: [186, 401, 2385, 690]
+  synthetic: true
+  angle: -0.156
+- id: DEM00161-00149
+  kind: figure
+  page: 77
+  box: [1560, 945, 2388, 1497]
+  mode: grey9
+  angle: -0.062
+  file: figures/ed-de-a/em/dem00161-00149.png
+- id: DEM00166-00157
+  kind: figure
+  page: 77
+  box: [1558, 2144, 2388, 2693]
+  mode: grey9
+  angle: -0.05
+  file: figures/ed-de-a/em/dem00166-00157.png
+- id: DEM00161-00152
+  kind: figure
+  page: 77
+  box: [1562, 2741, 2392, 3285]
+  mode: grey9
+  angle: -0.1
+  file: figures/ed-de-a/em/dem00161-00152.png
+- id: DEM00162-00153
+  kind: figure
+  page: 78
+  box: [1675, 343, 2506, 895]
+  mode: grey9
+  angle: -0.227
+  file: figures/ed-de-a/em/dem00162-00153.png
+- id: DEM00167-00158
+  kind: figure
+  page: 78
+  box: [1679, 946, 2510, 1498]
+  mode: grey9
+  angle: -0.103
+  file: figures/ed-de-a/em/dem00167-00158.png
+- id: DEM00168-00159
+  kind: figure
+  page: 78
+  box: [1681, 1548, 2512, 2097]
+  mode: grey9
+  angle: 0.127
+  file: figures/ed-de-a/em/dem00168-00159.png
+- id: DEM00169-00160
+  kind: figure
+  page: 78
+  box: [1682, 2151, 2514, 2696]
+  mode: grey9
+  angle: 0.081
+  file: figures/ed-de-a/em/dem00169-00160.png
+- id: DEM00170-00161
+  kind: figure
+  page: 78
+  box: [1683, 2746, 2514, 3291]
+  mode: grey9
+  angle: -0.022
+  file: figures/ed-de-a/em/dem00170-00161.png
+- id: DEM00171-00162
+  kind: figure
+  page: 79
+  box: [1551, 352, 2380, 904]
+  mode: grey9
+  angle: -0.056
+  file: figures/ed-de-a/em/dem00171-00162.png
+- id: DEM00172-00163
+  kind: figure
+  page: 79
+  box: [1551, 958, 2380, 1506]
+  mode: grey9
+  angle: 0.013
+  file: figures/ed-de-a/em/dem00172-00163.png
+- id: DEM00173-00164
+  kind: figure
+  page: 79
+  box: [1549, 2156, 2377, 2705]
+  mode: grey9
+  angle: 0.102
+  file: figures/ed-de-a/em/dem00173-00164.png
+- id: DEM00174-00165
+  kind: figure
+  page: 79
+  box: [1549, 2755, 2379, 3297]
+  mode: grey9
+  angle: 0.022
+  file: figures/ed-de-a/em/dem00174-00165.png
+- id: DEM00175-00166
+  kind: figure
+  page: 80
+  box: [1666, 347, 2496, 898]
+  mode: grey9
+  angle: -0.124
+  file: figures/ed-de-a/em/dem00175-00166.png
+- id: DEM00176-00167
+  kind: figure
+  page: 80
+  box: [1666, 946, 2494, 1497]
+  mode: grey9
+  angle: -0.122
+  file: figures/ed-de-a/em/dem00176-00167.png
+- id: DEM00179-00168
+  kind: figure
+  page: 81
+  box: [1557, 348, 2387, 899]
+  mode: grey9
+  angle: -0.056
+  file: figures/ed-de-a/em/dem00179-00168.png
+- id: EM-P0081-F1
+  kind: table
+  page: 81
+  box: [291, 1140, 1459, 1426]
+  synthetic: true
+  angle: 0.032
+  notes: [figure number not read; verify against the page]
+- id: DEM00179-00000
+  kind: figure
+  page: 81
+  box: [1555, 1552, 2383, 2697]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00179-00000.png
+- id: EM-P0082-D1
+  kind: figure
+  page: 82
+  box: [1674, 359, 2504, 912]
+  mode: grey9
+  angle: 0.089
+  file: figures/ed-de-a/em/em-p0082-d1.png
+  synthetic: true
+- id: EM-P0082-D194
+  kind: figure
+  page: 82
+  box: [1671, 962, 2500, 1514]
+  mode: grey9
+  angle: 0.036
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0082-d194.png
+  synthetic: true
+- id: EM-P0082-F2
+  kind: figure
+  page: 82
+  box: [1671, 1564, 2500, 2707]
+  synthetic: true
+  mode: grey9
+  angle: 0.18
+  notes: [figure number not read; verify against the page]
+  file: figures/ed-de-a/em/em-p0082-f2.png
+- id: DEM00180-00000
+  kind: figure
+  page: 83
+  box: [1552, 362, 2381, 1519]
+  mode: grey9
+  angle: -0.195
+  file: figures/ed-de-a/em/dem00180-00000.png
+- id: EM-P0083-D197
+  kind: figure
+  page: 83
+  box: [1554, 1565, 2383, 2114]
+  mode: grey9
+  angle: -0.012
+  file: figures/ed-de-a/em/em-p0083-d197.png
+  synthetic: true
+  notes: [figure number read the same as another figure's; verify against the page]
+- id: EM-P0083-D198
+  kind: figure
+  page: 83
+  box: [1555, 2165, 2385, 2714]
+  mode: grey9
+  angle: -0.034
+  file: figures/ed-de-a/em/em-p0083-d198.png
+  synthetic: true
+  notes: [figure number read the same as another figure's; verify against the page]
+- id: DEM00181-00169
+  kind: figure
+  page: 84
+  box: [1688, 934, 2516, 1485]
+  mode: grey9
+  angle: -0.012
+  file: figures/ed-de-a/em/dem00181-00169.png
+- id: DEM00182-00170
+  kind: figure
+  page: 84
+  box: [1689, 1537, 2519, 2087]
+  mode: grey9
+  angle: 0.024
+  file: figures/ed-de-a/em/dem00182-00170.png
+- id: DEM00183-00171
+  kind: figure
+  page: 84
+  box: [1689, 2137, 2520, 2682]
+  mode: grey9
+  angle: 0.11
+  file: figures/ed-de-a/em/dem00183-00171.png
+- id: DEM00184-00172
+  kind: figure
+  page: 84
+  box: [1690, 2732, 2519, 3279]
+  mode: grey9
+  angle: 0.11
+  file: figures/ed-de-a/em/dem00184-00172.png
+- id: DEM00185-00173
+  kind: figure
+  page: 85
+  box: [1543, 338, 2370, 892]
+  mode: grey9
+  angle: -0.106
+  file: figures/ed-de-a/em/dem00185-00173.png
+- id: DEM00186-00174
+  kind: figure
+  page: 85
+  box: [1542, 941, 2370, 1490]
+  mode: grey9
+  angle: -0.035
+  file: figures/ed-de-a/em/dem00186-00174.png
+- id: DEM00187-00175
+  kind: figure
+  page: 85
+  box: [1541, 1541, 2369, 2090]
+  mode: grey9
+  angle: 0.124
+  file: figures/ed-de-a/em/dem00187-00175.png
+- id: DEM00188-00176
+  kind: figure
+  page: 85
+  box: [1540, 2138, 2368, 2687]
+  mode: grey9
+  angle: 0.148
+  file: figures/ed-de-a/em/dem00188-00176.png
+- id: DEM00189-00177
+  kind: figure
+  page: 85
+  box: [1540, 2738, 2369, 3279]
+  mode: grey9
+  angle: 0.027
+  file: figures/ed-de-a/em/dem00189-00177.png
+- id: DEM00190-00178
+  kind: figure
+  page: 86
+  box: [1671, 344, 2499, 896]
+  mode: grey9
+  angle: -0.243
+  file: figures/ed-de-a/em/dem00190-00178.png
+- id: DEM00191-00179
+  kind: figure
+  page: 86
+  box: [1673, 944, 2501, 1495]
+  mode: grey9
+  angle: -0.244
+  file: figures/ed-de-a/em/dem00191-00179.png
+- id: DEM00192-00180
+  kind: figure
+  page: 86
+  box: [1675, 1545, 2507, 2096]
+  mode: grey9
+  angle: -0.059
+  file: figures/ed-de-a/em/dem00192-00180.png
+- id: DEM00193-00181
+  kind: figure
+  page: 86
+  box: [1677, 2148, 2507, 2693]
+  mode: grey9
+  angle: -0.064
+  file: figures/ed-de-a/em/dem00193-00181.png
+- id: DEM00194-00182
+  kind: figure
+  page: 86
+  box: [1679, 2740, 2511, 3285]
+  mode: grey9
+  angle: -0.115
+  file: figures/ed-de-a/em/dem00194-00182.png
+- id: DEM00196-00184
+  kind: figure
+  page: 87
+  box: [1556, 349, 2384, 902]
+  mode: grey9
+  angle: -0.028
+  file: figures/ed-de-a/em/dem00196-00184.png
+- id: EM-P0087-D214
+  kind: figure
+  page: 87
+  box: [1554, 951, 2384, 1501]
+  mode: grey9
+  angle: 0.041
+  notes: [figure number read the same as another figure's; verify against the page]
+  file: figures/ed-de-a/em/em-p0087-d214.png
+  synthetic: true
+- id: DEM00197-00185
+  kind: figure
+  page: 87
+  box: [1554, 1552, 2382, 2102]
+  mode: grey9
+  angle: 0.099
+  file: figures/ed-de-a/em/dem00197-00185.png
+- id: DEM00198-00186
+  kind: figure
+  page: 87
+  box: [1552, 2148, 2380, 2699]
+  mode: grey9
+  angle: 0.115
+  file: figures/ed-de-a/em/dem00198-00186.png
+- id: DEM00199-00187
+  kind: figure
+  page: 87
+  box: [1550, 2749, 2382, 3293]
+  mode: grey9
+  angle: 0.105
+  file: figures/ed-de-a/em/dem00199-00187.png
+- id: DEM00200-00188
+  kind: figure
+  page: 88
+  box: [1683, 347, 2508, 897]
+  mode: grey9
+  angle: -0.066
+  file: figures/ed-de-a/em/dem00200-00188.png
+- id: DEM00201-00189
+  kind: figure
+  page: 88
+  box: [1683, 947, 2510, 1498]
+  mode: grey9
+  angle: -0.0
+  file: figures/ed-de-a/em/dem00201-00189.png
+- id: DEM00202-00190
+  kind: figure
+  page: 88
+  box: [1683, 1550, 2514, 2100]
+  mode: grey9
+  angle: 0.068
+  file: figures/ed-de-a/em/dem00202-00190.png
+- id: DEM00203-00203
+  kind: figure
+  page: 88
+  box: [1685, 2149, 2514, 2695]
+  mode: grey9
+  angle: 0.084
+  file: figures/ed-de-a/em/dem00203-00203.png
+- id: DEM00204-00192
+  kind: figure
+  page: 88
+  box: [1687, 2744, 2514, 3291]
+  mode: grey9
+  angle: 0.148
+  file: figures/ed-de-a/em/dem00204-00192.png
+- id: DEM00000-00193
+  kind: figure
+  page: 89
+  box: [1548, 353, 2374, 905]
+  mode: grey9
+  angle: -0.061
+  file: figures/ed-de-a/em/dem00000-00193.png
+- id: DEM00221-00191
+  kind: figure
+  page: 89
+  box: [1547, 954, 2374, 1504]
+  mode: grey9
+  angle: -0.045
+  file: figures/ed-de-a/em/dem00221-00191.png
+- id: DEM00206-00194
+  kind: figure
+  page: 89
+  box: [1546, 1554, 2373, 2103]
+  mode: grey9
+  angle: 0.171
+  file: figures/ed-de-a/em/dem00206-00194.png
+- id: DEM00207-00195
+  kind: figure
+  page: 89
+  box: [1545, 2153, 2373, 2701]
+  mode: grey9
+  angle: 0.103
+  file: figures/ed-de-a/em/dem00207-00195.png
+- id: DEM00208-00196
+  kind: figure
+  page: 89
+  box: [1544, 2752, 2374, 3293]
+  mode: grey9
+  angle: 0.029
+  file: figures/ed-de-a/em/dem00208-00196.png
+- id: DEM00209-00197
+  kind: figure
+  page: 90
+  box: [1668, 341, 2496, 891]
+  mode: grey9
+  angle: -0.029
+  file: figures/ed-de-a/em/dem00209-00197.png
+- id: DEM00246-00245
+  kind: figure
+  page: 91
+  box: [1560, 2746, 2392, 3288]
+  mode: grey9
+  angle: -0.066
+  file: figures/ed-de-a/em/dem00246-00245.png
+- id: DEM00213-00200
+  kind: figure
+  page: 92
+  box: [1677, 355, 2506, 907]
+  mode: grey9
+  angle: -0.064
+  file: figures/ed-de-a/em/dem00213-00200.png
+- id: DEM00214-00201
+  kind: figure
+  page: 92
+  box: [1678, 954, 2508, 1506]
+  mode: grey9
+  angle: -0.064
+  file: figures/ed-de-a/em/dem00214-00201.png
+- id: DEM00218-00000
+  kind: table
+  page: 94
+  box: [312, 449, 2508, 1754]
+  angle: 0.07
+- id: DEM00219-00000
+  kind: table
+  page: 95
+  box: [177, 351, 2379, 2814]
+  angle: -0.138
+- id: DEM00220-00000
+  kind: table
+  page: 96
+  box: [304, 339, 2504, 2225]
+  angle: -0.045
+- id: DEM00221-00000
+  kind: table
+  page: 97
+  box: [189, 429, 2389, 2573]
+  angle: 0.069
+- id: DEM00222-00000
+  kind: table
+  page: 98
+  box: [309, 434, 2506, 3149]
+  angle: 0.089
+- id: LCO00017-00015-R3C1
+  kind: figure
+  page: 66
+  box: [820, 2825, 995, 3225]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/lco00017-00015-r3c1.png
+- id: LCO00017-00015-R3C2
+  kind: figure
+  page: 66
+  box: [1625, 2820, 2295, 3235]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/lco00017-00015-r3c2.png
+- id: EM-P0081-F3
+  kind: figure
+  page: 81
+  box: [455, 2615, 1260, 2955]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/em-p0081-f3.png
+- id: EM-P0082-M1
+  kind: figure
+  page: 82
+  box: [660, 1960, 1210, 2285]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/em-p0082-m1.png
+- id: EM-P0083-M1
+  kind: figure
+  page: 83
+  box: [560, 620, 1172, 1000]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/em-p0083-m1.png
+- id: DEM00211-00198
+  kind: figure
+  page: 91
+  box: [1558, 2146, 2388, 2696]
+  mode: grey9
+  angle: -0.14
+  file: figures/ed-de-a/em/dem00211-00198.png
+- id: DEM00222-00000-R2C1
+  kind: figure
+  page: 98
+  box: [318, 506, 838, 673]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r2c1.png
+- id: DEM00222-00000-R3C1
+  kind: figure
+  page: 98
+  box: [318, 683, 838, 850]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r3c1.png
+- id: DEM00222-00000-R4C1
+  kind: figure
+  page: 98
+  box: [318, 860, 838, 1026]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r4c1.png
+- id: DEM00222-00000-R5C1
+  kind: figure
+  page: 98
+  box: [318, 1036, 838, 1204]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r5c1.png
+- id: DEM00222-00000-R6C1
+  kind: figure
+  page: 98
+  box: [318, 1214, 838, 1380]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r6c1.png
+- id: DEM00222-00000-R7C1
+  kind: figure
+  page: 98
+  box: [318, 1390, 838, 1558]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r7c1.png
+- id: DEM00222-00000-R8C1
+  kind: figure
+  page: 98
+  box: [318, 1568, 838, 1735]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r8c1.png
+- id: DEM00222-00000-R9C1
+  kind: figure
+  page: 98
+  box: [318, 1745, 838, 1911]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r9c1.png
+- id: DEM00222-00000-R10C1
+  kind: figure
+  page: 98
+  box: [318, 1921, 838, 2087]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r10c1.png
+- id: DEM00222-00000-R11C1
+  kind: figure
+  page: 98
+  box: [318, 2097, 838, 2262]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r11c1.png
+- id: DEM00222-00000-R12C1
+  kind: figure
+  page: 98
+  box: [318, 2272, 838, 2437]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r12c1.png
+- id: DEM00222-00000-R13C1
+  kind: figure
+  page: 98
+  box: [318, 2447, 838, 2612]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r13c1.png
+- id: DEM00222-00000-R14C1
+  kind: figure
+  page: 98
+  box: [318, 2622, 838, 2786]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r14c1.png
+- id: DEM00222-00000-R15C1
+  kind: figure
+  page: 98
+  box: [318, 2796, 838, 2962]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r15c1.png
+- id: DEM00222-00000-R16C1
+  kind: figure
+  page: 98
+  box: [318, 2972, 838, 3138]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/em/dem00222-00000-r16c1.png

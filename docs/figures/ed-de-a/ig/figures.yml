@@ -1,0 +1,41 @@
+- id: DIG00014-00000
+  kind: table
+  page: 157
+  box: [192, 1085, 2388, 1768]
+  angle: 0.156
+- id: DIG00015-00011
+  kind: figure
+  page: 157
+  box: [1560, 2138, 2388, 2687]
+  mode: grey9
+  angle: 0.127
+  file: figures/ed-de-a/ig/dig00015-00011.png
+- id: DIG00018-00000
+  kind: table
+  page: 158
+  box: [312, 422, 2503, 753]
+  angle: -0.016
+- id: DIG00016-00000
+  kind: table
+  page: 158
+  box: [313, 1013, 2503, 1585]
+  angle: -0.01
+- id: DIG00017-00000
+  kind: table
+  page: 158
+  box: [314, 1754, 2509, 2227]
+  angle: -0.014
+- id: DIG00016-00000-R2C1
+  kind: figure
+  page: 158
+  box: [415, 1083, 858, 1298]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ig/dig00016-00000-r2c1.png
+- id: DIG00016-00000-R3C1
+  kind: figure
+  page: 158
+  box: [450, 1340, 828, 1545]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/ig/dig00016-00000-r3c1.png

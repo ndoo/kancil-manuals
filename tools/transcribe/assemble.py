@@ -26,7 +26,7 @@ SMALL = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "o
 KEEP = {
     "SST", "EFI", "ECU", "API", "SAE", "A/T", "M/T", "PCV", "EGR", "TDC", "BTDC", "ISC", "VSV", "LH",
     "RH", "FR", "RR", "ABS", "SRS", "DTC", "MIL", "A/C", "LLC", "ATF", "EF", "ED", "DE", "L200", "L201",
-    "D18A", "RHD", "LHD", "CL", "EL", "DL",
+    "D18A", "RHD", "LHD", "CL", "EL", "DL", "RPM", "ESA", "CO", "HC", "CO/HC", "A/F", "ED-DE",
 }  # fmt: skip
 DOTTED_RE = re.compile(r"^(?:[A-Za-z]\.){2,}$")
 HEADING_RE = re.compile(r"^(#{2,6} )(.+)$", re.MULTILINE)

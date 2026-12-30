@@ -25,4 +25,19 @@ All of its sections are transcribed.
 
 ## Service Manual Supplement Kancil ED-DE
 
-The supplement for L201 models with the ED-DE engine, published in December 2002. Its sections are added after the D18A manual.
+The supplement for L201 models with the ED-DE engine, published in December 2002, in 10 sections. It prints only the pages that differ from the earlier manuals, so page numbers within a section can skip.
+
+| Code | Section |
+|---|---|
+| GI | [General Information](ed-de/gi.md) |
+| MA | [Maintenance](ed-de/ma.md) |
+| EM | [Engine Mechanical](ed-de/em.md) |
+| EF | [EFI System](ed-de/ef.md) |
+| CO | [Cooling](ed-de/co.md) |
+| IG | [Ignition System](ed-de/ig.md) |
+| AT | [Automatic Transmission](ed-de/at.md) |
+| BO | [Body](ed-de/bo.md) |
+| BE | [Body Electrical](ed-de/be.md) |
+| HW | [Harness Wiring](ed-de/hw.md) |
+
+All of its sections are transcribed.

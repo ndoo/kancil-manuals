@@ -1,0 +1,273 @@
+- id: DHW00005-00006
+  kind: figure
+  page: 179
+  box: [173, 453, 2338, 1904]
+  mode: grey9
+  angle: -0.381
+  file: figures/ed-de-a/hw/dhw00005-00006.png
+- id: DHW00000-0001
+  kind: figure
+  page: 180
+  box: [444, 31, 2492, 3165]
+  mode: grey9
+  angle: 0.184
+  file: figures/ed-de-a/hw/dhw00000-0001.png
+  rotate: 90
+- id: DHW00002-00003
+  kind: table
+  page: 182
+  box: [450, 186, 2445, 1513]
+  angle: 0.089
+- id: DHW00003-00004
+  kind: figure
+  page: 183
+  box: [404, 86, 2452, 3216]
+  mode: grey9
+  angle: -0.031
+  file: figures/ed-de-a/hw/dhw00003-00004.png
+  rotate: 90
+- id: DHW00004-00005
+  kind: table
+  page: 184
+  box: [408, 1968, 1645, 3117]
+  angle: -0.027
+- id: HW-P0181-M1
+  kind: figure
+  page: 181
+  box: [524, 2423, 667, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m1.png
+  rotate: 90
+- id: HW-P0181-M2
+  kind: figure
+  page: 181
+  box: [708, 2423, 1212, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m2.png
+  rotate: 90
+- id: HW-P0181-M3
+  kind: figure
+  page: 181
+  box: [1252, 2423, 1386, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m3.png
+  rotate: 90
+- id: HW-P0181-M4
+  kind: figure
+  page: 181
+  box: [1426, 2423, 1560, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m4.png
+  rotate: 90
+- id: HW-P0181-M5
+  kind: figure
+  page: 181
+  box: [1600, 2423, 1734, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m5.png
+  rotate: 90
+- id: HW-P0181-M6
+  kind: figure
+  page: 181
+  box: [1774, 2423, 1910, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m6.png
+  rotate: 90
+- id: HW-P0181-M7
+  kind: figure
+  page: 181
+  box: [1949, 2423, 2085, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m7.png
+  rotate: 90
+- id: HW-P0181-M8
+  kind: figure
+  page: 181
+  box: [2125, 2423, 2289, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m8.png
+  rotate: 90
+- id: HW-P0181-M9
+  kind: figure
+  page: 181
+  box: [2330, 2423, 2467, 3174]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m9.png
+  rotate: 90
+- id: HW-P0181-M10
+  kind: figure
+  page: 181
+  box: [525, 1349, 668, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m10.png
+  rotate: 90
+- id: HW-P0181-M11
+  kind: figure
+  page: 181
+  box: [709, 1349, 837, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m11.png
+  rotate: 90
+- id: HW-P0181-M12
+  kind: figure
+  page: 181
+  box: [877, 1349, 1026, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m12.png
+  rotate: 90
+- id: HW-P0181-M13
+  kind: figure
+  page: 181
+  box: [1066, 1349, 1301, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m13.png
+  rotate: 90
+- id: HW-P0181-M14
+  kind: figure
+  page: 181
+  box: [1340, 1349, 1575, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m14.png
+  rotate: 90
+- id: HW-P0181-M15
+  kind: figure
+  page: 181
+  box: [1615, 1349, 1858, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m15.png
+  rotate: 90
+- id: HW-P0181-M16
+  kind: figure
+  page: 181
+  box: [1898, 1349, 2048, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m16.png
+  rotate: 90
+- id: HW-P0181-M17
+  kind: figure
+  page: 181
+  box: [2090, 1349, 2260, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m17.png
+  rotate: 90
+- id: HW-P0181-M18
+  kind: figure
+  page: 181
+  box: [2302, 1349, 2466, 2135]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m18.png
+  rotate: 90
+- id: HW-P0181-M19
+  kind: figure
+  page: 181
+  box: [525, 330, 667, 1061]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m19.png
+  rotate: 90
+- id: HW-P0181-M20
+  kind: figure
+  page: 181
+  box: [709, 330, 837, 1061]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m20.png
+  rotate: 90
+- id: HW-P0181-M21
+  kind: figure
+  page: 181
+  box: [877, 330, 1241, 1061]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m21.png
+  rotate: 90
+- id: HW-P0181-M22
+  kind: figure
+  page: 181
+  box: [1281, 330, 1635, 1061]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m22.png
+  rotate: 90
+- id: HW-P0181-M23
+  kind: figure
+  page: 181
+  box: [1676, 330, 2048, 1061]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m23.png
+  rotate: 90
+- id: HW-P0181-M24
+  kind: figure
+  page: 181
+  box: [2090, 330, 2260, 1061]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m24.png
+  rotate: 90
+- id: HW-P0181-M25
+  kind: figure
+  page: 181
+  box: [2302, 330, 2465, 1061]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0181-m25.png
+  rotate: 90
+- id: HW-P0182-M1
+  kind: figure
+  page: 182
+  box: [639, 1898, 942, 3002]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0182-m1.png
+  rotate: 90
+- id: HW-P0182-M2
+  kind: figure
+  page: 182
+  box: [1002, 1898, 1304, 3002]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0182-m2.png
+  rotate: 90
+- id: HW-P0182-M3
+  kind: figure
+  page: 182
+  box: [1363, 1898, 1667, 3002]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0182-m3.png
+  rotate: 90
+- id: HW-P0182-M4
+  kind: figure
+  page: 182
+  box: [1726, 1898, 2028, 3002]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0182-m4.png
+  rotate: 90
+- id: HW-P0182-M5
+  kind: figure
+  page: 182
+  box: [2087, 1898, 2391, 3002]
+  mode: grey9
+  angle: 0.0
+  file: figures/ed-de-a/hw/hw-p0182-m5.png
+  rotate: 90
