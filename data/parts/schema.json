@@ -71,5 +71,43 @@
       "url": {"pattern": "^https?://\\S+$"},
       "notes": {}
     }
+  },
+  "connectors": {
+    "key": ["connector_id"],
+    "columns": {
+      "connector_id": {"required": true, "pattern": "^[a-z0-9-]+$"},
+      "name": {"required": true},
+      "notes": {}
+    }
+  },
+  "connector_parts": {
+    "key": ["connector_id", "role", "maker", "number"],
+    "columns": {
+      "connector_id": {"required": true, "ref": "connectors.connector_id"},
+      "role": {"required": true, "enum": ["housing", "terminal"]},
+      "maker": {"required": true},
+      "number": {"required": true},
+      "detail": {},
+      "status": {"required": true, "enum": ["confirmed", "unconfirmed"]},
+      "equivalents": {}
+    }
+  },
+  "purchase": {
+    "key": ["connector_id", "url"],
+    "columns": {
+      "connector_id": {"required": true, "ref": "connectors.connector_id"},
+      "label": {"required": true},
+      "url": {"required": true, "pattern": "^https?://\\S+$"}
+    }
+  },
+  "bulbs": {
+    "key": ["function"],
+    "columns": {
+      "function": {"required": true},
+      "location": {"required": true},
+      "qty": {"required": true, "pattern": "^[0-9]+$"},
+      "bulb": {},
+      "led_colour": {}
+    }
   }
 }

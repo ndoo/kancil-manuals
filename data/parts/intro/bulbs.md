@@ -1,0 +1,1 @@
+Bulb type for each lamp position, read on a Kancil K4 660 and recorded in the maintainer's [lamp notes](https://ndoo.sg/projects:automotive:kancil:k4_660_upgrades:lamps). The Qty column counts the bulbs for the whole row. The LED colour column gives the colour to choose when a filament bulb is replaced with an LED one. An empty Bulb cell is a type that has not been read yet.
