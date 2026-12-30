@@ -133,12 +133,12 @@ Applies to `(9003-9501) L2#`.
 | 71 | 87231-87212 | Hose, heater defroster, rh | 1 | 850 | 06.1990 - 08.1994 |  |  |
 | 11 | 55906-87210 | Cable sub-assy, defroster damper control | 1 | 660 | 03.1990 - 01.1995 |  | FACE-DEFR0STER(BROWN) |
 | 11 | 55906-87210 | Cable sub-assy, defroster damper control | 1 | 850 | 06.1990 - 08.1994 |  | FACE-DEFR0STER(BROWN) |
+|  | 91666-40635 | Bolt, M6 x 35, 4T |  | 660 850 |  |  |  |
 | 26 | 55910-87245 | Control assy, heater w/cable | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 55910-87255 |
 | 26 | 55910-87255 | Control assy, heater w/cable | 1 | 850 | 08.1992 - 08.1994 |  |  |
 |  | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 | 660 850 |  |  |  |
 |  | 90041-79059 |  | 1 | 660 850 |  |  | (AUS=W/EPS) |
-|  | 91666-40620 | Bolt, M6 x 20, 4T | 3 | 660 850 |  |  | RHD; LHD; Printed 2 times |
-|  | 91666-40635 | Bolt, M6 x 35, 4T | 1 | 660 850 |  |  | LHD |
+|  | 91666-40620 | Bolt, M6 x 20, 4T | 2 | 660 850 |  |  | RHD |
 | *A | 93567-15016 | Bolt | 3 | 660 850 |  |  |  |
 
 <a id="fig-87-16-amayama-gen"></a>

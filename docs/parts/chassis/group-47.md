@@ -98,9 +98,9 @@ Applies to `(9003-9501) L2#`.
 | 126 | 47264-87204 | Clevis, master cylinder push rod | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
 | 110 | 90044-67161 | Clip | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
 | 111 | 44750-87213 | Hose, booster vacuum | 1 | 660 850 | 03.1990 - 01.1995 |  | W/ CHECK VALVE |
+|  | 91651-40614 | Bolt, M6 x 14, 4T |  | 660 850 |  |  |  |
 |  | 90041-79052 | Nut | 4 | 660 850 |  |  |  |
 |  | 94120-40800 | Nut, M8, 4T | 2 | 660 850 |  |  | Printed 2 times |
-|  | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 |  |  | LHD |
 
 <a id="fig-47-05-amayama-gen"></a>
 
@@ -232,11 +232,9 @@ Applies to `(9003-9501)L2#`.
 
 ## Fig. 47-08 Brake Tube & Clamp
 
-Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD; (9006-9408) GEN··LHD`.
+Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD`.
 
 ![113-4708-20](../../figures/parts/47/113-4708-20.png)
-
-![113-4708-50](../../figures/parts/47/113-4708-50.png)
 
 | Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|---|
@@ -268,23 +266,17 @@ Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD; (9006-9408) GEN··L
 | 181 | 77266-87204 | Protector, fuel tube, no.3 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
 | 11 | 47150-87212 | Valve assy, proportioning | 1 | 660 | 07.1991 - 01.1995 |  |  |
 | 11 | 47150-87212 | Valve assy, proportioning | 1 | 850 | 03.1990 - 01.1995 |  |  |
+|  | 91611-G0816 | Bolt |  | 660 850 |  |  |  |
 | 119 | 47353-87206 | Bracket, flexible hose, no.3 | 1 | 850 | 03.1990 - 07.1990 |  |  |
 | 61 | 90049-22131 | Hose, flexible, rear | 2 | 850 | 03.1990 - 07.1990 |  | Superseded by 90049-22137 |
 | 120 | 47354-87213 | Bracket, flexible hose, no.4 | 1 | 850 | 03.1990 - 07.1990 |  |  |
-|  | 91616-60616 | Bolt, M6 x 16, 6T | 4 | 660 850 | (9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD |  | Printed 2 times |
-| *A | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 | (9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD |  |  |
-| *B | 91651-40620 | Bolt, M6 x 20, 4T | 1 | 660 850 | (9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD |  |  |
-| *C | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 | (9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD |  |  |
-| *D | 91651-40618 | Bolt, M6 x 18, 4T | 1 | 660 850 | (9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD |  |  |
-| *E | 91651-40618 | Bolt, M6 x 18, 4T | 1 | 660 850 | (9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD |  |  |
-| *F | 91611-60835 | Bolt, M8 x 35, 6T | 1 | 660 850 | (9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD |  |  |
-|  | 91616-60616 | Bolt, M6 x 16, 6T | 4 | 660 850 | (9006-9408) GEN··LHD |  | Printed 2 times |
-| *A | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 | (9006-9408) GEN··LHD |  |  |
-| *B | 91651-40620 | Bolt, M6 x 20, 4T | 1 | 660 850 | (9006-9408) GEN··LHD |  |  |
-| *C | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 | (9006-9408) GEN··LHD |  |  |
-| *D | 91651-40618 | Bolt, M6 x 18, 4T | 1 | 660 850 | (9006-9408) GEN··LHD |  |  |
-| *E | 91611-G0816 | Bolt |  | 660 850 | (9006-9408) GEN··LHD |  |  |
-| *F | 91611-60835 | Bolt, M8 x 35, 6T | 1 | 660 850 | (9006-9408) GEN··LHD |  |  |
+|  | 91616-60616 | Bolt, M6 x 16, 6T | 4 | 660 850 |  |  | Printed 2 times |
+| *A | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 |  |  |  |
+| *B | 91651-40620 | Bolt, M6 x 20, 4T | 1 | 660 850 |  |  |  |
+| *C | 91651-40614 | Bolt, M6 x 14, 4T | 1 | 660 850 |  |  |  |
+| *D | 91651-40618 | Bolt, M6 x 18, 4T | 1 | 660 850 |  |  |  |
+| *E | 91651-40618 | Bolt, M6 x 18, 4T | 1 | 660 850 |  |  |  |
+| *F | 91611-60835 | Bolt, M8 x 35, 6T | 1 | 660 850 |  |  |  |
 
 ## Sources
 

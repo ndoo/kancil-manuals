@@ -10,11 +10,9 @@ description: "Figures 45-01 Steering Column & Gear Housing, 45-04 Steering Wheel
 
 ## Fig. 45-01 Steering Column & Gear Housing
 
-Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9408) LHD; (9003-9501) 2WS`.
+Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9501) 2WS`.
 
 ![113-4501-05](../../figures/parts/45/113-4501-05.png)
-
-![113-4501-31](../../figures/parts/45/113-4501-31.png)
 
 ![113-4501-40](../../figures/parts/45/113-4501-40.png)
 
@@ -112,13 +110,6 @@ Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9408) LHD; (900
 |  | 91656-60828 | Bolt, M8 x 28, 6T | 5 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  | Printed 2 times |
 |  | 91656-40618 | Bolt, M6 x 18, 4T | 4 | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
 |  | 90042-01451 | Washer, plate(for steering main shaft) |  | 660 850 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-14016 | Screw | 2 | 660 850 | (9003-9408) LHD |  |  |
-|  | 93540-54020 | Screw | 4 | 660 850 | (9003-9408) LHD |  |  |
-|  | 91656-60828 | Bolt, M8 x 28, 6T | 6 | 660 850 | (9003-9408) LHD |  | Printed 2 times |
-|  | 93540-56012 | Screw | 2 | 660 850 | (9003-9408) LHD |  |  |
-|  | 91656-40618 | Bolt, M6 x 18, 4T | 4 | 660 850 | (9003-9408) LHD |  |  |
-|  | 90042-01451 | Washer, plate(for steering main shaft) |  | 660 850 | (9003-9408) LHD |  |  |
-|  | 90041-19718 |  |  | 660 850 | (9003-9408) LHD |  | Printed 3 times |
 | *A | 90041-71003 |  | 2 | 660 850 | (9003-9501) 2WS |  |  |
 | *B | 95381-02525 | Pin | 2 | 660 850 | (9003-9501) 2WS |  |  |
 |  | 94125-41200 | Nut, M12, 4T | 2 | 660 850 | (9003-9501) 2WS |  | Printed 2 times |
