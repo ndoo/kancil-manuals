@@ -6,7 +6,7 @@ slug: /2002-2009
 pagination_prev: null
 ---
 
-These manuals cover the Kancil built from 2002 to 2009. The two service manuals are supplements to the [Service Manual L200](/1990-2001), which stays the base manual for these cars, so each of their sections is read together with the L200 section of the same code. The owner's manual follows them.
+These manuals cover the Kancil built from 2002 to 2009. The two service manuals are supplements to the [Service Manual L200](/1990-2001), which stays the base manual for these cars, so each of their sections is read together with the L200 section of the same code. The owner's manual follows them, in English and in Bahasa Malaysia.
 
 ## Service Manual Kancil D18A
 
@@ -63,5 +63,29 @@ The English half of the owner's manual for the Kancil with EF-CL, ED-10 and ED-D
 | S12 | [Vehicle Maintenance](owners-manual/s12.md) |
 | S13 | [Do-It-Yourself Maintenance Service](owners-manual/s13.md) |
 | S14 | [Specifications](owners-manual/s14.md) |
+
+All of its sections are transcribed.
+
+## Buku Panduan Pemilik
+
+The Bahasa Malaysia half of the same owner's manual, with the same 14 sections and page numbering.
+
+| Code | Section |
+|---|---|
+| INTRO | [Buku Panduan Pemilik](buku-panduan-pemilik/intro.md) |
+| S01 | [Peringatan-Peringatan Khas bagi Kenderaan Anda](buku-panduan-pemilik/s01.md) |
+| S02 | [Pintu dan Kunci](buku-panduan-pemilik/s02.md) |
+| S03 | [Tempat Duduk dan Tali Pinggang Keledar](buku-panduan-pemilik/s03.md) |
+| S04 | [Peralatan dan Kawalan](buku-panduan-pemilik/s04.md) |
+| S05 | [Meter dan Tolok](buku-panduan-pemilik/s05.md) |
+| S06 | [Sistem Kawalan Udara](buku-panduan-pemilik/s06.md) |
+| S07 | [Cermin](buku-panduan-pemilik/s07.md) |
+| S08 | [Peralatan Dalaman](buku-panduan-pemilik/s08.md) |
+| S09 | [Petua Memandu](buku-panduan-pemilik/s09.md) |
+| S10 | [Sekiranya Berlaku Kecemasan](buku-panduan-pemilik/s10.md) |
+| S11 | [Penjagaan Rupa](buku-panduan-pemilik/s11.md) |
+| S12 | [Penyelenggaraan Kenderaan](buku-panduan-pemilik/s12.md) |
+| S13 | [Arahan-arahan Melakukan Sendiri Penyelenggaraan](buku-panduan-pemilik/s13.md) |
+| S14 | [Spesifikasi](buku-panduan-pemilik/s14.md) |
 
 All of its sections are transcribed.
