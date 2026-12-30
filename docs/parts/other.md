@@ -17,7 +17,10 @@ Part numbers that no catalogue figure on this site shows, mostly parts made only
 | 81550-87294 | Lamp assy, rear combination, rh | Kancil K1-K3 only. From the maintainer's parts notes; not in the Mira catalogue |
 | 81561-87233 | Lens, rear combination lamp, lh | Kancil K1-K3 only. From the maintainer's parts notes; not in the Mira catalogue |
 | 81551-87233 | Lens, rear combination lamp, rh | Kancil K1-K3 only. From the maintainer's parts notes; not in the Mira catalogue |
+| 53451-87Z01 | Rod, hood support | Kancil number, read from the genuine part label in a seller's photograph. The Mira catalogue lists 53451-87204 in Fig. 53-03 |
+| 90004A-38002 | Bush, clutch cable holder | Kancil number from a seller's listing title; the label in the photograph was not readable |
 
 ## Sources
 
 - The maintainer's [parts notes](https://ndoo.sg/projects:automotive:kancil:service:parts_list).
+- Genuine part labels and listing titles in sellers' photographs, where a row's note says so.

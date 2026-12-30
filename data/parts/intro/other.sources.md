@@ -1,1 +1,2 @@
 - The maintainer's [parts notes](https://ndoo.sg/projects:automotive:kancil:service:parts_list).
+- Genuine part labels and listing titles in sellers' photographs, where a row's note says so.
