@@ -14,10 +14,10 @@ Wiring connectors on the car, by the maker's number of the housing and of the cr
 </thead>
 <tbody>
 <tr><td>Connector, Combination Meter</td><td>929053-1 (Shield)<br />968265-1 (Housing)</td><td>5-963715-1</td><td>TE Connectivity</td><td></td><td></td><td>Kancil K4 660</td></tr>
-<tr><td rowspan="2">Connector, Combination Meter A (female, 16-way), mates with meter flex PCB</td><td rowspan="2">6158-9616 (gray)&#42;</td><td>8100-0961 (0.3–0.5mm²)&#42;</td><td rowspan="2">Sumitomo</td><td rowspan="2"></td><td></td><td rowspan="2">Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter) <sup>1</sup></td></tr>
-<tr><td>8100-0960 (0.5–1.25mm²)&#42;</td><td></td></tr>
-<tr><td rowspan="2">Connector, Combination Meter B (female, 10-way), mates with meter flex PCB</td><td rowspan="2">6158-8610 (blue)&#42;</td><td>8100-0961 (0.3–0.5mm²)&#42;</td><td rowspan="2">Sumitomo</td><td rowspan="2"></td><td></td><td rowspan="2">Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter) <sup>2</sup></td></tr>
-<tr><td>8100-0960 (0.5–1.25mm²)&#42;</td><td></td></tr>
+<tr><td rowspan="2">Connector, Combination Meter A (female, 16-way), mates with meter flex PCB</td><td rowspan="2">6158-9616 (light gray)</td><td>8100-0961 (0.3–0.5mm²)</td><td rowspan="2">Sumitomo</td><td rowspan="2"></td><td></td><td rowspan="2">Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter) <sup>1</sup></td></tr>
+<tr><td>8100-0960 (0.5–1.25mm²)</td><td></td></tr>
+<tr><td rowspan="2">Connector, Combination Meter B (female, 10-way), mates with meter flex PCB</td><td rowspan="2">6158-8610 (blue)</td><td>8100-0961 (0.3–0.5mm²)</td><td rowspan="2">Sumitomo</td><td rowspan="2"></td><td></td><td rowspan="2">Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter) <sup>2</sup></td></tr>
+<tr><td>8100-0960 (0.5–1.25mm²)</td><td></td></tr>
 <tr><td rowspan="3">Connector, ETR Tuner (female, 12-way), mates with headunit</td><td rowspan="3">Toyota 90980-10803</td><td>Toyota 90980-09264 (0.3–0.5mm²)</td><td rowspan="3">Tokai Rika</td><td rowspan="3">Tokai Rika 4F1250-000<br />Yazaki 7283-1120</td><td>Tokai Rika 4R1190-000<br />Yazaki 7116-4020</td><td rowspan="3">Kancil K4 660</td></tr>
 <tr><td>Toyota 90980-09265 (0.5–1.25mm²)</td><td>Tokai Rika 4R1191-000<br />Yazaki 7116-4021</td></tr>
 <tr><td>Toyota 90980-09266 (2mm²)</td><td>Tokai Rika 4R1192-000<br />Yazaki 7116-4022</td></tr>
@@ -51,8 +51,8 @@ Wiring connectors on the car, by the maker's number of the housing and of the cr
 
 \* Not confirmed
 
-1. MN-FPC16AY-GR, 3.0mm pitch, unsealed; blue version is 6158-8616. Matched from drawings and photos, and the housing colour seen on a Kancil 850; part number on a real plug not read yet. Sumitomo "old series", production status unconfirmed. Not 6158-0001 (brown, latch on opposite side). [Drawing](https://prd.sws.co.jp/components/products/draw_img/61589616.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
-2. MN-FPC10AY-L, 3.0mm pitch, unsealed. Matched from drawings and photos, and the housing colour seen on a Kancil 850; part number on a real plug not read yet. Sumitomo "old series", production status unconfirmed. [Drawing](https://prd.sws.co.jp/components/products/draw_img/61588610.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
+1. MN-FPC16AY-GR, 3.0mm pitch, unsealed; blue version is 6158-8616. Matched to the Sumitomo drawing by shape and by the housing colour seen on a Kancil 850. Sumitomo "old series", production status unconfirmed. Not 6158-0001 (brown, latch on opposite side). [Drawing](https://prd.sws.co.jp/components/products/draw_img/61589616.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
+2. MN-FPC10AY-L, 3.0mm pitch, unsealed. Matched to the Sumitomo drawing by shape and by the housing colour seen on a Kancil 850. Sumitomo "old series", production status unconfirmed. [Drawing](https://prd.sws.co.jp/components/products/draw_img/61588610.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf).
 
 ## Sources
 
