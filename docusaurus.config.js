@@ -46,7 +46,7 @@ const config = {
         highlightSearchTermsOnTargetPage: true,
         searchResultLimits: 12,
         searchResultContextMaxLength: 80,
-        searchContextByPaths: ['1990-2001', '2002-2009'],
+        searchContextByPaths: ['1990-2001', '2002-2009', 'parts'],
         hideSearchBarWithNoSearchContext: false,
       },
     ],
@@ -59,6 +59,7 @@ const config = {
         items: [
           {type: 'docSidebar', sidebarId: 'mk1', position: 'left', label: '1990-2001'},
           {type: 'docSidebar', sidebarId: 'mk2', position: 'left', label: '2002-2009'},
+          {type: 'docSidebar', sidebarId: 'parts', position: 'left', label: 'Parts Catalogue'},
           {href: 'https://github.com/ndoo/kancil-manuals', label: 'GitHub', position: 'right'},
         ],
       },

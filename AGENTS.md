@@ -31,6 +31,17 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 - A table is transcribed as text. A drawing inside a table cell is the only part saved as an image, with the id `<table number>-R<row>C<column>`.
 - The reseller watermark is removed from the page before anything is cropped.
 
+## Parts catalogue
+
+- The catalogue under `docs/parts/` sits outside the factory manual hierarchy. It is compiled from parts catalogues and parts listings, so the rule that text follows the printed manual applies to it as "follows the cited source".
+- The data is the CSV tables in `data/parts/`, constrained by `data/parts/schema.json`. `python tools/parts.py` writes the pages from them, and the pages are never edited by hand. Page prose lives in `data/parts/intro/`.
+- A part number is written as two groups (`91611-60612`). A third group is kept only when it is not `000`.
+- Every usage row names its figure, and its callout where the figure prints one. A reference number is written without leading zeros (`11`), and a mark the figure prints as `※A` or `※1` is written `*A` or `*1`. A row confirmed by a second source names that source in `confirmed_by`.
+- A catalogue scan may be rehosted under `docs/figures/parts/<group>/` with a `figures.yml` entry, named after the drawing number printed on it (`113-3202-01`), using the clearest copy at its true resolution. A photograph of a catalogue page is cited by its URL and never copied into the repository.
+- A fastener's size carries its basis: `number` (decoded from the part number as on EM-119), `catalogue` or `measured`.
+- A fastener's generic specification is derived on the page from its thread, the pitch in the manual's torque table (EM-120) and the ISO 898-1 class that covers its strength division. The `generic_spec` column holds a value only where that derivation is wrong or incomplete.
+- An interchange row carries its basis: `same-number` only when the number was found in the other maker's catalogue, `supersession`, or `dimensional`.
+
 ## Workflow
 
 - The main session runs the scripts and assembles the result. Transcription of page images is delegated to subagents, about eight pages each, with Sonnet for prose and steps and Opus for dense tables and wiring pages.
@@ -47,10 +58,10 @@ python tools/check.py
 npm run build
 ```
 
-`tools/check.py` verifies that every image has a manifest entry and is referenced exactly once with its id as alt text. `npm run build` fails on a broken link or anchor. CI runs the same checks plus `actionlint`, and all four jobs are required on `main`.
+`tools/check.py` verifies that every image has a manifest entry and is referenced exactly once with its id as alt text. It also validates the parts tables against their schema and fails when a generated parts page is out of date. `npm run build` fails on a broken link or anchor. CI runs the same checks plus `actionlint`, and all four jobs are required on `main`.
 
 ## Repository rules
 
 - `main` is protected: changes arrive by pull request, merges are squash merges, and history is linear.
 - One pull request holds one section, or one tooling or convention change.
-- The tooling and site configuration are MIT licensed. The manual content under `docs/` carries no licence.
+- The tooling and site configuration are MIT licensed. The manual content under `docs/` carries no licence, and neither do the catalogue figures under `docs/figures/parts/`.

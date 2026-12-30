@@ -1,4 +1,4 @@
-"""Repository guard: figure manifests, figure references, redirects and forbidden files."""
+"""Repository guard: figure manifests, figure references, redirects, parts data and forbidden files."""
 
 import json
 import re
@@ -6,6 +6,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import parts
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -69,6 +70,8 @@ def main() -> int:
     for name in tracked:
         if name.lower().endswith(FORBIDDEN) or name.startswith(("work/", "review/")):
             errors.append(f"{name}: must not be tracked")
+
+    errors += parts.check()
 
     for e in errors:
         print("ERROR", e)
