@@ -16,6 +16,7 @@ import figures
 import render
 
 HALF_OVERLAP = 0.06
+LANDSCAPE_WINDOW = (600, 480, 2720, 2100)
 
 
 def prepare(book: str, section: str, first: int, last: int) -> Path:
@@ -27,11 +28,16 @@ def prepare(book: str, section: str, first: int, last: int) -> Path:
     manifest = []
     for page_no in range(first, last + 1):
         page = np.array(Image.open(clean.clean_to_file(book, page_no)))
-        h = page.shape[0]
-        cut = int(h * (0.5 + HALF_OVERLAP))
-        # Halves keep small print legible when the reader downsizes large images.
-        Image.fromarray(page[:cut]).save(unit / f"p{page_no:04d}-top.png", optimize=True)
-        Image.fromarray(page[h - cut :]).save(unit / f"p{page_no:04d}-bottom.png", optimize=True)
+        h, w = page.shape
+        if w > h:
+            # A landscape page sits in wide margins; one image of its printed area reads best.
+            x0, y0, x1, y1 = LANDSCAPE_WINDOW
+            Image.fromarray(page[y0:y1, x0:x1]).save(unit / f"p{page_no:04d}-top.png", optimize=True)
+        else:
+            cut = int(h * (0.5 + HALF_OVERLAP))
+            # Halves keep small print legible when the reader downsizes large images.
+            Image.fromarray(page[:cut]).save(unit / f"p{page_no:04d}-top.png", optimize=True)
+            Image.fromarray(page[h - cut :]).save(unit / f"p{page_no:04d}-bottom.png", optimize=True)
         (unit / f"p{page_no:04d}.ocr.txt").write_text(
             pytesseract.image_to_string(Image.fromarray(page), config="--psm 3")
         )

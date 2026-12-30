@@ -44,7 +44,7 @@ def add_missing(unit: Path) -> list[str]:
             page_no, want = int(item["page"]), [int(v) for v in item["box"]]
             page = np.array(Image.open(clean.clean_to_file(book, page_no)))
             taken = [e["box"] for e in manifest if e["page"] == page_no]
-            mode = "grey9" if cfg["scan"] == "grey316" else "1bit"
+            mode = "grey9" if cfg["scan"] in ("grey316", "mixed") else "1bit"
             fig = figures.Figure(
                 id=item["id"],
                 kind="figure",
