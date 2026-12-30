@@ -10,7 +10,7 @@ description: "Figures 58-01 Floor Panel & Lower Back Panel, 58-02 Floor Insulato
 
 ## Fig. 58-01 Floor Panel & Lower Back Panel
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5801), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5801-01](../../figures/parts/58/113-5801-01.png)
 
@@ -45,7 +45,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 58-02 Floor Insulator
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5802), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5802-01](../../figures/parts/58/113-5802-01.png)
 
@@ -59,7 +59,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 58-03 Floor Mat & Carpet
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5803), read 2026-12-30. Applies to `(9003-9501) L2#; (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE`.
+Applies to `(9003-9501) L2#; (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE`.
 
 ![113-5803-01](../../figures/parts/58/113-5803-01.png)
 
@@ -99,7 +99,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 58-05 Dash Silencer Board & Floor Silencer Pad
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5805), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5805-01](../../figures/parts/58/113-5805-01.png)
 
@@ -119,3 +119,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 11 | 55210-87220 | Board sub-assy, dash panel silencer | 1 | 660 850 | 03.1990 - 08.1993 |  | Superseded by 55210-87219 |
 | 24 | 58613-87213 | Sheet, front floor silencer, no.3 | 1 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 58613-87217 |
 | 24 | 58613-87217 | Sheet, front floor silencer, no.3 | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [58-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5801), [58-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5802), [58-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5803), [58-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5805).

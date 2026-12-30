@@ -10,7 +10,7 @@ description: "Figures 09-01 Standard Tool"
 
 ## Fig. 09-01 Standard Tool
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/0901), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-0901-02](../../figures/parts/09/113-0901-02.png)
 
@@ -24,3 +24,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 65 | 09151-87702 | Wrench, hub nut box | 1 | 850 | 03.1990 - 01.1995 |  |  |
 | 22 | 09111-87209 | Jack sub-assy, pantograph | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
 | 23 | 09113-87207 | Handle, jack | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [09-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/0901).

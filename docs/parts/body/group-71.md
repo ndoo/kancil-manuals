@@ -10,7 +10,7 @@ description: "Figures 71-01 Front Seat, 71-02 Rear Seat, 71-03 Seat Track, 71-04
 
 ## Fig. 71-01 Front Seat
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7101), read 2026-12-30. Applies to `(9003-9501) ⒹJ,GRAN,MO EC,GEN,AUS`.
+Applies to `(9003-9501) ⒹJ,GRAN,MO EC,GEN,AUS`.
 
 ![113-7101-40](../../figures/parts/71/113-7101-40.png)
 
@@ -92,7 +92,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 71-02 Rear Seat
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7102), read 2026-12-30. Applies to `(9003-9501) SED`.
+Applies to `(9003-9501) SED`.
 
 ![113-7102-30](../../figures/parts/71/113-7102-30.png)
 
@@ -155,7 +155,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 71-03 Seat Track
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7103), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-7103-10](../../figures/parts/71/113-7103-10.png)
 
@@ -173,7 +173,6 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 71-04 Seat Belt
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7104), read 2026-12-30.
 
 ![113-7104-20](../../figures/parts/71/113-7104-20.png)
 
@@ -232,3 +231,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 50 | 73330-87225-030 | Belt assy, rear seat lap type, rh | 1 | 850 | 06.1990 - 08.1992 |  | MEDIUM GRAY (YS98,RS16) |
 |  | 90041-68080 |  | 1 | 660 850 |  |  | 5D,ELR |
 | *A | 90041-68080 |  | 1 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [71-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7101), [71-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7102), [71-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7103), [71-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7104).

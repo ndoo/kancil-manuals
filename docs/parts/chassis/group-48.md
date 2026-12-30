@@ -10,7 +10,7 @@ description: "Figures 48-02 Front Axle Arm, 48-03 Front Spring & Shock Absorber,
 
 ## Fig. 48-02 Front Axle Arm
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4802), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-4802-10](../../figures/parts/48/113-4802-10.png)
 
@@ -39,7 +39,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 48-03 Front Spring & Shock Absorber
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4803), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-4803-10](../../figures/parts/48/113-4803-10.png)
 
@@ -88,7 +88,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 48-04 Rear Spring & Shock Absorber
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4804), read 2026-12-30. Applies to `(9003-9501) 2WD··2WS`.
+Applies to `(9003-9501) 2WD··2WS`.
 
 ![113-4804-10](../../figures/parts/48/113-4804-10.png)
 
@@ -138,3 +138,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90042-01630 |  | 1 | 660 850 |  |  |  |
 |  | 90042-01510 |  | 1 | 660 850 |  |  |  |
 |  | 90041-71061 | Nut | 1 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [48-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4802), [48-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4803), [48-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4804).

@@ -10,7 +10,7 @@ description: "Figures 23-01 Fuel Pump, 23-02 Fuel Filter"
 
 ## Fig. 23-01 Fuel Pump
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2301), read 2026-12-30. Applies to `(9003-9501) EFCL,EFHL ED··GEN`.
+Applies to `(9003-9501) EFCL,EFHL ED··GEN`.
 
 ![113-2301-10](../../figures/parts/23/113-2301-10.png)
 
@@ -29,7 +29,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 23-02 Fuel Filter
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2302), read 2026-12-30. Applies to `(9003-9501) EF; (9003-9408) ED`.
+Applies to `(9003-9501) EF; (9003-9408) ED`.
 
 ![113-2302-10](../../figures/parts/23/113-2302-10.png)
 
@@ -47,3 +47,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 91651-40616 | Bolt, M6 x 16, 4T | 2 | 660 850 | (9003-9501) EF |  |  |
 |  | 95332-06100 | Hose |  | 660 850 | (9003-9408) ED |  | Printed 2 times |
 |  | 91666-40616 | Bolt, M6 x 16, 4T | 2 | 660 850 | (9003-9408) ED |  | Printed 2 times |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [23-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2301), [23-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2302).

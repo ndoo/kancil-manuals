@@ -10,7 +10,7 @@ description: "Figures 55-01 Instrument Panel & Glove Compartment, 55-02 Cowl Ven
 
 ## Fig. 55-01 Instrument Panel & Glove Compartment
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5501), read 2026-12-30. Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD; (9006-9408) LHD`.
+Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD; (9006-9408) LHD`.
 
 ![113-5501-10](../../figures/parts/55/113-5501-10.png)
 
@@ -145,7 +145,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 55-02 Cowl Ventilator
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5502), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5502-01](../../figures/parts/55/113-5502-01.png)
 
@@ -161,7 +161,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 55-03 Cowl Panel & Windshield Glass
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5503), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-5503-01](../../figures/parts/55/113-5503-01.png)
 
@@ -202,3 +202,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 91656-40816 | Bolt, M8 x 16, 4T | 2 | 660 850 |  |  | LHD,EUR |
 |  | 94180-40800 | Nut, M8, 4T | 1 | 660 850 |  |  | LHD,EUR |
 |  | 91651-60816 | Bolt, M8 x 16, 6T | 1 | 660 850 |  |  | LHD,EUR |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [55-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5501), [55-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5502), [55-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5503).

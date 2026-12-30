@@ -10,7 +10,7 @@ description: "Figures 86-01 Radio & Antenna, 86-02 Car Stereo, 86-11 Horn"
 
 ## Fig. 86-01 Radio & Antenna
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8601), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-8601-01](../../figures/parts/86/113-8601-01.png)
 
@@ -49,7 +49,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 86-02 Car Stereo
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8602), read 2026-12-30. Applies to `(9003-9501) VAN OPT=ⒹⒺ`.
+Applies to `(9003-9501) VAN OPT=ⒹⒺ`.
 
 ![113-8602-10](../../figures/parts/86/113-8602-10.png)
 
@@ -69,7 +69,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 86-11 Horn
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8611), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-8611-01](../../figures/parts/86/113-8611-01.png)
 
@@ -79,3 +79,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 20 | 86520-87205 | Horn assy, low pitch | 1 | 660 850 | 05.1991 - 01.1995 |  | ($)MARUKO |
 |  | 91651-40814 | Bolt, M8 x 14, 4T | 2 | 660 850 |  |  | EUR; Printed 2 times |
 |  | 90041-79096 |  | 1 | 660 850 |  |  | EUR |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [86-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8601), [86-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8602), [86-11](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8611).

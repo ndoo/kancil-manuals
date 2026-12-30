@@ -10,7 +10,7 @@ description: "Figures 45-01 Steering Column & Gear Housing, 45-04 Steering Wheel
 
 ## Fig. 45-01 Steering Column & Gear Housing
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4501), read 2026-12-30. Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9408) LHD; (9003-9501) 2WS`.
+Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9408) LHD; (9003-9501) 2WS`.
 
 ![113-4501-05](../../figures/parts/45/113-4501-05.png)
 
@@ -130,7 +130,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 45-04 Steering Wheel
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4504), read 2026-12-30. Applies to `(9003-9501) L2# 2本 スポーク 2SPOKES; (9003-9501 ) L2# 3 SPOKES W/O DAMPER; (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD`.
+Applies to `(9003-9501) L2# 2本 スポーク 2SPOKES; (9003-9501 ) L2# 3 SPOKES W/O DAMPER; (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD`.
 
 ![113-4504-10](../../figures/parts/45/113-4504-10.png)
 
@@ -195,3 +195,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | *F | 90041-50099 |  | 4 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
 | *G | 90041-79116 |  | 1 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
 | *H | 90041-68025 |  | 2 | 660 850 | (9208-9501) L2# エネルギ吸収パッド付 W/ENERGY ABSORBING PAD |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [45-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4501), [45-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4504).

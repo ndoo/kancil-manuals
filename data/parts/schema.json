@@ -100,14 +100,6 @@
       "equivalents": {}
     }
   },
-  "purchase": {
-    "key": ["connector_id", "url"],
-    "columns": {
-      "connector_id": {"required": true, "ref": "connectors.connector_id"},
-      "label": {"required": true},
-      "url": {"required": true, "pattern": "^https?://\\S+$"}
-    }
-  },
   "bulbs": {
     "key": ["function"],
     "columns": {

@@ -10,7 +10,6 @@ description: "Figures 21-01 Fuel Pipe & Clamp, 21-02 Carburetor Assy, 21-03 Carb
 
 ## Fig. 21-01 Fuel Pipe & Clamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2101), read 2026-12-30.
 
 ![113-2101-30](../../figures/parts/21/113-2101-30.png)
 
@@ -36,7 +35,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 21-02 Carburetor Assy
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2102), read 2026-12-30. Applies to `(9003-9501) EFCL,EFXL,EFHL; (9006-9408) ED`.
+Applies to `(9003-9501) EFCL,EFXL,EFHL; (9006-9408) ED`.
 
 ![113-2102-01](../../figures/parts/21/113-2102-01.png)
 
@@ -62,7 +61,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 21-03 Carburetor
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2103), read 2026-12-30. Applies to `(9003- ) EFCL (2VALVE··NTBO); (9006-9408) ED··GEN`.
+Applies to `(9003- ) EFCL (2VALVE··NTBO); (9006-9408) ED··GEN`.
 
 ![113-2103-10](../../figures/parts/21/113-2103-10.png)
 
@@ -160,3 +159,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 21655-87202 |  |  | 660 850 | (9003- ) EFCL (2VALVE··NTBO) |  |  |
 |  | 93319-15010 | Screw | 4 | 660 850 | (9003- ) EFCL (2VALVE··NTBO) |  | (※) ATM; Printed 2 times |
 |  | 94512-00600 | Washer, seal (for head cover set) | 2 | 660 850 | (9003- ) EFCL (2VALVE··NTBO) |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [21-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2101), [21-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2102), [21-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2103).

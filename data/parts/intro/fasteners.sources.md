@@ -1,0 +1,4 @@
+- Strength division marks, part number layout and thread pitch: the service manual, pages [EM-119](../1990-2001/l200/em.md#em-119) and [EM-120](../1990-2001/l200/em.md#em-120).
+- Tensile strength of the T classes: Japan Research Institute for Screw Threads and Fasteners, [history of JIS B 1051](http://jfri.jp/wordpress/wp-content/uploads/2015/01/JIS-B-1051.pdf).
+- Property classes and stainless grades: ISO 898-1 and ISO 3506-1.
+- Part usage and supersessions: the catalogues on the [Sources](sources.md) page.

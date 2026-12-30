@@ -10,7 +10,7 @@ description: "Figures 19-01 Ignition Coil & Cord, 19-02 Distributor, 19-03 Alter
 
 ## Fig. 19-01 Ignition Coil & Cord
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1901), read 2026-12-30. Applies to `(9003-9501)`.
+Applies to `(9003-9501)`.
 
 ![113-1901-10](../../figures/parts/19/113-1901-10.png)
 
@@ -46,7 +46,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 19-02 Distributor
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1902), read 2026-12-30. Applies to `(9003-9107)EFCL..VAN (9003-9208)ED..GEN; (9003-9501)EFHL,EFCL..SED(9208-9408)ED..GEN EFXL..VAN ED..EUR,AUS (9107-9501)EFCL..VAN`.
+Applies to `(9003-9107)EFCL..VAN (9003-9208)ED..GEN; (9003-9501)EFHL,EFCL..SED(9208-9408)ED..GEN EFXL..VAN ED..EUR,AUS (9107-9501)EFCL..VAN`.
 
 ![113-1902-02](../../figures/parts/19/113-1902-02.png)
 
@@ -123,7 +123,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 19-03 Alternator
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1903), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-1903-01](../../figures/parts/19/113-1903-01.png)
 
@@ -171,7 +171,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 19-04 Starter
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1904), read 2026-12-30. Applies to `(9003-9501) DMTM (OPT,カンレイチヨウ) (9006-9501) EGEN (9008-9501) EAUS,EUR`.
+Applies to `(9003-9501) DMTM (OPT,カンレイチヨウ) (9006-9501) EGEN (9008-9501) EAUS,EUR`.
 
 ![113-1904-20](../../figures/parts/19/113-1904-20.png)
 
@@ -222,3 +222,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90041-79110 |  | 1 | 660 850 |  |  |  |
 |  | 91611-61050 | Bolt, M10 x 50, 6T | 1 | 660 850 |  |  |  |
 |  | 90041-81004 |  | 1 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [19-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1901), [19-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1902), [19-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1903), [19-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1904).

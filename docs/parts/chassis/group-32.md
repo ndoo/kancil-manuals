@@ -10,7 +10,7 @@ description: "Figures 32-01 Transaxle Assy (MTM), 32-02 Transaxle Case (MTM), 32
 
 ## Fig. 32-01 Transaxle Assy (MTM)
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3201), read 2026-12-30. Applies to `(9003-9501) L2#··MTM`.
+Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3201-01](../../figures/parts/32/113-3201-01.png)
 
@@ -25,7 +25,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 32-02 Transaxle Case (MTM)
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3202), read 2026-12-30. Applies to `(9003-9501) L2#··MTM`.
+Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3202-01](../../figures/parts/32/113-3202-01.png)
 
@@ -75,7 +75,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 32-02 Transaxle Case (MTM) (Photograph)
 
-Source: [Perodua parts catalogue (printed)](https://shopee.com.my/87Z01-ASLI-BARU!!!PERODUA-KANCIL-ALL-MODEL-MANUAL-GEAR-BOX-HOUSING-GEAR-BOX-RUBBER-i.112477153.20960684981), read 2026-12-30. Applies to `(0208- ) L2#..MTM`.
+Applies to `(0208- ) L2#..MTM`.
 
 Photograph of part of the page; bolt letters A to E refer to a table that is outside the photograph.
 
@@ -92,7 +92,7 @@ Photograph of part of the page; bolt letters A to E refer to a table that is out
 
 ## Fig. 32-03 Transmission Case Cover & Driven Gear (MTM)
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3203), read 2026-12-30. Applies to `(9003-9501) L2#··MTM`.
+Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3203-10](../../figures/parts/32/113-3203-10.png)
 
@@ -120,7 +120,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 32-04 Transmission Gear (MTM)
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3204), read 2026-12-30. Applies to `(9003-9501) L2#··4F`.
+Applies to `(9003-9501) L2#··4F`.
 
 ![113-3204-10](../../figures/parts/32/113-3204-10.png)
 
@@ -187,7 +187,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 32-05 Gear Shift Fork & Shaft (MTM)
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3205), read 2026-12-30. Applies to `(9003-9501) L2#··4F`.
+Applies to `(9003-9501) L2#··4F`.
 
 ![113-3205-10](../../figures/parts/32/113-3205-10.png)
 
@@ -229,7 +229,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 32-06 Shift Lever & Shifting Selecting Rod (MTM)
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3206), read 2026-12-30. Applies to `(9003-9501) 2WD··MTM; (9003-9203) 2WD··MTM`.
+Applies to `(9003-9501) 2WD··MTM; (9003-9203) 2WD··MTM`.
 
 ![113-3206-10](../../figures/parts/32/113-3206-10.png)
 
@@ -304,7 +304,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 32-10 Differential (MTM)
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3210), read 2026-12-30. Applies to `(9003-9501) L2#··MTM`.
+Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3210-01](../../figures/parts/32/113-3210-01.png)
 
@@ -325,3 +325,8 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 17 | 41221-87229 | Gear, differential ring | 1 | 850 | 06.1990 - 08.1994 |  | Z 87 |
 |  | 90042-54011 | Pin | 1 | 660 850 |  |  |  |
 |  | 90041-05129 |  | 6 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [32-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3201), [32-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3202), [32-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3203), [32-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3204), [32-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3205), [32-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3206), [32-10](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3210).
+- Perodua parts catalogue (printed), read 2026-12-30: Fig. [32-02](https://shopee.com.my/87Z01-ASLI-BARU!!!PERODUA-KANCIL-ALL-MODEL-MANUAL-GEAR-BOX-HOUSING-GEAR-BOX-RUBBER-i.112477153.20960684981).

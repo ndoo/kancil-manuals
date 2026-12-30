@@ -10,7 +10,7 @@ description: "Figures 47-01 Brake Pedal & Bracket, 47-02 Brake Master Cylinder, 
 
 ## Fig. 47-01 Brake Pedal & Bracket
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4701), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-4701-01](../../figures/parts/47/113-4701-01.png)
 
@@ -38,7 +38,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 47-02 Brake Master Cylinder
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4702), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-4702-01](../../figures/parts/47/113-4702-01.png)
 
@@ -69,7 +69,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 47-03 Brake Booster
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4703), read 2026-12-30. Applies to `(9003-9501) L2#`.
+Applies to `(9003-9501) L2#`.
 
 ![113-4703-10](../../figures/parts/47/113-4703-10.png)
 
@@ -106,7 +106,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 47-05 Front Disc Brake Caliper
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4705), read 2026-12-30. Applies to `(9107-9501) L2#-(L2#··AVR,X4R) (9003-9107) L2#-(L200··A,AVR); (9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR)`.
+Applies to `(9107-9501) L2#-(L2#··AVR,X4R) (9003-9107) L2#-(L200··A,AVR); (9107-9501) L2#-(L2#··AVR,X4R,RV4) (9003-9107) L2#-(L200··A,AVR)`.
 
 ![113-4705-01](../../figures/parts/47/113-4705-01.png)
 
@@ -160,7 +160,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 47-06 Rear Backing Plate & Wheel Cylinder
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4706), read 2026-12-30. Applies to `(9003-9501)L2#`.
+Applies to `(9003-9501)L2#`.
 
 ![113-4706-20](../../figures/parts/47/113-4706-20.png)
 
@@ -232,7 +232,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 47-08 Brake Tube & Clamp
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4708), read 2026-12-30. Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD; (9006-9408) GEN··LHD`.
+Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD; (9006-9408) GEN··LHD`.
 
 ![113-4708-20](../../figures/parts/47/113-4708-20.png)
 
@@ -285,3 +285,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | *D | 91651-40618 | Bolt, M6 x 18, 4T | 1 | 660 850 | (9006-9408) GEN··LHD |  |  |
 | *E | 91611-G0816 | Bolt |  | 660 850 | (9006-9408) GEN··LHD |  |  |
 | *F | 91611-60835 | Bolt, M8 x 35, 6T | 1 | 660 850 | (9006-9408) GEN··LHD |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [47-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4701), [47-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4702), [47-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4703), [47-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4705), [47-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4706), [47-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/4708).

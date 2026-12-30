@@ -10,7 +10,7 @@ description: "Figures 11-01 Partial Engine Assy, 11-02 Short Block Assy, 11-03 E
 
 ## Fig. 11-01 Partial Engine Assy
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1101), read 2026-12-30. Applies to `(9003-9501) EF#,ED`.
+Applies to `(9003-9501) EF#,ED`.
 
 ![113-1101-01](../../figures/parts/11/113-1101-01.png)
 
@@ -24,7 +24,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 11-02 Short Block Assy
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1102), read 2026-12-30. Applies to `(9003-9501) EF ED`.
+Applies to `(9003-9501) EF ED`.
 
 ![113-1102-01](../../figures/parts/11/113-1102-01.png)
 
@@ -37,7 +37,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 11-03 Engine Overhaul Gasket Kit
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1103), read 2026-12-30. Applies to `(9003-9501) EF··NTBO ED`.
+Applies to `(9003-9501) EF··NTBO ED`.
 
 ![113-1103-10](../../figures/parts/11/113-1103-10.png)
 
@@ -59,7 +59,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 11-04 Cylinder Head
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1104), read 2026-12-30. Applies to `(9003-9501) EFCL,EFXL,EFKL,ED#(2 VALVE)`.
+Applies to `(9003-9501) EFCL,EFXL,EFKL,ED#(2 VALVE)`.
 
 ![113-1104-10](../../figures/parts/11/113-1104-10.png)
 
@@ -98,7 +98,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 11-05 Cylinder Block & Oil Pan
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1105), read 2026-12-30. Applies to `(9003-9501)EF#,ED#`.
+Applies to `(9003-9501)EF#,ED#`.
 
 ![113-1105-02](../../figures/parts/11/113-1105-02.png)
 
@@ -129,7 +129,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 11-06 Timing Chain Cover
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1106), read 2026-12-30. Applies to `(9003-9501) EF ED`.
+Applies to `(9003-9501) EF ED`.
 
 ![113-1106-01](../../figures/parts/11/113-1106-01.png)
 
@@ -167,7 +167,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 11-07 Mounting
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1107), read 2026-12-30. Applies to `(9003-9501) 2WD,4WS`.
+Applies to `(9003-9501) 2WD,4WS`.
 
 ![113-1107-10](../../figures/parts/11/113-1107-10.png)
 
@@ -193,3 +193,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90041-05138 |  | 1 | 660 850 |  |  |  |
 |  | 91611-61018 | Bolt, M10 x 18, 6T | 9 | 660 850 |  |  | (2WD); (4WS); Printed 2 times |
 |  | 93385-16020 |  | 1 | 660 850 |  |  | (EFI) |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [11-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1101), [11-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1102), [11-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1103), [11-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1104), [11-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1105), [11-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1106), [11-07](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1107).

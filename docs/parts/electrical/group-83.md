@@ -10,7 +10,7 @@ description: "Figures 83-01 Meter"
 
 ## Fig. 83-01 Meter
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8301), read 2026-12-30. Applies to `(9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER; (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER; (9208-9501) L2#`.
+Applies to `(9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER; (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER; (9208-9501) L2#`.
 
 ![113-8301-10](../../figures/parts/83/113-8301-10.png)
 
@@ -106,3 +106,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 93560-15020 | Screw | 3 | 660 850 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
 |  | 90041-83025 | Nut | 1 | 660 850 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
 |  | 93560-15020 | Screw | 3 | 660 850 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [83-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8301).

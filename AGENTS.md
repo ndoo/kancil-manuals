@@ -42,6 +42,7 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 - A fastener's size carries its basis: `number` (decoded from the part number as on EM-119), `catalogue` or `measured`.
 - A fastener's generic specification is derived on the page from its thread, the pitch in the manual's torque table (EM-120) and the ISO 898-1 class that covers its strength division. The `generic_spec` column holds a value only where that derivation is wrong or incomplete.
 - Generic components that replace part of an assembly (connector housings, terminals, bulbs) have their own tables. A number that was matched from a drawing or photograph and never read from a part has the status `unconfirmed`.
+- A catalogue page names its sources in a Sources section at its foot, never beside a figure or in the page prose. The catalogue carries no link to a parts seller or shop: a seller's page appears only as the citation of a source that was read there.
 - An interchange row carries its basis: `same-number` only when the number was found in the other maker's catalogue, `supersession`, or `dimensional`.
 
 ## Workflow

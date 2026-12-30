@@ -10,7 +10,7 @@ description: "Figures 15-01 Oil Pump, 15-02 Oil Filter"
 
 ## Fig. 15-01 Oil Pump
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1501), read 2026-12-30. Applies to `(9003-9501) EF ED`.
+Applies to `(9003-9501) EF ED`.
 
 ![113-1501-01](../../figures/parts/15/113-1501-01.png)
 
@@ -48,7 +48,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 15-02 Oil Filter
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1502), read 2026-12-30. Applies to `(9003-9501) EF ED`.
+Applies to `(9003-9501) EF ED`.
 
 ![113-1502-01](../../figures/parts/15/113-1502-01.png)
 
@@ -57,3 +57,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 | 14 | 15601-87204 | Element sub-assy, oil filter | 1 | 660 850 | 03.1990 - 01.1995 |  | ($)DENSO; Superseded by 15601-B2030 |
 | 14 | 15601-87703 | Element sub-assy, oil filter | 1 | 660 850 | 03.1990 - 01.1995 |  | ($)TOKYOROKI; Superseded by 15601-B2010 |
 |  | 91512-60820 | Bolt, M8 x 20, 6T | 2 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [15-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1501), [15-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1502).

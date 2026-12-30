@@ -10,7 +10,7 @@ description: "Figures 17-01 Manifold, 17-02 Exhaust Pipe, 17-03 Air Cleaner, 17-
 
 ## Fig. 17-01 Manifold
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1701), read 2026-12-30. Applies to `(9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN; (9107-9501)EFCL(2VALVE··NTBO)`.
+Applies to `(9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN; (9107-9501)EFCL(2VALVE··NTBO)`.
 
 ![113-1701-12](../../figures/parts/17/113-1701-12.png)
 
@@ -73,7 +73,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 17-02 Exhaust Pipe
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1702), read 2026-12-30. Applies to `(9003-9501) SED··NTBO-(4WD,4WS)`.
+Applies to `(9003-9501) SED··NTBO-(4WD,4WS)`.
 
 ![113-1702-20](../../figures/parts/17/113-1702-20.png)
 
@@ -114,7 +114,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 17-03 Air Cleaner
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1703), read 2026-12-30. Applies to `(9003-9501) ⒹEFCL ⒺED#`.
+Applies to `(9003-9501) ⒹEFCL ⒺED#`.
 
 ![113-1703-11](../../figures/parts/17/113-1703-11.png)
 
@@ -157,7 +157,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 17-06 Manifold Air Injection
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1706), read 2026-12-30. Applies to `(9003-9501) EFCL,EFHL`.
+Applies to `(9003-9501) EFCL,EFHL`.
 
 ![113-1706-10](../../figures/parts/17/113-1706-10.png)
 
@@ -178,7 +178,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 17-08 Vacuum Hose Piping
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1708), read 2026-12-30. Applies to `(9105-9501) L200..SED..MTM..NTBO(EFCL); (9006-9408) ED#; (9003-9408) ED#,EF#`.
+Applies to `(9105-9501) L200..SED..MTM..NTBO(EFCL); (9006-9408) ED#; (9003-9408) ED#,EF#`.
 
 ![113-1708-22](../../figures/parts/17/113-1708-22.png)
 
@@ -268,3 +268,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90048-28014 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
 |  | 90048-21008 | Valve, vacuum transmitting |  | 660 850 | (9003-9408) ED#,EF# |  |  |
 |  | 90048-21027 |  |  | 660 850 | (9003-9408) ED#,EF# |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [17-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1701), [17-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1702), [17-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1703), [17-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1706), [17-08](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1708).

@@ -10,7 +10,7 @@ description: "Figures 31-01 Clutch & Release Fork, 31-02 Clutch Pedal"
 
 ## Fig. 31-01 Clutch & Release Fork
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3101), read 2026-12-30. Applies to `(9003-9501) L2#··MTM`.
+Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3101-10](../../figures/parts/31/113-3101-10.png)
 
@@ -46,7 +46,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 
 ## Fig. 31-02 Clutch Pedal
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3102), read 2026-12-30. Applies to `(9003-9501) MTM`.
+Applies to `(9003-9501) MTM`.
 
 ![113-3102-01](../../figures/parts/31/113-3102-01.png)
 
@@ -71,3 +71,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 94120-41000 | Nut, M10, 4T | 2 | 660 850 |  |  | Printed 2 times |
 |  | 94110-40800 | Nut, M8, 4T | 2 | 660 850 |  |  | Printed 2 times |
 |  | 91611-40830 | Bolt, M8 x 30, 4T | 2 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [31-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3101), [31-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3102).

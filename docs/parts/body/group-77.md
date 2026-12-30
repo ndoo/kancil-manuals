@@ -10,7 +10,7 @@ description: "Figures 77-01 Fuel Tank & Tube"
 
 ## Fig. 77-01 Fuel Tank & Tube
 
-Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7701), read 2026-12-30. Applies to `(9003-9501) 2WD`.
+Applies to `(9003-9501) 2WD`.
 
 ![113-7701-10](../../figures/parts/77/113-7701-10.png)
 
@@ -78,3 +78,7 @@ Source: [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://ww
 |  | 90041-68034 |  | 1 | 660 850 |  |  |  |
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 | 660 850 |  |  |  |
 |  | 91661-60820 | Bolt, M8 x 20, 6T | 1 | 660 850 |  |  |  |
+
+## Sources
+
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [77-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/7701).
