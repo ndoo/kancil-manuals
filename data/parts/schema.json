@@ -6,7 +6,7 @@
       "name": {"required": true},
       "market": {},
       "url": {"pattern": "^https?://\\S+$"},
-      "kind": {"required": true, "enum": ["catalogue", "manual", "photo"]},
+      "kind": {"required": true, "enum": ["catalogue", "manual", "photo", "notes"]},
       "notes": {}
     }
   },

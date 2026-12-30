@@ -11,6 +11,7 @@ This catalogue lists part numbers for the Kancil and for the Daihatsu Mira L200 
 - [Fasteners](fasteners.md) lists the standard bolts, studs, nuts and washers with their size and strength division, and the figures that use each one.
 - The group pages follow the catalogue's figure numbers, such as Fig. 32-02 for the manual transaxle case.
 - [Connectors](connectors.md) lists connector housings and crimp terminals by maker's number, and [Bulbs](bulbs.md) gives the bulb type for each lamp position. Both hold generic components that replace part of an assembly.
+- [Other Parts](other.md) holds part numbers that no catalogue figure shows, mostly parts made only for the Kancil.
 - [Sources](sources.md) lists the catalogues and listings behind the rows.
 
 The Model column says whether a row was read in the catalogue of the 660 cc car, the 850 cc car or both, and the Period column gives the production months the catalogue prints for it.
