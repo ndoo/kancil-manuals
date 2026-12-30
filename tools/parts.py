@@ -171,7 +171,8 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     ):
         number = f["part_number"]
         swaps = [
-            f"{i['maker']} {i['other']} ({i['basis']})"
+            (f"[{i['maker']} {i['other']}]({i['url']})" if i["url"] else f"{i['maker']} {i['other']}")
+            + f" ({i['basis']})"
             for i in tables["interchange"]
             if i["part_number"] == number
         ]
