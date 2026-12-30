@@ -84,15 +84,21 @@ Premix is ready to use, so add no water, and drain the flushing water fully befo
 
 ## Spark Plugs
 
+Choose the plug type by the distributor. The manuals list both types for both carburettor engines, and these are the recommended ones:
+
+- **660 with its original contact points** ([L200 IG-2](../1990-2001/l200/ig.md#ig-2)): non-resistive plugs.
+- **660 converted to an electronic distributor:** resistive plugs, marked by an R in the type.
+- **850 carburettor, electronic from the factory** ([L201 IG-2](../1990-2001/l201-supplement/ig.md#ig-2)): resistive plugs.
+
 | Item | Specification and interval | Genuine number | Aftermarket | Reference |
 |---|---|---|---|---|
-| **Spark plug**, 660 | Gap 0.7-0.8 mm<br />Every 20,000 km | <span class="origin">Ⓓ</span> `90048-51044`, `90048-51114`<br /><span class="origin">Ⓟ</span> `9004A-36R17`&#42; ([Tulen Sakti](https://shopee.com.my/product/88998252/2097039472)) <sup>1</sup> | Denso W16EXR-U, W16EX-U<br />NGK BPR5ES, BP5ES<br />Iridium: Denso IW16, NGK BPR5EIX | <span class="whole">[L200 GI-13](../1990-2001/l200/gi.md#gi-13)</span><br /><span class="whole">[Owner's 12-3](../2002-2009/owners-manual/s12.md#12-3)</span><br /><span class="whole">[Fig. 19-01](engine/group-19.md#fig-19-01-amayama-gen)</span> |
-| **Spark plug**, 850 carburettor | Gap: Denso 0.7-0.8 mm, NGK 0.8-0.9 mm<br />Every 20,000 km | <span class="origin">Ⓓ</span> `90048-51041`, `90048-51059`<br /><span class="origin">Ⓟ</span> `9004A-36R17`&#42; ([Tulen Sakti](https://shopee.com.my/product/88998252/2097039472)) <sup>2</sup> | Denso W20EXR-U<br />NGK BPR6EY<br />Iridium: NGK BPR6EIX | <span class="whole">[L201 EM-4](../1990-2001/l201-supplement/em.md#em-4)</span><br /><span class="whole">[Owner's 14-2](../2002-2009/owners-manual/s14.md#14-2)</span><br /><span class="whole">[Fig. 19-01](engine/group-19.md#fig-19-01-amayama-eur)</span> |
+| **Spark plug**, 660, contact points | Gap 0.7-0.8 mm<br />Every 20,000 km | <span class="origin">Ⓟ</span> `9004A-36R17`&#42; ([Tulen Sakti](https://shopee.com.my/product/88998252/2097039472)) <sup>1</sup> | Non-resistive: Denso W16EX-U, NGK BP5ES | <span class="whole">[L200 IG-7](../1990-2001/l200/ig.md#ig-7)</span><br /><span class="whole">[Owner's 12-3](../2002-2009/owners-manual/s12.md#12-3)</span> |
+| **Spark plug**, 660, electronic distributor | Gap 0.7-0.8 mm<br />Every 20,000 km | <span class="origin">Ⓓ</span> `90048-51044`, `90048-51114` | Resistive: Denso W16EXR-U, NGK BPR5ES<br />Iridium: Denso IW16, NGK BPR5EIX | <span class="whole">[L200 IG-7](../1990-2001/l200/ig.md#ig-7)</span><br /><span class="whole">[Fig. 19-01](engine/group-19.md#fig-19-01-amayama-gen)</span> |
+| **Spark plug**, 850 carburettor | Gap: Denso 0.7-0.8 mm, NGK 0.8-0.9 mm<br />Every 20,000 km | <span class="origin">Ⓓ</span> `90048-51041`, `90048-51059` | Resistive: Denso W20EXR-U, NGK BPR6EY<br />Iridium: NGK BPR6EIX | <span class="whole">[L201 IG-9](../1990-2001/l201-supplement/ig.md#ig-9)</span><br /><span class="whole">[Owner's 14-2](../2002-2009/owners-manual/s14.md#14-2)</span><br /><span class="whole">[Fig. 19-01](engine/group-19.md#fig-19-01-amayama-eur)</span> |
 | **Spark plug**, 850 injected (ED-20) | Gap 1.0-1.1 mm |  | NGK BPR5EY-11 | <span class="whole">[Owner's 14-2](../1990-2001/owners-manual/s14.md#14-2)</span> |
 | **Spark plug**, 850 injected (ED-DE) | Gap 1.0-1.1 mm<br />Check and clean every 20,000 km or 1 year | <span class="origin">Ⓟ</span> `9004A-00R06`&#42; ([Tulen Sakti](https://shopee.com.my/product/88998252/1861459962)) | NGK BKR5E-11<br />Denso K16PR-U11<br />Iridium: Denso IK16 | <span class="whole">[ED-DE MA-10](../2002-2009/ed-de/ma.md#ma-10)</span> |
 
 1. Set of three W16EX-U.
-2. The seller lists this W16EX-U set for both carburettor engines. The L201 supplement prints W16EX-U on [GI-8](../1990-2001/l201-supplement/gi.md#gi-8) and W20EXR-U on [EM-4](../1990-2001/l201-supplement/em.md#em-4).
 
 ## Filters
 
@@ -163,4 +169,5 @@ Buy a maintenance-free (MF) battery. The older type with vent caps, sold as "wet
 - Oils: makers' and distributors' pages for [Castrol GTX](https://www.castrol.com/en_my/malaysia/home/products/our-brands/automotive/castrol-gtx-oils/castrol-gtx.html), [Castrol Magnatec](https://www.castrol.com/en_my/malaysia/home/products/our-brands/automotive/castrol-magnatec-engine-oils.html), [Petronas Syntium Prime 10W-30](https://www.mymesra.com.my/sites/default/files/uploads/content/2026/PETRONAS%20Syntium%20Prime%2010W-30.pdf), Petron Blaze Racing ([mineral](https://www.petron.com.my/wp-content/uploads/2019/04/PDS-Petron-Blaze-Racing-Premium-Multigrade-10W-30.pdf), [blend](https://www.petron.com.my/wp-content/uploads/2026/07/PDS-Blaze-Racing-Synthetic-Blend-5W-30-API-SP-rev-0.pdf), [fully synthetic](https://www.petron.com.my/wp-content/uploads/2026/07/PDS-Blaze-Racing-Fully-Synthetic-5W-30-API-SP-RC-rev-1.pdf)), [Shell Helix](https://www.shell.com.my/fuels-oils-and-lubricants/shell-engine-oils/helix-for-cars.html), [Mobil](https://www.mobilub.com/passenger-vehicle-lubricants-2/), and Mannol ([Energy](https://mannolmy.com/product/energy-5w30.html), [Special Plus](https://mannolmy.com/product/special-plus-10w30.html)).
 - Spark plug equivalents: cross-reference tables by [Denso](https://am.denso.com/plug-global/products/iridiumtt-crossref/) and [NGK](https://ngk.com.au/crossref.pdf).
 - Air-conditioner belt 2270: fitted by the maintainer with an aftermarket compressor.
+- Spark plug type by distributor: the maintainer's recommendation.
 - Battery size: [Bateriku](https://www.bateriku.com/news/battery-size-guide-malaysia). The size code and terminal layout of each battery were read from its photographs.

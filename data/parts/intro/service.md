@@ -64,6 +64,12 @@ Premix is ready to use, so add no water, and drain the flushing water fully befo
 
 ## Spark Plugs
 
+Choose the plug type by the distributor. The manuals list both types for both carburettor engines, and these are the recommended ones:
+
+- **660 with its original contact points** ([L200 IG-2](../1990-2001/l200/ig.md#ig-2)): non-resistive plugs.
+- **660 converted to an electronic distributor:** resistive plugs, marked by an R in the type.
+- **850 carburettor, electronic from the factory** ([L201 IG-2](../1990-2001/l201-supplement/ig.md#ig-2)): resistive plugs.
+
 [[plugs]]
 
 ## Filters
