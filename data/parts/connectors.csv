@@ -1,15 +1,16 @@
-connector_id,system,name,ways,gender,mates_with,fits,notes,drawing
-combination-meter,meter,Combination meter,,,,K4 660,,
-combination-meter-a-female-16p-meter-flex-pcb,meter,Combination meter A,16,Female,Meter flex PCB,K2-K3 with VDO 73230E meter,"MN-FPC16AY-GR, 3.0 mm pitch, unsealed. Blue version is 6158-8616. 6158-0001 has its latch on the other side",https://prd.sws.co.jp/components/products/draw_img/61589616.pdf
-combination-meter-b-female-10p-meter-flex-pcb,meter,Combination meter B,10,Female,Meter flex PCB,K2-K3 with VDO 73230E meter,"MN-FPC10AY-L, 3.0 mm pitch, unsealed",https://prd.sws.co.jp/components/products/draw_img/61588610.pdf
-etr-tuner-female-12p-headunit,audio,ETR tuner,12,Female,Head unit,K4 660,,
-etr-tuner-male-12p-car-harness,audio,ETR tuner,12,Male,Car harness,K4 660,,
-radio-female-10p-headunit,audio,Radio,10,Female,Head unit,K3; K1-K2 unconfirmed,,
-radio-female-6p-headunit,audio,Radio,6,Female,Head unit,K3; K1-K2 unconfirmed,,
-radio-male-10p-car-harness,audio,Radio,10,Male,Car harness,K3; K1-K2 unconfirmed,,
-radio-male-6p-car-harness,audio,Radio,6,Male,Car harness,K3; K1-K2 unconfirmed,,
-iso-a-power-headunit,audio,ISO-A (power),8,,Head unit,Aftermarket head unit,,
-iso-b-speaker-headunit,audio,ISO-B (speaker),8,,Head unit,Aftermarket head unit,,
-iso-a-power-car-harness,audio,ISO-A (power),8,,Car harness,Aftermarket head unit,,
-iso-b-speaker-car-harness,audio,ISO-B (speaker),8,,Car harness,Aftermarket head unit,,
-ignition-coil-female-3p-coil,ignition,Ignition coil,3,Female,Ignition coil,"660 with contact-point distributor, 3-pin coil with resistor",,
+connector_id,description,housing,maker,housing_interchange,notes,footnote
+combination-meter,"Connector, Combination Meter",929053-1 (Shield); 968265-1 (Housing),TE Connectivity,,Kancil K4 660,
+combination-meter-a-female-16p-meter-flex-pcb,"Connector, Combination Meter A (female, 16-way), mates with meter flex PCB",6158-9616 (gray)*,Sumitomo,,"Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter)","MN-FPC16AY-GR, 3.0mm pitch, unsealed; blue version is 6158-8616. Matched from drawings and photos; part number on a real plug not read yet. Sumitomo ""old series"", production status unconfirmed. Not 6158-0001 (brown, latch on opposite side). [Drawing](https://prd.sws.co.jp/components/products/draw_img/61589616.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf)"
+combination-meter-b-female-10p-meter-flex-pcb,"Connector, Combination Meter B (female, 10-way), mates with meter flex PCB",6158-8610 (blue)*,Sumitomo,,"Kancil K2-K3 only (manual, square-lamp, with VDO 73230E meter)","MN-FPC10AY-L, 3.0mm pitch, unsealed. Matched from drawings and photos; part number on a real plug not read yet. Sumitomo ""old series"", production status unconfirmed. [Drawing](https://prd.sws.co.jp/components/products/draw_img/61588610.pdf), [MN series](http://prd.sws.co.jp/components/en/series.php?s1=39), [catalogue](http://prd.sws.co.jp/components/series/pdf/en/mn.pdf)"
+etr-tuner-female-12p-headunit,"Connector, ETR Tuner (female, 12-way), mates with headunit",Toyota 90980-10803,Tokai Rika,Tokai Rika 4F1250-000; Yazaki 7283-1120,Kancil K4 660,
+etr-tuner-male-12p-car-harness,"Connector, ETR Tuner (male, 12-way), mates with car harness",Toyota 90980-10802,Tokai Rika,Tokai Rika 4G1260-000; Yazaki 7282-1120,Kancil K4 660,
+radio-female-10p-headunit,"Connector, Radio (female, 10-way), mates with headunit",Toyota 90980-10997,"Sumitomo, Tokai Rika",Sumitomo 6098-4674; Tokai Rika 4F1060-0000,"Kancil K3; K1, K2*",
+radio-female-6p-headunit,"Connector, Radio (female, 6-way), mates with headunit",Toyota 90980-10996,"Sumitomo, Tokai Rika",Sumitomo 6098-4673; Tokai Rika 4F0670-0000; Yazaki 7283-1261,"Kancil K3; K1, K2*",
+radio-male-10p-car-harness,"Connector, Radio (male, 10-way), mates with car harness",,Tokai Rika,Tokai Rika 4G6020-0000,"Kancil K3; K1, K2*",
+radio-male-6p-car-harness,"Connector, Radio (male, 6-way), mates with car harness",,Yazaki,Yazaki 7282-1261,"Kancil K3; K1, K2*",
+iso-a-power-headunit,"Connector, ISO-A (power), mates with headunit",962189-1; 963120-1 (secondary lock),TE Connectivity,,,
+iso-b-speaker-headunit,"Connector, ISO-B (speaker), mates with headunit",962191-1; 963121-1 (secondary lock),TE Connectivity,,,
+iso-a-power-car-harness,"Connector, ISO-A (power), mates with car harness","106455-1 (black); 106455-3 (grey, same keying)",TE Connectivity,,,
+iso-b-speaker-car-harness,"Connector, ISO-B (speaker), mates with car harness","106455-4 (brown); 106455-2 (yellow, same keying)",TE Connectivity,,,
+ignition-coil-female-3p-coil,"Connector, Ignition Coil (female, 3-way), mates with coil",2-172132-2,TE Connectivity,1-172132-1 (natural),For 3-pin coil with resistor (Kancil 660/contact point distributor),
+ignition-coil-male-spades-3p-car-harness,"Connector, Ignition Coil (male spades, 3-way), mates with car harness",,,,Moulded into the coil; for fitment reference only,
