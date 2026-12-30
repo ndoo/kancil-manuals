@@ -1,5 +1,5 @@
 ---
-title: Group 81
+title: 81 Lamps
 sidebar_position: 91
 description: "Figures 81-01 Head Lamp, 81-03 Front Turn Signal Lamp, 81-06 Side Turn Signal Lamp, 81-11 Rear Combination Lamp, 81-13 Rear License Plate Lamp, 81-15 Center Stop Lamp"
 ---

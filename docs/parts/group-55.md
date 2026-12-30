@@ -1,5 +1,5 @@
 ---
-title: Group 55
+title: 55 Instrument Panel & Cowl
 sidebar_position: 65
 description: "Figures 55-01 Instrument Panel & Glove Compartment, 55-02 Cowl Ventilator, 55-03 Cowl Panel & Windshield Glass"
 ---

@@ -1,5 +1,5 @@
 ---
-title: Group 31
+title: 31 Clutch
 sidebar_position: 41
 description: "Figures 31-01 Clutch & Release Fork, 31-02 Clutch Pedal"
 ---

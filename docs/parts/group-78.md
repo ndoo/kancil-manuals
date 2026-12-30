@@ -1,5 +1,5 @@
 ---
-title: Group 78
+title: 78 Accelerator Link
 sidebar_position: 88
 description: "Figures 78-01 Accelerator Link"
 ---

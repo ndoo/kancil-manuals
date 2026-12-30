@@ -1,5 +1,5 @@
 ---
-title: Group 58
+title: 58 Floor
 sidebar_position: 68
 description: "Figures 58-01 Floor Panel & Lower Back Panel, 58-02 Floor Insulator, 58-03 Floor Mat & Carpet, 58-05 Dash Silencer Board & Floor Silencer Pad"
 ---

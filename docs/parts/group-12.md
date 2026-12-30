@@ -1,5 +1,5 @@
 ---
-title: Group 12
+title: 12 Crankcase Ventilation
 sidebar_position: 22
 description: "Figures 12-01 Ventilation Hose"
 ---

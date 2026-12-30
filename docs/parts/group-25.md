@@ -1,5 +1,5 @@
 ---
-title: Group 25
+title: 25 Exhaust Gas Recirculation
 sidebar_position: 35
 description: "Figures 25-01 Exhaust Gas Recirculation System"
 ---

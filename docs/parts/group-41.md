@@ -1,5 +1,5 @@
 ---
-title: Group 41
+title: 41 Wheels
 sidebar_position: 51
 description: "Figures 41-03 Disc Wheel & Wheel Cap"
 ---

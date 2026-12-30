@@ -1,5 +1,5 @@
 ---
-title: Group 48
+title: 48 Suspension
 sidebar_position: 58
 description: "Figures 48-02 Front Axle Arm, 48-03 Front Spring & Shock Absorber, 48-04 Rear Spring & Shock Absorber"
 ---

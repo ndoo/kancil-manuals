@@ -1,5 +1,5 @@
 ---
-title: Group 23
+title: 23 Fuel Pump & Filter
 sidebar_position: 33
 description: "Figures 23-01 Fuel Pump, 23-02 Fuel Filter"
 ---

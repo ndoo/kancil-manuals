@@ -1,5 +1,5 @@
 ---
-title: Group 74
+title: 74 Interior Fittings
 sidebar_position: 84
 description: "Figures 74-01 Arm Rest & Visor, 74-02 Battery Carrier, 74-03 Caution Plate, 74-04 Ash Receptacle"
 ---

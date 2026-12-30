@@ -1,5 +1,5 @@
 ---
-title: Group 43
+title: 43 Drive Shaft & Front Hub
 sidebar_position: 53
 description: "Figures 43-01 Front Drive Shaft & Front Axle Hub & Front Differential"
 ---

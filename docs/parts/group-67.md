@@ -1,5 +1,5 @@
 ---
-title: Group 67
+title: 67 Doors
 sidebar_position: 77
 description: "Figures 67-01 Front Door Panel & Glass, 67-03 Front Door Lock & Handle, 67-04 Front Door Window Regulator & Hinge, 67-05 Rear Door Panel & Glass, 67-06 Rear Door Lock & Handle, 67-07 Rear Door Window Regulator & Hinge, 67-08 Back Door Panel & Glass, 67-09 Back Door Lock & Handle, 67-12 Lock Cylinder"
 ---

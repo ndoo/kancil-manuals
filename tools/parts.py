@@ -208,6 +208,8 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     groups: dict[str, list[dict]] = {}
     for f in tables["figures"]:
         groups.setdefault(f["fig_no"][:2], []).append(f)
+    names = {g["group"]: g["name"] for g in tables["groups"]}
+    index = []
     for group, members in sorted(groups.items()):
         members.sort(key=lambda f: (f["fig_no"], sources[f["source_id"]]["kind"], f["source_id"]))
         sections = []
@@ -258,9 +260,23 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
             ]
             sections.append("\n".join(lines))
         titles = ", ".join(dict.fromkeys(f"{f['fig_no']} {f['title']}" for f in members))
-        out[f"group-{group}.md"] = _page(
-            f"Group {group}", 10 + int(group), f"Figures {titles}", "\n\n".join(sections)
-        )
+        name = names.get(group)
+        title = f"{group} {name}" if name else f"Group {group}"
+        out[f"group-{group}.md"] = _page(title, 10 + int(group), f"Figures {titles}", "\n\n".join(sections))
+        for n, f in enumerate(members):
+            count = sum(u["figure_id"] == f["figure_id"] for u in tables["usage"])
+            photo = " (photograph)" if sources[f["source_id"]]["kind"] == "photo" else ""
+            index.append(
+                [
+                    f"[{title}](group-{group}.md)" if n == 0 else "",
+                    f"[{f['fig_no']}](group-{group}.md#{_anchor(f['figure_id'])})",
+                    f["title"] + photo,
+                    str(len(f["images"].split())),
+                    str(count),
+                ]
+            )
+    body = f"{_intro('figures')}\n\n{_table(['Group', 'Fig.', 'Title', 'Drawings', 'Rows'], index)}"
+    out["figures.md"] = _page("Figure Index", 5, "Every catalogue figure by group, with its title", body)
 
     placed = {u["part_number"] for u in tables["usage"]}
     rows = [

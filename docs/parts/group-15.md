@@ -1,5 +1,5 @@
 ---
-title: Group 15
+title: 15 Lubrication
 sidebar_position: 25
 description: "Figures 15-01 Oil Pump, 15-02 Oil Filter"
 ---

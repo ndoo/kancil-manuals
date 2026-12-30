@@ -1,5 +1,5 @@
 ---
-title: Group 86
+title: 86 Audio & Horn
 sidebar_position: 96
 description: "Figures 86-01 Radio & Antenna, 86-02 Car Stereo, 86-11 Horn"
 ---

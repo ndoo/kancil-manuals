@@ -1,5 +1,5 @@
 ---
-title: Group 76
+title: 76 Mudguards & Aero Parts
 sidebar_position: 86
 description: "Figures 76-01 Mudguard & Aero-Parts"
 ---

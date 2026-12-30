@@ -1,5 +1,5 @@
 ---
-title: Group 47
+title: 47 Brakes
 sidebar_position: 57
 description: "Figures 47-01 Brake Pedal & Bracket, 47-02 Brake Master Cylinder, 47-03 Brake Booster, 47-05 Front Disc Brake Caliper, 47-06 Rear Backing Plate & Wheel Cylinder, 47-08 Brake Tube & Clamp"
 ---

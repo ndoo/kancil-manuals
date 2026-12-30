@@ -1,5 +1,5 @@
 ---
-title: Group 45
+title: 45 Steering
 sidebar_position: 55
 description: "Figures 45-01 Steering Column & Gear Housing, 45-04 Steering Wheel"
 ---

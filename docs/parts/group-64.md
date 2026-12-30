@@ -1,5 +1,5 @@
 ---
-title: Group 64
+title: 64 Interior Trim
 sidebar_position: 74
 description: "Figures 64-01 Inside Trimboard & Door Opening Trim Moulding, 64-02 Roof Headlining & Silencer Pad, 64-03 Package Tray Panel & Deck Side Trim"
 ---

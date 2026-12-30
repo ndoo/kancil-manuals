@@ -1,5 +1,5 @@
 ---
-title: Group 19
+title: 19 Ignition, Charging & Starting
 sidebar_position: 29
 description: "Figures 19-01 Ignition Coil & Cord, 19-02 Distributor, 19-03 Alternator, 19-04 Starter"
 ---

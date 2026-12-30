@@ -10,6 +10,13 @@
       "notes": {}
     }
   },
+  "groups": {
+    "key": ["group"],
+    "columns": {
+      "group": {"required": true, "pattern": "^[0-9]{2}$"},
+      "name": {"required": true}
+    }
+  },
   "figures": {
     "key": ["figure_id"],
     "columns": {

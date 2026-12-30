@@ -1,5 +1,5 @@
 ---
-title: Group 51
+title: 51 Frame & Spare Wheel Carrier
 sidebar_position: 61
 description: "Figures 51-01 Frame, 51-04 Spare Wheel Carrier"
 ---

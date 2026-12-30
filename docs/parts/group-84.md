@@ -1,5 +1,5 @@
 ---
-title: Group 84
+title: 84 Switches & Relays
 sidebar_position: 94
 description: "Figures 84-01 Switch & Relay"
 ---

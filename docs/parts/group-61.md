@@ -1,5 +1,5 @@
 ---
-title: Group 61
+title: 61 Side & Roof Panels
 sidebar_position: 71
 description: "Figures 61-01 Side Panel, 61-02 Roof Side Ventilator, 61-04 Roof Panel"
 ---

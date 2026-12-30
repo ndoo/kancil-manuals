@@ -1,5 +1,5 @@
 ---
-title: Group 82
+title: 82 Battery & Wiring
 sidebar_position: 92
 description: "Figures 82-01 Battery & Battery Cable, 82-02 Wiring Harness & Clamp"
 ---

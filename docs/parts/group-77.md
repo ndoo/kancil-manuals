@@ -1,5 +1,5 @@
 ---
-title: Group 77
+title: 77 Fuel Tank
 sidebar_position: 87
 description: "Figures 77-01 Fuel Tank & Tube"
 ---

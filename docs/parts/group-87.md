@@ -1,5 +1,5 @@
 ---
-title: Group 87
+title: 87 Mirrors & Heater
 sidebar_position: 97
 description: "Figures 87-01 Mirror, 87-12 Front Heater Assy, 87-15 Heater Control & Air Duct, 87-16 Heater Water Piping"
 ---

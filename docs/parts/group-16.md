@@ -1,5 +1,5 @@
 ---
-title: Group 16
+title: 16 Cooling
 sidebar_position: 26
 description: "Figures 16-01 Water Pump, 16-03 Radiator & Fan, 16-05 V Belt"
 ---

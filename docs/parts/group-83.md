@@ -1,5 +1,5 @@
 ---
-title: Group 83
+title: 83 Meter
 sidebar_position: 93
 description: "Figures 83-01 Meter"
 ---

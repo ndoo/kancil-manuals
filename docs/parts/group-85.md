@@ -1,5 +1,5 @@
 ---
-title: Group 85
+title: 85 Wipers, Washers & Power Windows
 sidebar_position: 95
 description: "Figures 85-01 Front Windshield Wiper, 85-02 Rear Windshield Wiper, 85-03 Front Windshield Washer, 85-04 Rear Windshield Washer, 85-11 Power Window Motor"
 ---

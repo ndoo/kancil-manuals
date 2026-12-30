@@ -1,5 +1,5 @@
 ---
-title: Group 88
+title: 88 Air Conditioner
 sidebar_position: 98
 description: "Figures 88-02 Car Air Conditioner"
 ---

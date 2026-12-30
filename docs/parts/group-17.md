@@ -1,5 +1,5 @@
 ---
-title: Group 17
+title: 17 Intake, Exhaust & Air Cleaner
 sidebar_position: 27
 description: "Figures 17-01 Manifold, 17-02 Exhaust Pipe, 17-03 Air Cleaner, 17-06 Manifold Air Injection, 17-08 Vacuum Hose Piping"
 ---

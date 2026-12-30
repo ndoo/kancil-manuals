@@ -1,5 +1,5 @@
 ---
-title: Group 52
+title: 52 Bumpers
 sidebar_position: 62
 description: "Figures 52-01 Front Bumper, 52-02 Rear Bumper"
 ---

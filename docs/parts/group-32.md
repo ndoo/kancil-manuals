@@ -1,5 +1,5 @@
 ---
-title: Group 32
+title: 32 Manual Transaxle
 sidebar_position: 42
 description: "Figures 32-01 Transaxle Assy (MTM), 32-02 Transaxle Case (MTM), 32-03 Transmission Case Cover & Driven Gear (MTM), 32-04 Transmission Gear (MTM), 32-05 Gear Shift Fork & Shaft (MTM), 32-06 Shift Lever & Shifting Selecting Rod (MTM), 32-10 Differential (MTM)"
 ---

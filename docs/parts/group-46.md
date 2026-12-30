@@ -1,5 +1,5 @@
 ---
-title: Group 46
+title: 46 Parking Brake
 sidebar_position: 56
 description: "Figures 46-01 Parking Brake & Cable"
 ---

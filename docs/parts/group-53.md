@@ -1,5 +1,5 @@
 ---
-title: Group 53
+title: 53 Hood, Fender & Front Body
 sidebar_position: 63
 description: "Figures 53-02 Hood & Front Fender, 53-03 Hood Lock & Hinge, 53-04 Front Fender Appron & Dash Panel, 53-05 Floor Side Member"
 ---

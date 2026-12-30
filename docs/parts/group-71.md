@@ -1,5 +1,5 @@
 ---
-title: Group 71
+title: 71 Seats & Seat Belts
 sidebar_position: 81
 description: "Figures 71-01 Front Seat, 71-02 Rear Seat, 71-03 Seat Track, 71-04 Seat Belt"
 ---

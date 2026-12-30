@@ -1,5 +1,5 @@
 ---
-title: Group 09
+title: 09 Tools
 sidebar_position: 19
 description: "Figures 09-01 Standard Tool"
 ---

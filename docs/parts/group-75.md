@@ -1,5 +1,5 @@
 ---
-title: Group 75
+title: 75 Emblems & Mouldings
 sidebar_position: 85
 description: "Figures 75-01 Emblem & Name Plate, 75-03 Side Moulding"
 ---
