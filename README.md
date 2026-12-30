@@ -17,7 +17,7 @@ The catalogue's data is the set of CSV tables in `data/parts/`, and `python tool
 
 ## How the content is made
 
-The source manuals are page scans. Each page is cleaned, its diagrams are cut out, and its text is transcribed into Markdown, section by section.
+The source manuals are page scans. Each page is cleaned, its diagrams are cut out, and its text is transcribed into Markdown, section by section. The scans and the scripts that process them are kept by the maintainer outside this repository.
 
 - Text, values, units and part numbers follow the printed manual, including its mistakes.
 - Page layout and pagination are dropped. Each printed page start keeps a hidden anchor named after its page code (for example `em-55`), so page references inside the manual still link to the right place.
@@ -31,8 +31,8 @@ Sections are added as they are transcribed and checked, so the site is incomplet
 | Path | Contents |
 |---|---|
 | `docs/` | The manual: Markdown sections and `figures/` |
-| `data/` | Book list, chapter map, hand-placed frames, redirects and the parts tables |
-| `tools/` | Python pipeline that renders, cleans, crops and prepares pages for transcription |
+| `data/` | Redirects and the parts tables |
+| `tools/` | The repository guard (`check.py`) and the parts catalogue generator (`parts.py`) |
 | `src/`, `docusaurus.config.js`, `sidebars.js` | Docusaurus site |
 
 ## Building the site
@@ -44,19 +44,6 @@ npm run serve
 ```
 
 Search works in the production build served by `npm run serve`; the development server (`npm start`) has no search index.
-
-## Running the pipeline
-
-The pipeline needs the source PDFs, which stay outside this repository. Point `KANCIL_SRC` at the directory that holds them, then:
-
-```sh
-pip install pymupdf opencv-python-headless numpy pillow pytesseract pyyaml
-python tools/inventory.py l200                    # chapter map from page headers
-python tools/transcribe/prepare.py l200 lu 271 285  # clean pages and cut figures for one section
-python tools/review.py sample l200:120:em         # review sheet for a page
-```
-
-It also needs `tesseract` and `oxipng` on the path.
 
 ## Licence
 
