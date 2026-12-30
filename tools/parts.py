@@ -261,6 +261,39 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
             f"Group {group}", 10 + int(group), f"Figures {titles}", "\n\n".join(sections)
         )
 
+    def numbers(connector_id: str, role: str) -> str:
+        return "<br />".join(
+            f"{c['maker']} {c['number']}"
+            + (f" ({c['detail']})" if c["detail"] else "")
+            + ("\\*" if c["status"] == "unconfirmed" else "")
+            + (f"<br />= {c['equivalents']}" if c["equivalents"] else "")
+            for c in tables["connector_parts"]
+            if c["connector_id"] == connector_id and c["role"] == role
+        )
+
+    rows = [
+        [
+            c["name"],
+            numbers(c["connector_id"], "housing"),
+            numbers(c["connector_id"], "terminal"),
+            c["notes"],
+            "<br />".join(
+                f"[{b['label']}]({b['url']})"
+                for b in tables["purchase"]
+                if b["connector_id"] == c["connector_id"]
+            ),
+        ]
+        for c in tables["connectors"]
+    ]
+    head = ["Connector", "Housing", "Terminals", "Notes", "Where to buy"]
+    body = f"{_intro('connectors')}\n\n{_table(head, rows)}"
+    out["connectors.md"] = _page("Connectors", 2, "Connector housings and terminals by maker's number", body)
+
+    rows = [[b["function"], b["location"], b["qty"], b["bulb"], b["led_colour"]] for b in tables["bulbs"]]
+    head = ["Function", "Location", "Qty", "Bulb", "LED colour"]
+    body = f"{_intro('bulbs')}\n\n{_table(head, rows)}"
+    out["bulbs.md"] = _page("Bulbs", 3, "Bulb type for each lamp position", body)
+
     rows = [
         [f"[{s['name']}]({s['url']})" if s["url"] else s["name"], s["market"], s["kind"], s["notes"]]
         for s in tables["sources"]
