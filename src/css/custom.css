@@ -39,3 +39,9 @@
   font-size: 0.75rem;
   color: var(--ifm-color-emphasis-600);
 }
+
+/* A symbol printed inside a sentence sits on the text line. */
+.markdown p > img:not(:only-child),
+.markdown li > img {
+  vertical-align: middle;
+}

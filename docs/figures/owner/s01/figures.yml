@@ -1,0 +1,18 @@
+- id: S01-P0015-F1
+  kind: figure
+  page: 15
+  box: [715, 805, 1318, 1291]
+  synthetic: true
+  mode: grey9
+  angle: -0.098
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s01/s01-p0015-f1.png
+- id: S01-P0016-F1
+  kind: figure
+  page: 16
+  box: [1991, 796, 2595, 1281]
+  synthetic: true
+  mode: grey9
+  angle: 0.135
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s01/s01-p0016-f1.png

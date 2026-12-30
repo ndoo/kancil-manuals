@@ -1,0 +1,180 @@
+- id: S10-P0078-F1
+  kind: figure
+  page: 78
+  box: [718, 798, 1322, 1287]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0078-f1.png
+- id: S10-P0080-F1
+  kind: figure
+  page: 80
+  box: [1368, 805, 1969, 1295]
+  synthetic: true
+  mode: grey9
+  angle: 0.071
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0080-f1.png
+- id: S10-P0080-F2
+  kind: figure
+  page: 80
+  box: [717, 806, 1320, 1294]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0080-f2.png
+- id: S10-P0080-F3
+  kind: figure
+  page: 80
+  box: [2015, 806, 2618, 1296]
+  synthetic: true
+  mode: grey9
+  angle: 0.365
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0080-f3.png
+- id: S10-P0081-F1
+  kind: figure
+  page: 81
+  box: [689, 792, 1291, 1281]
+  synthetic: true
+  mode: grey9
+  angle: -0.057
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0081-f1.png
+- id: S10-P0081-F2
+  kind: figure
+  page: 81
+  box: [1338, 793, 1936, 1280]
+  synthetic: true
+  mode: grey9
+  angle: 0.047
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0081-f2.png
+- id: S10-P0081-F3
+  kind: figure
+  page: 81
+  box: [1984, 793, 2586, 1281]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0081-f3.png
+- id: S10-P0082-F1
+  kind: figure
+  page: 82
+  box: [2013, 799, 2616, 1291]
+  synthetic: true
+  mode: grey9
+  angle: 0.301
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0082-f1.png
+- id: S10-P0082-F2
+  kind: figure
+  page: 82
+  box: [1368, 800, 1969, 1289]
+  synthetic: true
+  mode: grey9
+  angle: -0.001
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0082-f2.png
+- id: S10-P0082-F3
+  kind: figure
+  page: 82
+  box: [718, 802, 1322, 1290]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0082-f3.png
+- id: S10-P0083-F1
+  kind: figure
+  page: 83
+  box: [1989, 791, 2591, 1278]
+  synthetic: true
+  mode: grey9
+  angle: 0.1
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0083-f1.png
+- id: S10-P0084-F1
+  kind: figure
+  page: 84
+  box: [1366, 811, 1967, 1294]
+  synthetic: true
+  mode: grey9
+  angle: -0.027
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0084-f1.png
+- id: S10-P0084-F2
+  kind: figure
+  page: 84
+  box: [713, 812, 1319, 1295]
+  synthetic: true
+  mode: grey9
+  angle: -0.173
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0084-f2.png
+- id: S10-P0084-F3
+  kind: figure
+  page: 84
+  box: [2012, 813, 2618, 1294]
+  synthetic: true
+  mode: grey9
+  angle: 0.279
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0084-f3.png
+- id: S10-P0085-F1
+  kind: figure
+  page: 85
+  box: [695, 794, 1298, 1283]
+  synthetic: true
+  mode: grey9
+  angle: -0.007
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0085-f1.png
+- id: S10-P0085-F2
+  kind: figure
+  page: 85
+  box: [1344, 794, 1944, 1282]
+  synthetic: true
+  mode: grey9
+  angle: 0.047
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0085-f2.png
+- id: S10-P0085-F3
+  kind: figure
+  page: 85
+  box: [1991, 794, 2596, 1284]
+  synthetic: true
+  mode: grey9
+  angle: 0.145
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0085-f3.png
+- id: S10-P0086-F1
+  kind: figure
+  page: 86
+  box: [2010, 800, 2613, 1287]
+  synthetic: true
+  mode: grey9
+  angle: 0.241
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0086-f1.png
+- id: S10-P0087-F1
+  kind: figure
+  page: 87
+  box: [1341, 789, 1943, 1277]
+  synthetic: true
+  mode: grey9
+  angle: -0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0087-f1.png
+- id: S10-P0087-F2
+  kind: figure
+  page: 87
+  box: [692, 790, 1294, 1276]
+  synthetic: true
+  mode: grey9
+  angle: 0.0
+  notes: [figure number not read; verify against the page]
+  file: figures/owner/s10/s10-p0087-f2.png

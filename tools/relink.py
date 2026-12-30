@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-MARK_RE = re.compile(r"([A-Z]{2}[-\u2013] ?\d+)<!-- ref:([a-z0-9-]+\.md)#([a-z0-9-]+) -->")
+MARK_RE = re.compile(r"([A-Z]{2}[-\u2013] ?\d+|\d+[-\u2013]\d+)<!-- ref:([a-z0-9-]+\.md)#([a-z0-9-]+) -->")
 
 
 def relink(path: Path) -> int:

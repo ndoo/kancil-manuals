@@ -16,7 +16,7 @@ Each page is one image, `pNNNN-top.png`, cut from the full page; there is no bot
 ## Language
 
 - Book `owner` is in English and book `owner-bm` is in Bahasa Malaysia. Transcribe the language that is printed, word for word. Never translate, and keep spelling as printed (mark a clear printing typo with `<!-- sic -->`).
-- In `owner-bm`, AMARAN is a warning, PERINGATAN or AWAS a caution and NOTA a note. Use the matching admonition type and keep the printed word as its label, for example `:::warning[AMARAN]`.
+- In `owner-bm`, AMARAN is a warning, PERINGATAN or AWAS a caution and PERHATIAN or NOTA a note. Use the matching admonition type and keep the printed word as its label, for example `:::warning[AMARAN]`.
 
 ## Page anchors and references
 
@@ -26,8 +26,7 @@ Each page is one image, `pNNNN-top.png`, cut from the full page; there is no bot
 
 ## Figures
 
-- Under each drawing, and under some tables and text blocks, a small code such as `OLE-02002` is printed in tiny type. When you can read the code under a drawing with confidence (enlarge the region), give the drawing that code through `ids` in `corrNN.json`, for example `{"S02-P0021-F2": "OLE-02002"}`, and use the code as the alt text and the file name in lower case. When you cannot read it, keep the manifest id. Never guess a digit.
-- Two drawings must not get the same code. If the same code is printed under two drawings, the second keeps its manifest id; say so in the report.
+- The small codes printed in tiny type, such as `OLE-02002`, close a block of text or a column and do not belong to one drawing. They are left out, and every drawing keeps its manifest id. Leave `ids` empty unless two manifest entries need to swap.
 - Symbols printed inside running text or table cells (warning-light symbols, switch markings) are drawings: report each as `missing` with `"framed": false` and a tight box, under an id of the form `<SECTION>-P<page>-M<n>`, for example `S05-P0046-M1`.
 - Text printed inside a drawing stays in the image and is not repeated in the Markdown.
 
