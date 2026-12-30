@@ -34,6 +34,75 @@
   font-size: 0.9rem;
 }
 
+/* A part number, oil grade or page reference stays on one line. */
+.markdown table code,
+.whole {
+  white-space: nowrap;
+}
+
+.origin {
+  font-size: 1.25em;
+  line-height: 1;
+}
+
+/* Base oils on a line from cheapest to longest-lasting, with a marker for each. */
+.oil-scale {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.oil-scale > div {
+  position: relative;
+  padding-top: 1.75rem;
+  text-align: center;
+}
+
+.oil-scale > div:first-child {
+  text-align: left;
+}
+
+.oil-scale > div:last-child {
+  text-align: right;
+}
+
+.oil-scale > div::before {
+  content: '';
+  position: absolute;
+  top: 0.5rem;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--ifm-color-emphasis-300);
+}
+
+.oil-scale > div::after {
+  content: '';
+  position: absolute;
+  top: calc(0.5rem - 6px);
+  left: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ifm-color-primary);
+}
+
+.oil-scale > div:first-child::after {
+  left: 0;
+}
+
+.oil-scale > div:last-child::after {
+  left: auto;
+  right: 0;
+}
+
+.oil-scale strong,
+.oil-scale span {
+  display: block;
+}
+
 .page-code {
   float: right;
   font-size: 0.75rem;

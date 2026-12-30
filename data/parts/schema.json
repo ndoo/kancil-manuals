@@ -112,5 +112,42 @@
       "watts": {"pattern": "^[0-9]+(/[0-9]+)?$"},
       "led_colour": {}
     }
+  },
+  "shops": {
+    "key": ["shop_id"],
+    "columns": {
+      "shop_id": {"required": true, "pattern": "^[0-9]+$"},
+      "name": {"required": true},
+      "kind": {"required": true, "enum": ["official", "trusted"]}
+    }
+  },
+  "service_items": {
+    "key": ["item", "model"],
+    "columns": {
+      "group": {"required": true, "enum": ["plugs", "filters", "belts", "fluids"]},
+      "item": {"required": true},
+      "model": {"required": true},
+      "spec": {},
+      "genuine": {},
+      "aftermarket": {},
+      "reference": {"required": true},
+      "footnote": {}
+    }
+  },
+  "engine_oils": {
+    "key": ["brand", "base", "product"],
+    "columns": {
+      "brand": {"required": true},
+      "base": {"required": true, "enum": ["mineral", "semi-synthetic", "fully synthetic"]},
+      "product": {"required": true, "pattern": "(10W|5W)-30"}
+    }
+  },
+  "batteries": {
+    "key": ["brand", "model"],
+    "columns": {
+      "brand": {"required": true},
+      "model": {"required": true},
+      "size": {"required": true, "pattern": "^(NS40ZL|[0-9]{2}B(19|20)L)$"}
+    }
   }
 }
