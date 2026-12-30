@@ -1,6 +1,6 @@
-# Perodua Kancil Service Manual
+# Perodua Kancil Manuals
 
-The Perodua Kancil factory service manuals as a searchable website, for owners and mechanics working on the car. The site is at <https://ndoo.github.io/kancil-service-manual/>.
+The Perodua Kancil factory service manuals as a searchable website, for owners and mechanics working on the car. The site is at <https://ndoo.github.io/kancil-manuals/>.
 
 The manuals are filed by model year, then by manual, then by section:
 
