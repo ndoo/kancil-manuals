@@ -38,8 +38,17 @@ def _template_path(book: str) -> Path:
     return render.WORK / "watermark" / f"{book}.npy"
 
 
+def _template_book(book: str) -> str:
+    """The longest book of `book`'s scan type; books of one type carry the mark at the same place."""
+    books = render.books()
+    same = [b for b in books if books[b]["scan"] == books[book]["scan"]]
+    return max(same, key=lambda b: books[b]["pages"])
+
+
 def watermark_gain(book: str) -> np.ndarray:
     """Per-pixel multiplier the watermark applied to `book`'s pages (1.0 outside the mark)."""
+    # A short book's median keeps figure ink over the mark's small "SHOP" line.
+    book = _template_book(book)
     path = _template_path(book)
     if path.exists():
         return np.load(path)
