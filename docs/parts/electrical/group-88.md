@@ -267,6 +267,7 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | 139 | 88715-87212 | Tube, discharge | 1 | 660 | 03.1990 - 08.1992 |  |  |
 | 139 | 88715-87212 | Tube, discharge | 1 | 850 | 03.1990 - 01.1995 |  |  |
 | 305 | 88578-87244 | Packing | 1 | 660 | 09.1991 - 08.1992 |  | ON CONDENSER |
+|  | 93385-16010 | Bolt |  | 660 850 |  |  |  |
 | 80 | 88031-87208 | Actuator, idle up | 1 | 850 | 03.1990 - 08.1994 |  |  |
 | 62 | 88463-87223 | Bracket, condenser | 1 | 850 | 08.1992 - 01.1995 |  |  |
 | 530 | 88712-87234 | Hose, suction | 1 | 850 | 08.1993 - 08.1994 |  |  |
@@ -366,7 +367,6 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | *Z | 90041-59268 |  |  | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *AA | 91611-60812 | Bolt, M8 x 12, 6T |  | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
 | *AA | 93385-16012 | Bolt | 1 | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹPIT) |
-| *AA | 93385-16010 | Bolt | 1 | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹX4R) |
 | *AB | 93381-15012 | Bolt |  | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
 | *AC | 93385-16012 | Bolt |  | 660 850 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 

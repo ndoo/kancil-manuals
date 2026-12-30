@@ -10,9 +10,15 @@
 - id: 113-3204-10
   kind: figure
   file: figures/parts/32/113-3204-10.png
+- id: 113-3204-20
+  kind: figure
+  file: figures/parts/32/113-3204-20.png
 - id: 113-3205-10
   kind: figure
   file: figures/parts/32/113-3205-10.png
+- id: 113-3205-20
+  kind: figure
+  file: figures/parts/32/113-3205-20.png
 - id: 113-3206-10
   kind: figure
   file: figures/parts/32/113-3206-10.png

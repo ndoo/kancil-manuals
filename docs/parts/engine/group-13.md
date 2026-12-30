@@ -81,6 +81,7 @@ Applies to `(9003-9501)EF# ED#`.
 | 18 | 11703-87207 | Bearing set, crankshaft | 1 | 660 | 03.1990 - 01.1995 |  | U/S 0.25(DAIDO METAL); Superseded by 11704-97204 |
 | 18 | 11704-87206 | Bearing set, crankshaft | 1 | 660 | 03.1990 - 01.1995 |  | U/S 0.50(TAIHO); Superseded by 11705-97201 |
 | 18 | 11704-87207 | Bearing set, crankshaft | 1 | 660 | 03.1990 - 01.1995 |  | U/S 0.50(DAIDO METAL); Superseded by 11705-97202 |
+|  | 90041-05116 |  |  | 660 850 |  |  |  |
 | 19 | 13011-87208 | Ring set, piston | 1 | 850 | 06.1990 - 08.1994 |  | STD(TPR); Superseded by 13011-87232 |
 | 19 | 13012-87208 | Ring set, piston | 1 | 850 | 06.1990 - 08.1994 |  | O/S 0.25(TPR); Superseded by 13012-87232 |
 | 19 | 13013-87208 | Ring set, piston | 1 | 850 | 06.1990 - 08.1994 |  | O/S 0.50(TPR); Superseded by 13013-87232 |
@@ -121,7 +122,6 @@ Applies to `(9003-9501)EF# ED#`.
 |  | 90042-80030 | Fastener |  | 660 850 |  |  |  |
 |  | 90041-05139 |  |  | 660 850 |  |  |  |
 |  | 90041-05015 |  | 6 | 660 850 |  |  | (MTM··-X4R) |
-|  | 90041-05116 |  | 6 | 660 850 |  |  | (X4R) |
 | *1 | 90042-50152 | Pin, straight(for flywheel) | 3 | 660 850 |  |  |  |
 
 <a id="fig-13-02-amayama-gen"></a>

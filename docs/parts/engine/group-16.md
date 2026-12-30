@@ -120,7 +120,6 @@ Applies to `(9003-9501) EFCL(2VALVE··NTBO); (9006-9408) ED#··GEN,AUS`.
 |  | 90041-05146 | Bolt | 1 | 660 850 | (9003-9501) EFCL(2VALVE··NTBO) |  |  |
 |  | 91511-60812 | Bolt, M8 x 12, 6T | 1 | 660 850 | (9003-9501) EFCL(2VALVE··NTBO) |  |  |
 |  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 | 660 850 | (9003-9501) EFCL(2VALVE··NTBO) |  |  |
-|  | 91656-60616 | Bolt, M6 x 16, 6T | 2 | 660 850 | (9003-9501) EFCL(2VALVE··NTBO) |  | 2WD··ATM,4WD |
 |  | 91656-40818 | Clamp or clip, hose (for radiator outlet, no.1), M8 x 18, 4T | 2 | 660 850 | (9003-9501) EFCL(2VALVE··NTBO) |  |  |
 |  | 90041-81024 |  | 2 | 660 850 | (9003-9501) EFCL(2VALVE··NTBO) |  |  |
 | *D | 90041-68029 |  | 1 | 660 850 | (9003-9501) EFCL(2VALVE··NTBO) |  |  |

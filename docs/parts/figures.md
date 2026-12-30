@@ -29,7 +29,7 @@ The group names are this site's summaries of the figures in each group, and the 
 | [15 Lubrication](engine/group-15.md) | [15-01](engine/group-15.md#fig-15-01-amayama-gen) | Oil Pump | 1 | 27 |
 |  | [15-02](engine/group-15.md#fig-15-02-amayama-gen) | Oil Filter | 1 | 3 |
 | [16 Cooling](engine/group-16.md) | [16-01](engine/group-16.md#fig-16-01-amayama-gen) | Water Pump | 1 | 16 |
-|  | [16-03](engine/group-16.md#fig-16-03-amayama-gen) | Radiator & Fan | 2 | 87 |
+|  | [16-03](engine/group-16.md#fig-16-03-amayama-gen) | Radiator & Fan | 2 | 86 |
 |  | [16-05](engine/group-16.md#fig-16-05-amayama-gen) | V Belt | 1 | 7 |
 | [17 Intake, Exhaust & Air Cleaner](engine/group-17.md) | [17-01](engine/group-17.md#fig-17-01-amayama-gen) | Manifold | 2 | 50 |
 |  | [17-02](engine/group-17.md#fig-17-02-amayama-gen) | Exhaust Pipe | 2 | 28 |
@@ -53,28 +53,28 @@ The group names are this site's summaries of the figures in each group, and the 
 |---|---|---|---|---|
 | [31 Clutch](chassis/group-31.md) | [31-01](chassis/group-31.md#fig-31-01-amayama-gen) | Clutch & Release Fork | 1 | 25 |
 |  | [31-02](chassis/group-31.md#fig-31-02-amayama-gen) | Clutch Pedal | 1 | 19 |
-| [32 Manual Transaxle](chassis/group-32.md) | [32-01](chassis/group-32.md#fig-32-01-amayama-gen) | Transaxle Assy (MTM) | 1 | 4 |
+| [32 Manual Transaxle](chassis/group-32.md) | [32-01](chassis/group-32.md#fig-32-01-amayama-gen) | Transaxle Assy (MTM) | 1 | 5 |
 |  | [32-02](chassis/group-32.md#fig-32-02-amayama-gen) | Transaxle Case (MTM) | 1 | 39 |
 |  | [32-02](chassis/group-32.md#fig-32-02-perodua-book) | Transaxle Case (MTM) (photograph) | 0 | 6 |
-|  | [32-03](chassis/group-32.md#fig-32-03-amayama-gen) | Transmission Case Cover & Driven Gear (MTM) | 1 | 17 |
-|  | [32-04](chassis/group-32.md#fig-32-04-amayama-gen) | Transmission Gear (MTM) | 1 | 56 |
-|  | [32-05](chassis/group-32.md#fig-32-05-amayama-gen) | Gear Shift Fork & Shaft (MTM) | 1 | 31 |
-|  | [32-06](chassis/group-32.md#fig-32-06-amayama-gen) | Shift Lever & Shifting Selecting Rod (MTM) | 2 | 62 |
-|  | [32-10](chassis/group-32.md#fig-32-10-amayama-gen) | Differential (MTM) | 1 | 15 |
-| [41 Wheels](chassis/group-41.md) | [41-03](chassis/group-41.md#fig-41-03-amayama-gen) | Disc Wheel & Wheel Cap | 1 | 44 |
-| [43 Drive Shaft & Front Hub](chassis/group-43.md) | [43-01](chassis/group-43.md#fig-43-01-amayama-gen) | Front Drive Shaft & Front Axle Hub & Front Differential | 2 | 68 |
-| [45 Steering](chassis/group-45.md) | [45-01](chassis/group-45.md#fig-45-01-amayama-gen) | Steering Column & Gear Housing | 2 | 98 |
+|  | [32-03](chassis/group-32.md#fig-32-03-amayama-gen) | Transmission Case Cover & Driven Gear (MTM) | 1 | 19 |
+|  | [32-04](chassis/group-32.md#fig-32-04-amayama-gen) | Transmission Gear (MTM) | 2 | 83 |
+|  | [32-05](chassis/group-32.md#fig-32-05-amayama-gen) | Gear Shift Fork & Shaft (MTM) | 2 | 51 |
+|  | [32-06](chassis/group-32.md#fig-32-06-amayama-gen) | Shift Lever & Shifting Selecting Rod (MTM) | 2 | 67 |
+|  | [32-10](chassis/group-32.md#fig-32-10-amayama-gen) | Differential (MTM) | 1 | 16 |
+| [41 Wheels](chassis/group-41.md) | [41-03](chassis/group-41.md#fig-41-03-amayama-gen) | Disc Wheel & Wheel Cap | 1 | 45 |
+| [43 Drive Shaft & Front Hub](chassis/group-43.md) | [43-01](chassis/group-43.md#fig-43-01-amayama-gen) | Front Drive Shaft & Front Axle Hub & Front Differential | 2 | 73 |
+| [45 Steering](chassis/group-45.md) | [45-01](chassis/group-45.md#fig-45-01-amayama-gen) | Steering Column & Gear Housing | 3 | 112 |
 |  | [45-04](chassis/group-45.md#fig-45-04-amayama-gen) | Steering Wheel | 3 | 55 |
-| [46 Parking Brake](chassis/group-46.md) | [46-01](chassis/group-46.md#fig-46-01-amayama-gen) | Parking Brake & Cable | 1 | 30 |
-| [47 Brakes](chassis/group-47.md) | [47-01](chassis/group-47.md#fig-47-01-amayama-gen) | Brake Pedal & Bracket | 1 | 17 |
-|  | [47-02](chassis/group-47.md#fig-47-02-amayama-gen) | Brake Master Cylinder | 1 | 20 |
-|  | [47-03](chassis/group-47.md#fig-47-03-amayama-gen) | Brake Booster | 2 | 24 |
-|  | [47-05](chassis/group-47.md#fig-47-05-amayama-gen) | Front Disc Brake Caliper | 2 | 41 |
-|  | [47-06](chassis/group-47.md#fig-47-06-amayama-gen) | Rear Backing Plate & Wheel Cylinder | 1 | 61 |
-|  | [47-08](chassis/group-47.md#fig-47-08-amayama-gen) | Brake Tube & Clamp | 1 | 39 |
-| [48 Suspension](chassis/group-48.md) | [48-02](chassis/group-48.md#fig-48-02-amayama-gen) | Front Axle Arm | 1 | 18 |
-|  | [48-03](chassis/group-48.md#fig-48-03-amayama-gen) | Front Spring & Shock Absorber | 2 | 36 |
-|  | [48-04](chassis/group-48.md#fig-48-04-amayama-gen) | Rear Spring & Shock Absorber | 1 | 44 |
+| [46 Parking Brake](chassis/group-46.md) | [46-01](chassis/group-46.md#fig-46-01-amayama-gen) | Parking Brake & Cable | 1 | 38 |
+| [47 Brakes](chassis/group-47.md) | [47-01](chassis/group-47.md#fig-47-01-amayama-gen) | Brake Pedal & Bracket | 1 | 21 |
+|  | [47-02](chassis/group-47.md#fig-47-02-amayama-gen) | Brake Master Cylinder | 1 | 32 |
+|  | [47-03](chassis/group-47.md#fig-47-03-amayama-gen) | Brake Booster | 2 | 29 |
+|  | [47-05](chassis/group-47.md#fig-47-05-amayama-gen) | Front Disc Brake Caliper | 2 | 48 |
+|  | [47-06](chassis/group-47.md#fig-47-06-amayama-gen) | Rear Backing Plate & Wheel Cylinder | 1 | 84 |
+|  | [47-08](chassis/group-47.md#fig-47-08-amayama-gen) | Brake Tube & Clamp | 2 | 69 |
+| [48 Suspension](chassis/group-48.md) | [48-02](chassis/group-48.md#fig-48-02-amayama-gen) | Front Axle Arm | 1 | 20 |
+|  | [48-03](chassis/group-48.md#fig-48-03-amayama-gen) | Front Spring & Shock Absorber | 2 | 40 |
+|  | [48-04](chassis/group-48.md#fig-48-04-amayama-gen) | Rear Spring & Shock Absorber | 1 | 47 |
 
 ## Body
 
@@ -137,7 +137,7 @@ The group names are this site's summaries of the figures in each group, and the 
 | [82 Battery & Wiring](electrical/group-82.md) | [82-01](electrical/group-82.md#fig-82-01-amayama-gen) | Battery & Battery Cable | 1 | 21 |
 |  | [82-02](electrical/group-82.md#fig-82-02-amayama-gen) | Wiring Harness & Clamp | 2 | 100 |
 | [83 Meter](electrical/group-83.md) | [83-01](electrical/group-83.md#fig-83-01-amayama-gen) | Meter | 3 | 86 |
-| [84 Switches & Relays](electrical/group-84.md) | [84-01](electrical/group-84.md#fig-84-01-amayama-gen) | Switch & Relay | 3 | 108 |
+| [84 Switches & Relays](electrical/group-84.md) | [84-01](electrical/group-84.md#fig-84-01-amayama-gen) | Switch & Relay | 3 | 107 |
 | [85 Wipers, Washers & Power Windows](electrical/group-85.md) | [85-01](electrical/group-85.md#fig-85-01-amayama-gen) | Front Windshield Wiper | 1 | 13 |
 |  | [85-02](electrical/group-85.md#fig-85-02-amayama-gen) | Rear Windshield Wiper | 1 | 24 |
 |  | [85-03](electrical/group-85.md#fig-85-03-amayama-gen) | Front Windshield Washer | 1 | 14 |
