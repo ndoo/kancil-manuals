@@ -8,7 +8,7 @@ description: "Figures 55-01 Instrument Panel & Glove Compartment, 55-02 Cowl Ven
 
 <a id="fig-55-01-amayama-gen"></a>
 
-## Fig. 55-01 Instrument Panel & Glove Compartment
+## Fig. 55-01 Instrument Panel & Glove Compartment (660 Four-Speed)
 
 Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
 
@@ -16,179 +16,304 @@ Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
 
 ![113-5501-20](../../figures/parts/55/113-5501-20.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 45 | 55533-87204-010 | Cover, clock hole | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 55533-87204-130 |
-| 45 | 55533-87204-010 | Cover, clock hole | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 55533-87204-130 |
-| 45 | 55533-87204-130 | Cover, clock hole | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 73 | 55650-87203-010 | Register assy, instrument panel, n0.1 | 2 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 73 | 55650-87203-130 | Register assy, instrument panel, n0.1 | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55650-87203-010 |
-| 153 | 55375-87203 | Bracket, instrument panel lower, lh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 124 | 55306-87206 | Brace sub-assy, instrument panel, no.1 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 99 | 55670-87202-010 | Register assy, instrument panel center | 2 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 99 | 55670-87202-130 | Register assy, instrument panel center | 2 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55670-87202-010 |
-| 15 | 55311-87230-010 | Panel sub-assy, instrument | 1 | 660 | 03.1990 - 07.1992 |  | BLACK (R263) |
-| 15 | 55311-87240-010 | Panel sub-assy, instrument | 1 | 660 | 07.1992 - 08.1992 |  | BLACK (R263) |
-| 15 | 55311-87240-010 | Panel sub-assy, instrument | 1 | 660 | 08.1993 - 01.1995 |  | BLACK (R263) |
-| 15 | 55311-87240-130 | Panel sub-assy, instrument | 1 | 660 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 31 | 55404-87209 | Panel sub-assy, instrument cluster finish | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 152 | 55374-87203 | Bracket, instrument panel lower, rh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 18 | 55331-87210 | Reinforcement, instrument panel | 1 | 660 850 | 03.1990 - 08.1992 |  | W/O CLAMP,FOR SHIGA PLANT |
-| 18 | 55331-87212 | Reinforcement, instrument panel | 1 | 660 850 | 10.1991 - 08.1992 |  | W/CLAMP,FOR IKEDA PLANT; Superseded by 55331-87210 |
-| 18 | 55331-87213 | Reinforcement, instrument panel | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 134 | 55405-87235-010 | Panel assy, instrument cluster finish, upper | 1 | 660 | 09.1991 - 08.1992 |  | BLACK (R263) |
-| 134 | 55405-87235-010 | Panel assy, instrument cluster finish, upper | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 134 | 55405-87235-130 | Panel assy, instrument cluster finish, upper | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 134 | 55405-87236-010 | Panel assy, instrument cluster finish, upper | 1 | 660 | 03.1990 - 01.1992 |  | BLACK (R263) |
-| 134 | 55405-87243-010 | Panel assy, instrument cluster finish, upper | 1 | 660 | 01.1992 - 08.1992 |  | BLACK (R263) |
-| 134 | 55405-87243-130 | Panel assy, instrument cluster finish, upper | 1 | 660 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 89 | 90044-62257 | Clamp | 1 | 660 850 | 03.1990 - 08.1992 |  |  |
-| 89 | 90044-62288 | Clamp | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 70 | 90044-62027 | Clamp | 1 | 660 850 | 03.1990 - 08.1992 |  |  |
-| 94 | 55309-87202 | Reinforcement, instrument panel, center | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 94 | 55309-87202 | Reinforcement, instrument panel, center | 1 | 850 | 08.1992 - 01.1995 |  |  |
-| 76 | 55519-87221 | Plate, heater control name | 1 | 660 850 | 03.1990 - 08.1992 |  |  |
-| 76 | 55519-87223 | Plate, heater control name | 1 | 660 | 09.1991 - 01.1995 |  |  |
-| 76 | 55519-87223 | Plate, heater control name | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 76 | 55519-87238 | Plate, heater control name | 1 | 660 | 01.1992 - 01.1995 |  |  |
-| 76 | 55519-87238 | Plate, heater control name | 1 | 850 | 12.1991 - 01.1995 |  |  |
-| 252 | 81935-87201 | Socket & wire | 1 | 660 | 01.1992 - 01.1995 |  |  |
-| 252 | 81935-87201 | Socket & wire | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 151 | 90049-51036 | Bulb | 1 | 660 850 | 03.1990 - 01.1995 |  | 12V-1.2W |
-| 81 | 90044-68091 | Clip (for cluster finish) | 4 | 660 | 08.1992 - 01.1995 |  |  |
-| 81 | 90044-68091 | Clip (for cluster finish) | 4 | 850 | 03.1990 - 01.1995 |  |  |
-| 215 | 55406-87201-010 | Panel sub-assy, instrument cluster finish, center lower | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 215 | 55406-87201-010 | Panel sub-assy, instrument cluster finish, center lower | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 215 | 55406-87201-130 | Panel sub-assy, instrument cluster finish, center lower | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55406-87201-010 |
-| 43 | 55522-87207 | Cover, radio tuner opening | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 660 850 | 08.1993 - 01.1995 |  | BLACK (R263) |
-| 19 | 55611-87210-130 | Tray sub-assy, instrument panel under | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-|  | 90041-59360 |  |  | 660 850 |  |  |  |
-|  | 90041-19736 |  |  | 660 850 |  |  |  |
-| 45 | 55533-87204-030 | Cover, clock hole | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55533-87204-130 |
-| 73 | 55650-87203-030 | Register assy, instrument panel, n0.1 | 2 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55650-87203-010 |
-| 99 | 55670-87202-030 | Register assy, instrument panel center | 2 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55670-87202-010 |
-| 15 | 55311-87231-030 | Panel sub-assy, instrument | 1 | 850 | 06.1990 - 07.1992 |  | GRAY (RS12) |
-| 15 | 55311-87241-010 | Panel sub-assy, instrument | 1 | 850 | 08.1993 - 08.1994 |  | BRACK (R263) |
-| 15 | 55311-87241-030 | Panel sub-assy, instrument | 1 | 850 | 07.1992 - 08.1992 |  | GRAY (RS12); Superseded by 55311-87241-130 |
-| 15 | 55311-87241-130 | Panel sub-assy, instrument | 1 | 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 134 | 55405-87235-030 | Panel assy, instrument cluster finish, upper | 1 | 850 | 06.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55405-87235-130 |
-| 134 | 55405-87236-030 | Panel assy, instrument cluster finish, upper | 1 | 850 | 06.1990 - 08.1992 |  | GRAY (RS12) |
-| 134 | 55405-87240-010 | Panel assy, instrument cluster finish, upper | 1 | 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 134 | 55405-87240-030 | Panel assy, instrument cluster finish, upper | 1 | 850 | 06.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55405-87240-130 |
-| 134 | 55405-87240-130 | Panel assy, instrument cluster finish, upper | 1 | 850 | 08.1992 - 07.1993 |  | GRAY |
-| 76 | 55519-87222 | Plate, heater control name | 1 | 850 | 06.1990 - 01.1992 |  |  |
-| 76 | 55519-87225 | Plate, heater control name | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 76 | 55519-87240 | Plate, heater control name | 1 | 850 | 01.1992 - 08.1994 |  |  |
-| 215 | 55406-87201-030 | Panel sub-assy, instrument cluster finish, center lower | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55406-87201-010 |
-| 19 | 55611-87210-030 | Tray sub-assy, instrument panel under | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12) |
-|  | 90041-83025 | Nut | 4 | 660 850 | (9003-9208) L2#··RHD |  | Printed 2 times |
-|  | 93567-15014 | Screw, speaker | 7 | 660 850 | (9003-9208) L2#··RHD |  | Printed 3 times |
-|  | 90041-19438 |  | 2 | 660 850 | (9003-9208) L2#··RHD |  |  |
-|  | 93567-55014 | Bolt | 3 | 660 850 | (9003-9208) L2#··RHD |  | (9003-9202) |
-|  | 90041-09117 |  | 1 | 660 850 | (9003-9208) L2#··RHD |  |  |
-|  | 90041-19462 |  | 4 | 660 850 | (9003-9208) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | 660 850 | (9003-9208) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | 660 850 | (9003-9208) L2#··RHD |  | Printed 2 times |
-| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *B | 90041-19352 |  | 1 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *E | 90041-79138 |  | 4 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *F | 90041-19438 |  | 2 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *G | 90041-89036 |  | 2 | 660 850 | (9003-9208) L2#··RHD |  | (9202- ) |
-| *H | 90041-59276 |  | 3 | 660 850 | (9003-9208) L2#··RHD |  | (9003-9203) |
-| *H | 90041-59386 | Bolt | 3 | 660 850 | (9003-9208) L2#··RHD |  | (9203- ) |
-| *J | 93567-15014 | Screw, speaker | 1 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *K | 90041-09117 |  | 1 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *L | 90041-83025 | Nut | 4 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *M | 93567-15014 | Screw, speaker | 2 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *N | 90041-19462 |  | 4 | 660 850 | (9003-9208) L2#··RHD |  |  |
-| *O | 93510-54010 |  | 2 | 660 850 | (9003-9208) L2#··RHD |  |  |
-|  | 90041-83025 | Nut | 4 | 660 850 | (9208-9501) L2#··RHD |  | Printed 2 times |
-|  | 90041-19438 |  | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
-|  | 90041-09117 |  | 2 | 660 850 | (9208-9501) L2#··RHD |  | Printed 2 times |
-|  | 90041-19462 |  | 4 | 660 850 | (9208-9501) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | 660 850 | (9208-9501) L2#··RHD |  | Printed 2 times |
-| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *B | 90041-19462 |  | 1 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *E | 90041-79138 |  | 4 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *F | 90041-19438 |  | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *G | 90041-83036 |  | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *H | 90041-59386 | Bolt | 3 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *K | 93567-55014 | Bolt |  | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *L | 90041-83025 | Nut | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *M | 93610-15012 | Screw | 1 | 660 850 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
-| *N | 90041-83025 | Nut | 4 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *O | 90041-19462 |  | 4 | 660 850 | (9208-9501) L2#··RHD |  |  |
-| *P | 93510-54010 |  | 2 | 660 850 | (9208-9501) L2#··RHD |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 45 | 55533-87204-010 | Cover, clock hole | 1 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 55533-87204-130 |
+| 45 | 55533-87204-010 | Cover, clock hole | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 55533-87204-130 |
+| 45 | 55533-87204-130 | Cover, clock hole | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 73 | 55650-87203-010 | Register assy, instrument panel, n0.1 | 2 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 73 | 55650-87203-130 | Register assy, instrument panel, n0.1 | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55650-87203-010 |
+| 153 | 55375-87203 | Bracket, instrument panel lower, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 124 | 55306-87206 | Brace sub-assy, instrument panel, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 99 | 55670-87202-010 | Register assy, instrument panel center | 2 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 99 | 55670-87202-130 | Register assy, instrument panel center | 2 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55670-87202-010 |
+| 15 | 55311-87230-010 | Panel sub-assy, instrument | 1 | 03.1990 - 07.1992 |  | BLACK (R263) |
+| 15 | 55311-87240-010 | Panel sub-assy, instrument | 1 | 07.1992 - 08.1992 |  | BLACK (R263) |
+| 15 | 55311-87240-010 | Panel sub-assy, instrument | 1 | 08.1993 - 01.1995 |  | BLACK (R263) |
+| 15 | 55311-87240-130 | Panel sub-assy, instrument | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 31 | 55404-87209 | Panel sub-assy, instrument cluster finish | 1 | 03.1990 - 01.1995 |  |  |
+| 152 | 55374-87203 | Bracket, instrument panel lower, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 18 | 55331-87210 | Reinforcement, instrument panel | 1 | 03.1990 - 08.1992 |  | W/O CLAMP,FOR SHIGA PLANT |
+| 18 | 55331-87212 | Reinforcement, instrument panel | 1 | 10.1991 - 08.1992 |  | W/CLAMP,FOR IKEDA PLANT; Superseded by 55331-87210 |
+| 18 | 55331-87213 | Reinforcement, instrument panel | 1 | 08.1992 - 01.1995 |  |  |
+| 134 | 55405-87235-010 | Panel assy, instrument cluster finish, upper | 1 | 09.1991 - 08.1992 |  | BLACK (R263) |
+| 134 | 55405-87235-010 | Panel assy, instrument cluster finish, upper | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 134 | 55405-87235-130 | Panel assy, instrument cluster finish, upper | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 134 | 55405-87236-010 | Panel assy, instrument cluster finish, upper | 1 | 03.1990 - 01.1992 |  | BLACK (R263) |
+| 134 | 55405-87243-010 | Panel assy, instrument cluster finish, upper | 1 | 01.1992 - 08.1992 |  | BLACK (R263) |
+| 134 | 55405-87243-130 | Panel assy, instrument cluster finish, upper | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 89 | 90044-62257 | Clamp | 1 | 03.1990 - 08.1992 |  |  |
+| 89 | 90044-62288 | Clamp | 1 | 08.1992 - 01.1995 |  |  |
+| 70 | 90044-62027 | Clamp | 1 | 03.1990 - 08.1992 |  |  |
+| 94 | 55309-87202 | Reinforcement, instrument panel, center | 1 | 03.1990 - 01.1995 |  |  |
+| 76 | 55519-87221 | Plate, heater control name | 1 | 03.1990 - 08.1992 |  |  |
+| 76 | 55519-87223 | Plate, heater control name | 1 | 09.1991 - 01.1995 |  |  |
+| 76 | 55519-87238 | Plate, heater control name | 1 | 01.1992 - 01.1995 |  |  |
+| 252 | 81935-87201 | Socket & wire | 1 | 01.1992 - 01.1995 |  |  |
+| 151 | 90049-51036 | Bulb | 1 | 03.1990 - 01.1995 |  | 12V-1.2W |
+| 81 | 90044-68091 | Clip (for cluster finish) | 4 | 08.1992 - 01.1995 |  |  |
+| 215 | 55406-87201-010 | Panel sub-assy, instrument cluster finish, center lower | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 215 | 55406-87201-010 | Panel sub-assy, instrument cluster finish, center lower | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 215 | 55406-87201-130 | Panel sub-assy, instrument cluster finish, center lower | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55406-87201-010 |
+| 43 | 55522-87207 | Cover, radio tuner opening | 2 | 03.1990 - 01.1995 |  |  |
+| 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 08.1993 - 01.1995 |  | BLACK (R263) |
+| 19 | 55611-87210-130 | Tray sub-assy, instrument panel under | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+|  | 90041-59360 |  |  |  |  |  |
+|  | 90041-19736 |  |  |  |  |  |
+|  | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  | Printed 2 times |
+|  | 93567-15014 | Screw, speaker | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
+|  | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93567-55014 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
+|  | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
+|  | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
+|  | 93568-55014 | Direct | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93510-54010 |  | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
+| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9208) L2#··RHD |  |  |
+| *B | 90041-19352 |  | 1 | (9003-9208) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt | 4 | (9003-9208) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *E | 90041-79138 |  | 4 | (9003-9208) L2#··RHD |  |  |
+| *F | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
+| *G | 90041-89036 |  | 2 | (9003-9208) L2#··RHD |  | (9202- ) |
+| *H | 90041-59276 |  | 3 | (9003-9208) L2#··RHD |  | (9003-9203) |
+| *H | 90041-59386 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9203- ) |
+| *J | 93567-15014 | Screw, speaker | 1 | (9003-9208) L2#··RHD |  |  |
+| *K | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
+| *L | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  |  |
+| *M | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *N | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
+| *O | 93510-54010 |  | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 90041-09117 |  | 2 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
+|  | 93568-55014 | Direct | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 93510-54010 |  | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
+| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9208-9501) L2#··RHD |  |  |
+| *B | 90041-19462 |  | 1 | (9208-9501) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt | 4 | (9208-9501) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker | 2 | (9208-9501) L2#··RHD |  |  |
+| *E | 90041-79138 |  | 4 | (9208-9501) L2#··RHD |  |  |
+| *F | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *G | 90041-83036 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *H | 90041-59386 | Bolt | 3 | (9208-9501) L2#··RHD |  |  |
+| *K | 93567-55014 | Bolt |  | (9208-9501) L2#··RHD |  |  |
+| *L | 90041-83025 | Nut | 2 | (9208-9501) L2#··RHD |  |  |
+| *M | 93610-15012 | Screw | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
+| *N | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  |  |
+| *O | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
+| *P | 93510-54010 |  | 2 | (9208-9501) L2#··RHD |  |  |
+
+<a id="fig-55-01-amayama-eur"></a>
+
+## Fig. 55-01 Instrument Panel & Glove Compartment (850 Five-Speed)
+
+Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
+
+![113-5501-10](../../figures/parts/55/113-5501-10.png)
+
+![113-5501-20](../../figures/parts/55/113-5501-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 69 rows are absent from the Asia-market catalogue's Fig. 55-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 45 | 55533-87204-010 | Cover, clock hole | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 55533-87204-130 |
+| 45 | 55533-87204-130 | Cover, clock hole | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 73 | 55650-87203-010 | Register assy, instrument panel, n0.1 | 2 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 73 | 55650-87203-130 | Register assy, instrument panel, n0.1 | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55650-87203-010 |
+| 153 | 55375-87203 | Bracket, instrument panel lower, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 195 | 55386-87205 | Bracket, computer mounting | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 124 | 55306-87206 | Brace sub-assy, instrument panel, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 99 | 55670-87202-010 | Register assy, instrument panel center | 2 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 99 | 55670-87202-130 | Register assy, instrument panel center | 2 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55670-87202-010 |
+| 15 | 55311-87240-010 | Panel sub-assy, instrument | 1 | 08.1993 - 01.1995 |  | BLACK (R263) |
+| 15 | 55311-87240-130 | Panel sub-assy, instrument | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 31 | 55404-87209 | Panel sub-assy, instrument cluster finish | 1 | 03.1990 - 01.1995 |  |  |
+| 152 | 55374-87203 | Bracket, instrument panel lower, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 18 | 55331-87213 | Reinforcement, instrument panel | 1 | 08.1992 - 01.1995 |  |  |
+| 134 | 55405-87235-010 | Panel assy, instrument cluster finish, upper | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 134 | 55405-87235-130 | Panel assy, instrument cluster finish, upper | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 89 | 90044-62288 | Clamp | 1 | 08.1992 - 01.1995 |  |  |
+| 76 | 55519-87223 | Plate, heater control name | 1 | 08.1992 - 01.1995 |  |  |
+| 252 | 81935-87201 | Socket & wire | 1 | 08.1992 - 01.1995 |  |  |
+| 151 | 90049-51036 | Bulb | 1 | 03.1990 - 01.1995 |  | 12V-1.2W |
+| 81 | 90044-68091 | Clip (for cluster finish) | 4 | 08.1992 - 01.1995 |  |  |
+| 215 | 55406-87201-010 | Panel sub-assy, instrument cluster finish, center lower | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 215 | 55406-87201-130 | Panel sub-assy, instrument cluster finish, center lower | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 55406-87201-010 |
+| 43 | 55522-87207 | Cover, radio tuner opening | 2 | 08.1992 - 01.1995 |  |  |
+| 19 | 55611-87213-010 | Tray sub-assy, instrument panel under | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Not in the Asia-market figure |
+| 19 | 55611-87213-030 | Tray sub-assy, instrument panel under | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Not in the Asia-market figure |
+|  | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  | Printed 2 times |
+|  | 93567-15014 | Screw, speaker | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
+|  | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93567-55014 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
+|  | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
+|  | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
+|  | 93568-55014 | Direct | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93510-54010 |  | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
+| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9208) L2#··RHD |  |  |
+| *B | 90041-19352 |  | 1 | (9003-9208) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt | 4 | (9003-9208) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *E | 90041-79138 |  | 4 | (9003-9208) L2#··RHD |  |  |
+| *F | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
+| *G | 90041-89036 |  | 2 | (9003-9208) L2#··RHD |  | (9202- ) |
+| *H | 90041-59276 |  | 3 | (9003-9208) L2#··RHD |  | (9003-9203) |
+| *H | 90041-59386 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9203- ) |
+| *J | 93567-15014 | Screw, speaker | 1 | (9003-9208) L2#··RHD |  |  |
+| *K | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
+| *L | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  |  |
+| *M | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *N | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
+| *O | 93510-54010 |  | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 90041-09117 |  | 2 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
+|  | 93568-55014 | Direct | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 93510-54010 |  | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
+| *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9208-9501) L2#··RHD |  |  |
+| *B | 90041-19462 |  | 1 | (9208-9501) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt | 4 | (9208-9501) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker | 2 | (9208-9501) L2#··RHD |  |  |
+| *E | 90041-79138 |  | 4 | (9208-9501) L2#··RHD |  |  |
+| *F | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *G | 90041-83036 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *H | 90041-59386 | Bolt | 3 | (9208-9501) L2#··RHD |  |  |
+| *K | 93567-55014 | Bolt |  | (9208-9501) L2#··RHD |  |  |
+| *L | 90041-83025 | Nut | 2 | (9208-9501) L2#··RHD |  |  |
+| *M | 93610-15012 | Screw | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
+| *N | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  |  |
+| *O | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
+| *P | 93510-54010 |  | 2 | (9208-9501) L2#··RHD |  |  |
 
 <a id="fig-55-02-amayama-gen"></a>
 
-## Fig. 55-02 Cowl Ventilator
+## Fig. 55-02 Cowl Ventilator (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-5502-01](../../figures/parts/55/113-5502-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 42 | 55844-87204 | Duct, heater to register, no.2 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 11 | 55086-87205 | Duct sub-assy, heater to register, center | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 36 | 90044-68083 | Clip | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 40 | 55843-87203 | Dust, heater to register, no.1 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-|  | 93567-15014 | Screw, speaker | 3 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 42 | 55844-87204 | Duct, heater to register, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 55086-87205 | Duct sub-assy, heater to register, center | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 90044-68083 | Clip | 2 | 03.1990 - 01.1995 |  |  |
+| 40 | 55843-87203 | Dust, heater to register, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+|  | 93567-15014 | Screw, speaker | 3 |  |  |  |
+
+<a id="fig-55-02-amayama-eur"></a>
+
+## Fig. 55-02 Cowl Ventilator (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5502-01](../../figures/parts/55/113-5502-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 42 | 55844-87204 | Duct, heater to register, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 55086-87205 | Duct sub-assy, heater to register, center | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 90044-68083 | Clip | 2 | 03.1990 - 01.1995 |  |  |
+| 40 | 55843-87203 | Dust, heater to register, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+|  | 93567-15014 | Screw, speaker | 3 |  |  |  |
 
 <a id="fig-55-03-amayama-gen"></a>
 
-## Fig. 55-03 Cowl Panel & Windshield Glass
+## Fig. 55-03 Cowl Panel & Windshield Glass (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-5503-01](../../figures/parts/55/113-5503-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 65 | 56111-87242 | Glass, windshield | 1 | 660 850 | 08.1993 - 01.1995 |  | CLEAR LAMINATED; Superseded by 56111-87243 |
-| 65 | 56111-87242 | Glass, windshield | 1 | 850 | 03.1990 - 08.1992 |  | CLEAR LAMINATED; Superseded by 56111-87243 |
-| 65 | 56111-87243 | Glass, windshield | 1 | 660 850 | 08.1993 - 08.1994 |  | TINTED LAMINATED |
-| 65 | 56111-87243 | Glass, windshield | 1 | 850 | 03.1990 - 08.1992 |  | TINTED LAMINATED |
-| 65 | 56111-87244 | Glass, windshield | 1 | 660 | 05.1991 - 08.1992 |  | BRONZE LAMINATED |
-| 65 | 56111-87245 | Glass, windshield | 1 | 660 850 | 08.1992 - 07.1993 |  | CLEAR LAMINATED |
-| 65 | 56111-87252 | Glass, windshield | 1 | 660 850 | 08.1992 - 07.1993 |  | COOL LAMINATED |
-| 68 | 56121-87215 | Weatherstrip, windshield | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 88 | 90044-68196 | Clip | 11 | 660 850 | 03.1990 - 01.1995 |  | PIN & GROMMET BLACK L 22 OD 11 |
-| 15 | 55753-87206 | Cover, windshield, rh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 83 | 55961-87203-010 | Nozzle, side defroster, rh (or no.1) | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 83 | 55961-87203-010 | Nozzle, side defroster, rh (or no.1) | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 83 | 55961-87203-130 | Nozzle, side defroster, rh (or no.1) | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 38 | 53383-87206 | Weatherstrip, hood to cowl top | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 53383-87209 |
-| 38 | 53383-87209 | Weatherstrip, hood to cowl top | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 85 | 55971-87203 | Duct, side defroster nozzle, no.1 | 2 | 660 | 03.1990 - 01.1995 |  |  |
-| 85 | 55971-87203 | Duct, side defroster nozzle, no.1 | 2 | 850 | 03.1990 - 08.1994 |  |  |
-| 53 | 55950-87208 | Nozzle sub-assy, defroster, rh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 56 | 55960-87208 | Nozzle sub-assy, defroster, lh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 84 | 55962-87202-010 | Nozzle, side defroster, lh (or no.2) | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 84 | 55962-87202-010 | Nozzle, side defroster, lh (or no.2) | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 84 | 55962-87202-130 | Nozzle, side defroster, lh (or no.2) | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 70 | 90044-67273-010 | Clip | 2 | 660 850 | 03.1990 - 01.1995 |  | BRACK (R263); Superseded by 90044-67273-C0 |
-| 16 | 55754-87206 | Cover, windshield, lh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 17 | 55700-87233 | Panel sub-assy, cowl top | 1 | 660 | 08.1991 - 08.1992 |  | Superseded by 55700-87235 |
-| 17 | 55700-87233 | Panel sub-assy, cowl top | 1 | 850 | 05.1991 - 08.1992 |  | Superseded by 55700-87235 |
-| 17 | 55700-87238 | Panel sub-assy, cowl top | 1 | 660 850 | 08.1992 - 01.1995 |  | Superseded by 55700-87239 |
-|  | 91656-40820 | Bolt, M8 x 20, 4T |  | 660 850 |  |  |  |
-|  | 91656-40816 | Bolt, M8 x 16, 4T |  | 660 850 |  |  |  |
-|  | 94180-40800 | Nut, M8, 4T |  | 660 850 |  |  |  |
-|  | 91651-60816 | Bolt, M8 x 16, 6T |  | 660 850 |  |  |  |
-| 83 | 55961-87203-030 | Nozzle, side defroster, rh (or no.1) | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55961-87203-130 |
-| 84 | 55962-87202-030 | Nozzle, side defroster, lh (or no.2) | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55962-87202-130 |
-| 17 | 55700-87228 | Panel sub-assy, cowl top | 1 | 850 | 03.1990 - 05.1991 |  | Superseded by 55700-87235 |
-|  | 93567-15014 | Screw, speaker | 8 | 660 850 |  |  | Printed 4 times |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 65 | 56111-87242 | Glass, windshield | 1 | 08.1993 - 01.1995 |  | CLEAR LAMINATED; Superseded by 56111-87243 |
+| 65 | 56111-87243 | Glass, windshield | 1 | 08.1993 - 08.1994 |  | TINTED LAMINATED |
+| 65 | 56111-87244 | Glass, windshield | 1 | 05.1991 - 08.1992 |  | BRONZE LAMINATED |
+| 65 | 56111-87245 | Glass, windshield | 1 | 08.1992 - 07.1993 |  | CLEAR LAMINATED |
+| 65 | 56111-87252 | Glass, windshield | 1 | 08.1992 - 07.1993 |  | COOL LAMINATED |
+| 68 | 56121-87215 | Weatherstrip, windshield | 1 | 03.1990 - 01.1995 |  |  |
+| 88 | 90044-68196 | Clip | 11 | 03.1990 - 01.1995 |  | PIN & GROMMET BLACK L 22 OD 11 |
+| 15 | 55753-87206 | Cover, windshield, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 83 | 55961-87203-010 | Nozzle, side defroster, rh (or no.1) | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 83 | 55961-87203-010 | Nozzle, side defroster, rh (or no.1) | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 83 | 55961-87203-130 | Nozzle, side defroster, rh (or no.1) | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 38 | 53383-87206 | Weatherstrip, hood to cowl top | 1 | 03.1990 - 08.1992 |  | Superseded by 53383-87209 |
+| 38 | 53383-87209 | Weatherstrip, hood to cowl top | 1 | 08.1992 - 01.1995 |  |  |
+| 85 | 55971-87203 | Duct, side defroster nozzle, no.1 | 2 | 03.1990 - 01.1995 |  |  |
+| 53 | 55950-87208 | Nozzle sub-assy, defroster, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 56 | 55960-87208 | Nozzle sub-assy, defroster, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 84 | 55962-87202-010 | Nozzle, side defroster, lh (or no.2) | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 84 | 55962-87202-010 | Nozzle, side defroster, lh (or no.2) | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 84 | 55962-87202-130 | Nozzle, side defroster, lh (or no.2) | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 70 | 90044-67273-010 | Clip | 2 | 03.1990 - 01.1995 |  | BRACK (R263); Superseded by 90044-67273-C0 |
+| 16 | 55754-87206 | Cover, windshield, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 55700-87233 | Panel sub-assy, cowl top | 1 | 08.1991 - 08.1992 |  | Superseded by 55700-87235 |
+| 17 | 55700-87238 | Panel sub-assy, cowl top | 1 | 08.1992 - 01.1995 |  | Superseded by 55700-87239 |
+|  | 91656-40820 | Bolt, M8 x 20, 4T |  |  |  |  |
+|  | 91656-40816 | Bolt, M8 x 16, 4T |  |  |  |  |
+|  | 94180-40800 | Nut, M8, 4T |  |  |  |  |
+|  | 91651-60816 | Bolt, M8 x 16, 6T |  |  |  |  |
+|  | 93567-15014 | Screw, speaker | 8 |  |  | Printed 4 times |
+
+<a id="fig-55-03-amayama-eur"></a>
+
+## Fig. 55-03 Cowl Panel & Windshield Glass (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5503-01](../../figures/parts/55/113-5503-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 26 rows are absent from the Asia-market catalogue's Fig. 55-03 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 65 | 56111-87242 | Glass, windshield | 1 | 08.1993 - 01.1995 |  | CLEAR LAMINATED; Superseded by 56111-87243 |
+| 65 | 56111-87243 | Glass, windshield | 1 | 08.1993 - 08.1994 |  | TINTED LAMINATED |
+| 65 | 56111-87245 | Glass, windshield | 1 | 08.1992 - 07.1993 |  | CLEAR LAMINATED |
+| 65 | 56111-87252 | Glass, windshield | 1 | 08.1992 - 07.1993 |  | COOL LAMINATED |
+| 68 | 56121-87215 | Weatherstrip, windshield | 1 | 03.1990 - 01.1995 |  |  |
+| 88 | 90044-68196 | Clip | 11 | 03.1990 - 01.1995 |  | PIN & GROMMET BLACK L 22 OD 11 |
+| 15 | 55753-87206 | Cover, windshield, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 83 | 55961-87203-010 | Nozzle, side defroster, rh (or no.1) | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 83 | 55961-87203-130 | Nozzle, side defroster, rh (or no.1) | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 38 | 53383-87209 | Weatherstrip, hood to cowl top | 1 | 08.1992 - 01.1995 |  |  |
+| 85 | 55971-87203 | Duct, side defroster nozzle, no.1 | 2 | 03.1990 - 01.1995 |  |  |
+| 53 | 55950-87208 | Nozzle sub-assy, defroster, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 56 | 55960-87208 | Nozzle sub-assy, defroster, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 96 | 55305-87208 | Reinforcement sub-assy, instrument panel | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure; Superseded by 55305-87207 |
+| 19 | 61187-87205 | Bracket, instrument panel, side | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 84 | 55962-87202-010 | Nozzle, side defroster, lh (or no.2) | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 84 | 55962-87202-130 | Nozzle, side defroster, lh (or no.2) | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 70 | 90044-67273-010 | Clip | 2 | 03.1990 - 01.1995 |  | BRACK (R263); Superseded by 90044-67273-C0 |
+| 16 | 55754-87206 | Cover, windshield, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 55700-87231 | Panel sub-assy, cowl top | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 17 | 55700-87240 | Panel sub-assy, cowl top | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+|  | 91656-40820 | Bolt, M8 x 20, 4T |  |  |  |  |
+|  | 91656-40816 | Bolt, M8 x 16, 4T |  |  |  |  |
+|  | 94180-40800 | Nut, M8, 4T |  |  |  |  |
+|  | 91651-60816 | Bolt, M8 x 16, 6T |  |  |  |  |
+|  | 93567-15014 | Screw, speaker | 8 |  |  | Printed 4 times |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [55-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5501), [55-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5502), [55-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5503).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [55-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5501), [55-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5502), [55-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5503).

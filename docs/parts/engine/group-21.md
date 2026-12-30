@@ -8,32 +8,63 @@ description: "Figures 21-01 Fuel Pipe & Clamp, 21-02 Carburetor Assy, 21-03 Carb
 
 <a id="fig-21-01-amayama-gen"></a>
 
-## Fig. 21-01 Fuel Pipe & Clamp
+## Fig. 21-01 Fuel Pipe & Clamp (660 Four-Speed)
 
 
 ![113-2101-30](../../figures/parts/21/113-2101-30.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 33 | 90044-64287 | Clamp | 2 | 660 | 03.1990 - 01.1995 |  | 2HOSE CLAMP TYPE |
-| 50 | 90048-64193 | Hose, fuel (pump - filter) | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 83 | 96132-30600 | Clip, hose | 2 | 660 850 | 03.1990 - 08.1992 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
-| 83 | 96135-41100 | Clip | 2 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 15 | 96132-30400 | Clip, hose | 2 | 660 850 | 03.1990 - 01.1995 |  | ID 10,T 0.7; Superseded by 96132-41000 |
-| 34 | 90044-64253 | Clamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 72 | 96135-41100 | Clip | 4 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 75 | 96132-41000 | Clip, hose | 2 | 660 850 | 03.1990 - 01.1995 |  | ID 10 S 8 T 0.7 |
-| 19 | 90044-64475 | Clamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 91 | 23801-87213 | Pipe sub-assy, fuel, no.1 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 84 | 90048-64223 | Hose, fuel (for return) | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-|  | 91512-60612 | Bolt, M6 x 12, 6T | 1 | 660 850 |  |  |  |
-|  | 95332-04095 |  |  | 660 850 |  |  | Printed 2 times |
-|  | 95332-06100 | Hose |  | 660 850 |  |  | Printed 2 times |
-|  | 91611-60614 | Bolt, M6 x 14, 6T | 1 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 33 | 90044-64287 | Clamp | 2 | 03.1990 - 01.1995 |  | 2HOSE CLAMP TYPE |
+| 50 | 90048-64193 | Hose, fuel (pump - filter) | 1 | 03.1990 - 01.1995 |  |  |
+| 83 | 96132-30600 | Clip, hose | 2 | 03.1990 - 08.1992 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
+| 83 | 96135-41100 | Clip | 2 | 08.1992 - 01.1995 |  |  |
+| 15 | 96132-30400 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 10,T 0.7; Superseded by 96132-41000 |
+| 34 | 90044-64253 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 72 | 96135-41100 | Clip | 4 | 03.1990 - 01.1995 |  |  |
+| 75 | 96132-41000 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 10 S 8 T 0.7 |
+| 19 | 90044-64475 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 91 | 23801-87213 | Pipe sub-assy, fuel, no.1 | 1 | 03.1990 - 01.1995 |  |  |
+| 84 | 90048-64223 | Hose, fuel (for return) | 1 | 03.1990 - 01.1995 |  |  |
+|  | 91512-60612 | Bolt, M6 x 12, 6T | 1 |  |  |  |
+|  | 95332-04095 |  |  |  |  | Printed 2 times |
+|  | 95332-06100 | Hose |  |  |  | Printed 2 times |
+|  | 91611-60614 | Bolt, M6 x 14, 6T | 1 |  |  |  |
+
+<a id="fig-21-01-amayama-eur"></a>
+
+## Fig. 21-01 Fuel Pipe & Clamp (850 Five-Speed)
+
+
+![113-2101-30](../../figures/parts/21/113-2101-30.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 5 of the 15 rows are absent from the Asia-market catalogue's Fig. 21-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 50 | 90048-64193 | Hose, fuel (pump - filter) | 1 | 03.1990 - 01.1995 |  |  |
+| 83 | 96132-30600 | Clip, hose | 2 | 03.1990 - 08.1992 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
+| 83 | 96135-41100 | Clip | 2 | 08.1992 - 01.1995 |  |  |
+| 72 | 96135-41100 | Clip | 4 | 03.1990 - 01.1995 |  |  |
+| 51 | 90044-64440 | Clamp, no,1 | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 75 | 96132-41000 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 10 S 8 T 0.7 |
+| 19 | 90044-64475 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 45 | 23881-87201 | Bracket, fuel hose | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 91 | 23801-87214 | Pipe sub-assy, fuel, no.1 | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 84 | 90048-64221 | Hose, fuel (for return) | 1 | 03.1990 - 08.1992 |  | Not in the Asia-market figure |
+| 84 | 90048-64274 | Hose, fuel (for return) | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+|  | 91512-60612 | Bolt, M6 x 12, 6T | 1 |  |  |  |
+|  | 95332-04095 |  |  |  |  | Printed 2 times |
+|  | 95332-06100 | Hose |  |  |  | Printed 2 times |
+|  | 91611-60614 | Bolt, M6 x 14, 6T | 1 |  |  |  |
 
 <a id="fig-21-02-amayama-gen"></a>
 
-## Fig. 21-02 Carburetor Assy
+## Fig. 21-02 Carburetor Assy (660 Four-Speed)
 
 Applies to `(9003-9501) EFCL,EFXL,EFHL; (9006-9408) ED`.
 
@@ -41,25 +72,42 @@ Applies to `(9003-9501) EFCL,EFXL,EFHL; (9006-9408) ED`.
 
 ![113-2102-10](../../figures/parts/21/113-2102-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 17 | 21673-38020 | Cap, idle limit | 1 | 660 | 03.1990 - 01.1995 |  | Superseded by 21673-87702 |
-| 20 | 21911-87207 | Gasket, carburetor | 1 | 660 | 07.1990 - 12.1992 |  | Superseded by 21911-87217 |
-| 20 | 21911-87215 | Gasket, carburetor | 1 | 660 | 12.1992 - 08.1994 |  | Superseded by 21911-87217 |
-| 20 | 21911-87217 | Gasket, carburetor | 1 | 660 | 08.1994 - 01.1995 |  |  |
-| 11 | 21100-87B51 | Carburetor assy | 1 | 660 | 05.1991 - 09.1992 |  | Superseded by 21100-87B70 |
-| 11 | 21100-87B70 | Carburetor assy | 1 | 660 | 09.1992 - 01.1995 |  |  |
-| 11 | 21100-87B33 | Carburetor assy | 1 | 850 | 06.1990 - 04.1991 |  |  |
-| 11 | 21100-87B57 | Carburetor assy | 1 | 850 | 04.1991 - 08.1994 |  |  |
-| 23 | 21912-87201 | Insulator, carburetor heat | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 21912-87212 |
-| 23 | 21912-87212 | Insulator, carburetor heat | 1 | 850 | 08.1992 - 08.1994 |  |  |
-|  | 94130-60800 | Nut, M8, 6T | 2 | 660 850 | (9003-9501) EFCL,EFXL,EFHL |  |  |
-|  | 94110-40800 | Nut, M8, 4T | 4 | 660 850 | (9003-9501) EFCL,EFXL,EFHL |  |  |
-|  | 94130-60800 | Nut, M8, 6T | 2 | 660 850 | (9006-9408) ED |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 17 | 21673-38020 | Cap, idle limit | 1 | 03.1990 - 01.1995 |  | Superseded by 21673-87702 |
+| 20 | 21911-87207 | Gasket, carburetor | 1 | 07.1990 - 12.1992 |  | Superseded by 21911-87217 |
+| 20 | 21911-87215 | Gasket, carburetor | 1 | 12.1992 - 08.1994 |  | Superseded by 21911-87217 |
+| 20 | 21911-87217 | Gasket, carburetor | 1 | 08.1994 - 01.1995 |  |  |
+| 11 | 21100-87B51 | Carburetor assy | 1 | 05.1991 - 09.1992 |  | Superseded by 21100-87B70 |
+| 11 | 21100-87B70 | Carburetor assy | 1 | 09.1992 - 01.1995 |  |  |
+|  | 94130-60800 | Nut, M8, 6T | 2 | (9003-9501) EFCL,EFXL,EFHL |  |  |
+|  | 94110-40800 | Nut, M8, 4T | 4 | (9003-9501) EFCL,EFXL,EFHL |  |  |
+|  | 94130-60800 | Nut, M8, 6T | 2 | (9006-9408) ED |  |  |
+
+<a id="fig-21-02-amayama-eur"></a>
+
+## Fig. 21-02 Carburetor Assy (850 Five-Speed)
+
+Applies to `(9006-9408) ED`.
+
+![113-2102-10](../../figures/parts/21/113-2102-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 3 of the 4 rows are absent from the Asia-market catalogue's Fig. 21-02 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 23 | 21912-87210 | Insulator, carburetor heat | 1 | 08.1990 - 08.1992 |  | Not in the Asia-market figure; Superseded by 21912-87213 |
+| 23 | 21912-87213 | Insulator, carburetor heat | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 11 | 21100-87B34 | Carburetor assy | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+|  | 94130-60800 | Nut, M8, 6T | 2 |  |  |  |
 
 <a id="fig-21-03-amayama-gen"></a>
 
-## Fig. 21-03 Carburetor
+## Fig. 21-03 Carburetor (660 Four-Speed)
 
 Applies to `(9003- ) EFCL (2VALVE··NTBO); (9006-9408) ED··GEN`.
 
@@ -67,99 +115,118 @@ Applies to `(9003- ) EFCL (2VALVE··NTBO); (9006-9408) ED··GEN`.
 
 ![113-2103-40](../../figures/parts/21/113-2103-40.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 168 | 21618-87205 | Gasket, needle valve seat | 1 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 209 | 21763-87206 | Pin, float lever | 1 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 63 | 21205-87227 | Jet, slow | 1 | 660 | 07.1991 - 01.1995 |  | Superseded by 21205-87232 |
-| 397 | 23532-87201 | Ring, o | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 400 | 21335-87203 | Valve assy | 1 | 660 | 03.1991 - 01.1995 |  |  |
-| 366 | 21885-87501 | Washer | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 171 | 21622-87203 | Gasket, air horn | 1 | 660 | 03.1990 - 01.1995 |  | Superseded by 21622-87207 |
-| 171 | 21622-87207 | Gasket, air horn | 1 | 660 | 07.1992 - 01.1995 |  |  |
-| 486 | 21723-87205 | Spring, idle adjust | 1 | 660 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21723-87102 |
-| 172 | 21623-87201 | Gasket, body flange | 2 | 660 | 03.1990 - 09.1992 |  | Superseded by 21623-87203 |
-| 172 | 21623-87203 | Gasket, body flange | 2 | 660 | 09.1992 - 01.1995 |  |  |
-| 72 | 21273-87207 | Screw, adjusting | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 485 | 21723-87206 | Spring, idle adjust | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 368 | 21344-87202 | Valve, solenoid | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 313 | 21649-87502 | Gasket | 1 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 387 | 21273-87203 | Screw | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 484 | 21723-87204 | Spring, idle adjust | 1 | 660 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21724-87503 |
-| 244 | 21852-87204 | Nut, throttle lever set | 2 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 498 | 21881-87202 | Washer, lock | 2 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 515 | 90043-39036 | Plug | 1 | 660 | 03.1990 - 01.1995 |  | OD 11.8, ID 5.8 L 24 |
-| 476 | 21723-87205 | Spring, idle adjust | 2 | 660 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21723-87102 |
-| 276 | 90044-67154 | Clip | 1 | 660 | 03.1990 - 01.1995 |  | ID 11; Superseded by 96135-41100 |
-| 385 | 21821-87703 | Screw | 5 | 660 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21814-87205 |
-| 419 | 21641-87102 | Gasket | 1 | 660 | 09.1992 - 01.1995 |  | AISAN |
-| 419 | 21641-87204 | Gasket | 1 | 660 | 05.1991 - 01.1995 |  | AISAN; Superseded by 21641-87102 |
-| 412 | 21347-87214 | Valve, solenoid no.2 | 1 | 660 | 05.1991 - 09.1992 |  | Superseded by 21347-87224 |
-| 412 | 21347-87224 | Valve, solenoid no.2 | 1 | 660 | 09.1992 - 01.1995 |  |  |
-| 494 | 21821-87215 | Screw, w/washer | 3 | 660 | 05.1991 - 01.1995 |  | AISAN |
-| 386 | 22227-87501 | Screw | 2 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 190 | 21679-87207 | Positioner | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 162 | 21609-87202 | Diaphragm sub-assy | 1 | 660 | 06.1991 - 01.1995 |  |  |
-| 357 | 21781-87202 | Plug, main passage | 1 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 167 | 21617-87202 | Gasket, main passage plug | 1 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 58 | 21251-87215 | Jet, 1st main | 1 | 660 | 07.1991 - 01.1995 |  | JET ID 0.92 |
-| 163 | 21611-87201 | Gasket, main jet | 1 | 660 | 03.1990 - 01.1995 |  | AISAN |
-| 490 | 21669-87201 | Diaphragm sub assy | 1 | 660 | 03.1990 - 01.1995 |  | Superseded by 21669-87204 |
-| 195 | 21722-87203 | Spring, pump damping | 1 | 660 | 03.1990 - 01.1995 |  | Superseded by 21722-87501 |
-| 388 | 21844-87204 | Screw | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 332 | 21821-87216 | Screw | 4 | 660 | 03.1990 - 01.1995 |  |  |
-| 289 | 21844-87201 | Screw set | 2 | 660 | 03.1990 - 01.1995 |  |  |
-| 26 | 21112-87235 | Horn, air | 1 | 660 | 05.1991 - 09.1992 |  | Superseded by 21112-87239 |
-| 26 | 21112-87239 | Horn, air | 1 | 660 | 09.1992 - 01.1995 |  |  |
-|  | 93319-15010 | Screw |  | 660 850 |  |  |  |
-| 78 | 21301-87212 | Valve sub-assy, needle | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 209 | 21763-87205 | Pin, float lever | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 366 | 21887-87201 | Washer | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 47 | 21209-87213 | Float sub-assy | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 171 | 21622-87204 | Gasket, air horn | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 69 | 21273-87202 | Screw, throttle adjusting | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 313 | 21641-87201 | Gasket | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 244 | 21852-87203 | Nut, throttle lever set | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 68 | 21271-87214 | Screw, idle adjusting | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 385 | 26223-87201 | Screw | 3 | 850 | 06.1990 - 08.1994 |  |  |
-| 412 | 21347-87215 | Valve, solenoid no.2 | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 386 | 26223-87202 | Screw | 4 | 850 | 06.1990 - 08.1994 |  |  |
-| 190 | 21679-87214 | Positioner | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 58 | 21252-87210 | Jet, 1st main | 1 | 850 | 06.1990 - 08.1994 |  | JET ID 1.285 |
-| 195 | 21722-87204 | Spring, pump damping | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 332 | 21821-87202 | Screw | 4 | 850 | 06.1990 - 08.1994 |  |  |
-| 26 | 21209-87215 | Horn, air | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 278 | 21821-87204 | Screw, no.2 (for air horn) | 2 | 850 | 06.1990 - 08.1994 |  |  |
-| 277 | 21821-87203 | Screw, no.1 (for air horn) | 4 | 850 | 06.1990 - 08.1994 |  |  |
-| 390 | 21576-87201 | Clip | 1 | 850 | 06.1990 - 01.1995 |  |  |
-| 137 | 21516-87201 | Clamp, connector | 1 | 850 | 06.1990 - 08.1994 |  | Superseded by 21516-87205 |
-| 191 | 21681-87202 | Shim (for secondary valve) | 1 | 850 | 06.1990 - 08.1994 |  | T 0.30 |
-| 45 | 21294-87205 | Strainer sub-assy | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 326 | 21574-87201 | Stopper | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 285 | 21842-87203 | Screw | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 151 | 21561-87201 | Weight, pump discharge | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 81 | 21313-87202 | Ball, steel | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 216 | 90045-23024 | Ring, e stop | 2 | 850 | 06.1990 - 08.1994 |  |  |
-| 196 | 21723-87203 | Spring, idle adjusting | 3 | 850 | 06.1990 - 08.1994 |  |  |
-| 401 | 21673-87203 | Cap, limitter | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 367 | 21885-87202 | Washer | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 125 | 21479-87201 | Link, connecting | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 112 | 21604-87201 | Lever, 1st idle cam | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 410 | 21552-87201 | Bush | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 253 | 21881-87201 | Washer, lock (for throttle shaft) | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 120 | 21406-87201 | Lever, 1st idle | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 411 | 21895-87201 | Bush | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 352 | 21408-87205 | Lever, 1st idle adjusting no.2 | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 265 | 21272-87201 | Screw, 1st idle adjusting | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 187 | 21667-87201 | Diaphragm | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 89 | 21304-87204 | Valve, power | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 248 | 21867-87201 | Spring, diaphragm | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 180 | 21638-87201 | Gasket, diaphragm housing, no.1 | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 192 | 21669-87202 | Diaphragm | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 98 | 21506-87210 | Clamp, choke wire | 1 | 850 | 06.1990 - 08.1994 |  |  |
-|  | 21655-87202 |  |  | 660 850 | (9003- ) EFCL (2VALVE··NTBO) |  |  |
-|  | 94512-00600 | Washer, seal (for head cover set) | 2 | 660 850 | (9003- ) EFCL (2VALVE··NTBO) |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 168 | 21618-87205 | Gasket, needle valve seat | 1 | 03.1990 - 01.1995 |  | AISAN |
+| 209 | 21763-87206 | Pin, float lever | 1 | 03.1990 - 01.1995 |  | AISAN |
+| 63 | 21205-87227 | Jet, slow | 1 | 07.1991 - 01.1995 |  | Superseded by 21205-87232 |
+| 397 | 23532-87201 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
+| 400 | 21335-87203 | Valve assy | 1 | 03.1991 - 01.1995 |  |  |
+| 366 | 21885-87501 | Washer | 1 | 03.1990 - 01.1995 |  |  |
+| 171 | 21622-87203 | Gasket, air horn | 1 | 03.1990 - 01.1995 |  | Superseded by 21622-87207 |
+| 171 | 21622-87207 | Gasket, air horn | 1 | 07.1992 - 01.1995 |  |  |
+| 486 | 21723-87205 | Spring, idle adjust | 1 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21723-87102 |
+| 172 | 21623-87201 | Gasket, body flange | 2 | 03.1990 - 09.1992 |  | Superseded by 21623-87203 |
+| 172 | 21623-87203 | Gasket, body flange | 2 | 09.1992 - 01.1995 |  |  |
+| 72 | 21273-87207 | Screw, adjusting | 1 | 03.1990 - 01.1995 |  |  |
+| 485 | 21723-87206 | Spring, idle adjust | 1 | 03.1990 - 01.1995 |  |  |
+| 368 | 21344-87202 | Valve, solenoid | 1 | 07.1991 - 01.1995 |  |  |
+| 313 | 21649-87502 | Gasket | 1 | 03.1990 - 01.1995 |  | AISAN |
+| 387 | 21273-87203 | Screw | 1 | 03.1990 - 01.1995 |  |  |
+| 484 | 21723-87204 | Spring, idle adjust | 1 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21724-87503 |
+| 244 | 21852-87204 | Nut, throttle lever set | 2 | 03.1990 - 01.1995 |  | AISAN |
+| 498 | 21881-87202 | Washer, lock | 2 | 03.1990 - 01.1995 |  | AISAN |
+| 515 | 90043-39036 | Plug | 1 | 03.1990 - 01.1995 |  | OD 11.8, ID 5.8 L 24 |
+| 476 | 21723-87205 | Spring, idle adjust | 2 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21723-87102 |
+| 276 | 90044-67154 | Clip | 1 | 03.1990 - 01.1995 |  | ID 11; Superseded by 96135-41100 |
+| 385 | 21821-87703 | Screw | 5 | 03.1990 - 01.1995 |  | AISAN; Superseded by 21814-87205 |
+| 419 | 21641-87102 | Gasket | 1 | 09.1992 - 01.1995 |  | AISAN |
+| 419 | 21641-87204 | Gasket | 1 | 05.1991 - 01.1995 |  | AISAN; Superseded by 21641-87102 |
+| 412 | 21347-87214 | Valve, solenoid no.2 | 1 | 05.1991 - 09.1992 |  | Superseded by 21347-87224 |
+| 412 | 21347-87224 | Valve, solenoid no.2 | 1 | 09.1992 - 01.1995 |  |  |
+| 494 | 21821-87215 | Screw, w/washer | 3 | 05.1991 - 01.1995 |  | AISAN |
+| 386 | 22227-87501 | Screw | 2 | 03.1990 - 01.1995 |  | AISAN |
+| 190 | 21679-87207 | Positioner | 1 | 03.1990 - 01.1995 |  |  |
+| 162 | 21609-87202 | Diaphragm sub-assy | 1 | 06.1991 - 01.1995 |  |  |
+| 357 | 21781-87202 | Plug, main passage | 1 | 03.1990 - 01.1995 |  | AISAN |
+| 167 | 21617-87202 | Gasket, main passage plug | 1 | 03.1990 - 01.1995 |  | AISAN |
+| 58 | 21251-87215 | Jet, 1st main | 1 | 07.1991 - 01.1995 |  | JET ID 0.92 |
+| 163 | 21611-87201 | Gasket, main jet | 1 | 03.1990 - 01.1995 |  | AISAN |
+| 490 | 21669-87201 | Diaphragm sub assy | 1 | 03.1990 - 01.1995 |  | Superseded by 21669-87204 |
+| 195 | 21722-87203 | Spring, pump damping | 1 | 03.1990 - 01.1995 |  | Superseded by 21722-87501 |
+| 388 | 21844-87204 | Screw | 1 | 07.1991 - 01.1995 |  |  |
+| 332 | 21821-87216 | Screw | 4 | 03.1990 - 01.1995 |  |  |
+| 289 | 21844-87201 | Screw set | 2 | 03.1990 - 01.1995 |  |  |
+| 26 | 21112-87235 | Horn, air | 1 | 05.1991 - 09.1992 |  | Superseded by 21112-87239 |
+| 26 | 21112-87239 | Horn, air | 1 | 09.1992 - 01.1995 |  |  |
+|  | 93319-15010 | Screw |  |  |  |  |
+|  | 21655-87202 |  |  | (9003- ) EFCL (2VALVE··NTBO) |  |  |
+|  | 94512-00600 | Washer, seal (for head cover set) | 2 | (9003- ) EFCL (2VALVE··NTBO) |  |  |
+
+<a id="fig-21-03-amayama-eur"></a>
+
+## Fig. 21-03 Carburetor (850 Five-Speed)
+
+Applies to `(9006-9408) ED#··EUR`.
+
+![113-2103-50](../../figures/parts/21/113-2103-50.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 20 of the 46 rows are absent from the Asia-market catalogue's Fig. 21-03 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 36 | 21593-87202 | Insulator | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 385 | 21821-87209 | Screw | 2 | 06.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 366 | 21885-87203 | Washer | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 402 | 21795-87202 | Ring, e stop | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 171 | 21622-87204 | Gasket, air horn | 1 | 06.1990 - 08.1994 |  |  |
+| 390 | 21576-87201 | Clip | 1 | 06.1990 - 01.1995 |  |  |
+| 458 | 21842-87210 | Screw | 6 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 265 | 21272-87202 | Screw, 1st idle adjusting | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 244 | 21852-87203 | Nut, throttle lever set | 1 | 06.1990 - 08.1994 |  |  |
+| 253 | 21881-87201 | Washer, lock (for throttle shaft) | 1 | 06.1990 - 08.1994 |  |  |
+| 98 | 21506-87212 | Clamp, choke wire | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 391 | 21576-87202 | Clip | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 269 | 21273-87207 | Screw, adjusting | 1 | 06.1990 - 08.1994 |  |  |
+| 196 | 21723-87203 | Spring, idle adjusting | 3 | 06.1990 - 08.1994 |  |  |
+| 69 | 21273-87202 | Screw, throttle adjusting | 1 | 06.1990 - 08.1994 |  |  |
+| 470 | 21667-87211 | Solenoid | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 398 | 21842-87208 | Screw | 3 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 190 | 21679-87213 | Positioner | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 47 | 21209-87213 | Float sub-assy | 1 | 06.1990 - 08.1994 |  |  |
+| 471 | 21795-87201 | Ring, e stop | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 386 | 26223-87202 | Screw | 4 | 06.1990 - 08.1994 |  |  |
+| 469 | 21332-87201 | Washer | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 216 | 90045-23024 | Ring, e stop | 2 | 06.1990 - 08.1994 |  |  |
+| 180 | 21638-87201 | Gasket, diaphragm housing, no.1 | 1 | 06.1990 - 08.1994 |  |  |
+| 195 | 21722-87204 | Spring, pump damping | 1 | 06.1990 - 08.1994 |  |  |
+| 192 | 21669-87202 | Diaphragm | 1 | 06.1990 - 08.1994 |  |  |
+| 285 | 21842-87203 | Screw | 1 | 06.1990 - 08.1994 |  |  |
+| 326 | 21574-87201 | Stopper | 1 | 06.1990 - 08.1994 |  |  |
+| 191 | 21681-87202 | Shim (for secondary valve) | 1 | 06.1990 - 08.1994 |  | T 0.30 |
+| 45 | 21294-87205 | Strainer sub-assy | 1 | 06.1990 - 08.1994 |  |  |
+| 403 | 21765-87202 | Pin | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 355 | 21864-87207 | Spring | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 81 | 21313-87202 | Ball, steel | 1 | 06.1990 - 08.1994 |  |  |
+| 78 | 21301-87212 | Valve sub-assy, needle | 1 | 06.1990 - 08.1994 |  |  |
+| 209 | 21763-87205 | Pin, float lever | 1 | 06.1990 - 08.1994 |  |  |
+| 368 | 21344-87202 | Valve, solenoid | 1 | 03.1990 - 01.1995 |  |  |
+| 368 | 21347-87216 | Valve, solenoid | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 129 | 21483-87201 | Connector, no.1 | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 68 | 21271-87214 | Screw, idle adjusting | 1 | 06.1990 - 08.1994 |  |  |
+| 313 | 21641-87201 | Gasket | 1 | 06.1990 - 08.1994 |  |  |
+| 367 | 21885-87202 | Washer | 1 | 06.1990 - 08.1994 |  |  |
+| 278 | 21821-87204 | Screw, no.2 (for air horn) | 2 | 06.1990 - 08.1994 |  |  |
+| 277 | 21821-87203 | Screw, no.1 (for air horn) | 4 | 06.1990 - 08.1994 |  |  |
+| 347 | 21576-87203 | Clamp | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 412 | 21667-87210 | Valve, solenoid no.2 | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 58 | 21252-87211 | Jet, 1st main | 1 | 06.1990 - 08.1994 |  | JET ID 0.95; Not in the Asia-market figure |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [21-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2101), [21-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2102), [21-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2103).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [21-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2101), [21-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2102), [21-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2103).

@@ -8,164 +8,250 @@ description: "Figures 87-01 Mirror, 87-12 Front Heater Assy, 87-15 Heater Contro
 
 <a id="fig-87-01-amayama-gen"></a>
 
-## Fig. 87-01 Mirror
+## Fig. 87-01 Mirror (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-8701-01](../../figures/parts/87/113-8701-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 68 | 87810-87223 | Mirror assy, inner rear view, w/room lamp | 1 | 660 | 06.1991 - 01.1995 |  | Superseded by 87810-87232 |
-| 68 | 87810-87223 | Mirror assy, inner rear view, w/room lamp | 1 | 850 | 03.1990 - 01.1995 |  | Superseded by 87810-87232 |
-| 53 | 87910-87249-010 | Mirror assy, outer rear view, rh | 1 | 660 | 03.1990 - 08.1992 |  | BLACK M (6A5) STD MIRROR |
-| 53 | 87910-87249-020 | Mirror assy, outer rear view, rh | 1 | 660 | 03.1990 - 08.1992 |  | RED (R14) STD MIRROR |
-| 53 | 87910-87249-040 | Mirror assy, outer rear view, rh | 1 | 660 | 03.1990 - 08.1992 |  | NAVY BLUE (B17) STD MIRROR |
-| 53 | 87910-87249-070 | Mirror assy, outer rear view, rh | 1 | 660 | 03.1990 - 10.1991 |  | GREEN (G10) STD MIRROR |
-| 53 | 87910-87249-080 | Mirror assy, outer rear view, rh | 1 | 660 | 03.1990 - 08.1992 |  | WHITE (W09) STD MIRROR |
-| 53 | 87910-87249-130 | Mirror assy, outer rear view, rh | 1 | 660 | 10.1991 - 08.1992 |  | SILVER M (S12) STD MIRROR |
-| 53 | 87910-87253-020 | Mirror assy, outer rear view, rh | 1 | 660 | 08.1992 - 01.1995 |  | RED (R14) |
-| 53 | 87910-87253-030 | Mirror assy, outer rear view, rh | 1 | 660 | 08.1992 - 01.1995 |  | SILVER M (S12) |
-| 53 | 87910-87253-070 | Mirror assy, outer rear view, rh | 1 | 660 | 08.1992 - 01.1995 |  | GREEN M (G14) |
-| 53 | 87910-87253-080 | Mirror assy, outer rear view, rh | 1 | 660 | 08.1992 - 01.1995 |  | WHITE (W09) TALBOT MIRROR |
-| 53 | 87910-87253-140 | Mirror assy, outer rear view, rh | 1 | 660 | 08.1992 - 01.1995 |  | BLUE M (B23) |
-| 53 | 87910-87256-010 | Mirror assy, outer rear view, rh | 1 | 660 | 08.1992 - 08.1994 |  | BLACK M (6A5) & BLACK TALBOT MIRROR |
-| 62 | 87940-87250-010 | Mirror assy, outer rear view, lh | 1 | 660 | 03.1990 - 08.1992 |  | BLACK M (6A5) STD MIRROR |
-| 62 | 87940-87250-020 | Mirror assy, outer rear view, lh | 1 | 660 | 03.1990 - 08.1992 |  | RED (R14) STD MIRROR |
-| 62 | 87940-87250-040 | Mirror assy, outer rear view, lh | 1 | 660 | 03.1990 - 08.1992 |  | NAVY BLUE (B17) STD MIRROR |
-| 62 | 87940-87250-070 | Mirror assy, outer rear view, lh | 1 | 660 | 03.1990 - 10.1991 |  | GREEN (G10) STD MIRROR |
-| 62 | 87940-87250-080 | Mirror assy, outer rear view, lh | 1 | 660 | 03.1990 - 08.1992 |  | WHITE (W09) STD MIRROR |
-| 62 | 87940-87250-130 | Mirror assy, outer rear view, lh | 1 | 660 | 10.1991 - 08.1992 |  | SILVER M (S12) STD MIRROR |
-| 62 | 87940-87254-020 | Mirror assy, outer rear view, lh | 1 | 660 | 08.1992 - 01.1995 |  | RED (R14) TALBOT MIRROR |
-| 62 | 87940-87254-030 | Mirror assy, outer rear view, lh | 1 | 660 | 08.1992 - 01.1995 |  | SILVER M(S12),TALBOT MIRROR; Superseded by 87940-87247-130 |
-| 62 | 87940-87254-070 | Mirror assy, outer rear view, lh | 1 | 660 | 08.1992 - 01.1995 |  | GREEN MICA(G14),TALBOT MIRROR |
-| 62 | 87940-87254-080 | Mirror assy, outer rear view, lh | 1 | 660 | 08.1992 - 01.1995 |  | WHITE (W09) TALBOT MIRROR |
-| 62 | 87940-87254-140 | Mirror assy, outer rear view, lh | 1 | 660 | 08.1992 - 01.1995 |  | BLUE MICA(B23),TALBOT MIRROR |
-| 62 | 87940-87257-010 | Mirror assy, outer rear view, lh | 1 | 660 | 08.1992 - 08.1994 |  | BLACK M (6A5) & BLACK TALBOT MIRROR; Superseded by 87940-87247-010 |
-| 56 | 87911-87204 | Gasket, outer rear view mirror, rh | 1 | 660 | 04.1991 - 08.1992 |  |  |
-| 56 | 87911-87204 | Gasket, outer rear view mirror, rh | 1 | 850 | 03.1990 - 08.1992 |  |  |
-| 56 | 87911-87204 | Gasket, outer rear view mirror, rh | 2 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 65 | 87941-87204 | Gasket, outer rear view mirror, lh | 1 | 660 | 05.1991 - 08.1992 |  |  |
-| 65 | 87941-87204 | Gasket, outer rear view mirror, lh | 1 | 850 | 03.1990 - 08.1992 |  |  |
-| 65 | 87941-87204 | Gasket, outer rear view mirror, lh | 2 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 23 | 87828-87205 | Absorber, inner rear view mirror | 1 | 660 850 | 03.1990 - 01.1995 |  | L 27; Superseded by 87828-87507 |
-| 23 | 87828-87206 | Absorber, inner rear view mirror | 1 | 660 850 | 09.1993 - 08.1994 |  | L 24; Superseded by 87828-87507 |
-| 23 | 87828-87208 | Absorber, inner rear view mirror | 1 | 660 850 | 06.1990 - 08.1994 |  | L 29; Superseded by 87828-87507 |
-| 15 | 90049-51007 | Bulb (for room lamp) | 1 | 660 850 | 03.1990 - 01.1995 |  | 12V 5W |
-| 13 | 87834-87201 | Cover, room lamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 53 | 87910-87247 | Mirror assy, outer rear view, rh | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 62 | 87940-87248 | Mirror assy, outer rear view, lh | 1 | 850 | 06.1990 - 08.1994 |  | MATERIAL |
-|  | 90041-68076 |  | 1 | 660 850 |  |  |  |
-|  | 90041-52023 |  | 2 | 660 850 |  |  |  |
-|  | 90041-79104 | Nut, front door handle | 3 | 660 850 |  |  |  |
-|  | 91665-60830 | Bolt, M8 x 30, 6T | 1 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 68 | 87810-87223 | Mirror assy, inner rear view, w/room lamp | 1 | 06.1991 - 01.1995 |  | Superseded by 87810-87232 |
+| 53 | 87910-87249-010 | Mirror assy, outer rear view, rh | 1 | 03.1990 - 08.1992 |  | BLACK M (6A5) STD MIRROR |
+| 53 | 87910-87249-020 | Mirror assy, outer rear view, rh | 1 | 03.1990 - 08.1992 |  | RED (R14) STD MIRROR |
+| 53 | 87910-87249-040 | Mirror assy, outer rear view, rh | 1 | 03.1990 - 08.1992 |  | NAVY BLUE (B17) STD MIRROR |
+| 53 | 87910-87249-070 | Mirror assy, outer rear view, rh | 1 | 03.1990 - 10.1991 |  | GREEN (G10) STD MIRROR |
+| 53 | 87910-87249-080 | Mirror assy, outer rear view, rh | 1 | 03.1990 - 08.1992 |  | WHITE (W09) STD MIRROR |
+| 53 | 87910-87249-130 | Mirror assy, outer rear view, rh | 1 | 10.1991 - 08.1992 |  | SILVER M (S12) STD MIRROR |
+| 53 | 87910-87253-020 | Mirror assy, outer rear view, rh | 1 | 08.1992 - 01.1995 |  | RED (R14) |
+| 53 | 87910-87253-030 | Mirror assy, outer rear view, rh | 1 | 08.1992 - 01.1995 |  | SILVER M (S12) |
+| 53 | 87910-87253-070 | Mirror assy, outer rear view, rh | 1 | 08.1992 - 01.1995 |  | GREEN M (G14) |
+| 53 | 87910-87253-080 | Mirror assy, outer rear view, rh | 1 | 08.1992 - 01.1995 |  | WHITE (W09) TALBOT MIRROR |
+| 53 | 87910-87253-140 | Mirror assy, outer rear view, rh | 1 | 08.1992 - 01.1995 |  | BLUE M (B23) |
+| 53 | 87910-87256-010 | Mirror assy, outer rear view, rh | 1 | 08.1992 - 08.1994 |  | BLACK M (6A5) & BLACK TALBOT MIRROR |
+| 62 | 87940-87250-010 | Mirror assy, outer rear view, lh | 1 | 03.1990 - 08.1992 |  | BLACK M (6A5) STD MIRROR |
+| 62 | 87940-87250-020 | Mirror assy, outer rear view, lh | 1 | 03.1990 - 08.1992 |  | RED (R14) STD MIRROR |
+| 62 | 87940-87250-040 | Mirror assy, outer rear view, lh | 1 | 03.1990 - 08.1992 |  | NAVY BLUE (B17) STD MIRROR |
+| 62 | 87940-87250-070 | Mirror assy, outer rear view, lh | 1 | 03.1990 - 10.1991 |  | GREEN (G10) STD MIRROR |
+| 62 | 87940-87250-080 | Mirror assy, outer rear view, lh | 1 | 03.1990 - 08.1992 |  | WHITE (W09) STD MIRROR |
+| 62 | 87940-87250-130 | Mirror assy, outer rear view, lh | 1 | 10.1991 - 08.1992 |  | SILVER M (S12) STD MIRROR |
+| 62 | 87940-87254-020 | Mirror assy, outer rear view, lh | 1 | 08.1992 - 01.1995 |  | RED (R14) TALBOT MIRROR |
+| 62 | 87940-87254-030 | Mirror assy, outer rear view, lh | 1 | 08.1992 - 01.1995 |  | SILVER M(S12),TALBOT MIRROR; Superseded by 87940-87247-130 |
+| 62 | 87940-87254-070 | Mirror assy, outer rear view, lh | 1 | 08.1992 - 01.1995 |  | GREEN MICA(G14),TALBOT MIRROR |
+| 62 | 87940-87254-080 | Mirror assy, outer rear view, lh | 1 | 08.1992 - 01.1995 |  | WHITE (W09) TALBOT MIRROR |
+| 62 | 87940-87254-140 | Mirror assy, outer rear view, lh | 1 | 08.1992 - 01.1995 |  | BLUE MICA(B23),TALBOT MIRROR |
+| 62 | 87940-87257-010 | Mirror assy, outer rear view, lh | 1 | 08.1992 - 08.1994 |  | BLACK M (6A5) & BLACK TALBOT MIRROR; Superseded by 87940-87247-010 |
+| 56 | 87911-87204 | Gasket, outer rear view mirror, rh | 1 | 04.1991 - 08.1992 |  |  |
+| 56 | 87911-87204 | Gasket, outer rear view mirror, rh | 2 | 08.1992 - 01.1995 |  |  |
+| 65 | 87941-87204 | Gasket, outer rear view mirror, lh | 1 | 05.1991 - 08.1992 |  |  |
+| 65 | 87941-87204 | Gasket, outer rear view mirror, lh | 2 | 08.1992 - 01.1995 |  |  |
+| 23 | 87828-87205 | Absorber, inner rear view mirror | 1 | 03.1990 - 01.1995 |  | L 27; Superseded by 87828-87507 |
+| 23 | 87828-87206 | Absorber, inner rear view mirror | 1 | 09.1993 - 08.1994 |  | L 24; Superseded by 87828-87507 |
+| 23 | 87828-87208 | Absorber, inner rear view mirror | 1 | 06.1990 - 08.1994 |  | L 29; Superseded by 87828-87507 |
+| 15 | 90049-51007 | Bulb (for room lamp) | 1 | 03.1990 - 01.1995 |  | 12V 5W |
+| 13 | 87834-87201 | Cover, room lamp | 1 | 03.1990 - 01.1995 |  |  |
+|  | 90041-68076 |  | 1 |  |  |  |
+|  | 90041-52023 |  | 2 |  |  |  |
+|  | 90041-79104 | Nut, front door handle | 3 |  |  |  |
+|  | 91665-60830 | Bolt, M8 x 30, 6T | 1 |  |  |  |
+
+<a id="fig-87-01-amayama-eur"></a>
+
+## Fig. 87-01 Mirror (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8701-01](../../figures/parts/87/113-8701-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 15 rows are absent from the Asia-market catalogue's Fig. 87-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 68 | 87810-87225 | Mirror assy, inner rear view, w/room lamp | 1 | 08.1990 - 08.1992 |  | Not in the Asia-market figure; Superseded by 87810-87236 |
+| 68 | 87810-87233 | Mirror assy, inner rear view, w/room lamp | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure; Superseded by 87810-87236 |
+| 53 | 87910-87247 | Mirror assy, outer rear view, rh | 1 | 08.1992 - 08.1994 |  |  |
+| 62 | 87940-87248 | Mirror assy, outer rear view, lh | 1 | 08.1992 - 08.1994 |  | MATERIAL |
+| 56 | 87911-87204 | Gasket, outer rear view mirror, rh | 2 | 08.1992 - 01.1995 |  |  |
+| 65 | 87941-87204 | Gasket, outer rear view mirror, lh | 2 | 08.1992 - 01.1995 |  |  |
+| 23 | 87828-87205 | Absorber, inner rear view mirror | 1 | 03.1990 - 01.1995 |  | L 27; Superseded by 87828-87507 |
+| 23 | 87828-87206 | Absorber, inner rear view mirror | 1 | 09.1993 - 08.1994 |  | L 24; Superseded by 87828-87507 |
+| 23 | 87828-87208 | Absorber, inner rear view mirror | 1 | 06.1990 - 08.1994 |  | L 29; Superseded by 87828-87507 |
+| 15 | 90049-51007 | Bulb (for room lamp) | 1 | 03.1990 - 01.1995 |  | 12V 5W |
+| 13 | 87834-87201 | Cover, room lamp | 1 | 03.1990 - 01.1995 |  |  |
+|  | 90041-68076 |  | 1 |  |  |  |
+|  | 90041-52023 |  | 2 |  |  |  |
+|  | 90041-79104 | Nut, front door handle | 3 |  |  |  |
+|  | 91665-60830 | Bolt, M8 x 30, 6T | 1 |  |  |  |
 
 <a id="fig-87-12-amayama-gen"></a>
 
-## Fig. 87-12 Front Heater Assy
+## Fig. 87-12 Front Heater Assy (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-8712-10](../../figures/parts/87/113-8712-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 91 | 87193-87701 | Screw, tapping w/washer | 2 | 660 | 08.1992 - 01.1995 |  |  |
-| 91 | 87193-87701 | Screw, tapping w/washer | 2 | 850 | 08.1992 - 08.1994 |  |  |
-| 92 | 88466-87202 | Screw, tapping | 8 | 660 850 | 08.1992 - 01.1995 |  | Superseded by 90099-00968 |
-| 29 | 87116-87501 | Spring, heater case fastening | 6 | 660 | 03.1990 - 01.1995 |  | DENSO |
-| 29 | 87116-87501 | Spring, heater case fastening | 6 | 850 | 08.1992 - 01.1995 |  | DENSO |
-| 17 | 87105-87505 | Fan sub-assy, heater blower | 1 | 660 | 03.1990 - 01.1995 |  | DENSO |
-| 18 | 90042-01567 | Washer, plate | 1 | 660 | 03.1990 - 01.1995 |  | DENSO |
-| 18 | 90042-01567 | Washer, plate | 1 | 850 | 08.1992 - 01.1995 |  | DENSO |
-| 20 | 87107-87208 | Unit sub-assy, radiator heater | 1 | 660 | 03.1990 - 01.1995 |  | DENSO |
-| 20 | 87107-87208 | Unit sub-assy, radiator heater | 1 | 850 | 06.1990 - 08.1994 |  | DENSO |
-| 14 | 87104-87204 | Motor sub-assy, heater blower | 1 | 660 | 03.1990 - 01.1995 |  | DENSO; Superseded by 87104-87512 |
-| 53 | 88635-87206 | Resistor, heater blower | 1 | 660 850 | 03.1990 - 08.1992 |  | DENSO; Superseded by 88635-87207 |
-| 53 | 88635-87209 | Resistor, heater blower | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 72 | 87317-87202 | Damper sub-assy | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 72 | 87317-87202 | Damper sub-assy | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 89 | 87126-12040 | Lock, clamp | 1 | 660 | 08.1992 - 01.1995 |  | Superseded by 87126-87501 |
-| 89 | 87126-12040 | Lock, clamp | 1 | 850 | 08.1992 - 08.1994 |  | Superseded by 87126-87501 |
-| 23 | 87110-87229 | Heater assy, front | 1 | 660 | 03.1990 - 08.1992 |  | DENSO; Superseded by 87110-87230 |
-| 23 | 87110-87229 | Heater assy, front | 1 | 850 | 06.1990 - 08.1992 |  | DENSO; Superseded by 87110-87230 |
-| 23 | 87110-87230 | Heater assy, front | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 23 | 87110-87230 | Heater assy, front | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 53 | 88635-87207 | Resistor, heater blower | 1 | 850 | 01.1991 - 08.1994 |  | DENSO |
-| 78 | 88910-87210 | Ventilator assy, booshed | 1 | 850 | 06.1990 - 08.1992 |  | DENSO; Superseded by 88910-87212 |
-| 78 | 88910-87212 | Ventilator assy, booshed | 1 | 850 | 08.1992 - 08.1994 |  |  |
-|  | 90041-19184 |  | 2 | 660 850 |  |  |  |
-|  | 90041-79138 |  | 1 | 660 850 |  |  |  |
-|  | 93315-36020 |  | 1 | 660 850 |  |  |  |
-|  | 90041-59296 |  | 3 | 660 850 |  |  |  |
-|  | 90041-79141 | Nut | 1 | 660 850 |  |  |  |
-| *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 2 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 91 | 87193-87701 | Screw, tapping w/washer | 2 | 08.1992 - 01.1995 |  |  |
+| 92 | 88466-87202 | Screw, tapping | 8 | 08.1992 - 01.1995 |  | Superseded by 90099-00968 |
+| 29 | 87116-87501 | Spring, heater case fastening | 6 | 03.1990 - 01.1995 |  | DENSO |
+| 17 | 87105-87505 | Fan sub-assy, heater blower | 1 | 03.1990 - 01.1995 |  | DENSO |
+| 18 | 90042-01567 | Washer, plate | 1 | 03.1990 - 01.1995 |  | DENSO |
+| 20 | 87107-87208 | Unit sub-assy, radiator heater | 1 | 03.1990 - 01.1995 |  | DENSO |
+| 14 | 87104-87204 | Motor sub-assy, heater blower | 1 | 03.1990 - 01.1995 |  | DENSO; Superseded by 87104-87512 |
+| 53 | 88635-87206 | Resistor, heater blower | 1 | 03.1990 - 08.1992 |  | DENSO; Superseded by 88635-87207 |
+| 53 | 88635-87209 | Resistor, heater blower | 1 | 08.1992 - 01.1995 |  |  |
+| 72 | 87317-87202 | Damper sub-assy | 1 | 03.1990 - 01.1995 |  |  |
+| 89 | 87126-12040 | Lock, clamp | 1 | 08.1992 - 01.1995 |  | Superseded by 87126-87501 |
+| 23 | 87110-87229 | Heater assy, front | 1 | 03.1990 - 08.1992 |  | DENSO; Superseded by 87110-87230 |
+| 23 | 87110-87230 | Heater assy, front | 1 | 08.1992 - 01.1995 |  |  |
+|  | 90041-19184 |  | 2 |  |  |  |
+|  | 90041-79138 |  | 1 |  |  |  |
+|  | 93315-36020 |  | 1 |  |  |  |
+|  | 90041-59296 |  | 3 |  |  |  |
+|  | 90041-79141 | Nut | 1 |  |  |  |
+| *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 2 |  |  |  |
+
+<a id="fig-87-12-amayama-eur"></a>
+
+## Fig. 87-12 Front Heater Assy (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8712-10](../../figures/parts/87/113-8712-10.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 91 | 87193-87701 | Screw, tapping w/washer | 2 | 08.1992 - 01.1995 |  |  |
+| 92 | 88466-87202 | Screw, tapping | 8 | 08.1992 - 01.1995 |  | Superseded by 90099-00968 |
+| 29 | 87116-87501 | Spring, heater case fastening | 6 | 08.1992 - 01.1995 |  | DENSO |
+| 17 | 87105-87505 | Fan sub-assy, heater blower | 1 | 08.1992 - 01.1995 |  | DENSO |
+| 18 | 90042-01567 | Washer, plate | 1 | 08.1992 - 01.1995 |  | DENSO |
+| 20 | 87107-87208 | Unit sub-assy, radiator heater | 1 | 08.1992 - 01.1995 |  | DENSO |
+| 14 | 87104-87204 | Motor sub-assy, heater blower | 1 | 08.1992 - 01.1995 |  | DENSO; Superseded by 87104-87512 |
+| 53 | 88635-87209 | Resistor, heater blower | 1 | 08.1992 - 01.1995 |  |  |
+| 72 | 87317-87202 | Damper sub-assy | 1 | 08.1992 - 01.1995 |  |  |
+| 89 | 87126-12040 | Lock, clamp | 1 | 08.1992 - 01.1995 |  | Superseded by 87126-87501 |
+| 23 | 87110-87230 | Heater assy, front | 1 | 08.1992 - 01.1995 |  |  |
+|  | 90041-19184 |  | 2 |  |  |  |
+|  | 90041-79138 |  | 1 |  |  |  |
+|  | 93315-36020 |  | 1 |  |  |  |
+|  | 90041-59296 |  | 3 |  |  |  |
+|  | 90041-79141 | Nut | 1 |  |  |  |
+| *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 2 |  |  |  |
 
 <a id="fig-87-15-amayama-gen"></a>
 
-## Fig. 87-15 Heater Control & Air Duct
+## Fig. 87-15 Heater Control & Air Duct (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-8715-01](../../figures/parts/87/113-8715-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 74 | 87232-87212 | Hose, heater defroster, lh | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 74 | 87232-87212 | Hose, heater defroster, lh | 1 | 850 | 03.1990 - 08.1994 |  |  |
-| 16 | 90044-68083 | Clip | 2 | 660 | 01.1993 - 01.1995 |  |  |
-| 16 | 90044-68083 | Clip | 2 | 850 | 06.1990 - 08.1994 |  |  |
-| 56 | 87210-87206 | Case sub-assy, air dumper | 1 | 660 | 08.1991 - 01.1995 |  |  |
-| 56 | 87210-87206 | Case sub-assy, air dumper | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 14 | 55907-87207 | Cable sub-assy, temp damper control | 1 | 660 | 03.1990 - 01.1995 |  | COOL-WARM(GREEN) |
-| 14 | 55907-87207 | Cable sub-assy, temp damper control | 1 | 850 | 06.1990 - 08.1994 |  | COOL-WARM(GREEN) |
-| 17 | 55908-87208 | Cable sub-assy, air inlet damper control | 1 | 660 | 08.1991 - 01.1995 |  | FRESH-RECYCLE(BLACK) |
-| 17 | 55908-87208 | Cable sub-assy, air inlet damper control | 1 | 850 | 03.1990 - 01.1995 |  | FRESH-RECYCLE(BLACK) |
-| 17 | 55908-87210 | Cable sub-assy, air inlet damper control | 1 | 660 | 08.1992 - 01.1995 |  | FRESH-RECYCLE(GRAY) |
-| 26 | 55910-87242 | Control assy, heater w/cable | 1 | 660 | 08.1991 - 08.1992 |  | Superseded by 55910-87257 |
-| 26 | 55910-87242 | Control assy, heater w/cable | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 55910-87257 |
-| 26 | 55910-87256 | Control assy, heater w/cable | 1 | 660 | 08.1992 - 08.1994 |  |  |
-| 26 | 55910-87257 | Control assy, heater w/cable | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 26 | 55910-87257 | Control assy, heater w/cable | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 32 | 55925-87202 | Knob, heater control | 4 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 32 | 55937-87205 | Knob, heater control | 4 | 660 850 | 03.1990 - 08.1992 |  |  |
-| 71 | 87231-87212 | Hose, heater defroster, rh | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 71 | 87231-87212 | Hose, heater defroster, rh | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 11 | 55906-87210 | Cable sub-assy, defroster damper control | 1 | 660 | 03.1990 - 01.1995 |  | FACE-DEFR0STER(BROWN) |
-| 11 | 55906-87210 | Cable sub-assy, defroster damper control | 1 | 850 | 06.1990 - 08.1994 |  | FACE-DEFR0STER(BROWN) |
-|  | 91666-40635 | Bolt, M6 x 35, 4T |  | 660 850 |  |  |  |
-| 26 | 55910-87245 | Control assy, heater w/cable | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 55910-87255 |
-| 26 | 55910-87255 | Control assy, heater w/cable | 1 | 850 | 08.1992 - 08.1994 |  |  |
-|  | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 | 660 850 |  |  |  |
-|  | 90041-79059 |  | 1 | 660 850 |  |  | (AUS=W/EPS) |
-|  | 91666-40620 | Bolt, M6 x 20, 4T | 2 | 660 850 |  |  | RHD |
-| *A | 93567-15016 | Bolt | 3 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 74 | 87232-87212 | Hose, heater defroster, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 16 | 90044-68083 | Clip | 2 | 01.1993 - 01.1995 |  |  |
+| 56 | 87210-87206 | Case sub-assy, air dumper | 1 | 08.1991 - 01.1995 |  |  |
+| 14 | 55907-87207 | Cable sub-assy, temp damper control | 1 | 03.1990 - 01.1995 |  | COOL-WARM(GREEN) |
+| 17 | 55908-87208 | Cable sub-assy, air inlet damper control | 1 | 08.1991 - 01.1995 |  | FRESH-RECYCLE(BLACK) |
+| 17 | 55908-87210 | Cable sub-assy, air inlet damper control | 1 | 08.1992 - 01.1995 |  | FRESH-RECYCLE(GRAY) |
+| 26 | 55910-87242 | Control assy, heater w/cable | 1 | 08.1991 - 08.1992 |  | Superseded by 55910-87257 |
+| 26 | 55910-87256 | Control assy, heater w/cable | 1 | 08.1992 - 08.1994 |  |  |
+| 26 | 55910-87257 | Control assy, heater w/cable | 1 | 08.1992 - 01.1995 |  |  |
+| 32 | 55925-87202 | Knob, heater control | 4 | 08.1992 - 01.1995 |  |  |
+| 32 | 55937-87205 | Knob, heater control | 4 | 03.1990 - 08.1992 |  |  |
+| 71 | 87231-87212 | Hose, heater defroster, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 55906-87210 | Cable sub-assy, defroster damper control | 1 | 03.1990 - 01.1995 |  | FACE-DEFR0STER(BROWN) |
+|  | 91666-40635 | Bolt, M6 x 35, 4T |  |  |  |  |
+|  | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 |  |  |  |
+|  | 90041-79059 |  | 1 |  |  | (AUS=W/EPS) |
+|  | 91666-40620 | Bolt, M6 x 20, 4T | 2 |  |  | RHD |
+| *A | 93567-15016 | Bolt | 3 |  |  |  |
+
+<a id="fig-87-15-amayama-eur"></a>
+
+## Fig. 87-15 Heater Control & Air Duct (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8715-01](../../figures/parts/87/113-8715-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 74 | 87232-87212 | Hose, heater defroster, lh | 1 | 03.1990 - 01.1995 |  |  |
+| 16 | 90044-68083 | Clip | 2 | 03.1990 - 01.1995 |  |  |
+| 56 | 87210-87206 | Case sub-assy, air dumper | 1 | 08.1991 - 01.1995 |  |  |
+| 14 | 55907-87207 | Cable sub-assy, temp damper control | 1 | 03.1990 - 01.1995 |  | COOL-WARM(GREEN) |
+| 17 | 55908-87208 | Cable sub-assy, air inlet damper control | 1 | 08.1991 - 01.1995 |  | FRESH-RECYCLE(BLACK) |
+| 26 | 55910-87257 | Control assy, heater w/cable | 1 | 08.1992 - 01.1995 |  |  |
+| 32 | 55925-87202 | Knob, heater control | 4 | 08.1992 - 01.1995 |  |  |
+| 71 | 87231-87212 | Hose, heater defroster, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 55906-87210 | Cable sub-assy, defroster damper control | 1 | 03.1990 - 01.1995 |  | FACE-DEFR0STER(BROWN) |
+|  | 91666-40635 | Bolt, M6 x 35, 4T |  |  |  |  |
+|  | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 |  |  |  |
+|  | 90041-79059 |  | 1 |  |  | (AUS=W/EPS) |
+|  | 91666-40620 | Bolt, M6 x 20, 4T | 2 |  |  | RHD |
+| *A | 93567-15016 | Bolt | 3 |  |  |  |
 
 <a id="fig-87-16-amayama-gen"></a>
 
-## Fig. 87-16 Heater Water Piping
+## Fig. 87-16 Heater Water Piping (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-8716-01](../../figures/parts/87/113-8716-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 47 | 90044-67104 | Clip | 4 | 660 | 03.1990 - 10.1992 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
-| 47 | 90044-67104 | Clip | 4 | 850 | 06.1990 - 08.1994 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
-| 47 | 90044-67322 | Clamp, hose | 4 | 660 | 10.1992 - 01.1995 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
-| 55 | 90044-80340 | Grommet (for water hose) | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 55 | 90044-80340 | Grommet (for water hose) | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 17 | 87246-87215 | Hose, heater outlet water | 1 | 660 | 03.1990 - 08.1992 |  | Superseded by 87246-87219 |
-| 17 | 87246-87219 | Hose, heater outlet water | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 18 | 87245-87216 | Hose, heater inlet water | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 18 | 87245-87218 | Hose, heater inlet water | 1 | 660 | 03.1990 - 08.1992 |  | Superseded by 87245-87216 |
-| 54 | 90048-71133 | Plug, hole | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 17 | 87246-87218 | Hose, heater outlet water | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 87246-87222 |
-| 17 | 87246-87222 | Hose, heater outlet water | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 18 | 87245-87222 | Hose, heater inlet water | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 87245-87225 |
-| 18 | 87245-87225 | Hose, heater inlet water | 1 | 850 | 08.1992 - 08.1994 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 47 | 90044-67104 | Clip | 4 | 03.1990 - 10.1992 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
+| 47 | 90044-67322 | Clamp, hose | 4 | 10.1992 - 01.1995 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
+| 55 | 90044-80340 | Grommet (for water hose) | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 87246-87215 | Hose, heater outlet water | 1 | 03.1990 - 08.1992 |  | Superseded by 87246-87219 |
+| 17 | 87246-87219 | Hose, heater outlet water | 1 | 08.1992 - 01.1995 |  |  |
+| 18 | 87245-87216 | Hose, heater inlet water | 1 | 08.1992 - 01.1995 |  |  |
+| 18 | 87245-87218 | Hose, heater inlet water | 1 | 03.1990 - 08.1992 |  | Superseded by 87245-87216 |
+
+<a id="fig-87-16-amayama-eur"></a>
+
+## Fig. 87-16 Heater Water Piping (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8716-01](../../figures/parts/87/113-8716-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 47 | 90044-67104 | Clip | 4 | 03.1990 - 10.1992 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
+| 47 | 90044-67322 | Clamp, hose | 4 | 10.1992 - 01.1995 |  | ID 19.7 OD 22.1 S 12 T 1.2; Superseded by 90044-67244 |
+| 55 | 90044-80340 | Grommet (for water hose) | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 87246-87222 | Hose, heater outlet water | 1 | 08.1992 - 08.1994 |  |  |
+| 18 | 87245-87216 | Hose, heater inlet water | 1 | 08.1992 - 01.1995 |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [87-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8701), [87-12](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8712), [87-15](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8715), [87-16](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8716).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [87-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8701), [87-12](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8712), [87-15](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8715), [87-16](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8716).

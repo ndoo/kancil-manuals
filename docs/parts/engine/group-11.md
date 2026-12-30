@@ -8,192 +8,383 @@ description: "Figures 11-01 Partial Engine Assy, 11-02 Short Block Assy, 11-03 E
 
 <a id="fig-11-01-amayama-gen"></a>
 
-## Fig. 11-01 Partial Engine Assy
+## Fig. 11-01 Partial Engine Assy (660 Four-Speed)
 
 Applies to `(9003-9501) EF#,ED`.
 
 ![113-1101-01](../../figures/parts/11/113-1101-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 11 | 19000-87261 | Engine assy, partial | 1 | 660 | 03.1990 - 08.1992 |  |  |
-| 11 | 19000-87B25 | Engine assy, partial | 1 | 660 | 08.1992 - 01.1995 |  |  |
-| 11 | 19000-87269 | Engine assy, partial | 1 | 850 | 06.1990 - 08.1994 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 19000-87261 | Engine assy, partial | 1 | 03.1990 - 08.1992 |  |  |
+| 11 | 19000-87B25 | Engine assy, partial | 1 | 08.1992 - 01.1995 |  |  |
+
+<a id="fig-11-01-amayama-eur"></a>
+
+## Fig. 11-01 Partial Engine Assy (850 Five-Speed)
+
+Applies to `(9003-9501) EF#,ED`.
+
+![113-1101-01](../../figures/parts/11/113-1101-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 11-01, so every row may be European specification.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 19000-87270 | Engine assy, partial | 1 | 08.1990 - 08.1994 |  |  |
 
 <a id="fig-11-02-amayama-gen"></a>
 
-## Fig. 11-02 Short Block Assy
+## Fig. 11-02 Short Block Assy (660 Four-Speed)
 
 Applies to `(9003-9501) EF ED`.
 
 ![113-1102-01](../../figures/parts/11/113-1102-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 11 | 11400-87238 | Block assy, short | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 11 | 11400-87225 | Block assy, short | 1 | 850 | 06.1990 - 08.1994 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 11400-87238 | Block assy, short | 1 | 03.1990 - 01.1995 |  |  |
+
+<a id="fig-11-02-amayama-eur"></a>
+
+## Fig. 11-02 Short Block Assy (850 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1102-01](../../figures/parts/11/113-1102-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 11400-87225 | Block assy, short | 1 | 06.1990 - 08.1994 |  |  |
 
 <a id="fig-11-03-amayama-gen"></a>
 
-## Fig. 11-03 Engine Overhaul Gasket Kit
+## Fig. 11-03 Engine Overhaul Gasket Kit (660 Four-Speed)
 
 Applies to `(9003-9501) EF··NTBO ED`.
 
 ![113-1103-10](../../figures/parts/11/113-1103-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 11 | 04111-87246 | Gasket kit, engine overhaul | 1 | 660 | 09.1991 - 08.1992 |  |  |
-| 11 | 04111-87259 | Gasket kit, engine overhaul | 1 | 660 | 08.1992 - 01.1993 |  | Superseded by 04111-87264 |
-| 11 | 04111-87264 | Gasket kit, engine overhaul | 1 | 660 | 01.1993 - 01.1995 |  |  |
-| 14 | 04112-87210 | Gasket kit, engine valve grind | 1 | 660 | 07.1991 - 08.1992 |  |  |
-| 14 | 04112-87219 | Gasket kit, engine valve grind | 1 | 660 | 08.1992 - 01.1993 |  | Superseded by 04112-87224 |
-| 14 | 04112-87224 | Gasket kit, engine valve grind | 1 | 660 | 01.1993 - 01.1995 |  |  |
-| 11 | 04111-87226 | Gasket kit, engine overhaul | 1 | 850 | 06.1990 - 09.1991 |  | Superseded by 04111-87266 |
-| 11 | 04111-87249 | Gasket kit, engine overhaul | 1 | 850 | 09.1991 - 01.1993 |  | Superseded by 04111-87266 |
-| 11 | 04111-87266 | Gasket kit, engine overhaul | 1 | 850 | 01.1993 - 08.1994 |  |  |
-| 14 | 04112-87213 | Gasket kit, engine valve grind | 1 | 850 | 06.1990 - 01.1993 |  | Superseded by 04112-87226 |
-| 14 | 04112-87226 | Gasket kit, engine valve grind | 1 | 850 | 01.1993 - 08.1994 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 04111-87246 | Gasket kit, engine overhaul | 1 | 09.1991 - 08.1992 |  |  |
+| 11 | 04111-87259 | Gasket kit, engine overhaul | 1 | 08.1992 - 01.1993 |  | Superseded by 04111-87264 |
+| 11 | 04111-87264 | Gasket kit, engine overhaul | 1 | 01.1993 - 01.1995 |  |  |
+| 14 | 04112-87210 | Gasket kit, engine valve grind | 1 | 07.1991 - 08.1992 |  |  |
+| 14 | 04112-87219 | Gasket kit, engine valve grind | 1 | 08.1992 - 01.1993 |  | Superseded by 04112-87224 |
+| 14 | 04112-87224 | Gasket kit, engine valve grind | 1 | 01.1993 - 01.1995 |  |  |
+
+<a id="fig-11-03-amayama-eur"></a>
+
+## Fig. 11-03 Engine Overhaul Gasket Kit (850 Five-Speed)
+
+Applies to `(9003-9501) EF··NTBO ED`.
+
+![113-1103-10](../../figures/parts/11/113-1103-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. The Asia-market catalogue lists none of this figure's rows under Fig. 11-03, so every row may be European specification.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 04111-87250 | Gasket kit, engine overhaul | 1 | 09.1991 - 01.1993 |  | Superseded by 04111-87267 |
+| 11 | 04111-87267 | Gasket kit, engine overhaul | 1 | 01.1993 - 08.1994 |  |  |
+| 14 | 04112-87214 | Gasket kit, engine valve grind | 1 | 08.1990 - 01.1993 |  | Superseded by 04112-87227 |
+| 14 | 04112-87227 | Gasket kit, engine valve grind | 1 | 01.1993 - 08.1994 |  |  |
 
 <a id="fig-11-04-amayama-gen"></a>
 
-## Fig. 11-04 Cylinder Head
+## Fig. 11-04 Cylinder Head (660 Four-Speed)
 
 Applies to `(9003-9501) EFCL,EFXL,EFKL,ED#(2 VALVE)`.
 
 ![113-1104-10](../../figures/parts/11/113-1104-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 88 | 90044-45663 | Hose | 1 | 660 | 03.1990 - 01.1995 |  | OD 7.5 ID 3.5 L 160; Superseded by 90044-45886 |
-| 45 | 90041-76014 | Nut, cap (for cylinder head cover) | 4 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 44 | 11201-87290 | Cover sub-assy, cylinder head | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 46 | 90042-10023 | Washer, seal (for cylinder head cover) | 4 | 660 850 | 03.1990 - 01.1995 |  | OD 26, ID 6, T 10; Superseded by 90042-10029 |
-| 48 | 11213-87203 | Gasket, cylinder head cover | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 11 | 11101-87B90 | Head sub-assy, cylinder | 1 | 660 | 12.1990 - 01.1995 |  |  |
-| 20 | 96411-13500 | Plug, tight, no.1 | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 35; Superseded by 96411-43500 |
-| 21 | 96411-42500 | Plug, tight, no.2 | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 25 |
-| 94 | 90044-41056 | Tube | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 15.5 L 60 |
-| 28 | 90045-20089 | Ring, shaft snap (for valve guide bush) | 3 | 660 850 | 03.1990 - 01.1995 |  | FOR INTAKE & EXHAUST SIDE |
-| 27 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 660 850 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
-| 26 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 660 850 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
-| 55 | 12180-87201 | Cap sub-assy, oil filler | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 13 | 90041-19431 | Bolt (for cylinder head set) | 8 | 660 850 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
-| 16 | 11115-87210 | Gasket, cylinder head | 1 | 660 | 03.1990 - 01.1995 |  | T 1.30 |
-| 88 | 90044-45886 | Hose | 1 | 850 | 06.1990 - 08.1994 |  | L 330, OD 7.5, ID 3.5 |
-| 11 | 11101-87296 | Head sub-assy, cylinder | 1 | 850 | 06.1990 - 07.1990 |  |  |
-| 11 | 11101-87B88 | Head sub-assy, cylinder | 1 | 850 | 07.1990 - 12.1990 |  | Superseded by 11101-87B94 |
-| 11 | 11101-87B94 | Head sub-assy, cylinder | 1 | 850 | 12.1990 - 08.1994 |  |  |
-| 16 | 11115-87212 | Gasket, cylinder head | 1 | 850 | 06.1990 - 08.1994 |  |  |
-|  | 90041-16314 |  | 1 | 660 850 |  |  |  |
-| *A | 90041-16433 |  | 4 | 660 850 |  |  |  |
-| *B | 90041-16385 |  | 2 | 660 850 |  |  |  |
-| *C | 90041-16374 |  | 2 | 660 850 |  |  | (EFDL,ED··GEN) |
-| *C | 90041-16385 |  | 2 | 660 850 |  |  | (EFXL,EFKL,ED··EUR,AUS) |
-| *D | 90041-16383 |  | 2 | 660 850 |  |  |  |
-| *E | 92132-60822 | Bolt, stud (for manifold to cylinder head), M8 x 22, 6T | 8 | 660 850 |  |  | (EFCL,ED)( -9007); (EFXL)( -9007); Printed 2 times |
-| *E | 90041-16420 |  | 5 | 660 850 |  |  | (9007- ) |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 88 | 90044-45663 | Hose | 1 | 03.1990 - 01.1995 |  | OD 7.5 ID 3.5 L 160; Superseded by 90044-45886 |
+| 45 | 90041-76014 | Nut, cap (for cylinder head cover) | 4 | 03.1990 - 01.1995 |  |  |
+| 44 | 11201-87290 | Cover sub-assy, cylinder head | 1 | 03.1990 - 01.1995 |  |  |
+| 46 | 90042-10023 | Washer, seal (for cylinder head cover) | 4 | 03.1990 - 01.1995 |  | OD 26, ID 6, T 10; Superseded by 90042-10029 |
+| 48 | 11213-87203 | Gasket, cylinder head cover | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 11101-87B90 | Head sub-assy, cylinder | 1 | 12.1990 - 01.1995 |  |  |
+| 20 | 96411-13500 | Plug, tight, no.1 | 1 | 03.1990 - 01.1995 |  | OD 35; Superseded by 96411-43500 |
+| 21 | 96411-42500 | Plug, tight, no.2 | 1 | 03.1990 - 01.1995 |  | OD 25 |
+| 94 | 90044-41056 | Tube | 1 | 03.1990 - 01.1995 |  | OD 15.5 L 60 |
+| 28 | 90045-20089 | Ring, shaft snap (for valve guide bush) | 3 | 03.1990 - 01.1995 |  | FOR INTAKE & EXHAUST SIDE |
+| 27 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
+| 26 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
+| 55 | 12180-87201 | Cap sub-assy, oil filler | 1 | 03.1990 - 01.1995 |  |  |
+| 13 | 90041-19431 | Bolt (for cylinder head set) | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
+| 16 | 11115-87210 | Gasket, cylinder head | 1 | 03.1990 - 01.1995 |  | T 1.30 |
+|  | 90041-16314 |  | 1 |  |  |  |
+| *A | 90041-16433 |  | 4 |  |  |  |
+| *B | 90041-16385 |  | 2 |  |  |  |
+| *C | 90041-16374 |  | 2 |  |  | (EFDL,ED··GEN) |
+| *C | 90041-16385 |  | 2 |  |  | (EFXL,EFKL,ED··EUR,AUS) |
+| *D | 90041-16383 |  | 2 |  |  |  |
+| *E | 92132-60822 | Bolt, stud (for manifold to cylinder head), M8 x 22, 6T | 8 |  |  | (EFCL,ED)( -9007); (EFXL)( -9007); Printed 2 times |
+| *E | 90041-16420 |  | 5 |  |  | (9007- ) |
+
+<a id="fig-11-04-amayama-eur"></a>
+
+## Fig. 11-04 Cylinder Head (850 Five-Speed)
+
+Applies to `(9003-9501) EFCL,EFXL,EFKL,ED#(2 VALVE)`.
+
+![113-1104-10](../../figures/parts/11/113-1104-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 23 rows are absent from the Asia-market catalogue's Fig. 11-04 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 88 | 90044-45886 | Hose | 1 | 06.1990 - 08.1994 |  | L 330, OD 7.5, ID 3.5 |
+| 45 | 90041-76014 | Nut, cap (for cylinder head cover) | 4 | 03.1990 - 01.1995 |  |  |
+| 44 | 11201-87290 | Cover sub-assy, cylinder head | 1 | 03.1990 - 01.1995 |  |  |
+| 46 | 90042-10023 | Washer, seal (for cylinder head cover) | 4 | 03.1990 - 01.1995 |  | OD 26, ID 6, T 10; Superseded by 90042-10029 |
+| 48 | 11213-87203 | Gasket, cylinder head cover | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 11101-87B95 | Head sub-assy, cylinder | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 20 | 96411-13500 | Plug, tight, no.1 | 1 | 03.1990 - 01.1995 |  | OD 35; Superseded by 96411-43500 |
+| 21 | 96411-42500 | Plug, tight, no.2 | 1 | 03.1990 - 01.1995 |  | OD 25 |
+| 94 | 90044-41056 | Tube | 1 | 03.1990 - 01.1995 |  | OD 15.5 L 60 |
+| 28 | 90045-20089 | Ring, shaft snap (for valve guide bush) | 3 | 03.1990 - 01.1995 |  | FOR INTAKE & EXHAUST SIDE |
+| 27 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
+| 26 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
+| 55 | 12180-87201 | Cap sub-assy, oil filler | 1 | 03.1990 - 01.1995 |  |  |
+| 13 | 90041-19431 | Bolt (for cylinder head set) | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
+| 16 | 11115-87212 | Gasket, cylinder head | 1 | 06.1990 - 08.1994 |  |  |
+|  | 90041-16314 |  | 1 |  |  |  |
+| *A | 90041-16433 |  | 4 |  |  |  |
+| *B | 90041-16385 |  | 2 |  |  |  |
+| *C | 90041-16374 |  | 2 |  |  | (EFDL,ED··GEN) |
+| *C | 90041-16385 |  | 2 |  |  | (EFXL,EFKL,ED··EUR,AUS) |
+| *D | 90041-16383 |  | 2 |  |  |  |
+| *E | 92132-60822 | Bolt, stud (for manifold to cylinder head), M8 x 22, 6T | 8 |  |  | (EFCL,ED)( -9007); (EFXL)( -9007); Printed 2 times |
+| *E | 90041-16420 |  | 5 |  |  | (9007- ) |
 
 <a id="fig-11-05-amayama-gen"></a>
 
-## Fig. 11-05 Cylinder Block & Oil Pan
+## Fig. 11-05 Cylinder Block & Oil Pan (660 Four-Speed)
 
 Applies to `(9003-9501)EF#,ED#`.
 
 ![113-1105-02](../../figures/parts/11/113-1105-02.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 68 | 90043-45030 | Plug, w/head straight screw | 2 | 660 850 | 03.1990 - 01.1995 |  | L 21 |
-| 17 | 11401-87B05 | Block sub-assy, cylinder | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 39 | 11448-87201 | Orifice, cylinder block oil | 1 | 660 850 | 03.1990 - 01.1995 |  | L 4 OD 10 ID 1.5 |
-| 32 | 96411-13000 | Plug, tight, no.1 | 8 | 660 850 | 03.1990 - 01.1995 |  | OD 30; Superseded by 96411-43000 |
-| 85 | 90044-04052 | Union | 1 | 660 850 | 03.1990 - 01.1995 |  | L 52 L/O RING |
-| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set) | 16 | 660 850 | 03.1990 - 01.1995 |  | L 52 M 10 |
-| 53 | 90044-07043 | Elbow | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 61 | 15301-87215 | Gage assy, oil level | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 49 | 12101-87283 | Pan sub-assy, oil | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 51 | 90044-30221 | Gasket (for oil pan drain plug) | 1 | 660 850 | 03.1990 - 08.1992 |  | ID 12 OD 21.5 T 2; Superseded by 90044-30281 |
-| 51 | 90044-30281 | Gasket (for oil pan drain plug) | 1 | 660 850 | 08.1992 - 01.1995 |  | ID 12.2 OD 19 T 12.3 |
-| 50 | 90043-41041 | Plug (for oil pan drain) | 1 | 660 850 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
-| 17 | 11401-87B86 | Block sub-assy, cylinder | 1 | 850 | 06.1990 - 08.1994 |  | Superseded by 11401-87B97 |
-| *1 | 90042-53003 | Bush, steel | 2 | 660 850 |  |  |  |
-| *2 | 90042-50073 |  | 2 | 660 850 |  |  |  |
-| *3 | 90042-50122 | Pin | 4 | 660 850 |  |  |  |
-| *4 | 92122-60822 | Bolt, M8 x 22, 6T | 2 | 660 850 |  |  |  |
-|  | 92122-60610 | Bolt, stud (for oil pan), M6 x 10, 6T | 2 | 660 850 |  |  |  |
-|  | 91611-60612 | Bolt, M6 x 12, 6T | 15 | 660 850 |  |  |  |
-|  | 90041-79104 | Nut, front door handle | 2 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 68 | 90043-45030 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | L 21 |
+| 17 | 11401-87B05 | Block sub-assy, cylinder | 1 | 03.1990 - 01.1995 |  |  |
+| 39 | 11448-87201 | Orifice, cylinder block oil | 1 | 03.1990 - 01.1995 |  | L 4 OD 10 ID 1.5 |
+| 32 | 96411-13000 | Plug, tight, no.1 | 8 | 03.1990 - 01.1995 |  | OD 30; Superseded by 96411-43000 |
+| 85 | 90044-04052 | Union | 1 | 03.1990 - 01.1995 |  | L 52 L/O RING |
+| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set) | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
+| 53 | 90044-07043 | Elbow | 1 | 03.1990 - 01.1995 |  |  |
+| 61 | 15301-87215 | Gage assy, oil level | 1 | 03.1990 - 01.1995 |  |  |
+| 49 | 12101-87283 | Pan sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+| 51 | 90044-30221 | Gasket (for oil pan drain plug) | 1 | 03.1990 - 08.1992 |  | ID 12 OD 21.5 T 2; Superseded by 90044-30281 |
+| 51 | 90044-30281 | Gasket (for oil pan drain plug) | 1 | 08.1992 - 01.1995 |  | ID 12.2 OD 19 T 12.3 |
+| 50 | 90043-41041 | Plug (for oil pan drain) | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
+| *1 | 90042-53003 | Bush, steel | 2 |  |  |  |
+| *2 | 90042-50073 |  | 2 |  |  |  |
+| *3 | 90042-50122 | Pin | 4 |  |  |  |
+| *4 | 92122-60822 | Bolt, M8 x 22, 6T | 2 |  |  |  |
+|  | 92122-60610 | Bolt, stud (for oil pan), M6 x 10, 6T | 2 |  |  |  |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 15 |  |  |  |
+|  | 90041-79104 | Nut, front door handle | 2 |  |  |  |
+
+<a id="fig-11-05-amayama-eur"></a>
+
+## Fig. 11-05 Cylinder Block & Oil Pan (850 Five-Speed)
+
+Applies to `(9003-9501)EF#,ED#`.
+
+![113-1105-02](../../figures/parts/11/113-1105-02.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 68 | 90043-45030 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | L 21 |
+| 17 | 11401-87B86 | Block sub-assy, cylinder | 1 | 06.1990 - 08.1994 |  | Superseded by 11401-87B97 |
+| 39 | 11448-87201 | Orifice, cylinder block oil | 1 | 03.1990 - 01.1995 |  | L 4 OD 10 ID 1.5 |
+| 32 | 96411-13000 | Plug, tight, no.1 | 8 | 03.1990 - 01.1995 |  | OD 30; Superseded by 96411-43000 |
+| 85 | 90044-04052 | Union | 1 | 03.1990 - 01.1995 |  | L 52 L/O RING |
+| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set) | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
+| 53 | 90044-07043 | Elbow | 1 | 03.1990 - 01.1995 |  |  |
+| 61 | 15301-87215 | Gage assy, oil level | 1 | 03.1990 - 01.1995 |  |  |
+| 49 | 12101-87283 | Pan sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
+| 51 | 90044-30221 | Gasket (for oil pan drain plug) | 1 | 03.1990 - 08.1992 |  | ID 12 OD 21.5 T 2; Superseded by 90044-30281 |
+| 51 | 90044-30281 | Gasket (for oil pan drain plug) | 1 | 08.1992 - 01.1995 |  | ID 12.2 OD 19 T 12.3 |
+| 50 | 90043-41041 | Plug (for oil pan drain) | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
+| *1 | 90042-53003 | Bush, steel | 2 |  |  |  |
+| *2 | 90042-50073 |  | 2 |  |  |  |
+| *3 | 90042-50122 | Pin | 4 |  |  |  |
+| *4 | 92122-60822 | Bolt, M8 x 22, 6T | 2 |  |  |  |
+|  | 92122-60610 | Bolt, stud (for oil pan), M6 x 10, 6T | 2 |  |  |  |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 15 |  |  |  |
+|  | 90041-79104 | Nut, front door handle | 2 |  |  |  |
 
 <a id="fig-11-06-amayama-gen"></a>
 
-## Fig. 11-06 Timing Chain Cover
+## Fig. 11-06 Timing Chain Cover (660 Four-Speed)
 
 Applies to `(9003-9501) EF ED`.
 
 ![113-1106-01](../../figures/parts/11/113-1106-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 26 | 11303-87205 | Cover, timing belt | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 36 | 90044-80490 | Grommet, no.3 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 40 | 13578-87202 | Plate, oil seal | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 44 | 90043-89107 | Collar | 2 | 660 850 | 03.1990 - 01.1995 |  | OD 10,L 6 |
-| 21 | 11302-87207 | Cover, timing belt, upper | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 32 | 90044-80330 | Grommet, no.1 | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 24 ID 8 |
-| 42 | 90043-89051 | Collar | 3 | 660 850 | 03.1990 - 01.1995 |  | OD 10 L 7 |
-| 34 | 90044-80329 | Grommet, no.2 | 5 | 660 850 | 03.1990 - 01.1995 |  | ID 9.5 OD 16 H 8 |
-| 22 | 11328-87207 | Gasket, timing belt, upper | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 77 | 90043-03092 | Seal, dust | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 46 | 90043-89052 | Collar | 2 | 660 850 | 03.1990 - 01.1995 |  | OD 16 L 8 |
-| 49 | 11355-87207 | Plate, rear end | 1 | 660 850 | 03.1990 - 08.1994 |  |  |
-| 57 | 11381-87204 | Retainer, engine rear oil seal | 1 | 660 850 | 03.1990 - 01.1995 |  | T 14.0; Superseded by 11381-87206 |
-| 59 | 90043-11276 | Seal, engine rear oil | 1 | 660 850 | 01.1991 - 12.1991 |  | Superseded by 90043-11323 |
-| 59 | 90043-11283 | Seal, engine rear oil | 1 | 660 850 | 01.1992 - 01.1995 |  | OD 74 ID 56.4 S 10; Superseded by 90043-11323 |
-| 63 | 11383-87201 | Gasket, engine rear oil seal retainer | 1 | 660 850 | 03.1990 - 08.1992 |  | T 0.50; Superseded by 11383-87203 |
-| 63 | 11383-87203 | Gasket, engine rear oil seal retainer | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 26 | 11303-87206 | Cover, timing belt | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 21 | 11302-87208 | Cover, timing belt, upper | 1 | 850 | 06.1990 - 03.1994 |  | Superseded by 11302-87211 |
-| 21 | 11302-87210 | Cover, timing belt, upper | 1 | 850 | 03.1994 - 08.1994 |  |  |
-| 22 | 11328-87208 | Gasket, timing belt, upper | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 59 | 90043-11267 | Seal, engine rear oil | 1 | 850 | 03.1990 - 01.1991 |  | NOK; Superseded by 90043-11323 |
-| *A | 91631-60616 | Bolt, M6 x 16, 6T | 5 | 660 850 |  |  |  |
-|  | 90041-79101 |  | 2 | 660 850 |  |  |  |
-|  | 91631-60620 | Bolt, M6 x 20, 6T | 2 | 660 850 |  |  |  |
-|  | 91511-60812 | Bolt, M8 x 12, 6T | 3 | 660 850 |  |  | ( -9411); (9412- ); Printed 2 times |
-|  | 91611-40820 | Bolt (for intake manifold to exhaust manifold), M8 x 20, 4T | 5 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 26 | 11303-87205 | Cover, timing belt | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 90044-80490 | Grommet, no.3 | 1 | 03.1990 - 01.1995 |  |  |
+| 40 | 13578-87202 | Plate, oil seal | 1 | 03.1990 - 01.1995 |  |  |
+| 44 | 90043-89107 | Collar | 2 | 03.1990 - 01.1995 |  | OD 10,L 6 |
+| 21 | 11302-87207 | Cover, timing belt, upper | 1 | 03.1990 - 01.1995 |  |  |
+| 32 | 90044-80330 | Grommet, no.1 | 1 | 03.1990 - 01.1995 |  | OD 24 ID 8 |
+| 42 | 90043-89051 | Collar | 3 | 03.1990 - 01.1995 |  | OD 10 L 7 |
+| 34 | 90044-80329 | Grommet, no.2 | 5 | 03.1990 - 01.1995 |  | ID 9.5 OD 16 H 8 |
+| 22 | 11328-87207 | Gasket, timing belt, upper | 1 | 03.1990 - 01.1995 |  |  |
+| 77 | 90043-03092 | Seal, dust | 1 | 03.1990 - 01.1995 |  |  |
+| 46 | 90043-89052 | Collar | 2 | 03.1990 - 01.1995 |  | OD 16 L 8 |
+| 49 | 11355-87207 | Plate, rear end | 1 | 03.1990 - 08.1994 |  |  |
+| 57 | 11381-87204 | Retainer, engine rear oil seal | 1 | 03.1990 - 01.1995 |  | T 14.0; Superseded by 11381-87206 |
+| 59 | 90043-11276 | Seal, engine rear oil | 1 | 01.1991 - 12.1991 |  | Superseded by 90043-11323 |
+| 59 | 90043-11283 | Seal, engine rear oil | 1 | 01.1992 - 01.1995 |  | OD 74 ID 56.4 S 10; Superseded by 90043-11323 |
+| 63 | 11383-87201 | Gasket, engine rear oil seal retainer | 1 | 03.1990 - 08.1992 |  | T 0.50; Superseded by 11383-87203 |
+| 63 | 11383-87203 | Gasket, engine rear oil seal retainer | 1 | 08.1992 - 01.1995 |  |  |
+| *A | 91631-60616 | Bolt, M6 x 16, 6T | 5 |  |  |  |
+|  | 90041-79101 |  | 2 |  |  |  |
+|  | 91631-60620 | Bolt, M6 x 20, 6T | 2 |  |  |  |
+|  | 91511-60812 | Bolt, M8 x 12, 6T | 3 |  |  | ( -9411); (9412- ); Printed 2 times |
+|  | 91611-40820 | Bolt (for intake manifold to exhaust manifold), M8 x 20, 4T | 5 |  |  |  |
+
+<a id="fig-11-06-amayama-eur"></a>
+
+## Fig. 11-06 Timing Chain Cover (850 Five-Speed)
+
+Applies to `(9003-9501) EF ED`.
+
+![113-1106-01](../../figures/parts/11/113-1106-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 26 | 11303-87206 | Cover, timing belt | 1 | 06.1990 - 08.1994 |  |  |
+| 36 | 90044-80490 | Grommet, no.3 | 1 | 03.1990 - 01.1995 |  |  |
+| 40 | 13578-87202 | Plate, oil seal | 1 | 03.1990 - 01.1995 |  |  |
+| 44 | 90043-89107 | Collar | 2 | 03.1990 - 01.1995 |  | OD 10,L 6 |
+| 21 | 11302-87208 | Cover, timing belt, upper | 1 | 06.1990 - 03.1994 |  | Superseded by 11302-87211 |
+| 21 | 11302-87210 | Cover, timing belt, upper | 1 | 03.1994 - 08.1994 |  |  |
+| 32 | 90044-80330 | Grommet, no.1 | 1 | 03.1990 - 01.1995 |  | OD 24 ID 8 |
+| 42 | 90043-89051 | Collar | 3 | 03.1990 - 01.1995 |  | OD 10 L 7 |
+| 34 | 90044-80329 | Grommet, no.2 | 5 | 03.1990 - 01.1995 |  | ID 9.5 OD 16 H 8 |
+| 22 | 11328-87208 | Gasket, timing belt, upper | 1 | 06.1990 - 08.1994 |  |  |
+| 77 | 90043-03092 | Seal, dust | 1 | 03.1990 - 01.1995 |  |  |
+| 46 | 90043-89052 | Collar | 2 | 03.1990 - 01.1995 |  | OD 16 L 8 |
+| 49 | 11355-87207 | Plate, rear end | 1 | 03.1990 - 08.1994 |  |  |
+| 57 | 11381-87204 | Retainer, engine rear oil seal | 1 | 03.1990 - 01.1995 |  | T 14.0; Superseded by 11381-87206 |
+| 59 | 90043-11283 | Seal, engine rear oil | 1 | 01.1992 - 01.1995 |  | OD 74 ID 56.4 S 10; Superseded by 90043-11323 |
+| 63 | 11383-87201 | Gasket, engine rear oil seal retainer | 1 | 03.1990 - 08.1992 |  | T 0.50; Superseded by 11383-87203 |
+| 63 | 11383-87203 | Gasket, engine rear oil seal retainer | 1 | 08.1992 - 01.1995 |  |  |
+| *A | 91631-60616 | Bolt, M6 x 16, 6T | 5 |  |  |  |
+|  | 90041-79101 |  | 2 |  |  |  |
+|  | 91631-60620 | Bolt, M6 x 20, 6T | 2 |  |  |  |
+|  | 91511-60812 | Bolt, M8 x 12, 6T | 3 |  |  | ( -9411); (9412- ); Printed 2 times |
+|  | 91611-40820 | Bolt (for intake manifold to exhaust manifold), M8 x 20, 4T | 5 |  |  |  |
 
 <a id="fig-11-07-amayama-gen"></a>
 
-## Fig. 11-07 Mounting
+## Fig. 11-07 Mounting (660 Four-Speed)
 
 Applies to `(9003-9501) 2WD,4WS`.
 
 ![113-1107-10](../../figures/parts/11/113-1107-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 14 | 12311-87206 | Bracket, engine mounting, rh | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 17 | 12325-87216 | Bracket, engine mounting, lh | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 12325-87220 |
-| 17 | 12325-87220 | Bracket, engine mounting, lh | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 41 | 12305-87205 | Insulator, engine mounting, front | 1 | 660 850 | 03.1990 - 02.1994 |  | Superseded by 12305-87209 |
-| 41 | 12305-87209 | Insulator, engine mounting, front | 1 | 660 850 | 03.1994 - 01.1995 |  |  |
-| 44 | 12306-87203 | Insulator, engine mounting, rear | 1 | 660 850 | 03.1990 - 02.1994 |  | Superseded by 12306-87216 |
-| 44 | 12306-87215 | Insulator, engine mounting, rear | 1 | 660 850 | 03.1994 - 01.1995 |  | Superseded by 12306-87216 |
-| 48 | 12373-87205 | Insulator, engine mounting, lower lh | 1 | 660 850 | 03.1990 - 02.1994 |  | Superseded by 12373-87210 |
-| 48 | 12373-87210 | Insulator, engine mounting, lower lh | 1 | 660 850 | 03.1994 - 01.1995 |  |  |
-|  | 93385-16020 |  |  | 660 850 |  |  |  |
-| *A | 91611-60816 | Bolt, M8 x 16, 6T | 5 | 660 850 |  |  | (VAN); (SED); Printed 2 times |
-| *B | 91611-60820 | Bolt, M8 x 20, 6T | 1 | 660 850 |  |  | (SED) |
-| *C | 90041-19723 |  | 2 | 660 850 |  |  |  |
-| *D | 90041-05138 |  | 1 | 660 850 |  |  |  |
-| *E | 91656-61025 | Bolt, M10 x 25, 6T | 1 | 660 850 |  |  |  |
-| *F | 91651-61065 | Bolt, M10 x 65, 6T | 1 | 660 850 |  |  |  |
-|  | 90041-05135 |  | 1 | 660 850 |  |  |  |
-|  | 90041-70307 |  | 2 | 660 850 |  |  | Printed 2 times |
-|  | 90041-05138 |  | 1 | 660 850 |  |  |  |
-|  | 91611-61018 | Bolt, M10 x 18, 6T | 9 | 660 850 |  |  | (2WD); (4WS); Printed 2 times |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 12311-87206 | Bracket, engine mounting, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 12325-87216 | Bracket, engine mounting, lh | 1 | 03.1990 - 08.1992 |  | Superseded by 12325-87220 |
+| 17 | 12325-87220 | Bracket, engine mounting, lh | 1 | 08.1992 - 01.1995 |  |  |
+| 41 | 12305-87205 | Insulator, engine mounting, front | 1 | 03.1990 - 02.1994 |  | Superseded by 12305-87209 |
+| 41 | 12305-87209 | Insulator, engine mounting, front | 1 | 03.1994 - 01.1995 |  |  |
+| 44 | 12306-87203 | Insulator, engine mounting, rear | 1 | 03.1990 - 02.1994 |  | Superseded by 12306-87216 |
+| 44 | 12306-87215 | Insulator, engine mounting, rear | 1 | 03.1994 - 01.1995 |  | Superseded by 12306-87216 |
+| 48 | 12373-87205 | Insulator, engine mounting, lower lh | 1 | 03.1990 - 02.1994 |  | Superseded by 12373-87210 |
+| 48 | 12373-87210 | Insulator, engine mounting, lower lh | 1 | 03.1994 - 01.1995 |  |  |
+|  | 93385-16020 |  |  |  |  |  |
+| *A | 91611-60816 | Bolt, M8 x 16, 6T | 5 |  |  | (VAN); (SED); Printed 2 times |
+| *B | 91611-60820 | Bolt, M8 x 20, 6T | 1 |  |  | (SED) |
+| *C | 90041-19723 |  | 2 |  |  |  |
+| *D | 90041-05138 |  | 1 |  |  |  |
+| *E | 91656-61025 | Bolt, M10 x 25, 6T | 1 |  |  |  |
+| *F | 91651-61065 | Bolt, M10 x 65, 6T | 1 |  |  |  |
+|  | 90041-05135 |  | 1 |  |  |  |
+|  | 90041-70307 |  | 2 |  |  | Printed 2 times |
+|  | 90041-05138 |  | 1 |  |  |  |
+|  | 91611-61018 | Bolt, M10 x 18, 6T | 9 |  |  | (2WD); (4WS); Printed 2 times |
+
+<a id="fig-11-07-amayama-eur"></a>
+
+## Fig. 11-07 Mounting (850 Five-Speed)
+
+Applies to `(9003-9501) 2WD,4WS`.
+
+![113-1107-10](../../figures/parts/11/113-1107-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 19 rows are absent from the Asia-market catalogue's Fig. 11-07 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 14 | 12311-87206 | Bracket, engine mounting, rh | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 12325-87217 | Bracket, engine mounting, lh | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 41 | 12305-87205 | Insulator, engine mounting, front | 1 | 08.1992 - 02.1994 |  | Superseded by 12305-87209 |
+| 41 | 12305-87209 | Insulator, engine mounting, front | 1 | 03.1994 - 01.1995 |  |  |
+| 44 | 12306-87203 | Insulator, engine mounting, rear | 1 | 03.1990 - 02.1994 |  | Superseded by 12306-87216 |
+| 44 | 12306-87215 | Insulator, engine mounting, rear | 1 | 03.1994 - 01.1995 |  | Superseded by 12306-87216 |
+| 48 | 12373-87205 | Insulator, engine mounting, lower lh | 1 | 08.1992 - 02.1994 |  | Superseded by 12373-87210 |
+| 48 | 12373-87210 | Insulator, engine mounting, lower lh | 1 | 03.1994 - 01.1995 |  |  |
+|  | 93385-16020 |  |  |  |  |  |
+| *A | 91611-60816 | Bolt, M8 x 16, 6T | 5 |  |  | (VAN); (SED); Printed 2 times |
+| *B | 91611-60820 | Bolt, M8 x 20, 6T | 1 |  |  | (SED) |
+| *C | 90041-19723 |  | 2 |  |  |  |
+| *D | 90041-05138 |  | 1 |  |  |  |
+| *E | 91656-61025 | Bolt, M10 x 25, 6T | 1 |  |  |  |
+| *F | 91651-61065 | Bolt, M10 x 65, 6T | 1 |  |  |  |
+|  | 90041-05135 |  | 1 |  |  |  |
+|  | 90041-70307 |  | 2 |  |  | Printed 2 times |
+|  | 90041-05138 |  | 1 |  |  |  |
+|  | 91611-61018 | Bolt, M10 x 18, 6T | 9 |  |  | (2WD); (4WS); Printed 2 times |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [11-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1101), [11-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1102), [11-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1103), [11-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1104), [11-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1105), [11-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1106), [11-07](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/1107).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [11-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1101), [11-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1102), [11-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1103), [11-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1104), [11-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1105), [11-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1106), [11-07](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/1107).

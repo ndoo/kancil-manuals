@@ -1,9 +1,15 @@
+- id: 113-6101-10
+  kind: figure
+  file: figures/parts/61/113-6101-10.png
 - id: 113-6101-20
   kind: figure
   file: figures/parts/61/113-6101-20.png
 - id: 113-6102-01
   kind: figure
   file: figures/parts/61/113-6102-01.png
+- id: 113-6103-01
+  kind: figure
+  file: figures/parts/61/113-6103-01.png
 - id: 113-6104-10
   kind: figure
   file: figures/parts/61/113-6104-10.png

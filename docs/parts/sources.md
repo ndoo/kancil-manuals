@@ -8,8 +8,9 @@ description: "Catalogues and listings the part numbers were read from"
 
 The catalogues and listings the part numbers were read from. A source of kind `photo` is a catalogue page seen only as a photograph, which is cited and never copied here.
 
-| Source | Market | Kind | Notes |
-|---|---|---|---|
-| Perodua parts catalogue (printed) | Malaysia | photo | Pages seen only as photographs in seller listings |
-| [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113) | Asia and Middle East | catalogue | Figures read for variants L200RSGKDS (EF-CL, 660 cc) and L201RSGKDS (ED, 850 cc), both right-hand drive with the four-speed manual transmission. Groups 31 to 48 were also read for L201RSGMDSW (ED, 850 cc, five-speed manual, right-hand drive) in the catalogue's Europe edition |
-| [Maintainer's Kancil parts notes](https://ndoo.sg/projects:automotive:kancil:service:parts_list) | Malaysia | notes | Part numbers read from parts and listings for the Kancil; the source of the Connectors, Bulbs and Other Parts pages |
+| Source | Market | Model | Kind | Notes |
+|---|---|---|---|---|
+| Perodua parts catalogue (printed) | Malaysia |  | photo | Pages seen only as photographs in seller listings |
+| [Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113) | Asia and Middle East | 660 four-speed | catalogue | Read for variant L200RSGKDS (EF-CL, 660 cc, four-speed manual, right-hand drive, five-door), the closest variant to the Malaysian L200RS-GKRSM |
+| [Amayama genuine catalogue, Daihatsu Cuore / Mira L201](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113) | Europe | 850 five-speed | catalogue | Read for variant L201RSGMDSW (ED, 850 cc, five-speed manual, right-hand drive, five-door), the closest variant to the Malaysian L201RS-GMDSM. The variant carries European equipment that a Malaysian car lacks |
+| [Maintainer's Kancil parts notes](https://ndoo.sg/projects:automotive:kancil:service:parts_list) | Malaysia |  | notes | Part numbers read from parts and listings for the Kancil; the source of the Connectors, Bulbs and Other Parts pages |

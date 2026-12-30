@@ -8,135 +8,196 @@ description: "Figures 64-01 Inside Trimboard & Door Opening Trim Moulding, 64-02
 
 <a id="fig-64-01-amayama-gen"></a>
 
-## Fig. 64-01 Inside Trimboard & Door Opening Trim Moulding
+## Fig. 64-01 Inside Trimboard & Door Opening Trim Moulding (660 Four-Speed)
 
 
 ![113-6401-30](../../figures/parts/64/113-6401-30.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 17 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 660 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 17 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 17 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 660 850 | 08.1992 - 08.1994 |  | GRAY (RS20); Superseded by 62313-87210-030 |
-| 19 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 660 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 19 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 19 | 62343-87205-130 | Moulding, rear door opening trim, rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62313-87210-030 |
-| 11 | 62111-87221-010 | Board sub-assy, cowl side trim, rh | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 11 | 62111-87221-010 | Board sub-assy, cowl side trim, rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 11 | 62111-87221-130 | Board sub-assy, cowl side trim, rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62111-87221-010 |
-| 70 | 90044-68209-010 | Clip (for cowl side trim) | 4 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 70 | 90044-68209-010 | Clip (for cowl side trim) | 4 | 660 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 70 | 90044-68209-130 | Clip (for cowl side trim) | 4 | 660 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 18 | 62313-87209-010 | Moulding, front door opening trim, lh | 1 | 660 | 03.1990 - 12.1991 |  | BLACK (R263); Superseded by 62313-87208-010 |
-| 18 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 660 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 18 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 18 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62313-87210-030 |
-| 111 | 62414-87209-010 | Garnish, center pillar, lower lh | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 111 | 62414-87209-010 | Garnish, center pillar, lower lh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 111 | 62414-87209-130 | Garnish, center pillar, lower lh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 98 | 90044-68013 | Clip | 2 | 660 850 | 03.1990 - 01.1995 |  | T 0.40 |
-| 110 | 62413-87209-010 | Garnish, center pillar, lower rh | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 110 | 62413-87209-010 | Garnish, center pillar, lower rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 110 | 62413-87209-130 | Garnish, center pillar, lower rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 20 | 62343-87204-010 | Moulding, rear door opening trim, lh | 1 | 660 | 03.1990 - 01.1992 |  | BLACK (R263); Superseded by 62313-87208-010 |
-| 20 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 660 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 20 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
-| 20 | 62343-87205-130 | Moulding, rear door opening trim, rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62313-87210-030 |
-| 178 | 62117-87205-010 | Cover, cowl side trim service hole | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 178 | 62117-87205-010 | Cover, cowl side trim service hole | 1 | 660 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 178 | 62117-87205-130 | Cover, cowl side trim service hole | 1 | 660 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 12 | 62112-87216-010 | Board sub-assy, cowl side trim, lh | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 12 | 62112-87216-010 | Board sub-assy, cowl side trim, lh | 1 | 660 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 12 | 62112-87216-130 | Board sub-assy, cowl side trim, lh | 1 | 660 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 17 | 62313-87209-030 | Moulding, front door opening trim, rh | 1 | 850 | 03.1990 - 12.1991 |  | MEDIUM GRAY (RS16); Superseded by 62313-87208-030 |
-| 17 | 62313-87211-030 | Moulding, front door opening trim, rh | 1 | 850 | 01.1992 - 08.1992 |  | GRAY (RS16); Superseded by 62313-87210-130 |
-| 169 | 73187-87202-010 | Guide, front seat shoulder belt, rh | 1 | 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 169 | 73187-87202-030 | Guide, front seat shoulder belt, rh | 1 | 850 | 06.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
-| 169 | 73187-87202-130 | Guide, front seat shoulder belt, rh | 1 | 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 19 | 62343-87204-030 | Moulding, rear door opening trim, rh | 1 | 850 | 03.1990 - 01.1992 |  | MEDIUM GRAY (RS16); Superseded by 62313-87208-030 |
-| 19 | 62343-87205-030 | Moulding, rear door opening trim, rh | 1 | 850 | 01.1992 - 08.1992 |  | GRAY (RS16); Superseded by 62313-87210-130 |
-| 11 | 62111-87221-030 | Board sub-assy, cowl side trim, rh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
-| 70 | 90044-68209-030 | Clip (for cowl side trim) | 4 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
-| 18 | 62313-87209-030 | Moulding, front door opening trim, rh | 1 | 850 | 03.1990 - 12.1991 |  | MEDIUM GRAY (RS16); Superseded by 62313-87208-030 |
-| 18 | 62313-87211-030 | Moulding, front door opening trim, rh | 1 | 850 | 01.1992 - 08.1992 |  | GRAY (RS16); Superseded by 62313-87210-130 |
-| 170 | 73188-87201-010 | Guide, front seat shoulder belt, lh | 1 | 850 | 08.1993 - 08.1994 |  | BLACK (R263) |
-| 170 | 73188-87201-030 | Guide, front seat shoulder belt, lh | 1 | 850 | 06.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
-| 170 | 73188-87201-130 | Guide, front seat shoulder belt, lh | 1 | 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 111 | 62414-87209-030 | Garnish, center pillar, lower lh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
-| 110 | 62413-87209-030 | Garnish, center pillar, lower rh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
-| 20 | 62343-87204-030 | Moulding, rear door opening trim, rh | 1 | 850 | 03.1990 - 01.1992 |  | MEDIUM GRAY (RS16); Superseded by 62313-87208-030 |
-| 20 | 62343-87205-030 | Moulding, rear door opening trim, rh | 1 | 850 | 01.1992 - 08.1992 |  | GRAY (RS16); Superseded by 62313-87210-130 |
-| 178 | 62117-87205-030 | Cover, cowl side trim service hole | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
-| 12 | 62112-87216-030 | Board sub-assy, cowl side trim, lh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16) |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 17 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 17 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 17 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 08.1992 - 08.1994 |  | GRAY (RS20); Superseded by 62313-87210-030 |
+| 19 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 19 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 19 | 62343-87205-130 | Moulding, rear door opening trim, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62313-87210-030 |
+| 11 | 62111-87221-010 | Board sub-assy, cowl side trim, rh | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 11 | 62111-87221-010 | Board sub-assy, cowl side trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 11 | 62111-87221-130 | Board sub-assy, cowl side trim, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62111-87221-010 |
+| 70 | 90044-68209-010 | Clip (for cowl side trim) | 4 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 70 | 90044-68209-010 | Clip (for cowl side trim) | 4 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 70 | 90044-68209-130 | Clip (for cowl side trim) | 4 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 18 | 62313-87209-010 | Moulding, front door opening trim, lh | 1 | 03.1990 - 12.1991 |  | BLACK (R263); Superseded by 62313-87208-010 |
+| 18 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 18 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 18 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62313-87210-030 |
+| 111 | 62414-87209-010 | Garnish, center pillar, lower lh | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 111 | 62414-87209-010 | Garnish, center pillar, lower lh | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 111 | 62414-87209-130 | Garnish, center pillar, lower lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 98 | 90044-68013 | Clip | 2 | 03.1990 - 01.1995 |  | T 0.40 |
+| 110 | 62413-87209-010 | Garnish, center pillar, lower rh | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 110 | 62413-87209-010 | Garnish, center pillar, lower rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 110 | 62413-87209-130 | Garnish, center pillar, lower rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 20 | 62343-87204-010 | Moulding, rear door opening trim, lh | 1 | 03.1990 - 01.1992 |  | BLACK (R263); Superseded by 62313-87208-010 |
+| 20 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 01.1992 - 08.1992 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 20 | 62343-87205-010 | Moulding, rear door opening trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 20 | 62343-87205-130 | Moulding, rear door opening trim, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62313-87210-030 |
+| 178 | 62117-87205-010 | Cover, cowl side trim service hole | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 178 | 62117-87205-010 | Cover, cowl side trim service hole | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 178 | 62117-87205-130 | Cover, cowl side trim service hole | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 12 | 62112-87216-010 | Board sub-assy, cowl side trim, lh | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 12 | 62112-87216-010 | Board sub-assy, cowl side trim, lh | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 12 | 62112-87216-130 | Board sub-assy, cowl side trim, lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+
+<a id="fig-64-01-amayama-eur"></a>
+
+## Fig. 64-01 Inside Trimboard & Door Opening Trim Moulding (850 Five-Speed)
+
+
+![113-6401-10](../../figures/parts/64/113-6401-10.png)
+
+![113-6401-30](../../figures/parts/64/113-6401-30.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 12 rows are absent from the Asia-market catalogue's Fig. 64-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 17 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 17 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 08.1992 - 08.1994 |  | GRAY (RS20); Superseded by 62313-87210-030 |
+| 18 | 62313-87211-010 | Moulding, front door opening trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 62313-87210-030 |
+| 18 | 62313-87211-130 | Moulding, front door opening trim, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 62313-87210-030 |
+| 70 | 90044-68209-010 | Clip (for cowl side trim) | 4 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 70 | 90044-68209-130 | Clip (for cowl side trim) | 4 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 11 | 62111-87226-010 | Board sub-assy, cowl side trim, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Not in the Asia-market figure |
+| 11 | 62111-87226-030 | Board sub-assy, cowl side trim, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Not in the Asia-market figure; Superseded by 62111-87221-010 |
+| 178 | 62117-87205-010 | Cover, cowl side trim service hole | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 178 | 62117-87205-130 | Cover, cowl side trim service hole | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 12 | 62112-87216-010 | Board sub-assy, cowl side trim, lh | 1 | 08.1993 - 08.1994 |  | BLACK (R263) |
+| 12 | 62112-87216-130 | Board sub-assy, cowl side trim, lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
 
 <a id="fig-64-02-amayama-gen"></a>
 
-## Fig. 64-02 Roof Headlining & Silencer Pad
+## Fig. 64-02 Roof Headlining & Silencer Pad (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-6402-10](../../figures/parts/64/113-6402-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 37 | 63351-87203 | Pad, roof headlining | 1 | 660 850 | 07.1990 - 01.1995 |  |  |
-| 14 | 63311-87222-010 | Headlining assy, roof | 1 | 660 | 05.1991 - 10.1991 |  | BLACK(L268),AFFIXABLE TYPE |
-| 14 | 63311-87222-010 | Headlining assy, roof | 1 | 660 850 | 08.1993 - 01.1995 |  | BLACK(L268),AFFIXABLE TYPE |
-| 14 | 63311-87222-010 | Headlining assy, roof | 1 | 850 | 10.1991 - 08.1992 |  | BLACK(L268),AFFIXABLE TYPE |
-| 14 | 63311-87222-130 | Headlining assy, roof | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY(LS66),AFFIXABLE TYPE; Superseded by 63311-87222-010 |
-| 74 | 63393-87208-010 | Trim, roof headlining | 2 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 74 | 63393-87208-010 | Trim, roof headlining | 2 | 660 850 | 08.1993 - 01.1995 |  | BLACK (R263) |
-| 74 | 63393-87208-130 | Trim, roof headlining | 2 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS19); Superseded by 63393-87208-010 |
-| 14 | 63311-87222-030 | Headlining assy, roof | 1 | 850 | 03.1990 - 08.1992 |  | PALE GRAY(LS56), AFFIXABLE TYPE; Superseded by 63311-87222-010 |
-| 74 | 63393-87208-030 | Trim, roof headlining | 2 | 850 | 03.1990 - 08.1992 |  | PALE GRAY (RS17); Superseded by 63393-87208-010 |
-|  | 93540-14012 | Screw | 4 | 660 850 |  |  | SUSPENDED |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 37 | 63351-87203 | Pad, roof headlining | 1 | 07.1990 - 01.1995 |  |  |
+| 14 | 63311-87222-010 | Headlining assy, roof | 1 | 05.1991 - 10.1991 |  | BLACK(L268),AFFIXABLE TYPE |
+| 14 | 63311-87222-010 | Headlining assy, roof | 1 | 08.1993 - 01.1995 |  | BLACK(L268),AFFIXABLE TYPE |
+| 14 | 63311-87222-130 | Headlining assy, roof | 1 | 08.1992 - 07.1993 |  | GRAY(LS66),AFFIXABLE TYPE; Superseded by 63311-87222-010 |
+| 74 | 63393-87208-010 | Trim, roof headlining | 2 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 74 | 63393-87208-010 | Trim, roof headlining | 2 | 08.1993 - 01.1995 |  | BLACK (R263) |
+| 74 | 63393-87208-130 | Trim, roof headlining | 2 | 08.1992 - 07.1993 |  | GRAY (RS19); Superseded by 63393-87208-010 |
+|  | 93540-14012 | Screw | 4 |  |  | SUSPENDED |
+
+<a id="fig-64-02-amayama-eur"></a>
+
+## Fig. 64-02 Roof Headlining & Silencer Pad (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6402-10](../../figures/parts/64/113-6402-10.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 37 | 63351-87203 | Pad, roof headlining | 1 | 07.1990 - 01.1995 |  |  |
+| 14 | 63311-87222-010 | Headlining assy, roof | 1 | 08.1993 - 01.1995 |  | BLACK(L268),AFFIXABLE TYPE |
+| 14 | 63311-87222-130 | Headlining assy, roof | 1 | 08.1992 - 07.1993 |  | GRAY(LS66),AFFIXABLE TYPE; Superseded by 63311-87222-010 |
+| 74 | 63393-87208-010 | Trim, roof headlining | 2 | 08.1993 - 01.1995 |  | BLACK (R263) |
+| 74 | 63393-87208-130 | Trim, roof headlining | 2 | 08.1992 - 07.1993 |  | GRAY (RS19); Superseded by 63393-87208-010 |
+|  | 93540-14012 | Screw | 4 |  |  | SUSPENDED |
 
 <a id="fig-64-03-amayama-gen"></a>
 
-## Fig. 64-03 Package Tray Panel & Deck Side Trim
+## Fig. 64-03 Package Tray Panel & Deck Side Trim (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-6403-01](../../figures/parts/64/113-6403-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 23 | 64321-87205-010 | Trim, package tray side, rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 64321-87214-010 |
-| 23 | 64321-87205-130 | Trim, package tray side, rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 77 | 90045-41210 | Cushion | 2 | 660 850 | 03.1990 - 01.1995 |  | 10X24 H 16 BLACK |
-| 26 | 64330-87204-010 | Panel assy, package tray trim | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (CN15) |
-| 26 | 64330-87204-010 | Panel assy, package tray trim | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (CN15) |
-| 26 | 64330-87204-130 | Panel assy, package tray trim | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (CS41) |
-| 33 | 90044-68040-110 | Clip | 6 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 90044-68040-C0 |
-| 33 | 90044-68040-930 | Clip | 6 | 660 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 90044-68040-C0 |
-| 33 | 90044-68040-A30 | Clip | 6 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 90044-68040-C0 |
-| 48 | 90044-68100 | Clip | 2 | 660 850 | 01.1992 - 01.1995 |  |  |
-| 48 | 90044-68100 | Clip | 4 | 660 850 | 03.1990 - 01.1992 |  |  |
-| 18 | 64702-87208-010 | Trim, deck side, rh | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 18 | 64702-87208-010 | Trim, deck side, rh | 1 | 660 850 | 03.1994 - 08.1994 |  | BLACK (R263) |
-| 18 | 64702-87208-130 | Trim, deck side, rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 18 | 64714-87224-010 | Trim, deck side, rh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 64702-87208-010 |
-| 18 | 64714-87224-030 | Trim, deck side, rh | 1 | 660 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 64702-87208-130 |
-| 18 | 64714-87224-130 | Trim, deck side, rh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 64702-87208-130 |
-| 75 | 64770-87209 | Cover assy, spare wheel | 1 | 660 | 05.1991 - 08.1994 |  |  |
-| 75 | 64770-87209 | Cover assy, spare wheel | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 22 | 64739-87204-010 | Cover, deck side trim washer | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263) |
-| 22 | 64739-87204-130 | Cover, deck side trim washer | 1 | 660 850 | 08.1992 - 07.1993 |  | Superseded by 64739-87204-010 |
-| 19 | 64715-87217-010 | Trim, deck side, lh | 1 | 660 850 | 08.1993 - 08.1994 |  | BRACK (R263) |
-| 19 | 64715-87217-030 | Trim, deck side, lh | 1 | 660 850 | 01.1991 - 08.1992 |  | GRAY (RS16); Superseded by 64715-87217-010 |
-| 19 | 64715-87217-130 | Trim, deck side, lh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 64715-87217-010 |
-| 41 | 64373-87205 | Stopper, package tray trim | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 56 | 64322-87205-010 | Trim, package tray side, lh | 1 | 660 850 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 64322-87212-010 |
-| 56 | 64322-87205-130 | Trim, package tray side, lh | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20) |
-| 23 | 64321-87205-030 | Trim, package tray side, rh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 64321-87205-130 |
-| 26 | 64330-87204-030 | Panel assy, package tray trim | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (CS34) |
-| 18 | 64702-87208-030 | Trim, deck side, rh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 64702-87208-130 |
-| 22 | 64739-87204-030 | Cover, deck side trim washer | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 64739-87204-010 |
-| 19 | 64715-87214-030 | Trim, deck side, lh | 1 | 850 | 03.1990 - 01.1991 |  | MEDIUM GRAY (RS16); Superseded by 64715-87217-010 |
-| 56 | 64322-87205-030 | Trim, package tray side, lh | 1 | 850 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 64322-87205-130 |
-|  | 91661-40620 | Bolt, M6 x 20, 4T | 4 | 660 850 |  |  | Printed 2 times |
-| *1 | 90041-68067 |  | 2 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 23 | 64321-87205-010 | Trim, package tray side, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 64321-87214-010 |
+| 23 | 64321-87205-130 | Trim, package tray side, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 77 | 90045-41210 | Cushion | 2 | 03.1990 - 01.1995 |  | 10X24 H 16 BLACK |
+| 26 | 64330-87204-010 | Panel assy, package tray trim | 1 | 03.1990 - 08.1992 |  | BLACK (CN15) |
+| 26 | 64330-87204-010 | Panel assy, package tray trim | 1 | 08.1993 - 08.1994 |  | BLACK (CN15) |
+| 26 | 64330-87204-130 | Panel assy, package tray trim | 1 | 08.1992 - 07.1993 |  | GRAY (CS41) |
+| 33 | 90044-68040-110 | Clip | 6 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 90044-68040-C0 |
+| 33 | 90044-68040-930 | Clip | 6 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 90044-68040-C0 |
+| 33 | 90044-68040-A30 | Clip | 6 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 90044-68040-C0 |
+| 48 | 90044-68100 | Clip | 2 | 01.1992 - 01.1995 |  |  |
+| 48 | 90044-68100 | Clip | 4 | 03.1990 - 01.1992 |  |  |
+| 18 | 64702-87208-010 | Trim, deck side, rh | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 18 | 64702-87208-010 | Trim, deck side, rh | 1 | 03.1994 - 08.1994 |  | BLACK (R263) |
+| 18 | 64702-87208-130 | Trim, deck side, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+| 18 | 64714-87224-010 | Trim, deck side, rh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 64702-87208-010 |
+| 18 | 64714-87224-030 | Trim, deck side, rh | 1 | 03.1990 - 08.1992 |  | MEDIUM GRAY (RS16); Superseded by 64702-87208-130 |
+| 18 | 64714-87224-130 | Trim, deck side, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 64702-87208-130 |
+| 75 | 64770-87209 | Cover assy, spare wheel | 1 | 05.1991 - 08.1994 |  |  |
+| 22 | 64739-87204-010 | Cover, deck side trim washer | 1 | 03.1990 - 08.1992 |  | BLACK (R263) |
+| 22 | 64739-87204-130 | Cover, deck side trim washer | 1 | 08.1992 - 07.1993 |  | Superseded by 64739-87204-010 |
+| 19 | 64715-87217-010 | Trim, deck side, lh | 1 | 08.1993 - 08.1994 |  | BRACK (R263) |
+| 19 | 64715-87217-030 | Trim, deck side, lh | 1 | 01.1991 - 08.1992 |  | GRAY (RS16); Superseded by 64715-87217-010 |
+| 19 | 64715-87217-130 | Trim, deck side, lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 64715-87217-010 |
+| 41 | 64373-87205 | Stopper, package tray trim | 2 | 03.1990 - 01.1995 |  |  |
+| 56 | 64322-87205-010 | Trim, package tray side, lh | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 64322-87212-010 |
+| 56 | 64322-87205-130 | Trim, package tray side, lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20) |
+|  | 91661-40620 | Bolt, M6 x 20, 4T | 4 |  |  | Printed 2 times |
+| *1 | 90041-68067 |  | 2 |  |  |  |
+
+<a id="fig-64-03-amayama-eur"></a>
+
+## Fig. 64-03 Package Tray Panel & Deck Side Trim (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-6403-01](../../figures/parts/64/113-6403-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 10 of the 20 rows are absent from the Asia-market catalogue's Fig. 64-03 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 92 | 64718-87201-010 | Cover, deck trim service hole, rh | 1 | 08.1993 - 03.1994 |  | BLACK (R263); Not in the Asia-market figure |
+| 92 | 64718-87201-130 | Cover, deck trim service hole, rh | 1 | 08.1992 - 07.1993 |  | Not in the Asia-market figure |
+| 93 | 64719-87201-010 | Cover, deck trim service hole, lh | 1 | 08.1993 - 03.1994 |  | BLACK (R263); Not in the Asia-market figure |
+| 93 | 64719-87201-030 | Cover, deck trim service hole, lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Not in the Asia-market figure |
+| 77 | 90045-41210 | Cushion | 2 | 03.1990 - 01.1995 |  | 10X24 H 16 BLACK |
+| 26 | 64330-87204-010 | Panel assy, package tray trim | 1 | 08.1993 - 08.1994 |  | BLACK (CN15) |
+| 26 | 64330-87204-130 | Panel assy, package tray trim | 1 | 08.1992 - 07.1993 |  | GRAY (CS41) |
+| 33 | 90044-68040-110 | Clip | 6 | 08.1993 - 08.1994 |  | BLACK (R263); Superseded by 90044-68040-C0 |
+| 33 | 90044-68040-A30 | Clip | 6 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 90044-68040-C0 |
+| 48 | 90044-68100 | Clip | 2 | 01.1992 - 01.1995 |  |  |
+| 18 | 64702-87229-010 | Trim, deck side, rh | 1 | 08.1993 - 01.1995 |  | BLACK (R263); Not in the Asia-market figure |
+| 18 | 64702-87229-130 | Trim, deck side, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Not in the Asia-market figure |
+| 18 | 64714-87256-010 | Trim, deck side, rh | 1 | 08.1993 - 01.1995 |  | BLACK (R263); Not in the Asia-market figure; Superseded by 64702-87229-010 |
+| 18 | 64714-87256-130 | Trim, deck side, rh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Not in the Asia-market figure; Superseded by 64702-87229-130 |
+| 75 | 64770-87209 | Cover assy, spare wheel | 1 | 05.1991 - 08.1994 |  |  |
+| 19 | 64715-87225-010 | Trim, deck side, lh | 1 | 08.1993 - 01.1995 |  | BLACK (R263); Not in the Asia-market figure |
+| 19 | 64715-87225-130 | Trim, deck side, lh | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Not in the Asia-market figure; Superseded by 64715-87225-010 |
+| 41 | 64373-87205 | Stopper, package tray trim | 2 | 03.1990 - 01.1995 |  |  |
+|  | 91661-40620 | Bolt, M6 x 20, 4T | 4 |  |  | Printed 2 times |
+| *1 | 90041-68067 |  | 2 |  |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [64-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6401), [64-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6402), [64-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/6403).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [64-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6401), [64-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6402), [64-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/6403).

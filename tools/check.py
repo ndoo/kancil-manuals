@@ -47,7 +47,9 @@ def main() -> int:
                 if path.stem.upper() != img["id"].upper():
                     errors.append(f"{rel}: file {path.name} does not carry id {img['id']}")
                 uses = referenced.get(path, [])
-                if len(uses) != 1:
+                # A catalogue drawing is shown under each model whose figure prints it.
+                shared = manifest.parent.parent.name == "parts"
+                if len(uses) != 1 and not (shared and uses):
                     errors.append(f"{rel}: {img['id']} is referenced {len(uses)} times, expected 1")
                 for md, alt in uses:
                     if alt.upper() != img["id"].upper():

@@ -8,7 +8,7 @@ description: "Figures 84-01 Switch & Relay"
 
 <a id="fig-84-01-amayama-gen"></a>
 
-## Fig. 84-01 Switch & Relay
+## Fig. 84-01 Switch & Relay (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
@@ -18,116 +18,151 @@ Applies to `(9003-9501) L2#`.
 
 ![113-8401-30](../../figures/parts/84/113-8401-30.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 24 | 83430-87210 | Switch assy, radiator thermo control | 1 | 660 850 | 03.1990 - 05.1994 |  | Superseded by 83430-87215 |
-| 24 | 83430-87215 | Switch assy, radiator thermo control | 1 | 660 850 | 05.1994 - 01.1995 |  |  |
-| 36 | 84210-87208 | Switch assy, back-up lamp | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 27 | 83530-87205 | Switch assy, oil pressure (for engine) | 1 | 660 850 | 03.1990 - 01.1995 |  | TOKAIRIKA; Superseded by 83530-97401 |
-| 23 | 83420-87702 | Gage assy, water temperature sender | 1 | 660 850 | 03.1990 - 01.1995 |  | BROWN |
-| 80 | 89425-87211 | Sensor, exhaust gas temperature | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 102 | 90044-30186 | Gasket, back-up lamp switch | 1 | 660 850 | 03.1990 - 01.1995 |  | OD 22,ID 14,T 1.0 |
-|  | 90041-19771 |  |  | 660 850 |  |  |  |
-| 284 | 85931-87202 | Relay, emission control | 1 | 660 | 05.1991 - 03.1993 |  |  |
-| 284 | 85931-87205 | Relay, emission control | 1 | 660 | 03.1993 - 01.1995 |  |  |
-| 183 | 85980-87206 | Relay assy, door lock control | 1 | 660 | 08.1993 - 03.1994 |  |  |
-| 172 | 84340-87209 | Switch assy, clutch & accel | 1 | 660 | 06.1991 - 01.1992 |  | Superseded by 84340-87214 |
-| 172 | 84340-87214 | Switch assy, clutch & accel | 1 | 660 | 01.1992 - 01.1995 |  |  |
-| 47 | 84340-87208 | Switch assy, stop lamp | 1 | 660 850 | 06.1991 - 01.1992 |  | Superseded by 84340-87222 |
-| 47 | 84340-87213 | Switch assy, stop lamp | 1 | 660 850 | 01.1992 - 01.1995 |  | Superseded by 84340-87222 |
-| 48 | 84380-87207 | Switch assy, brake warning test | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 41 | 84310-87253 | Switch assy, turn signal | 1 | 660 | 07.1991 - 02.1992 |  | Superseded by 84310-B1010 |
-| 41 | 84310-87264 | Switch assy, turn signal | 1 | 660 | 08.1992 - 01.1995 |  | Superseded by 84310-B1010 |
-| 41 | 84310-87273 | Switch assy, turn signal | 1 | 660 | 02.1992 - 08.1992 |  | Superseded by 84310-B1010 |
-| 245 | 85533-87701 | Lens, cigarette lighter indicator | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 156 | 55414-87205-010 | Bezel, cigar lighter hole | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 55414-87205-C0 |
-| 156 | 55414-87205-010 | Bezel, cigar lighter hole | 1 | 660 850 | 03.1993 - 01.1995 |  | BLACK (R263); Superseded by 55414-87205-C0 |
-| 156 | 55414-87205-130 | Bezel, cigar lighter hole | 1 | 660 850 | 08.1992 - 03.1993 |  | GRAY (RS20); Superseded by 55414-87205-C0 |
-| 68 | 85500-87505 | Lighter assy, cigarette | 1 | 660 850 | 05.1991 - 01.1995 |  | L 40 S 40 H 32 |
-| 13 | 81980-87705 | Flasher assy, turn signal | 1 | 660 850 | 03.1990 - 08.1994 |  | DENSO; Superseded by 81980-97201 |
-| 175 | 82630-87206 | Holder assy, fuse | 1 | 660 850 | 03.1990 - 01.1995 |  | HEATER20A, ENGINE15A |
-| 49 | 84458-87703 | Switch assy, ignition | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 17 | 90049-40019 | Fuse | 4 | 660 | 05.1991 - 08.1992 |  | 10A. RED. L 19.1, S 5.1, H 18.7 |
-| 17 | 90049-40019 | Fuse | 4 | 850 | 03.1990 - 08.1992 |  | 10A. RED. L 19.1, S 5.1, H 18.7 |
-| 17 | 90049-40020 | Fuse | 3 | 660 850 | 05.1991 - 01.1995 |  | 15A. BLUE. L 19.1, S 5.1, H 18.7 |
-| 17 | 90049-40021 | Fuse | 1 | 660 | 05.1991 - 01.1995 |  | 20A. YELLOW. L 19.1, S 5.1, H 18.7 |
-| 17 | 90049-40021 | Fuse | 1 | 850 | 04.1990 - 01.1995 |  | 20A. YELLOW. L 19.1, S 5.1, H 18.7 |
-| 15 | 82600-87213 | Block assy, fuse | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 55 | 84650-87208 | Switch assy, rear windshield wiper | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 55 | 84650-87208 | Switch assy, rear windshield wiper | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 59 | 84790-87203 | Switch assy, rear window defogger | 1 | 660 | 09.1991 - 01.1995 |  | Superseded by 84790-87205 |
-| 59 | 84790-87203 | Switch assy, rear window defogger | 1 | 850 | 04.1990 - 01.1995 |  | Superseded by 84790-87205 |
-| 94 | 90049-51072 | Bulb, defogger switch | 1 | 660 | 09.1991 - 01.1995 |  |  |
-| 94 | 90049-51072 | Bulb, defogger switch | 1 | 850 | 04.1990 - 01.1995 |  |  |
-| 73 | 85940-87202 | Relay assy, windshield wiper | 1 | 660 | 03.1990 - 01.1995 |  | Superseded by 85940-87702 |
-| 16 | 82611-87208 | Cover, fuse block | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 418 | 85470-87202 | Motor assy, door control, rear rh | 1 | 660 | 08.1993 - 03.1994 |  |  |
-| 419 | 85480-87202 | Motor assy, door control, rear lh | 1 | 660 | 08.1993 - 03.1994 |  |  |
-| 64 | 84930-87202 | Switch assy, door control | 1 | 660 | 08.1993 - 03.1994 |  |  |
-| 408 | 85460-87202 | Motor assy, door control, front, lh | 1 | 660 | 08.1993 - 03.1994 |  |  |
-| 72 | 88630-87201 | Relay, radiator fan | 1 | 660 | 05.1991 - 01.1995 |  |  |
-| 72 | 88630-87201 | Relay, radiator fan | 1 | 850 | 03.1990 - 01.1995 |  |  |
-| 261 | 87316-87205 | Bracket, relay | 1 | 660 | 08.1991 - 01.1995 |  |  |
-| 261 | 87316-87205 | Bracket, relay | 1 | 850 | 05.1991 - 01.1995 |  |  |
-| 316 | 84234-87201 | Cushion | 4 | 660 850 | 07.1992 - 01.1995 |  |  |
-| 316 | 84234-87701 | Cushion | 4 | 660 850 | 03.1990 - 07.1992 |  | BLACK COLOR; Superseded by 84234-87201 |
-| 212 | 84820-87204-010 | Master switch assy, power window regulator | 1 | 660 | 08.1993 - 03.1994 |  | Superseded by 84820-87204-030 |
-| 40 | 84230-87204 | Switch assy, courtesy lamp | 2 | 660 850 | 03.1990 - 12.1991 |  | FOR FRONT; Superseded by 84230-87212 |
-| 40 | 84230-87206 | Switch assy, courtesy lamp | 2 | 660 850 | 03.1990 - 12.1991 |  | FOR REAR; Superseded by 84230-87720 |
-| 40 | 84230-87209 | Switch assy, courtesy lamp | 2 | 660 850 | 12.1991 - 10.1994 |  | FOR FRONT; Superseded by 84230-87212 |
-| 40 | 84230-87210 | Switch assy, courtesy lamp | 2 | 660 850 | 12.1991 - 07.1993 |  | FOR REAR; Superseded by 84230-87720 |
-| 113 | 90044-80251 | Grommet | 2 | 660 850 | 03.1990 - 09.1993 |  |  |
-| 224 | 90044-64119 | Clamp, no.4 | 2 | 660 850 | 03.1990 - 08.1992 |  | BLUE L 73 S 10 |
-| 224 | 90044-64119 | Clamp, no.4 | 3 | 660 850 | 08.1992 - 01.1995 |  | BLUE L 73 S 10 |
-| 21 | 77501-87221 | Gage assy, fuel sender | 1 | 660 850 | 09.1991 - 01.1995 |  |  |
-| 22 | 83361-87201 | Gasket, fuel sender gage | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 193 | 84810-87201-010 | Switch, power window regulator, front | 1 | 660 | 08.1993 - 03.1994 |  | BLACK (R263); Superseded by 84810-97502-010 |
-| 194 | 84810-87202-010 | Switch, power window regulator, rear | 2 | 660 | 08.1993 - 03.1994 |  |  |
-|  | 93210-16012 |  |  | 660 850 |  |  |  |
-|  | 90041-79232 |  |  | 660 850 |  |  |  |
-|  | 90041-19847 |  |  | 660 850 |  |  |  |
-|  | 91515-C0614 |  |  | 660 850 |  |  |  |
-|  | 90041-19212 |  |  | 660 850 |  |  |  |
-|  | 94110-41000 | Nut, M10, 4T |  | 660 850 |  |  |  |
-| 100 | 83440-87208 | Switch, water thermo | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 24 | 83430-87206 | Switch assy, radiator thermo control | 1 | 850 | 03.1990 - 09.1990 |  | Superseded by 83430-87216 |
-| 47 | 84340-87203 | Switch assy, stop lamp | 1 | 850 | 03.1990 - 06.1991 |  | Superseded by 84340-87222 |
-| 41 | 84310-87241 | Switch assy, turn signal | 1 | 850 | 04.1990 - 07.1991 |  | RHD 2SPEED; Superseded by 84310-87272 |
-| 41 | 84310-87252 | Switch assy, turn signal | 1 | 850 | 07.1991 - 02.1992 |  | Superseded by 84310-87272 |
-| 41 | 84310-87263 | Switch assy, turn signal | 1 | 850 | 08.1992 - 01.1995 |  | Superseded by 84310-87272 |
-| 41 | 84310-87272 | Switch assy, turn signal | 1 | 850 | 02.1992 - 08.1992 |  |  |
-| 156 | 55414-87205-030 | Bezel, cigar lighter hole | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 55414-87205-C0 |
-| 68 | 85500-87206 | Lighter assy, cigarette | 1 | 850 | 03.1990 - 05.1991 |  |  |
-| 17 | 90049-40020 | Fuse | 7 | 850 | 03.1990 - 05.1991 |  | 15A. BLUE. L 19.1, S 5.1, H 18.7 |
-| 17 | 90049-40028 | Fuse | 2 | 850 | 08.1992 - 02.1993 |  | 30A. GREEN. L 19.1, S 5.1, H 18.7 |
-| 142 | 82618-87703 | Terminal, fuse block | 1 | 850 | 04.1990 - 01.1995 |  |  |
-| 261 | 87316-87202 | Bracket, relay | 1 | 850 | 03.1990 - 05.1991 |  |  |
-| 21 | 77501-87212 | Gage assy, fuel sender | 1 | 850 | 03.1990 - 06.1990 |  | Superseded by 77501-87217 |
-| 21 | 77501-87217 | Gage assy, fuel sender | 1 | 850 | 07.1990 - 09.1991 |  |  |
-|  | 90041-79138 |  |  | 660 850 |  |  |  |
-|  | 90041-79059 |  |  | 660 850 |  |  |  |
-|  | 93385-15014 | Screw (for steering tilt lever) |  | 660 850 |  |  | Printed 2 times |
-|  | 91651-60616 | Bolt, M6 x 16, 6T |  | 660 850 |  |  |  |
-|  | 90041-19587 |  |  | 660 850 |  |  |  |
-|  | 90041-19556 |  |  | 660 850 |  |  | Printed 2 times |
-|  | 91652-60616 | Bolt, M6 x 16, 6T | 4 | 660 850 |  |  |  |
-|  | 91651-40612 | Bolt, M6 x 12, 4T |  | 660 850 |  |  | Printed 3 times |
-|  | 93315-14008 | Screw |  | 660 850 |  |  |  |
-|  | 94120-41000 | Nut, M10, 4T |  | 660 850 |  |  | Printed 2 times |
-|  | 90041-68064 |  |  | 660 850 |  |  |  |
-|  | 91651-40616 | Bolt, M6 x 16, 4T |  | 660 850 |  |  |  |
-|  | 90041-70214 |  |  | 660 850 |  |  |  |
-|  | 90041-70298 |  |  | 660 850 |  |  |  |
-| *1 | 94180-40800 | Nut, M8, 4T | 2 | 660 850 |  |  |  |
-|  | 91651-40614 | Bolt, M6 x 14, 4T | 2 | 660 850 |  |  | Printed 2 times |
-|  | 91651-40610 | Bolt, M6 x 10, 4T | 1 | 660 850 |  |  |  |
-|  | 90041-19450 |  | 2 | 660 850 |  |  | (5D) |
-|  | 90041-59361 |  | 1 | 660 850 |  |  | (5D) |
-|  | 93510-13510 |  | 2 | 660 850 |  |  |  |
-| *F | 91651-40612 | Bolt, M6 x 12, 4T | 2 | 660 850 |  |  |  |
-| *G | 93510-13510 |  | 2 | 660 850 |  |  | W/POWER WINDOW |
-| *J | 90041-19608 | Bolt | 5 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 24 | 83430-87210 | Switch assy, radiator thermo control | 1 | 03.1990 - 05.1994 |  | Superseded by 83430-87215 |
+| 24 | 83430-87215 | Switch assy, radiator thermo control | 1 | 05.1994 - 01.1995 |  |  |
+| 36 | 84210-87208 | Switch assy, back-up lamp | 1 | 03.1990 - 01.1995 |  |  |
+| 27 | 83530-87205 | Switch assy, oil pressure (for engine) | 1 | 03.1990 - 01.1995 |  | TOKAIRIKA; Superseded by 83530-97401 |
+| 23 | 83420-87702 | Gage assy, water temperature sender | 1 | 03.1990 - 01.1995 |  | BROWN |
+| 80 | 89425-87211 | Sensor, exhaust gas temperature | 1 | 03.1990 - 01.1995 |  |  |
+| 102 | 90044-30186 | Gasket, back-up lamp switch | 1 | 03.1990 - 01.1995 |  | OD 22,ID 14,T 1.0 |
+|  | 90041-19771 |  |  |  |  |  |
+| 284 | 85931-87202 | Relay, emission control | 1 | 05.1991 - 03.1993 |  |  |
+| 284 | 85931-87205 | Relay, emission control | 1 | 03.1993 - 01.1995 |  |  |
+| 183 | 85980-87206 | Relay assy, door lock control | 1 | 08.1993 - 03.1994 |  |  |
+| 172 | 84340-87209 | Switch assy, clutch & accel | 1 | 06.1991 - 01.1992 |  | Superseded by 84340-87214 |
+| 172 | 84340-87214 | Switch assy, clutch & accel | 1 | 01.1992 - 01.1995 |  |  |
+| 47 | 84340-87208 | Switch assy, stop lamp | 1 | 06.1991 - 01.1992 |  | Superseded by 84340-87222 |
+| 47 | 84340-87213 | Switch assy, stop lamp | 1 | 01.1992 - 01.1995 |  | Superseded by 84340-87222 |
+| 48 | 84380-87207 | Switch assy, brake warning test | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 84310-87253 | Switch assy, turn signal | 1 | 07.1991 - 02.1992 |  | Superseded by 84310-B1010 |
+| 41 | 84310-87264 | Switch assy, turn signal | 1 | 08.1992 - 01.1995 |  | Superseded by 84310-B1010 |
+| 41 | 84310-87273 | Switch assy, turn signal | 1 | 02.1992 - 08.1992 |  | Superseded by 84310-B1010 |
+| 245 | 85533-87701 | Lens, cigarette lighter indicator | 1 | 03.1990 - 01.1995 |  |  |
+| 156 | 55414-87205-010 | Bezel, cigar lighter hole | 1 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 55414-87205-C0 |
+| 156 | 55414-87205-010 | Bezel, cigar lighter hole | 1 | 03.1993 - 01.1995 |  | BLACK (R263); Superseded by 55414-87205-C0 |
+| 156 | 55414-87205-130 | Bezel, cigar lighter hole | 1 | 08.1992 - 03.1993 |  | GRAY (RS20); Superseded by 55414-87205-C0 |
+| 68 | 85500-87505 | Lighter assy, cigarette | 1 | 05.1991 - 01.1995 |  | L 40 S 40 H 32 |
+| 13 | 81980-87705 | Flasher assy, turn signal | 1 | 03.1990 - 08.1994 |  | DENSO; Superseded by 81980-97201 |
+| 175 | 82630-87206 | Holder assy, fuse | 1 | 03.1990 - 01.1995 |  | HEATER20A, ENGINE15A |
+| 49 | 84458-87703 | Switch assy, ignition | 1 | 03.1990 - 01.1995 |  |  |
+| 17 | 90049-40019 | Fuse | 4 | 05.1991 - 08.1992 |  | 10A. RED. L 19.1, S 5.1, H 18.7 |
+| 17 | 90049-40020 | Fuse | 3 | 05.1991 - 01.1995 |  | 15A. BLUE. L 19.1, S 5.1, H 18.7 |
+| 17 | 90049-40021 | Fuse | 1 | 05.1991 - 01.1995 |  | 20A. YELLOW. L 19.1, S 5.1, H 18.7 |
+| 15 | 82600-87213 | Block assy, fuse | 1 | 03.1990 - 01.1995 |  |  |
+| 55 | 84650-87208 | Switch assy, rear windshield wiper | 1 | 07.1991 - 01.1995 |  |  |
+| 59 | 84790-87203 | Switch assy, rear window defogger | 1 | 09.1991 - 01.1995 |  | Superseded by 84790-87205 |
+| 94 | 90049-51072 | Bulb, defogger switch | 1 | 09.1991 - 01.1995 |  |  |
+| 73 | 85940-87202 | Relay assy, windshield wiper | 1 | 03.1990 - 01.1995 |  | Superseded by 85940-87702 |
+| 16 | 82611-87208 | Cover, fuse block | 1 | 03.1990 - 01.1995 |  |  |
+| 418 | 85470-87202 | Motor assy, door control, rear rh | 1 | 08.1993 - 03.1994 |  |  |
+| 419 | 85480-87202 | Motor assy, door control, rear lh | 1 | 08.1993 - 03.1994 |  |  |
+| 64 | 84930-87202 | Switch assy, door control | 1 | 08.1993 - 03.1994 |  |  |
+| 408 | 85460-87202 | Motor assy, door control, front, lh | 1 | 08.1993 - 03.1994 |  |  |
+| 72 | 88630-87201 | Relay, radiator fan | 1 | 05.1991 - 01.1995 |  |  |
+| 261 | 87316-87205 | Bracket, relay | 1 | 08.1991 - 01.1995 |  |  |
+| 316 | 84234-87201 | Cushion | 4 | 07.1992 - 01.1995 |  |  |
+| 316 | 84234-87701 | Cushion | 4 | 03.1990 - 07.1992 |  | BLACK COLOR; Superseded by 84234-87201 |
+| 212 | 84820-87204-010 | Master switch assy, power window regulator | 1 | 08.1993 - 03.1994 |  | Superseded by 84820-87204-030 |
+| 40 | 84230-87204 | Switch assy, courtesy lamp | 2 | 03.1990 - 12.1991 |  | FOR FRONT; Superseded by 84230-87212 |
+| 40 | 84230-87206 | Switch assy, courtesy lamp | 2 | 03.1990 - 12.1991 |  | FOR REAR; Superseded by 84230-87720 |
+| 40 | 84230-87209 | Switch assy, courtesy lamp | 2 | 12.1991 - 10.1994 |  | FOR FRONT; Superseded by 84230-87212 |
+| 40 | 84230-87210 | Switch assy, courtesy lamp | 2 | 12.1991 - 07.1993 |  | FOR REAR; Superseded by 84230-87720 |
+| 113 | 90044-80251 | Grommet | 2 | 03.1990 - 09.1993 |  |  |
+| 224 | 90044-64119 | Clamp, no.4 | 2 | 03.1990 - 08.1992 |  | BLUE L 73 S 10 |
+| 224 | 90044-64119 | Clamp, no.4 | 3 | 08.1992 - 01.1995 |  | BLUE L 73 S 10 |
+| 21 | 77501-87221 | Gage assy, fuel sender | 1 | 09.1991 - 01.1995 |  |  |
+| 22 | 83361-87201 | Gasket, fuel sender gage | 1 | 03.1990 - 01.1995 |  |  |
+| 193 | 84810-87201-010 | Switch, power window regulator, front | 1 | 08.1993 - 03.1994 |  | BLACK (R263); Superseded by 84810-97502-010 |
+| 194 | 84810-87202-010 | Switch, power window regulator, rear | 2 | 08.1993 - 03.1994 |  |  |
+|  | 93210-16012 |  |  |  |  |  |
+|  | 90041-79232 |  |  |  |  |  |
+|  | 90041-19847 |  |  |  |  |  |
+|  | 91515-C0614 |  |  |  |  |  |
+|  | 90041-19212 |  |  |  |  |  |
+|  | 94110-41000 | Nut, M10, 4T |  |  |  |  |
+|  | 90041-79138 |  |  |  |  |  |
+|  | 90041-79059 |  |  |  |  |  |
+|  | 93385-15014 | Screw (for steering tilt lever) |  |  |  | Printed 2 times |
+|  | 91651-60616 | Bolt, M6 x 16, 6T |  |  |  |  |
+|  | 90041-19587 |  |  |  |  |  |
+|  | 90041-19556 |  |  |  |  | Printed 2 times |
+|  | 91652-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
+|  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | Printed 3 times |
+|  | 93315-14008 | Screw |  |  |  |  |
+|  | 94120-41000 | Nut, M10, 4T |  |  |  | Printed 2 times |
+|  | 90041-68064 |  |  |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T |  |  |  |  |
+|  | 90041-70214 |  |  |  |  |  |
+|  | 90041-70298 |  |  |  |  |  |
+| *1 | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
+|  | 91651-40614 | Bolt, M6 x 14, 4T | 2 |  |  | Printed 2 times |
+|  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
+|  | 90041-19450 |  | 2 |  |  | (5D) |
+|  | 90041-59361 |  | 1 |  |  | (5D) |
+|  | 93510-13510 |  | 2 |  |  |  |
+| *F | 91651-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
+| *G | 93510-13510 |  | 2 |  |  | W/POWER WINDOW |
+| *J | 90041-19608 | Bolt | 5 |  |  |  |
+
+<a id="fig-84-01-amayama-eur"></a>
+
+## Fig. 84-01 Switch & Relay (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-8401-10](../../figures/parts/84/113-8401-10.png)
+
+![113-8401-21](../../figures/parts/84/113-8401-21.png)
+
+![113-8401-30](../../figures/parts/84/113-8401-30.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 7 of the 35 rows are absent from the Asia-market catalogue's Fig. 84-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 100 | 83440-87207 | Switch, water thermo | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 24 | 83430-87210 | Switch assy, radiator thermo control | 1 | 03.1990 - 05.1994 |  | Superseded by 83430-87215 |
+| 24 | 83430-87211 | Switch assy, radiator thermo control | 1 | 09.1990 - 05.1994 |  | Not in the Asia-market figure; Superseded by 83430-87216 |
+| 24 | 83430-87215 | Switch assy, radiator thermo control | 1 | 05.1994 - 01.1995 |  |  |
+| 24 | 83430-87216 | Switch assy, radiator thermo control | 1 | 05.1994 - 08.1994 |  | Not in the Asia-market figure |
+| 36 | 84210-87209 | Switch assy, back-up lamp | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
+| 27 | 83530-87205 | Switch assy, oil pressure (for engine) | 1 | 03.1990 - 01.1995 |  | TOKAIRIKA; Superseded by 83530-97401 |
+| 200 | 89465-87208 | Sensor, oxygen | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 201 | 89466-87202 | Gasket, oxygen, sensor | 1 | 04.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 23 | 83420-87702 | Gage assy, water temperature sender | 1 | 03.1990 - 01.1995 |  | BROWN |
+| 102 | 90044-30178 | Gasket (for screw plug) | 1 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0; Not in the Asia-market figure |
+|  | 90041-19771 |  |  |  |  |  |
+|  | 90041-79138 |  |  |  |  |  |
+|  | 90041-79059 |  |  |  |  |  |
+|  | 93385-15014 | Screw (for steering tilt lever) |  |  |  | Printed 2 times |
+|  | 91651-60616 | Bolt, M6 x 16, 6T |  |  |  |  |
+|  | 90041-19587 |  |  |  |  |  |
+|  | 90041-19556 |  |  |  |  | Printed 2 times |
+|  | 91652-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
+|  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | Printed 3 times |
+|  | 93315-14008 | Screw |  |  |  |  |
+|  | 94120-41000 | Nut, M10, 4T |  |  |  | Printed 2 times |
+|  | 90041-68064 |  |  |  |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T |  |  |  |  |
+|  | 90041-70214 |  |  |  |  |  |
+|  | 90041-70298 |  |  |  |  |  |
+| *1 | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
+|  | 91651-40614 | Bolt, M6 x 14, 4T | 2 |  |  | Printed 2 times |
+|  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
+|  | 90041-19450 |  | 2 |  |  | (5D) |
+|  | 90041-59361 |  | 1 |  |  | (5D) |
+|  | 93510-13510 |  | 2 |  |  |  |
+| *F | 91651-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
+| *G | 93510-13510 |  | 2 |  |  | W/POWER WINDOW |
+| *J | 90041-19608 | Bolt | 5 |  |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [84-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/electrical/8401).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [84-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/electrical/8401).

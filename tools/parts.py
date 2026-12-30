@@ -136,7 +136,7 @@ def _group_path(group: str, sections: dict[str, str]) -> str:
 
 def _figure_link(figure: dict, sections: dict[str, str], up: str = "") -> str:
     target = f"{up}{_group_path(figure['fig_no'][:2], sections)}#{_anchor(figure['figure_id'])}"
-    return f"[{figure['fig_no']} {figure['source_id']}]({target})"
+    return f"[{figure['fig_no']} {figure['label']}]({target})"
 
 
 def _generic(f: dict) -> str:
@@ -164,6 +164,8 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     """Generated pages, keyed by file name under docs/parts/."""
     sources = {s["source_id"]: s for s in tables["sources"]}
     figures = {f["figure_id"]: f for f in tables["figures"]}
+    for f in tables["figures"]:
+        f["label"] = sources[f["source_id"]]["model"] or f["source_id"]
     parts = {p["part_number"]: p for p in tables["parts"]}
     fasteners = {f["part_number"]: f for f in tables["fasteners"]}
     used: dict[str, list[dict]] = {}
@@ -224,11 +226,13 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     names = {g["group"]: g["name"] for g in tables["groups"]}
     index = {key: [] for key in SECTIONS}
     for group, members in sorted(groups.items()):
-        members.sort(key=lambda f: (f["fig_no"], sources[f["source_id"]]["kind"], f["source_id"]))
+        members.sort(key=lambda f: (f["fig_no"], sources[f["source_id"]]["kind"], f["label"]))
         sections = []
         for f in members:
             source = sources[f["source_id"]]
             photo = " (Photograph)" if source["kind"] == "photo" else ""
+            if source["model"]:
+                photo = f" ({source['model'].title()})"
             lines = [
                 f'<a id="{_anchor(f["figure_id"])}"></a>',
                 "",
@@ -242,9 +246,30 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
             for image in f["images"].split():
                 lines += ["", f"![{Path(image).stem.upper()}](../../{image})"]
             rows = []
-            for u in tables["usage"]:
-                if u["figure_id"] != f["figure_id"]:
-                    continue
+            mine = [u for u in tables["usage"] if u["figure_id"] == f["figure_id"]]
+            foreign = sum(bool(u["market"]) for u in mine)
+            if foreign:
+                if foreign == len(mine):
+                    text = (
+                        "The Asia-market catalogue lists none of this figure's rows under "
+                        f"Fig. {f['fig_no']}, so every row may be European specification."
+                    )
+                else:
+                    text = (
+                        f"{foreign} of the {len(mine)} rows are absent from the Asia-market catalogue's "
+                        f"Fig. {f['fig_no']} and may be European specification. The Notes column marks them."
+                    )
+                lines += [
+                    "",
+                    ":::warning[Possible non-Malaysian parts]",
+                    "",
+                    f"{source['caution']}. {text}",
+                    "",
+                    ":::",
+                ]
+            elif source["caution"]:
+                lines += ["", ":::info", "", source["caution"] + ".", "", ":::"]
+            for u in mine:
                 number = u["part_number"]
                 fastener = fasteners.get(number)
                 name = parts[number]["name"]
@@ -257,16 +282,14 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
                 elif confirmed:
                     confirmed = f"[listing]({confirmed})"
                 notes = [u["notes"]] if u["notes"] else []
+                if u["market"] and foreign != len(mine):
+                    notes.append("Not in the Asia-market figure")
                 notes += [f"Superseded by {new}" for new in superseded.get(number, [])]
                 period = u["applicability"]
-                rows.append(
-                    [u["callout"], number, name, u["qty"], u["model"], period, confirmed, "; ".join(notes)]
-                )
+                rows.append([u["callout"], number, name, u["qty"], period, confirmed, "; ".join(notes)])
             lines += [
                 "",
-                _table(
-                    ["Ref", "Part number", "Name", "Qty", "Model", "Period", "Confirmed by", "Notes"], rows
-                ),
+                _table(["Ref", "Part number", "Name", "Qty", "Period", "Confirmed by", "Notes"], rows),
             ]
             sections.append("\n".join(lines))
         titles = ", ".join(dict.fromkeys(f"{f['fig_no']} {f['title']}" for f in members))
@@ -290,11 +313,12 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
                     f"[{title}]({path})" if n == 0 else "",
                     f"[{f['fig_no']}]({path}#{_anchor(f['figure_id'])})",
                     f["title"] + photo,
+                    sources[f["source_id"]]["model"],
                     str(len(f["images"].split())),
                     str(count),
                 ]
             )
-    head = ["Group", "Fig.", "Title", "Drawings", "Rows"]
+    head = ["Group", "Fig.", "Title", "Model", "Drawings", "Rows"]
     body = _intro("figures")
     for n, (key, label) in enumerate(SECTIONS.items()):
         body += f"\n\n## {label}\n\n{_table(head, index[key])}"
@@ -363,10 +387,16 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     out["bulbs.md"] = _page("Bulbs", 3, "Bulb type for each lamp position", body)
 
     rows = [
-        [f"[{s['name']}]({s['url']})" if s["url"] else s["name"], s["market"], s["kind"], s["notes"]]
+        [
+            f"[{s['name']}]({s['url']})" if s["url"] else s["name"],
+            s["market"],
+            s["model"],
+            s["kind"],
+            s["notes"],
+        ]
         for s in tables["sources"]
     ]
-    body = f"{_intro('sources')}\n\n{_table(['Source', 'Market', 'Kind', 'Notes'], rows)}"
+    body = f"{_intro('sources')}\n\n{_table(['Source', 'Market', 'Model', 'Kind', 'Notes'], rows)}"
     out["sources.md"] = _page("Sources", 99, "Catalogues and listings the part numbers were read from", body)
     return out
 

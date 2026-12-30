@@ -8,26 +8,62 @@ description: "Figures 23-01 Fuel Pump, 23-02 Fuel Filter"
 
 <a id="fig-23-01-amayama-gen"></a>
 
-## Fig. 23-01 Fuel Pump
+## Fig. 23-01 Fuel Pump (660 Four-Speed)
 
 Applies to `(9003-9501) EFCL,EFHL ED··GEN`.
 
 ![113-2301-10](../../figures/parts/23/113-2301-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 13 | 23915-87204 | Insulator, fuel pump | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 13 | 23915-87701 | Insulator, fuel pump | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 23915-87204 |
-| 11 | 23100-87244 | Pump assy, fuel | 1 | 660 850 | 05.1994 - 01.1995 |  | Superseded by 23100-B9010 |
-| 11 | 23100-87282 | Pump assy, fuel | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 23100-B9010 |
-| 11 | 23100-87284 | Pump assy, fuel | 1 | 660 850 | 08.1992 - 04.1994 |  | Superseded by 23100-B9010 |
-| 71 | 23211-87201 | Rod, fuel pump push | 1 | 660 850 | 03.1990 - 01.1995 |  | L 58.1 OD 6 |
-| 15 | 23911-87701 | Gasket, fuel pump | 2 | 660 850 | 03.1990 - 08.1992 |  | JOINT SEAT T 0.3; Superseded by 23911-87707 |
-| *A | 90041-79052 | Nut | 8 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 23915-87204 | Insulator, fuel pump | 1 | 08.1992 - 01.1995 |  |  |
+| 13 | 23915-87701 | Insulator, fuel pump | 1 | 03.1990 - 08.1992 |  | Superseded by 23915-87204 |
+| 11 | 23100-87244 | Pump assy, fuel | 1 | 05.1994 - 01.1995 |  | Superseded by 23100-B9010 |
+| 11 | 23100-87282 | Pump assy, fuel | 1 | 03.1990 - 08.1992 |  | Superseded by 23100-B9010 |
+| 11 | 23100-87284 | Pump assy, fuel | 1 | 08.1992 - 04.1994 |  | Superseded by 23100-B9010 |
+| 71 | 23211-87201 | Rod, fuel pump push | 1 | 03.1990 - 01.1995 |  | L 58.1 OD 6 |
+| 15 | 23911-87701 | Gasket, fuel pump | 2 | 03.1990 - 08.1992 |  | JOINT SEAT T 0.3; Superseded by 23911-87707 |
+| *A | 90041-79052 | Nut | 8 |  |  |  |
+
+<a id="fig-23-01-amayama-eur"></a>
+
+## Fig. 23-01 Fuel Pump (850 Five-Speed)
+
+Applies to `(9003-9408) L201··EUR,AUS`.
+
+![113-2301-50](../../figures/parts/23/113-2301-50.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 15 of the 19 rows are absent from the Asia-market catalogue's Fig. 23-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 99 | 23210-87214 | Pump assy, fuel w/motor & bracket | 1 | 10.1991 - 08.1994 |  | DENSO; Not in the Asia-market figure |
+| 13 | 23915-87204 | Insulator, fuel pump | 1 | 08.1992 - 01.1995 |  |  |
+| 13 | 23915-87701 | Insulator, fuel pump | 1 | 03.1990 - 08.1992 |  | Superseded by 23915-87204 |
+| 15 | 23911-87701 | Gasket, fuel pump | 2 | 03.1990 - 08.1992 |  | JOINT SEAT T 0.3; Superseded by 23911-87707 |
+| 20 | 90044-67190 | Clip, hose | 2 | 08.1992 - 08.1994 |  | ID 13.1 S 12 T 0.6; Not in the Asia-market figure; Superseded by 90044-67234 |
+| 82 | 23239-87205 | Hose | 1 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
+| 38 | 23219-87201 | Clip, hose | 2 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
+| 48 | 23251-87211 | Wire sub-assy, lead | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 30 | 23543-87702 | Nut | 1 | 03.1990 - 01.1995 |  | DENSO; Not in the Asia-market figure |
+| 28 | 23628-87701 | Nut | 1 | 03.1990 - 01.1995 |  | DENSO; Not in the Asia-market figure |
+| 60 | 23251-87209 | Wire sub-assy, lead | 1 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
+| 89 | 77169-87501 | Gasket, filter cup | 1 | 03.1990 - 01.1995 |  | DENSO; Not in the Asia-market figure |
+| 58 | 23588-87203 | Bracket, c | 1 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
+| 91 | 23123-87101 | Screw | 1 | 03.1990 - 01.1995 |  | DENSO; Not in the Asia-market figure; Superseded by 93219-15008 |
+| 11 | 23100-87238 | Pump assy, fuel | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 45 | 23249-87501 | Cover, fuel pump | 1 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
+| 73 | 23215-87202 | Valve, relief | 1 | 08.1992 - 01.1995 |  | DENSO; Not in the Asia-market figure |
+|  | 93381-15010 | Bolt | 7 |  |  | Not in the Asia-market figure |
+|  | 90041-79052 | Nut | 2 |  |  |  |
 
 <a id="fig-23-02-amayama-gen"></a>
 
-## Fig. 23-02 Fuel Filter
+## Fig. 23-02 Fuel Filter (660 Four-Speed)
 
 Applies to `(9003-9501) EF; (9003-9408) ED`.
 
@@ -35,19 +71,44 @@ Applies to `(9003-9501) EF; (9003-9408) ED`.
 
 ![113-2302-20](../../figures/parts/23/113-2302-20.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 64 | 90044-64440 | Clamp, no,1 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 41 | 23921-87204 | Bracket, fuel filter | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 11 | 23300-87216 | Filter assy, fuel | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 31 | 96132-30600 | Clip, hose | 2 | 660 850 | 03.1990 - 01.1995 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
-| 67 | 90048-64206 | Hose | 1 | 660 850 | 03.1990 - 01.1995 |  | L 220 |
-|  | 91666-40616 | Bolt, M6 x 16, 4T | 4 | 660 850 | (9003-9501) EF |  | Printed 4 times |
-|  | 95332-06100 | Hose |  | 660 850 | (9003-9501) EF |  |  |
-|  | 91651-40616 | Bolt, M6 x 16, 4T | 2 | 660 850 | (9003-9501) EF |  |  |
-|  | 95332-06100 | Hose |  | 660 850 | (9003-9408) ED |  | Printed 2 times |
-|  | 91666-40616 | Bolt, M6 x 16, 4T | 2 | 660 850 | (9003-9408) ED |  | Printed 2 times |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 64 | 90044-64440 | Clamp, no,1 | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 23921-87204 | Bracket, fuel filter | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 23300-87216 | Filter assy, fuel | 1 | 03.1990 - 01.1995 |  |  |
+| 31 | 96132-30600 | Clip, hose | 2 | 03.1990 - 01.1995 |  | ID 11.5,T 0.8; Superseded by 90044-67215 |
+| 67 | 90048-64206 | Hose | 1 | 03.1990 - 01.1995 |  | L 220 |
+|  | 91666-40616 | Bolt, M6 x 16, 4T | 4 | (9003-9501) EF |  | Printed 4 times |
+|  | 95332-06100 | Hose |  | (9003-9501) EF |  |  |
+|  | 91651-40616 | Bolt, M6 x 16, 4T | 2 | (9003-9501) EF |  |  |
+|  | 95332-06100 | Hose |  | (9003-9408) ED |  | Printed 2 times |
+|  | 91666-40616 | Bolt, M6 x 16, 4T | 2 | (9003-9408) ED |  | Printed 2 times |
+
+<a id="fig-23-02-amayama-eur"></a>
+
+## Fig. 23-02 Fuel Filter (850 Five-Speed)
+
+Applies to `(9003-9408) ED`.
+
+![113-2302-20](../../figures/parts/23/113-2302-20.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 4 of the 7 rows are absent from the Asia-market catalogue's Fig. 23-02 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 64 | 90044-64440 | Clamp, no,1 | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 23300-87217 | Filter assy, fuel | 1 | 03.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 41 | 23921-87205 | Bracket, fuel filter | 1 | 03.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 31 | 90044-67154 | Clip | 1 | 08.1992 - 08.1994 |  | ID 11; Not in the Asia-market figure; Superseded by 96135-41100 |
+| 31 | 96135-41100 | Clip | 1 | 03.1990 - 08.1992 |  | Not in the Asia-market figure |
+|  | 95332-06100 | Hose |  |  |  | Printed 2 times |
+|  | 91666-40616 | Bolt, M6 x 16, 4T | 2 |  |  | Printed 2 times |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [23-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2301), [23-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/engine/2302).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [23-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2301), [23-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/engine/2302).

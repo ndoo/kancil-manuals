@@ -8,69 +8,139 @@ description: "Figures 32-01 Transaxle Assy (MTM), 32-02 Transaxle Case (MTM), 32
 
 <a id="fig-32-01-amayama-gen"></a>
 
-## Fig. 32-01 Transaxle Assy (MTM)
+## Fig. 32-01 Transaxle Assy (MTM) (660 Four-Speed)
 
 Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3201-01](../../figures/parts/32/113-3201-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 11 | 30300-87215 | Transmission assy | 1 | 660 | 03.1990 - 08.1992 |  | Superseded by 30300-87267 |
-| 11 | 30300-87267 | Transmission assy | 1 | 660 | 08.1992 - 08.1994 |  |  |
-| 11 | 30300-87261 | Transmission assy | 1 | 850 | 06.1990 - 08.1992 |  | Superseded by 30300-87276 |
-| 11 | 30300-87276 | Transmission assy | 1 | 850 | 08.1992 - 08.1994 |  |  |
-| 11 | 30300-87277 | Transmission assy | 1 | 5MT | 08.1992 - 08.1994 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 30300-87215 | Transmission assy | 1 | 03.1990 - 08.1992 |  | Superseded by 30300-87267 |
+| 11 | 30300-87267 | Transmission assy | 1 | 08.1992 - 08.1994 |  |  |
+
+<a id="fig-32-01-amayama-eur"></a>
+
+## Fig. 32-01 Transaxle Assy (MTM) (850 Five-Speed)
+
+Applies to `(9003-9501) L2#··MTM`.
+
+![113-3201-01](../../figures/parts/32/113-3201-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 30300-87277 | Transmission assy | 1 | 08.1992 - 08.1994 |  |  |
 
 <a id="fig-32-02-amayama-gen"></a>
 
-## Fig. 32-02 Transaxle Case (MTM)
+## Fig. 32-02 Transaxle Case (MTM) (660 Four-Speed)
 
 Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3202-01](../../figures/parts/32/113-3202-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 56 | 90044-46584 | Hose | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 41 | 33173-87202 | Orifice, breather hose | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 18 | 90049-15037 | Plug, breather | 1 | 660 850 | 03.1990 - 04.1992 |  | Superseded by 90049-15038 |
-| 18 | 90049-15038 | Plug, breather | 1 | 660 850 5MT | 05.1992 - 01.1995 |  |  |
-| 46 | 90044-67255 | Clip | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | Superseded by 90044-67271 |
-| 11 | 31121-87202 | Cover, clutch housing (for transaxle) | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | Superseded by 31121-87204 |
-| 58 | 90044-62262 | Clamp | 1 | 660 5MT | 05.1991 - 01.1995 |  |  |
-| 17 | 33101-87216 | Case sub-assy, transmission | 1 | 660 850 5MT | 03.1990 - 08.1994 |  |  |
-| 29 | 90044-30178 | Gasket (for screw plug) | 4 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
-| 26 | 90043-41052 | Plug, w/head straight screw | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
-| 38 | 90044-30178 | Gasket (for screw plug) | 4 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
-| 35 | 33280-87204 | Pin assy, reverse restrict | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | Superseded by 33280-87205 |
-| 33 | 33124-87203 | Pipe sub-assy, oil guide | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | Superseded by 33124-87204 |
-| 33 | 33124-87204 | Pipe sub-assy, oil guide | 1 | 660 850 5MT | 08.1994 - 01.1995 |  |  |
-| 20 | 90043-11264 | Seal, type t oil | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 14 | 31128-87206 | Cover, clutch housing under (for transaxle) | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 36 | 33155-87201 | Stiffener, power train | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-|  | 90041-19726 |  | 1 | 660 850 5MT |  |  | (9408- ) L=60 |
-|  | 90041-19467 |  | 2 | 660 850 5MT |  |  | ( -9408) L=45; Printed 2 times |
-|  | 90041-81021 |  | 1 | 660 850 5MT |  |  |  |
-|  | 91619-61260 | Bolt, M12 x 60, 6T | 2 | 660 850 5MT |  |  | Printed 2 times |
-|  | 90041-19715 |  | 1 | 660 850 5MT |  |  |  |
-|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 | 660 850 5MT |  |  |  |
-|  | 91611-60865 | Bolt, M8 x 65, 6T | 2 | 660 850 5MT |  |  | Printed 2 times |
-|  | 91611-61018 | Bolt, M10 x 18, 6T | 1 | 660 850 5MT |  |  |  |
-|  | 91611-60822 | Bolt, M8 x 22, 6T | 1 | 660 850 5MT |  |  |  |
-|  | 91611-60818 | Bolt, M8 x 18, 6T | 1 | 660 850 5MT |  |  |  |
-| *A | 91611-60830 | Bolt, M8 x 30, 6T |  | 660 850 5MT |  |  | (2WD) |
-| *B | 91611-60840 | Bolt, M8 x 40, 6T |  | 660 850 5MT |  |  |  |
-| *C | 91611-60865 | Bolt, M8 x 65, 6T |  | 660 850 5MT |  |  |  |
-| *D | 90041-19046 |  |  | 660 850 5MT |  |  |  |
-| *E | 90041-19045 |  |  | 660 850 5MT |  |  |  |
-| *F | 90041-19257 |  |  | 660 850 5MT |  |  |  |
-| *G | 90042-50153 |  |  | 660 850 5MT |  |  |  |
-| *H | 90043-60011 | Ball, reverse shift restrict |  | 660 850 5MT |  |  |  |
-| *J | 90041-81022 |  | 1 | 660 850 5MT |  |  |  |
-| *K | 91611-60865 | Bolt, M8 x 65, 6T | 2 | 660 850 5MT |  |  |  |
-| *L | 94531-00800 | Washer | 1 | 660 850 5MT |  |  |  |
-| *M | 91611-60612 | Bolt, M6 x 12, 6T | 2 | 660 850 5MT |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 56 | 90044-46584 | Hose | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 33173-87202 | Orifice, breather hose | 1 | 03.1990 - 01.1995 |  |  |
+| 18 | 90049-15037 | Plug, breather | 1 | 03.1990 - 04.1992 |  | Superseded by 90049-15038 |
+| 18 | 90049-15038 | Plug, breather | 1 | 05.1992 - 01.1995 |  |  |
+| 46 | 90044-67255 | Clip | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-67271 |
+| 11 | 31121-87202 | Cover, clutch housing (for transaxle) | 1 | 03.1990 - 01.1995 |  | Superseded by 31121-87204 |
+| 58 | 90044-62262 | Clamp | 1 | 05.1991 - 01.1995 |  |  |
+| 17 | 33101-87216 | Case sub-assy, transmission | 1 | 03.1990 - 08.1994 |  |  |
+| 29 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
+| 26 | 90043-41052 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
+| 38 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
+| 35 | 33280-87204 | Pin assy, reverse restrict | 1 | 03.1990 - 08.1994 |  | Superseded by 33280-87205 |
+| 33 | 33124-87203 | Pipe sub-assy, oil guide | 1 | 03.1990 - 01.1995 |  | Superseded by 33124-87204 |
+| 33 | 33124-87204 | Pipe sub-assy, oil guide | 1 | 08.1994 - 01.1995 |  |  |
+| 20 | 90043-11264 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 31128-87206 | Cover, clutch housing under (for transaxle) | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 33155-87201 | Stiffener, power train | 1 | 03.1990 - 01.1995 |  |  |
+|  | 90041-19726 |  | 1 |  |  | (9408- ) L=60 |
+|  | 90041-19467 |  | 2 |  |  | ( -9408) L=45; Printed 2 times |
+|  | 90041-81021 |  | 1 |  |  |  |
+|  | 91619-61260 | Bolt, M12 x 60, 6T | 2 |  |  | Printed 2 times |
+|  | 90041-19715 |  | 1 |  |  |  |
+|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 |  |  |  |
+|  | 91611-60865 | Bolt, M8 x 65, 6T | 2 |  |  | Printed 2 times |
+|  | 91611-61018 | Bolt, M10 x 18, 6T | 1 |  |  |  |
+|  | 91611-60822 | Bolt, M8 x 22, 6T | 1 |  |  |  |
+|  | 91611-60818 | Bolt, M8 x 18, 6T | 1 |  |  |  |
+| *A | 91611-60830 | Bolt, M8 x 30, 6T |  |  |  | (2WD) |
+| *B | 91611-60840 | Bolt, M8 x 40, 6T |  |  |  |  |
+| *C | 91611-60865 | Bolt, M8 x 65, 6T |  |  |  |  |
+| *D | 90041-19046 |  |  |  |  |  |
+| *E | 90041-19045 |  |  |  |  |  |
+| *F | 90041-19257 |  |  |  |  |  |
+| *G | 90042-50153 |  |  |  |  |  |
+| *H | 90043-60011 | Ball, reverse shift restrict |  |  |  |  |
+| *J | 90041-81022 |  | 1 |  |  |  |
+| *K | 91611-60865 | Bolt, M8 x 65, 6T | 2 |  |  |  |
+| *L | 94531-00800 | Washer | 1 |  |  |  |
+| *M | 91611-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
+
+<a id="fig-32-02-amayama-eur"></a>
+
+## Fig. 32-02 Transaxle Case (MTM) (850 Five-Speed)
+
+Applies to `(9003-9501) L2#··MTM`.
+
+![113-3202-01](../../figures/parts/32/113-3202-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 56 | 90044-46584 | Hose | 1 | 03.1990 - 01.1995 |  |  |
+| 41 | 33173-87202 | Orifice, breather hose | 1 | 03.1990 - 01.1995 |  |  |
+| 18 | 90049-15038 | Plug, breather | 1 | 05.1992 - 01.1995 |  |  |
+| 46 | 90044-67255 | Clip | 1 | 03.1990 - 01.1995 |  | Superseded by 90044-67271 |
+| 11 | 31121-87202 | Cover, clutch housing (for transaxle) | 1 | 03.1990 - 01.1995 |  | Superseded by 31121-87204 |
+| 58 | 90044-62262 | Clamp | 1 | 05.1991 - 01.1995 |  |  |
+| 17 | 33101-87216 | Case sub-assy, transmission | 1 | 03.1990 - 08.1994 |  |  |
+| 29 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
+| 26 | 90043-41052 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
+| 38 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
+| 35 | 33280-87204 | Pin assy, reverse restrict | 1 | 03.1990 - 08.1994 |  | Superseded by 33280-87205 |
+| 33 | 33124-87203 | Pipe sub-assy, oil guide | 1 | 03.1990 - 01.1995 |  | Superseded by 33124-87204 |
+| 33 | 33124-87204 | Pipe sub-assy, oil guide | 1 | 08.1994 - 01.1995 |  |  |
+| 20 | 90043-11264 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 31128-87206 | Cover, clutch housing under (for transaxle) | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 33155-87201 | Stiffener, power train | 1 | 03.1990 - 01.1995 |  |  |
+|  | 90041-19726 |  | 1 |  |  | (9408- ) L=60 |
+|  | 90041-19467 |  | 2 |  |  | ( -9408) L=45; Printed 2 times |
+|  | 90041-81021 |  | 1 |  |  |  |
+|  | 91619-61260 | Bolt, M12 x 60, 6T | 2 |  |  | Printed 2 times |
+|  | 90041-19715 |  | 1 |  |  |  |
+|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 |  |  |  |
+|  | 91611-60865 | Bolt, M8 x 65, 6T | 2 |  |  | Printed 2 times |
+|  | 91611-61018 | Bolt, M10 x 18, 6T | 1 |  |  |  |
+|  | 91611-60822 | Bolt, M8 x 22, 6T | 1 |  |  |  |
+|  | 91611-60818 | Bolt, M8 x 18, 6T | 1 |  |  |  |
+| *A | 91611-60830 | Bolt, M8 x 30, 6T |  |  |  | (2WD) |
+| *B | 91611-60840 | Bolt, M8 x 40, 6T |  |  |  |  |
+| *C | 91611-60865 | Bolt, M8 x 65, 6T |  |  |  |  |
+| *D | 90041-19046 |  |  |  |  |  |
+| *E | 90041-19045 |  |  |  |  |  |
+| *F | 90041-19257 |  |  |  |  |  |
+| *G | 90042-50153 |  |  |  |  |  |
+| *H | 90043-60011 | Ball, reverse shift restrict |  |  |  |  |
+| *J | 90041-81022 |  | 1 |  |  |  |
+| *K | 91611-60865 | Bolt, M8 x 65, 6T | 2 |  |  |  |
+| *L | 94531-00800 | Washer | 1 |  |  |  |
+| *M | 91611-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
 
 <a id="fig-32-02-perodua-book"></a>
 
@@ -80,208 +150,304 @@ Applies to `(0208- ) L2#..MTM`.
 
 Photograph of part of the page; bolt letters A to E refer to a table that is outside the photograph.
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-|  | 91619-61265 | Bolt, M12 x 65, 6T | 1 |  |  |  |  |
-|  | 91611-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |  |
-|  | 90041-81021 |  | 1 |  |  |  |  |
-|  | 90041-81022 |  | 1 |  |  |  |  |
-|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 |  |  |  |  |
-|  | 94531-00800 | Washer | 1 |  |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+|  | 91619-61265 | Bolt, M12 x 65, 6T | 1 |  |  |  |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
+|  | 90041-81021 |  | 1 |  |  |  |
+|  | 90041-81022 |  | 1 |  |  |  |
+|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 |  |  |  |
+|  | 94531-00800 | Washer | 1 |  |  |  |
 
 <a id="fig-32-03-amayama-gen"></a>
 
-## Fig. 32-03 Transmission Case Cover & Driven Gear (MTM)
+## Fig. 32-03 Transmission Case Cover & Driven Gear (MTM) (660 Four-Speed)
 
 Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3203-10](../../figures/parts/32/113-3203-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 30 | 33403-87B82 | Gear, speedometer driven | 1 | 660 | 03.1990 - 08.1992 |  | Z 19 |
-| 30 | 33403-87B83 | Gear, speedometer driven | 1 | 660 | 08.1992 - 08.1994 |  | Z 23 |
-| 32 | 33485-87201 | Plate, speedometer sleeve lock | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | ()L 15.5 S 14 T 2.3 |
-| 14 | 33122-87202 | Gasket, transmission case cover | 1 | 660 850 | 03.1990 - 01.1995 |  | T 0.6 OIL SEAT |
-| 11 | 33121-87209 | Cover, transmission case | 1 | 660 850 | 09.1991 - 01.1995 |  |  |
-| 38 | 12282-87211 | Hanger, engine | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 26 | 90043-13021 | Seal, type v oil | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | NOK ID 8 OD 14 S 4 |
-| 20 | 33484-87285 | Sleeve sub-assy, speedometer shaft | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | Superseded by 33484-B9150 |
-| 29 | 90043-01035 | Ring, o | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 24.6 ID 19.8 |
-| 30 | 33403-87B85 | Gear, speedometer driven | 1 | 850 5MT | 03.1990 - 08.1994 |  | Z 24 |
-| 11 | 33121-87208 | Cover, transmission case | 1 | 850 | 03.1990 - 08.1991 |  |  |
-| 44 | 33326-87204 | Plate, transmission case cover intermediate | 1 | 5MT | 03.1990 - 08.1994 |  |  |
-| 11 | 33121-87205 | Cover, transmission case | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-|  | 91611-60830 | Bolt, M8 x 30, 6T | 9 | 660 850 5MT |  |  | 4F |
-|  | 91611-60612 | Bolt, M6 x 12, 6T | 1 | 660 850 5MT |  |  | 4F |
-|  | 91611-60840 | Bolt, M8 x 40, 6T | 8 | 660 850 5MT |  |  | 5F |
-|  | 90041-19900 |  | 3 | 660 850 5MT |  |  | 5F |
-|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 | 660 850 5MT |  |  | 5F |
-|  | 90041-19046 |  | 1 | 660 850 5MT |  |  | 5F |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 30 | 33403-87B82 | Gear, speedometer driven | 1 | 03.1990 - 08.1992 |  | Z 19 |
+| 30 | 33403-87B83 | Gear, speedometer driven | 1 | 08.1992 - 08.1994 |  | Z 23 |
+| 32 | 33485-87201 | Plate, speedometer sleeve lock | 1 | 03.1990 - 01.1995 |  | ()L 15.5 S 14 T 2.3 |
+| 14 | 33122-87202 | Gasket, transmission case cover | 1 | 03.1990 - 01.1995 |  | T 0.6 OIL SEAT |
+| 11 | 33121-87209 | Cover, transmission case | 1 | 09.1991 - 01.1995 |  |  |
+| 38 | 12282-87211 | Hanger, engine | 1 | 03.1990 - 01.1995 |  |  |
+| 26 | 90043-13021 | Seal, type v oil | 1 | 03.1990 - 01.1995 |  | NOK ID 8 OD 14 S 4 |
+| 20 | 33484-87285 | Sleeve sub-assy, speedometer shaft | 1 | 03.1990 - 08.1994 |  | Superseded by 33484-B9150 |
+| 29 | 90043-01035 | Ring, o | 2 | 03.1990 - 01.1995 |  | OD 24.6 ID 19.8 |
+|  | 91611-60830 | Bolt, M8 x 30, 6T | 9 |  |  | 4F |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 1 |  |  | 4F |
+|  | 91611-60840 | Bolt, M8 x 40, 6T | 8 |  |  | 5F |
+|  | 90041-19900 |  | 3 |  |  | 5F |
+|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 |  |  | 5F |
+|  | 90041-19046 |  | 1 |  |  | 5F |
+
+<a id="fig-32-03-amayama-eur"></a>
+
+## Fig. 32-03 Transmission Case Cover & Driven Gear (MTM) (850 Five-Speed)
+
+Applies to `(9003-9501) L2#··MTM`.
+
+![113-3203-10](../../figures/parts/32/113-3203-10.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 30 | 33403-87B85 | Gear, speedometer driven | 1 | 03.1990 - 08.1994 |  | Z 24 |
+| 32 | 33485-87201 | Plate, speedometer sleeve lock | 1 | 03.1990 - 01.1995 |  | ()L 15.5 S 14 T 2.3 |
+| 44 | 33326-87204 | Plate, transmission case cover intermediate | 1 | 03.1990 - 08.1994 |  |  |
+| 11 | 33121-87205 | Cover, transmission case | 1 | 03.1990 - 01.1995 |  |  |
+| 38 | 12282-87211 | Hanger, engine | 1 | 03.1990 - 01.1995 |  |  |
+| 26 | 90043-13021 | Seal, type v oil | 1 | 03.1990 - 01.1995 |  | NOK ID 8 OD 14 S 4 |
+| 20 | 33484-87285 | Sleeve sub-assy, speedometer shaft | 1 | 03.1990 - 08.1994 |  | Superseded by 33484-B9150 |
+| 29 | 90043-01035 | Ring, o | 2 | 03.1990 - 01.1995 |  | OD 24.6 ID 19.8 |
+|  | 91611-60830 | Bolt, M8 x 30, 6T | 9 |  |  | 4F |
+|  | 91611-60612 | Bolt, M6 x 12, 6T | 1 |  |  | 4F |
+|  | 91611-60840 | Bolt, M8 x 40, 6T | 8 |  |  | 5F |
+|  | 90041-19900 |  | 3 |  |  | 5F |
+|  | 90042-50020 | Pin, straight(for transfer case cover) | 2 |  |  | 5F |
+|  | 90041-19046 |  | 1 |  |  | 5F |
 
 <a id="fig-32-04-amayama-gen"></a>
 
-## Fig. 32-04 Transmission Gear (MTM)
+## Fig. 32-04 Transmission Gear (MTM) (660 Four-Speed)
 
-Applies to `(9003-9501) L2#··4F; (9003-9501) L2#··5F`.
+Applies to `(9003-9501) L2#··4F`.
 
 ![113-3204-10](../../figures/parts/32/113-3204-10.png)
 
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 12 | 90043-10045 | Seal, type s oil (for input shaft) | 1 | 03.1990 - 01.1995 |  | OD 35 ID 19.7 S 8 |
+| 11 | 97183-06204 | Bearing (for input shaft) | 1 | 03.1990 - 01.1995 |  |  |
+| 13 | 33311-87211 | Shaft, input | 1 | 03.1990 - 08.1992 |  | Superseded by 33311-87223 |
+| 13 | 33311-87223 | Shaft, input | 1 | 08.1992 - 08.1994 |  |  |
+| 104 | 97183-06204 | Bearing (for input shaft) | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 33321-87242 | Shaft, output | 1 | 03.1990 - 01.1995 |  |  |
+| 47 | 33366-87201 | Key, synchromesh shifting (for 1st & 2nd gear) | 3 | 03.1990 - 08.1994 |  | Superseded by 33366-87702 |
+| 24 | 90043-64035 | Bearing (for 4th gear) | 1 | 03.1990 - 08.1994 |  | NTN OD 35,ID 30, S 17 |
+| 106 | 33389-87202 | Damper, friction, no.2 | 1 | 03.1990 - 01.1995 |  | 35X30X5 |
+| 22 | 33334-87208 | Gear, 4th | 1 | 03.1990 - 08.1994 |  |  |
+| 48 | 33367-87202 | Ring, synchronizer (for 3rd gear) | 3 | 03.1990 - 01.1995 |  |  |
+| 53 | 33371-87701 | Spring, synchromesh shifting key (for 3rd & 4th hub) | 2 | 03.1990 - 01.1995 |  | OD 59 T 1.2 |
+| 69 | 33361-87203 | Hub, synchronizer (for 3rd & 4th gear) | 1 | 11.1990 - 01.1995 |  |  |
+| 70 | 33363-87203 | Sleeve, synchronizer hub (for 3rd & 4th gear) | 2 | 03.1990 - 01.1995 |  | OD 71,ID 54, S 24.7 |
+| 64 | 33481-87203 | Gear, speedometer drive | 1 | 03.1990 - 08.1992 |  | Z 4 |
+| 64 | 33481-87211 | Gear, speedometer drive | 1 | 08.1992 - 01.1995 |  | Z 5; Superseded by 33481-87222 |
+| 15 | 90043-63192 | Bearing (for output shaft) | 1 | 03.1990 - 01.1995 |  |  |
+| 33 | 33348-87202 | Washer, 1st gear thrust | 1 | 03.1990 - 01.1995 |  |  |
+| 26 | 33335-87211 | Gear, 1st | 1 | 11.1990 - 08.1994 |  |  |
+| 27 | 90043-64101 | Bearing, needle roller (for 1st gear) | 1 | 03.1990 - 08.1994 |  |  |
+| 37 | 33355-87202 | Race, bearing inner (for 1st gear) | 1 | 03.1990 - 08.1994 |  |  |
+| 107 | 33389-87203 | Damper, friction, no.3 | 1 | 03.1990 - 01.1995 |  | 37X32X5 |
+| 44 | 33368-87203 | Ring, synchronizer (for 1st gear) | 1 | 03.1990 - 11.1992 |  | Superseded by 33368-87205 |
+| 44 | 33368-87205 | Ring, synchronizer (for 1st gear) | 1 | 11.1992 - 01.1995 |  |  |
+| 67 | 33331-87208 | Gear, reverse | 1 | 03.1990 - 08.1994 |  |  |
+| 63 | 33451-87701 | Shaft, reverse idle gear | 1 | 03.1990 - 01.1995 |  | L 166.5; Superseded by 33451-87205 |
+| 59 | 33402-87206 | Gear sub-assy, reverse idler | 1 | 03.1990 - 08.1994 |  | Superseded by 33402-87208 |
+| 56 | 33391-87701 | Spring, synchromesh shifting key (for 1st & 2nd hub) | 2 | 03.1990 - 01.1995 |  | OD 69-1.4 |
+| 68 | 33362-87201 | Hub, synchronizer (for 1st & 2nd gear) | 1 | 03.1990 - 08.1994 |  | Z 33; Superseded by 33360-87208 |
+| 21 | 33369-87201 | Ring, synchronizer (for 2nd gear) | 1 | 03.1990 - 02.1992 |  | Superseded by 33369-87703 |
+| 21 | 33369-87703 | Ring, synchronizer (for 2nd gear) | 1 | 02.1992 - 01.1995 |  | OD 69.5,Z 33,S 8.5 |
+| 18 | 33332-87208 | Gear, 2nd | 1 | 02.1991 - 08.1994 |  | Superseded by 33332-87210 |
+| 30 | 33343-87202 | Bush (for 3rd gear) | 1 | 03.1990 - 08.1994 |  | OD 35 ID 27 S 24.5; Superseded by 33343-87203 |
+| 40 | 90043-64104 | Bearing, needle roller | 1 | 01.1991 - 08.1994 |  | Superseded by 90043-64127 |
+| 105 | 33389-87201 | Damper, friction | 1 | 03.1990 - 08.1994 |  | 40X35X5 |
+| 20 | 33342-87202 | Bush (for 2nd gear) | 1 | 03.1990 - 01.1995 |  |  |
+| 28 | 33341-87202 | Washer, 2nd & 3rd gear thrust | 1 | 03.1990 - 01.1995 |  |  |
+| 19 | 33333-87214 | Gear, 3rd | 1 | 03.1990 - 08.1994 |  |  |
+| 45 | 33365-87203 | Key, synchromesh shifting (for 3rd & 4th gear) | 3 | 03.1990 - 01.1995 |  |  |
+|  | 90042-01713 |  | 1 |  |  | (9408- ) |
+|  | 90042-08032 |  | 1 |  |  | (9408- ) |
+|  | 90042-01624 |  | 1 |  |  |  |
+|  | 90042-01722 |  | 1 |  |  |  |
+|  | 90041-78009 |  | 1 |  |  |  |
+|  | 90042-08005 |  | 1 |  |  | (9408- ) |
+| *A | 90042-50153 |  | 1 |  |  |  |
+| *B | 90042-01380 |  | 1 |  |  | (9003-9201) |
+| *B | 90042-08026 | Washer | 1 |  |  | (9202- ) |
+
+<a id="fig-32-04-amayama-eur"></a>
+
+## Fig. 32-04 Transmission Gear (MTM) (850 Five-Speed)
+
+Applies to `(9003-9501) L2#··5F`.
+
 ![113-3204-20](../../figures/parts/32/113-3204-20.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 12 | 90043-10045 | Seal, type s oil (for input shaft) | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 35 ID 19.7 S 8 |
-| 11 | 97183-06204 | Bearing (for input shaft) | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 13 | 33311-87211 | Shaft, input | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 33311-87223 |
-| 13 | 33311-87223 | Shaft, input | 1 | 660 850 | 08.1992 - 08.1994 |  |  |
-| 104 | 97183-06204 | Bearing (for input shaft) | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 14 | 33321-87242 | Shaft, output | 1 | 660 | 03.1990 - 01.1995 |  |  |
-| 47 | 33366-87201 | Key, synchromesh shifting (for 1st & 2nd gear) | 3 | 660 850 5MT | 03.1990 - 08.1994 |  | Superseded by 33366-87702 |
-| 24 | 90043-64035 | Bearing (for 4th gear) | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | NTN OD 35,ID 30, S 17 |
-| 106 | 33389-87202 | Damper, friction, no.2 | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | 35X30X5 |
-| 22 | 33334-87208 | Gear, 4th | 1 | 660 850 5MT | 03.1990 - 08.1994 |  |  |
-| 48 | 33367-87202 | Ring, synchronizer (for 3rd gear) | 3 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 53 | 33371-87701 | Spring, synchromesh shifting key (for 3rd & 4th hub) | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 59 T 1.2 |
-| 69 | 33361-87203 | Hub, synchronizer (for 3rd & 4th gear) | 1 | 660 850 5MT | 11.1990 - 01.1995 |  |  |
-| 70 | 33363-87203 | Sleeve, synchronizer hub (for 3rd & 4th gear) | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 71,ID 54, S 24.7 |
-| 64 | 33481-87203 | Gear, speedometer drive | 1 | 660 | 03.1990 - 08.1992 |  | Z 4 |
-| 64 | 33481-87211 | Gear, speedometer drive | 1 | 660 | 08.1992 - 01.1995 |  | Z 5; Superseded by 33481-87222 |
-| 15 | 90043-63192 | Bearing (for output shaft) | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 33 | 33348-87202 | Washer, 1st gear thrust | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 26 | 33335-87211 | Gear, 1st | 1 | 660 850 5MT | 11.1990 - 08.1994 |  |  |
-| 27 | 90043-64101 | Bearing, needle roller (for 1st gear) | 1 | 660 850 5MT | 03.1990 - 08.1994 |  |  |
-| 37 | 33355-87202 | Race, bearing inner (for 1st gear) | 1 | 660 850 5MT | 03.1990 - 08.1994 |  |  |
-| 107 | 33389-87203 | Damper, friction, no.3 | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | 37X32X5 |
-| 44 | 33368-87203 | Ring, synchronizer (for 1st gear) | 1 | 660 850 5MT | 03.1990 - 11.1992 |  | Superseded by 33368-87205 |
-| 44 | 33368-87205 | Ring, synchronizer (for 1st gear) | 1 | 660 850 5MT | 11.1992 - 01.1995 |  |  |
-| 67 | 33331-87208 | Gear, reverse | 1 | 660 850 5MT | 03.1990 - 08.1994 |  |  |
-| 63 | 33451-87701 | Shaft, reverse idle gear | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | L 166.5; Superseded by 33451-87205 |
-| 59 | 33402-87206 | Gear sub-assy, reverse idler | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | Superseded by 33402-87208 |
-| 56 | 33391-87701 | Spring, synchromesh shifting key (for 1st & 2nd hub) | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 69-1.4 |
-| 68 | 33362-87201 | Hub, synchronizer (for 1st & 2nd gear) | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | Z 33; Superseded by 33360-87208 |
-| 21 | 33369-87201 | Ring, synchronizer (for 2nd gear) | 1 | 660 850 | 03.1990 - 02.1992 |  | Superseded by 33369-87703 |
-| 21 | 33369-87703 | Ring, synchronizer (for 2nd gear) | 1 | 660 850 5MT | 02.1992 - 01.1995 |  | OD 69.5,Z 33,S 8.5 |
-| 18 | 33332-87208 | Gear, 2nd | 1 | 660 850 5MT | 02.1991 - 08.1994 |  | Superseded by 33332-87210 |
-| 30 | 33343-87202 | Bush (for 3rd gear) | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | OD 35 ID 27 S 24.5; Superseded by 33343-87203 |
-| 40 | 90043-64104 | Bearing, needle roller | 1 | 660 850 5MT | 01.1991 - 08.1994 |  | Superseded by 90043-64127 |
-| 105 | 33389-87201 | Damper, friction | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | 40X35X5 |
-| 20 | 33342-87202 | Bush (for 2nd gear) | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 28 | 33341-87202 | Washer, 2nd & 3rd gear thrust | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 19 | 33333-87214 | Gear, 3rd | 1 | 660 850 5MT | 03.1990 - 08.1994 |  |  |
-| 45 | 33365-87203 | Key, synchromesh shifting (for 3rd & 4th gear) | 3 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 11 | 90043-63056 | Bearing (for input shaft) | 1 | 850 5MT | 03.1990 - 08.1994 |  | NSK ID 20 OD 47 1320-112A C3 |
-| 104 | 90043-63056 | Bearing (for input shaft) | 1 | 850 | 03.1990 - 08.1994 |  | NSK ID 20 OD 47 1320-112A C3 |
-| 14 | 33321-87240 | Shaft, output | 1 | 850 | 06.1990 - 08.1994 |  |  |
-| 69 | 33361-87202 | Hub, synchronizer (for 3rd & 4th gear) | 1 | 850 | 03.1990 - 11.1990 |  | Z 27; Superseded by 33361-87203 |
-| 64 | 33481-87212 | Gear, speedometer drive | 1 | 850 5MT | 06.1990 - 08.1994 |  | Z 6 |
-| 26 | 33335-87208 | Gear, 1st | 1 | 850 | 03.1990 - 11.1990 |  | Superseded by 33335-87211 |
-| 18 | 33332-87207 | Gear, 2nd | 1 | 850 | 03.1990 - 02.1991 |  | Superseded by 33332-87210 |
-| 40 | 90043-64081 | Bearing, needle roller | 1 | 850 | 03.1990 - 01.1991 |  | Superseded by 90043-64127 |
-| 104 | 90043-63177 | Bearing | 1 | 5MT | 03.1990 - 08.1994 |  |  |
-| 54 | 33385-87703 | Stopper, hub sleeve | 1 | 5MT | 03.1990 - 01.1995 |  | OD 59 |
-| 58 | 33393-87702 | Hub, synchronizer (for 5th gear) | 1 | 5MT | 03.1990 - 01.1995 |  | Z 27 |
-| 72 | 33367-87202 | Ring, synchronizer (for 3rd gear) | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-| 83 | 33363-87203 | Sleeve, synchronizer hub (for 3rd & 4th gear) | 1 | 5MT | 03.1990 - 01.1995 |  | OD 71,ID 54, S 24.7 |
-| 46 | 33365-87203 | Key, synchromesh shifting (for 3rd & 4th gear) | 3 | 5MT | 03.1990 - 01.1995 |  |  |
-| 32 | 33346-87201 | Washer, 5th gear thrust | 1 | 5MT | 03.1990 - 08.1994 |  |  |
-| 71 | 90043-64036 | Bearing, needle roller (for 5th gear) | 1 | 5MT | 03.1990 - 01.1995 |  | NSK OD 32,ID 25, S 20; Superseded by 90043-64093 |
-| 55 | 33390-87202 | Gear assy, 5th | 1 | 5MT | 03.1990 - 01.1995 |  | Superseded by 33390-87203 |
-| 41 | 33359-87701 | Race, bearing, inner (for 5th gear) | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-| 66 | 33392-87701 | Spring, synchromesh shifting key (for 5th gear) | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-| 13 | 33311-87222 | Shaft, input | 1 | 5MT | 08.1992 - 08.1994 |  |  |
-| 60 | 90045-01514 | Spring (for reverse idler gear) | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-| 61 | 33450-87202 | Gear assy, output 5th | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-| 14 | 33321-87237 | Shaft, output | 1 | 5MT | 08.1990 - 08.1994 |  |  |
-|  | 90042-01713 |  | 1 | 660 850 | (9003-9501) L2#··4F |  | (9408- ) |
-|  | 90042-08032 |  | 1 | 660 850 | (9003-9501) L2#··4F |  | (9408- ) |
-|  | 90042-01624 |  | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 90042-01722 |  | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 90041-78009 |  | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 90042-08005 |  | 1 | 660 850 | (9003-9501) L2#··4F |  | (9408- ) |
-| *A | 90042-50153 |  | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-| *B | 90042-01380 |  | 1 | 660 850 | (9003-9501) L2#··4F |  | (9003-9201) |
-| *B | 90042-08026 | Washer | 1 | 660 850 | (9003-9501) L2#··4F |  | (9202- ) |
-|  | 90041-70331 | Nut | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90042-08026 | Washer | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90042-01624 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90042-01722 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90041-78009 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90042-08005 |  | 1 | 5MT | (9003-9501) L2#··5F |  | (9408- ) |
-|  | 90042-01530 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-| *A | 90042-01713 |  | 1 | 5MT | (9003-9501) L2#··5F |  | (9408- ) |
-| *B | 90042-08032 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-| *C | 90042-50153 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-| *D | 90042-01380 |  | 1 | 5MT | (9003-9501) L2#··5F |  | (9003-9201) |
-| *D | 90042-08026 | Washer | 1 | 5MT | (9003-9501) L2#··5F |  | (9202- ) |
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 18 | 33332-87208 | Gear, 2nd | 1 | 02.1991 - 08.1994 |  | Superseded by 33332-87210 |
+| 21 | 33369-87703 | Ring, synchronizer (for 2nd gear) | 1 | 02.1992 - 01.1995 |  | OD 69.5,Z 33,S 8.5 |
+| 104 | 90043-63177 | Bearing | 1 | 03.1990 - 08.1994 |  |  |
+| 54 | 33385-87703 | Stopper, hub sleeve | 1 | 03.1990 - 01.1995 |  | OD 59 |
+| 58 | 33393-87702 | Hub, synchronizer (for 5th gear) | 1 | 03.1990 - 01.1995 |  | Z 27 |
+| 72 | 33367-87202 | Ring, synchronizer (for 3rd gear) | 1 | 03.1990 - 01.1995 |  |  |
+| 83 | 33363-87203 | Sleeve, synchronizer hub (for 3rd & 4th gear) | 1 | 03.1990 - 01.1995 |  | OD 71,ID 54, S 24.7 |
+| 46 | 33365-87203 | Key, synchromesh shifting (for 3rd & 4th gear) | 3 | 03.1990 - 01.1995 |  |  |
+| 32 | 33346-87201 | Washer, 5th gear thrust | 1 | 03.1990 - 08.1994 |  |  |
+| 71 | 90043-64036 | Bearing, needle roller (for 5th gear) | 1 | 03.1990 - 01.1995 |  | NSK OD 32,ID 25, S 20; Superseded by 90043-64093 |
+| 55 | 33390-87202 | Gear assy, 5th | 1 | 03.1990 - 01.1995 |  | Superseded by 33390-87203 |
+| 41 | 33359-87701 | Race, bearing, inner (for 5th gear) | 1 | 03.1990 - 01.1995 |  |  |
+| 66 | 33392-87701 | Spring, synchromesh shifting key (for 5th gear) | 1 | 03.1990 - 01.1995 |  |  |
+| 13 | 33311-87222 | Shaft, input | 1 | 08.1992 - 08.1994 |  |  |
+| 11 | 90043-63056 | Bearing (for input shaft) | 1 | 03.1990 - 08.1994 |  | NSK ID 20 OD 47 1320-112A C3 |
+| 12 | 90043-10045 | Seal, type s oil (for input shaft) | 1 | 03.1990 - 01.1995 |  | OD 35 ID 19.7 S 8 |
+| 105 | 33389-87201 | Damper, friction | 1 | 03.1990 - 08.1994 |  | 40X35X5 |
+| 20 | 33342-87202 | Bush (for 2nd gear) | 1 | 03.1990 - 01.1995 |  |  |
+| 28 | 33341-87202 | Washer, 2nd & 3rd gear thrust | 1 | 03.1990 - 01.1995 |  |  |
+| 19 | 33333-87214 | Gear, 3rd | 1 | 03.1990 - 08.1994 |  |  |
+| 45 | 33365-87203 | Key, synchromesh shifting (for 3rd & 4th gear) | 3 | 03.1990 - 01.1995 |  |  |
+| 53 | 33371-87701 | Spring, synchromesh shifting key (for 3rd & 4th hub) | 2 | 03.1990 - 01.1995 |  | OD 59 T 1.2 |
+| 40 | 90043-64104 | Bearing, needle roller | 1 | 01.1991 - 08.1994 |  | Superseded by 90043-64127 |
+| 24 | 90043-64035 | Bearing (for 4th gear) | 1 | 03.1990 - 08.1994 |  | NTN OD 35,ID 30, S 17 |
+| 106 | 33389-87202 | Damper, friction, no.2 | 1 | 03.1990 - 01.1995 |  | 35X30X5 |
+| 22 | 33334-87208 | Gear, 4th | 1 | 03.1990 - 08.1994 |  |  |
+| 48 | 33367-87202 | Ring, synchronizer (for 3rd gear) | 3 | 03.1990 - 01.1995 |  |  |
+| 30 | 33343-87202 | Bush (for 3rd gear) | 1 | 03.1990 - 08.1994 |  | OD 35 ID 27 S 24.5; Superseded by 33343-87203 |
+| 69 | 33361-87203 | Hub, synchronizer (for 3rd & 4th gear) | 1 | 11.1990 - 01.1995 |  |  |
+| 70 | 33363-87203 | Sleeve, synchronizer hub (for 3rd & 4th gear) | 2 | 03.1990 - 01.1995 |  | OD 71,ID 54, S 24.7 |
+| 47 | 33366-87201 | Key, synchromesh shifting (for 1st & 2nd gear) | 3 | 03.1990 - 08.1994 |  | Superseded by 33366-87702 |
+| 64 | 33481-87212 | Gear, speedometer drive | 1 | 06.1990 - 08.1994 |  | Z 6 |
+| 68 | 33362-87201 | Hub, synchronizer (for 1st & 2nd gear) | 1 | 03.1990 - 08.1994 |  | Z 33; Superseded by 33360-87208 |
+| 56 | 33391-87701 | Spring, synchromesh shifting key (for 1st & 2nd hub) | 2 | 03.1990 - 01.1995 |  | OD 69-1.4 |
+| 67 | 33331-87208 | Gear, reverse | 1 | 03.1990 - 08.1994 |  |  |
+| 44 | 33368-87203 | Ring, synchronizer (for 1st gear) | 1 | 03.1990 - 11.1992 |  | Superseded by 33368-87205 |
+| 44 | 33368-87205 | Ring, synchronizer (for 1st gear) | 1 | 11.1992 - 01.1995 |  |  |
+| 59 | 33402-87206 | Gear sub-assy, reverse idler | 1 | 03.1990 - 08.1994 |  | Superseded by 33402-87208 |
+| 60 | 90045-01514 | Spring (for reverse idler gear) | 1 | 03.1990 - 01.1995 |  |  |
+| 63 | 33451-87701 | Shaft, reverse idle gear | 1 | 03.1990 - 01.1995 |  | L 166.5; Superseded by 33451-87205 |
+| 107 | 33389-87203 | Damper, friction, no.3 | 1 | 03.1990 - 01.1995 |  | 37X32X5 |
+| 37 | 33355-87202 | Race, bearing inner (for 1st gear) | 1 | 03.1990 - 08.1994 |  |  |
+| 27 | 90043-64101 | Bearing, needle roller (for 1st gear) | 1 | 03.1990 - 08.1994 |  |  |
+| 26 | 33335-87211 | Gear, 1st | 1 | 11.1990 - 08.1994 |  |  |
+| 33 | 33348-87202 | Washer, 1st gear thrust | 1 | 03.1990 - 01.1995 |  |  |
+| 61 | 33450-87202 | Gear assy, output 5th | 1 | 03.1990 - 01.1995 |  |  |
+| 15 | 90043-63192 | Bearing (for output shaft) | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 33321-87237 | Shaft, output | 1 | 08.1990 - 08.1994 |  |  |
+|  | 90041-70331 | Nut | 1 |  |  |  |
+|  | 90042-08026 | Washer | 1 |  |  |  |
+|  | 90042-01624 |  | 1 |  |  |  |
+|  | 90042-01722 |  | 1 |  |  |  |
+|  | 90041-78009 |  | 1 |  |  |  |
+|  | 90042-08005 |  | 1 |  |  | (9408- ) |
+|  | 90042-01530 |  | 1 |  |  |  |
+| *A | 90042-01713 |  | 1 |  |  | (9408- ) |
+| *B | 90042-08032 |  | 1 |  |  |  |
+| *C | 90042-50153 |  | 1 |  |  |  |
+| *D | 90042-01380 |  | 1 |  |  | (9003-9201) |
+| *D | 90042-08026 | Washer | 1 |  |  | (9202- ) |
 
 <a id="fig-32-05-amayama-gen"></a>
 
-## Fig. 32-05 Gear Shift Fork & Shaft (MTM)
+## Fig. 32-05 Gear Shift Fork & Shaft (MTM) (660 Four-Speed)
 
-Applies to `(9003-9501) L2#··4F; (9003-9501) L2#··5F`.
+Applies to `(9003-9501) L2#··4F`.
 
 ![113-3205-10](../../figures/parts/32/113-3205-10.png)
 
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 30 | 33617-87216 | Support, shift shaft | 1 | 03.1990 - 01.1995 |  |  |
+| 49 | 33250-87201 | Shaft, shift & select | 1 | 03.1990 - 01.1995 |  |  |
+| 26 | 33524-87202 | Boot, control shaft dust, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 93 | 90045-01512 | Spring, compression | 1 | 03.1990 - 01.1995 |  |  |
+| 28 | 33528-87202 | Cover, control shaft | 1 | 03.1990 - 01.1995 |  |  |
+| 24 | 33291-87202 | Stopper, spring | 1 | 03.1990 - 01.1995 |  |  |
+| 61 | 33519-87211 | Boots, control shaft dust | 1 | 04.1991 - 08.1994 |  | Superseded by 33519-87212 |
+| 34 | 33449-87201 | Magnet | 1 | 03.1990 - 01.1995 |  |  |
+| 45 | 33251-87204 | Lever, shift inner | 1 | 03.1990 - 01.1995 |  |  |
+| 15 | 33213-87204 | Fork, 1st & 2nd shift | 1 | 03.1990 - 08.1992 |  | Superseded by 33213-87205 |
+| 15 | 33213-87205 | Fork, 1st & 2nd shift | 1 | 08.1992 - 01.1995 |  |  |
+| 29 | 33243-87203 | Shaft, 1st & 2nd shift fork | 1 | 03.1990 - 08.1994 |  | L 167; Superseded by 33243-87206 |
+| 35 | 90043-60003 | Ball | 3 | 03.1990 - 01.1995 |  | D 7.9 FOR DRIVE SHIFT FORK SHAFT |
+| 37 | 90045-04003 | Spring, compression | 3 | 03.1990 - 01.1995 |  | OD 7.4,ID 5,L 21.7 |
+| 27 | 33241-87202 | Shaft, reverse shift fork | 1 | 03.1990 - 08.1994 |  | L 192.3; Superseded by 33241-87204 |
+| 33 | 33245-87206 | Shaft, 3rd & 4th shift fork | 1 | 03.1990 - 08.1994 |  | Superseded by 33245-87208 |
+| 39 | 90043-61002 | Roller (for 1st, 2nd & reverse) | 2 | 03.1990 - 01.1995 |  | OD 6 L 11.5 |
+| 41 | 90043-61003 | Roller (for 3rd & 4th) | 1 | 03.1990 - 01.1995 |  | OD 4 L 10 |
+| 19 | 33215-87204 | Fork, 3rd & 4th shift | 1 | 03.1990 - 01.1995 |  |  |
+| 13 | 33211-87203 | Fork, reverse shift | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 33201-87203 | Arm sub-assy, reverse shift | 1 | 03.1990 - 10.1991 |  | Superseded by 33201-87211 |
+| 11 | 33201-87207 | Arm sub-assy, reverse shift | 1 | 11.1991 - 07.1994 |  | Superseded by 33201-87211 |
+| 11 | 33201-87208 | Arm sub-assy, reverse shift | 1 | 08.1994 - 01.1995 |  | Superseded by 33201-87211 |
+|  | 91611-60818 | Bolt, M8 x 18, 6T | 2 |  |  |  |
+|  | 90042-54018 |  | 3 |  |  | Printed 3 times |
+|  | 91612-61016 | Bolt, M10 x 16, 6T | 1 |  |  |  |
+|  | 90041-13061 |  | 1 |  |  |  |
+|  | 90041-70330 |  | 1 |  |  |  |
+|  | 94531-01000 | Washer, spring(for rear differential case) | 1 |  |  |  |
+|  | 90042-54073 |  | 1 |  |  |  |
+
+<a id="fig-32-05-amayama-eur"></a>
+
+## Fig. 32-05 Gear Shift Fork & Shaft (MTM) (850 Five-Speed)
+
+Applies to `(9003-9501) L2#··5F`.
+
 ![113-3205-20](../../figures/parts/32/113-3205-20.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 30 | 33617-87216 | Support, shift shaft | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 49 | 33250-87201 | Shaft, shift & select | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 26 | 33524-87202 | Boot, control shaft dust, no.2 | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 93 | 90045-01512 | Spring, compression | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 28 | 33528-87202 | Cover, control shaft | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 24 | 33291-87202 | Stopper, spring | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 61 | 33519-87211 | Boots, control shaft dust | 1 | 660 850 5MT | 04.1991 - 08.1994 |  | Superseded by 33519-87212 |
-| 34 | 33449-87201 | Magnet | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 45 | 33251-87204 | Lever, shift inner | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 15 | 33213-87204 | Fork, 1st & 2nd shift | 1 | 660 850 | 03.1990 - 08.1992 |  | Superseded by 33213-87205 |
-| 15 | 33213-87205 | Fork, 1st & 2nd shift | 1 | 660 850 5MT | 08.1992 - 01.1995 |  |  |
-| 29 | 33243-87203 | Shaft, 1st & 2nd shift fork | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | L 167; Superseded by 33243-87206 |
-| 35 | 90043-60003 | Ball | 3 | 660 850 5MT | 03.1990 - 01.1995 |  | D 7.9 FOR DRIVE SHIFT FORK SHAFT |
-| 37 | 90045-04003 | Spring, compression | 3 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 7.4,ID 5,L 21.7 |
-| 27 | 33241-87202 | Shaft, reverse shift fork | 1 | 660 850 | 03.1990 - 08.1994 |  | L 192.3; Superseded by 33241-87204 |
-| 33 | 33245-87206 | Shaft, 3rd & 4th shift fork | 1 | 660 850 | 03.1990 - 08.1994 |  | Superseded by 33245-87208 |
-| 39 | 90043-61002 | Roller (for 1st, 2nd & reverse) | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 6 L 11.5 |
-| 41 | 90043-61003 | Roller (for 3rd & 4th) | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 4 L 10 |
-| 19 | 33215-87204 | Fork, 3rd & 4th shift | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 13 | 33211-87203 | Fork, reverse shift | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 11 | 33201-87203 | Arm sub-assy, reverse shift | 1 | 660 850 | 03.1990 - 10.1991 |  | Superseded by 33201-87211 |
-| 11 | 33201-87207 | Arm sub-assy, reverse shift | 1 | 660 850 | 11.1991 - 07.1994 |  | Superseded by 33201-87211 |
-| 11 | 33201-87208 | Arm sub-assy, reverse shift | 1 | 660 850 | 08.1994 - 01.1995 |  | Superseded by 33201-87211 |
-| 61 | 33519-87209 | Boots, control shaft dust | 1 | 850 | 03.1990 - 03.1991 |  | Superseded by 33519-87212 |
-| 62 | 33608-87203 | Holder, reverse restrict pin | 1 | 5MT | 08.1992 - 08.1994 |  |  |
-| 62 | 33608-87205 | Holder, reverse restrict pin | 1 | 5MT | 08.1994 - 01.1995 |  |  |
-| 52 | 33294-87202 | Cam, reverse restrict | 1 | 5MT | 03.1990 - 08.1994 |  |  |
-| 31 | 33244-87202 | Shaft, 5th & reverse shift fork | 1 | 5MT | 03.1990 - 08.1994 |  | Superseded by 33244-87203 |
-| 21 | 33237-87701 | Head, 5th & reverse shift | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-| 23 | 33238-87701 | Head, reverse shift arm | 1 | 5MT | 03.1990 - 08.1994 |  | Superseded by 33238-87203 |
-| 17 | 33214-87201 | Fork, 5th shift | 1 | 5MT | 03.1990 - 01.1995 |  |  |
-| 11 | 33201-87206 | Arm sub-assy, reverse shift | 1 | 5MT | 03.1990 - 07.1994 |  | Superseded by 33201-87210 |
-| 11 | 33201-87209 | Arm sub-assy, reverse shift | 1 | 5MT | 08.1994 - 01.1995 |  | Superseded by 33201-87210 |
-| 33 | 33245-87207 | Shaft, 3rd & 4th shift fork | 1 | 5MT | 03.1990 - 08.1994 |  | Superseded by 33245-87209 |
-| 90 | 90045-08314 | Spring, torsion | 1 | 5MT | 10.1990 - 01.1995 |  |  |
-| 25 | 33239-87202 | Pin, reverse shift arm | 1 | 5MT | 02.1992 - 01.1995 |  |  |
-|  | 91611-60818 | Bolt, M8 x 18, 6T | 2 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 90042-54018 |  | 3 | 660 850 | (9003-9501) L2#··4F |  | Printed 3 times |
-|  | 91612-61016 | Bolt, M10 x 16, 6T | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 90041-13061 |  | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 90041-70330 |  | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 94531-01000 | Washer, spring(for rear differential case) | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 90042-54073 |  | 1 | 660 850 | (9003-9501) L2#··4F |  |  |
-|  | 91611-60818 | Bolt, M8 x 18, 6T | 2 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90041-13061 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90041-70330 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 94531-01000 | Washer, spring(for rear differential case) | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-|  | 90042-54073 |  | 2 | 5MT | (9003-9501) L2#··5F |  | Printed 2 times |
-| *A | 94531-01000 | Washer, spring(for rear differential case) | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-| *B | 90041-01519 |  | 1 | 5MT | (9003-9501) L2#··5F |  |  |
-| *C | 90042-54018 |  | 5 | 5MT | (9003-9501) L2#··5F |  |  |
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 30 | 33617-87216 | Support, shift shaft | 1 | 03.1990 - 01.1995 |  |  |
+| 62 | 33608-87203 | Holder, reverse restrict pin | 1 | 08.1992 - 08.1994 |  |  |
+| 62 | 33608-87205 | Holder, reverse restrict pin | 1 | 08.1994 - 01.1995 |  |  |
+| 52 | 33294-87202 | Cam, reverse restrict | 1 | 03.1990 - 08.1994 |  |  |
+| 15 | 33213-87205 | Fork, 1st & 2nd shift | 1 | 08.1992 - 01.1995 |  |  |
+| 29 | 33243-87203 | Shaft, 1st & 2nd shift fork | 1 | 03.1990 - 08.1994 |  | L 167; Superseded by 33243-87206 |
+| 35 | 90043-60003 | Ball | 3 | 03.1990 - 01.1995 |  | D 7.9 FOR DRIVE SHIFT FORK SHAFT |
+| 37 | 90045-04003 | Spring, compression | 3 | 03.1990 - 01.1995 |  | OD 7.4,ID 5,L 21.7 |
+| 31 | 33244-87202 | Shaft, 5th & reverse shift fork | 1 | 03.1990 - 08.1994 |  | Superseded by 33244-87203 |
+| 21 | 33237-87701 | Head, 5th & reverse shift | 1 | 03.1990 - 01.1995 |  |  |
+| 23 | 33238-87701 | Head, reverse shift arm | 1 | 03.1990 - 08.1994 |  | Superseded by 33238-87203 |
+| 17 | 33214-87201 | Fork, 5th shift | 1 | 03.1990 - 01.1995 |  |  |
+| 11 | 33201-87206 | Arm sub-assy, reverse shift | 1 | 03.1990 - 07.1994 |  | Superseded by 33201-87210 |
+| 11 | 33201-87209 | Arm sub-assy, reverse shift | 1 | 08.1994 - 01.1995 |  | Superseded by 33201-87210 |
+| 33 | 33245-87207 | Shaft, 3rd & 4th shift fork | 1 | 03.1990 - 08.1994 |  | Superseded by 33245-87209 |
+| 39 | 90043-61002 | Roller (for 1st, 2nd & reverse) | 2 | 03.1990 - 01.1995 |  | OD 6 L 11.5 |
+| 41 | 90043-61003 | Roller (for 3rd & 4th) | 1 | 03.1990 - 01.1995 |  | OD 4 L 10 |
+| 90 | 90045-08314 | Spring, torsion | 1 | 10.1990 - 01.1995 |  |  |
+| 24 | 33291-87202 | Stopper, spring | 1 | 03.1990 - 01.1995 |  |  |
+| 61 | 33519-87211 | Boots, control shaft dust | 1 | 04.1991 - 08.1994 |  | Superseded by 33519-87212 |
+| 28 | 33528-87202 | Cover, control shaft | 1 | 03.1990 - 01.1995 |  |  |
+| 49 | 33250-87201 | Shaft, shift & select | 1 | 03.1990 - 01.1995 |  |  |
+| 26 | 33524-87202 | Boot, control shaft dust, no.2 | 1 | 03.1990 - 01.1995 |  |  |
+| 34 | 33449-87201 | Magnet | 1 | 03.1990 - 01.1995 |  |  |
+| 45 | 33251-87204 | Lever, shift inner | 1 | 03.1990 - 01.1995 |  |  |
+| 19 | 33215-87204 | Fork, 3rd & 4th shift | 1 | 03.1990 - 01.1995 |  |  |
+| 25 | 33239-87202 | Pin, reverse shift arm | 1 | 02.1992 - 01.1995 |  |  |
+|  | 91611-60818 | Bolt, M8 x 18, 6T | 2 |  |  |  |
+|  | 90041-13061 |  | 1 |  |  |  |
+|  | 90041-70330 |  | 1 |  |  |  |
+|  | 94531-01000 | Washer, spring(for rear differential case) | 1 |  |  |  |
+|  | 90042-54073 |  | 2 |  |  | Printed 2 times |
+| *A | 94531-01000 | Washer, spring(for rear differential case) | 1 |  |  |  |
+| *B | 90041-01519 |  | 1 |  |  |  |
+| *C | 90042-54018 |  | 5 |  |  |  |
 
 <a id="fig-32-06-amayama-gen"></a>
 
-## Fig. 32-06 Shift Lever & Shifting Selecting Rod (MTM)
+## Fig. 32-06 Shift Lever & Shifting Selecting Rod (MTM) (660 Four-Speed)
 
 Applies to `(9003-9501) 2WD··MTM; (9003-9203) 2WD··MTM`.
 
@@ -289,104 +455,178 @@ Applies to `(9003-9501) 2WD··MTM; (9003-9203) 2WD··MTM`.
 
 ![113-3206-20](../../figures/parts/32/113-3206-20.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 56 | 33530-87211 | Lever sub-assy, shift & select control | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | KEIHIN |
-| 56 | 33530-87215 | Lever sub-assy, shift & select control | 1 | 660 850 | 03.1990 - 03.1992 |  | AKASI; Superseded by 33530-87211 |
-| 51 | 33555-87214-010 | Boots, shift & select lever | 1 | 660 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 33555-87214-N1 |
-| 51 | 33555-87214-130 | Boots, shift & select lever | 1 | 660 850 5MT | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33555-87214-N1 |
-| 37 | 33501-87217 | Lever sub-assy, shift | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 93 | 33768-87202 | Bush | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 25.5 ID 8 S 13 |
-| 35 | 33504-87208-110 | Knob, shift lever | 1 | 660 | 08.1991 - 08.1992 |  |  |
-| 35 | 33504-87208-110 | Knob, shift lever | 1 | 660 | 08.1993 - 08.1994 |  |  |
-| 35 | 33504-87208-110 | Knob, shift lever | 1 | 850 | 08.1993 - 01.1995 |  |  |
-| 35 | 33504-87208-230 | Knob, shift lever | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33504-87208-110 |
-| 116 | 33566-87207 | Joint, control rod | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 36 | 33587-87201 | Guide, control select lever | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 40 | 33586-87205 | Stopper, control shift lever | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 24 | 33535-87207 | Lever, control select | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | Superseded by 33535-87208 |
-| 24 | 33535-87208 | Lever, control select | 1 | 660 850 5MT | 08.1994 - 01.1995 |  |  |
-| 117 | 90044-68076 | Clip | 3 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 39 | 90044-68075 | Clip (for shift lever) | 2 | 660 850 | 03.1990 - 01.1995 |  | L 36 S 30 |
-| 39 | 90044-68075 | Clip (for shift lever) | 2 | 5MT | 08.1992 - 01.1995 |  | L 36 S 30 |
-| 16 | 33820-87209 | Cable assy, transmission control shift | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | ($)TSK; Superseded by 33820-87215 |
-| 16 | 33820-87210 | Cable assy, transmission control shift | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | ($)CHKK; Superseded by 33820-87215 |
-| 18 | 33830-87209 | Cable assy, transmission control select | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | ($)TSK |
-| 18 | 33830-87218 | Cable assy, transmission control select | 1 | 660 850 5MT | 03.1991 - 01.1995 |  | Superseded by 33830-87209 |
-| 119 | 90044-68117 | Clip | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | L 30 S 30 T 1.4 TRANSMISSION SIDE |
-| 62 | 90044-68147 | Clip | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 47 | 90045-08304 | Spring, torsion | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 34 | 90043-81017 | Bush, solid | 2 | 660 850 5MT | 03.1990 - 08.1994 |  |  |
-| 34 | 90043-87137 | Bush, solid | 2 | 660 850 5MT | 08.1994 - 01.1995 |  |  |
-| 46 | 90043-89062 | Collar, no.1 | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | KEIHIN OD 12.7 ID 9.5 L 9 |
-| 46 | 90043-89112 | Collar, no.1 | 1 | 660 850 | 03.1990 - 03.1992 |  | AKASI |
-| 48 | 90043-89063 | Collar, no.2 | 2 | 660 850 5MT | 03.1990 - 08.1994 |  | KEIHIN OD 13.8 ID 11 L 9 |
-| 48 | 90043-89113 | Collar, no.2 | 2 | 660 850 | 03.1990 - 03.1992 |  | AKASI |
-| 75 | 33572-87205 | Bush | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 115 | 33556-87202 | Seat, shift lever ball, lower | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 110 | 90043-89061 | Collar | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | OD 12 ID 8.8 S 9 KEIHIN |
-| 110 | 90043-89111 | Collar | 1 | 660 850 | 03.1990 - 03.1992 |  |  |
-| 23 | 33521-87210 | Housing sub-assy, shift & select | 1 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 32 | 33574-87204 | Retainer, shift lever boot | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | KEIHIN |
-| 32 | 33574-87206 | Retainer, shift lever boot | 1 | 660 850 | 03.1990 - 03.1992 |  | AKASI |
-| 92 | 33518-87207 | Clamp, dust boot no.2 | 1 | 660 850 | 03.1990 - 03.1992 |  |  |
-| 90 | 33517-87208 | Clamp, dust boot no.1 | 1 | 660 850 | 03.1990 - 03.1992 |  |  |
-| 51 | 33555-87214-030 | Boots, shift & select lever | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 33555-87214-N1 |
-| 35 | 33504-87208-030 | Knob, shift lever | 1 | 850 | 06.1990 - 08.1992 |  | GRAY (RS12); Superseded by 33504-87208-110 |
-| 35 | 33504-87210-030 | Knob, shift lever | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (RS12); Superseded by 33504-87210-110 |
-| 35 | 33504-87210-110 | Knob, shift lever | 1 | 850 | 08.1993 - 01.1995 |  |  |
-| 35 | 33504-87210-130 | Knob, shift lever | 1 | 850 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33504-87210-110 |
-| 18 | 33830-87210 | Cable assy, transmission control select | 1 | 850 | 03.1990 - 10.1990 |  | ($)CHKK; Superseded by 33830-87209 |
-| 18 | 33830-87214 | Cable assy, transmission control select | 1 | 850 | 10.1990 - 03.1991 |  | Superseded by 33830-87209 |
-| 35 | 33504-87206-010 | Knob, shift lever | 1 | 5MT | 08.1993 - 01.1995 |  | BLACK(5F); Superseded by 33504-B2050-C0 |
-| 35 | 33504-87206-230 | Knob, shift lever | 1 | 5MT | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33504-24010-B4 |
-| 35 | 33504-87211-110 | Knob, shift lever | 1 | 5MT | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 33504-87211-B0 |
-| 35 | 33504-87211-230 | Knob, shift lever | 1 | 5MT | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33504-87211-B0 |
-| *A | 91611-60818 | Bolt, M8 x 18, 6T | 2 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-| *B | 94614-10800 |  | 2 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-|  | 94192-60800 | Nut, M8, 6T | 2 | 660 850 5MT | (9003-9501) 2WD··MTM |  | (4WS); Printed 2 times |
-|  | 91651-40816 | Bolt, M8 x 16, 4T | 1 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-|  | 90042-06043 |  | 1 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-|  | 90042-40115 |  | 1 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-|  | 90041-05147 |  | 1 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-|  | 90041-05071 | Bolt | 2 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-|  | 91661-40825 | Bolt, M8 x 25, 4T | 4 | 660 850 5MT | (9003-9501) 2WD··MTM |  |  |
-|  | 91651-40816 | Bolt, M8 x 16, 4T | 1 | 660 850 | (9003-9203) 2WD··MTM |  |  |
-|  | 94192-60800 | Nut, M8, 6T | 1 | 660 850 | (9003-9203) 2WD··MTM |  | (4WS) |
-|  | 91661-40825 | Bolt, M8 x 25, 4T | 4 | 660 850 | (9003-9203) 2WD··MTM |  |  |
-|  | 90042-06043 |  | 1 | 660 850 | (9003-9203) 2WD··MTM |  |  |
-|  | 90042-40115 |  | 1 | 660 850 | (9003-9203) 2WD··MTM |  |  |
-|  | 94614-10800 |  | 2 | 660 850 | (9003-9203) 2WD··MTM |  |  |
-|  | 91611-60818 | Bolt, M8 x 18, 6T | 2 | 660 850 | (9003-9203) 2WD··MTM |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 56 | 33530-87211 | Lever sub-assy, shift & select control | 1 | 03.1990 - 01.1995 |  | KEIHIN |
+| 56 | 33530-87215 | Lever sub-assy, shift & select control | 1 | 03.1990 - 03.1992 |  | AKASI; Superseded by 33530-87211 |
+| 51 | 33555-87214-010 | Boots, shift & select lever | 1 | 03.1990 - 08.1992 |  | BLACK (R263); Superseded by 33555-87214-N1 |
+| 51 | 33555-87214-130 | Boots, shift & select lever | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33555-87214-N1 |
+| 37 | 33501-87217 | Lever sub-assy, shift | 1 | 03.1990 - 01.1995 |  |  |
+| 93 | 33768-87202 | Bush | 1 | 03.1990 - 01.1995 |  | OD 25.5 ID 8 S 13 |
+| 35 | 33504-87208-110 | Knob, shift lever | 1 | 08.1991 - 08.1992 |  |  |
+| 35 | 33504-87208-110 | Knob, shift lever | 1 | 08.1993 - 08.1994 |  |  |
+| 35 | 33504-87208-230 | Knob, shift lever | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33504-87208-110 |
+| 116 | 33566-87207 | Joint, control rod | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 33587-87201 | Guide, control select lever | 1 | 03.1990 - 01.1995 |  |  |
+| 40 | 33586-87205 | Stopper, control shift lever | 1 | 03.1990 - 01.1995 |  |  |
+| 24 | 33535-87207 | Lever, control select | 1 | 03.1990 - 08.1994 |  | Superseded by 33535-87208 |
+| 24 | 33535-87208 | Lever, control select | 1 | 08.1994 - 01.1995 |  |  |
+| 117 | 90044-68076 | Clip | 3 | 03.1990 - 01.1995 |  |  |
+| 39 | 90044-68075 | Clip (for shift lever) | 2 | 03.1990 - 01.1995 |  | L 36 S 30 |
+| 16 | 33820-87209 | Cable assy, transmission control shift | 1 | 03.1990 - 01.1995 |  | ($)TSK; Superseded by 33820-87215 |
+| 16 | 33820-87210 | Cable assy, transmission control shift | 1 | 03.1990 - 01.1995 |  | ($)CHKK; Superseded by 33820-87215 |
+| 18 | 33830-87209 | Cable assy, transmission control select | 1 | 03.1990 - 01.1995 |  | ($)TSK |
+| 18 | 33830-87218 | Cable assy, transmission control select | 1 | 03.1991 - 01.1995 |  | Superseded by 33830-87209 |
+| 119 | 90044-68117 | Clip | 1 | 03.1990 - 01.1995 |  | L 30 S 30 T 1.4 TRANSMISSION SIDE |
+| 62 | 90044-68147 | Clip | 1 | 03.1990 - 01.1995 |  |  |
+| 47 | 90045-08304 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
+| 34 | 90043-81017 | Bush, solid | 2 | 03.1990 - 08.1994 |  |  |
+| 34 | 90043-87137 | Bush, solid | 2 | 08.1994 - 01.1995 |  |  |
+| 46 | 90043-89062 | Collar, no.1 | 1 | 03.1990 - 01.1995 |  | KEIHIN OD 12.7 ID 9.5 L 9 |
+| 46 | 90043-89112 | Collar, no.1 | 1 | 03.1990 - 03.1992 |  | AKASI |
+| 48 | 90043-89063 | Collar, no.2 | 2 | 03.1990 - 08.1994 |  | KEIHIN OD 13.8 ID 11 L 9 |
+| 48 | 90043-89113 | Collar, no.2 | 2 | 03.1990 - 03.1992 |  | AKASI |
+| 75 | 33572-87205 | Bush | 1 | 03.1990 - 01.1995 |  |  |
+| 115 | 33556-87202 | Seat, shift lever ball, lower | 1 | 03.1990 - 01.1995 |  |  |
+| 110 | 90043-89061 | Collar | 1 | 03.1990 - 01.1995 |  | OD 12 ID 8.8 S 9 KEIHIN |
+| 110 | 90043-89111 | Collar | 1 | 03.1990 - 03.1992 |  |  |
+| 23 | 33521-87210 | Housing sub-assy, shift & select | 1 | 03.1990 - 01.1995 |  |  |
+| 32 | 33574-87204 | Retainer, shift lever boot | 1 | 03.1990 - 01.1995 |  | KEIHIN |
+| 32 | 33574-87206 | Retainer, shift lever boot | 1 | 03.1990 - 03.1992 |  | AKASI |
+| 92 | 33518-87207 | Clamp, dust boot no.2 | 1 | 03.1990 - 03.1992 |  |  |
+| 90 | 33517-87208 | Clamp, dust boot no.1 | 1 | 03.1990 - 03.1992 |  |  |
+| *A | 91611-60818 | Bolt, M8 x 18, 6T | 2 | (9003-9501) 2WD··MTM |  |  |
+| *B | 94614-10800 |  | 2 | (9003-9501) 2WD··MTM |  |  |
+|  | 94192-60800 | Nut, M8, 6T | 2 | (9003-9501) 2WD··MTM |  | (4WS); Printed 2 times |
+|  | 91651-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9501) 2WD··MTM |  |  |
+|  | 90042-06043 |  | 1 | (9003-9501) 2WD··MTM |  |  |
+|  | 90042-40115 |  | 1 | (9003-9501) 2WD··MTM |  |  |
+|  | 90041-05147 |  | 1 | (9003-9501) 2WD··MTM |  |  |
+|  | 90041-05071 | Bolt | 2 | (9003-9501) 2WD··MTM |  |  |
+|  | 91661-40825 | Bolt, M8 x 25, 4T | 4 | (9003-9501) 2WD··MTM |  |  |
+|  | 91651-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9203) 2WD··MTM |  |  |
+|  | 94192-60800 | Nut, M8, 6T | 1 | (9003-9203) 2WD··MTM |  | (4WS) |
+|  | 91661-40825 | Bolt, M8 x 25, 4T | 4 | (9003-9203) 2WD··MTM |  |  |
+|  | 90042-06043 |  | 1 | (9003-9203) 2WD··MTM |  |  |
+|  | 90042-40115 |  | 1 | (9003-9203) 2WD··MTM |  |  |
+|  | 94614-10800 |  | 2 | (9003-9203) 2WD··MTM |  |  |
+|  | 91611-60818 | Bolt, M8 x 18, 6T | 2 | (9003-9203) 2WD··MTM |  |  |
+
+<a id="fig-32-06-amayama-eur"></a>
+
+## Fig. 32-06 Shift Lever & Shifting Selecting Rod (MTM) (850 Five-Speed)
+
+Applies to `(9003-9501) 2WD··MTM`.
+
+![113-3206-10](../../figures/parts/32/113-3206-10.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 56 | 33530-87211 | Lever sub-assy, shift & select control | 1 | 03.1990 - 01.1995 |  | KEIHIN |
+| 51 | 33555-87214-130 | Boots, shift & select lever | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33555-87214-N1 |
+| 37 | 33501-87217 | Lever sub-assy, shift | 1 | 03.1990 - 01.1995 |  |  |
+| 93 | 33768-87202 | Bush | 1 | 03.1990 - 01.1995 |  | OD 25.5 ID 8 S 13 |
+| 35 | 33504-87206-010 | Knob, shift lever | 1 | 08.1993 - 01.1995 |  | BLACK(5F); Superseded by 33504-B2050-C0 |
+| 35 | 33504-87206-230 | Knob, shift lever | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33504-24010-B4 |
+| 35 | 33504-87211-110 | Knob, shift lever | 1 | 08.1993 - 01.1995 |  | BLACK (R263); Superseded by 33504-87211-B0 |
+| 35 | 33504-87211-230 | Knob, shift lever | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 33504-87211-B0 |
+| 116 | 33566-87207 | Joint, control rod | 1 | 03.1990 - 01.1995 |  |  |
+| 36 | 33587-87201 | Guide, control select lever | 1 | 03.1990 - 01.1995 |  |  |
+| 40 | 33586-87205 | Stopper, control shift lever | 1 | 03.1990 - 01.1995 |  |  |
+| 24 | 33535-87207 | Lever, control select | 1 | 03.1990 - 08.1994 |  | Superseded by 33535-87208 |
+| 24 | 33535-87208 | Lever, control select | 1 | 08.1994 - 01.1995 |  |  |
+| 117 | 90044-68076 | Clip | 3 | 03.1990 - 01.1995 |  |  |
+| 39 | 90044-68075 | Clip (for shift lever) | 2 | 08.1992 - 01.1995 |  | L 36 S 30 |
+| 16 | 33820-87209 | Cable assy, transmission control shift | 1 | 03.1990 - 01.1995 |  | ($)TSK; Superseded by 33820-87215 |
+| 16 | 33820-87210 | Cable assy, transmission control shift | 1 | 03.1990 - 01.1995 |  | ($)CHKK; Superseded by 33820-87215 |
+| 18 | 33830-87209 | Cable assy, transmission control select | 1 | 03.1990 - 01.1995 |  | ($)TSK |
+| 18 | 33830-87218 | Cable assy, transmission control select | 1 | 03.1991 - 01.1995 |  | Superseded by 33830-87209 |
+| 119 | 90044-68117 | Clip | 1 | 03.1990 - 01.1995 |  | L 30 S 30 T 1.4 TRANSMISSION SIDE |
+| 62 | 90044-68147 | Clip | 1 | 03.1990 - 01.1995 |  |  |
+| 47 | 90045-08304 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
+| 34 | 90043-81017 | Bush, solid | 2 | 03.1990 - 08.1994 |  |  |
+| 34 | 90043-87137 | Bush, solid | 2 | 08.1994 - 01.1995 |  |  |
+| 46 | 90043-89062 | Collar, no.1 | 1 | 03.1990 - 01.1995 |  | KEIHIN OD 12.7 ID 9.5 L 9 |
+| 48 | 90043-89063 | Collar, no.2 | 2 | 03.1990 - 08.1994 |  | KEIHIN OD 13.8 ID 11 L 9 |
+| 75 | 33572-87205 | Bush | 1 | 03.1990 - 01.1995 |  |  |
+| 115 | 33556-87202 | Seat, shift lever ball, lower | 1 | 03.1990 - 01.1995 |  |  |
+| 110 | 90043-89061 | Collar | 1 | 03.1990 - 01.1995 |  | OD 12 ID 8.8 S 9 KEIHIN |
+| 23 | 33521-87210 | Housing sub-assy, shift & select | 1 | 03.1990 - 01.1995 |  |  |
+| 32 | 33574-87204 | Retainer, shift lever boot | 1 | 03.1990 - 01.1995 |  | KEIHIN |
+| *A | 91611-60818 | Bolt, M8 x 18, 6T | 2 |  |  |  |
+| *B | 94614-10800 |  | 2 |  |  |  |
+|  | 94192-60800 | Nut, M8, 6T | 2 |  |  | (4WS); Printed 2 times |
+|  | 91651-40816 | Bolt, M8 x 16, 4T | 1 |  |  |  |
+|  | 90042-06043 |  | 1 |  |  |  |
+|  | 90042-40115 |  | 1 |  |  |  |
+|  | 90041-05147 |  | 1 |  |  |  |
+|  | 90041-05071 | Bolt | 2 |  |  |  |
+|  | 91661-40825 | Bolt, M8 x 25, 4T | 4 |  |  |  |
 
 <a id="fig-32-10-amayama-gen"></a>
 
-## Fig. 32-10 Differential (MTM)
+## Fig. 32-10 Differential (MTM) (660 Four-Speed)
 
 Applies to `(9003-9501) L2#··MTM`.
 
 ![113-3210-01](../../figures/parts/32/113-3210-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 32 | 41341-87704 | Pinion, differential | 2 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 41 | 41361-87201 | Washer, differential side gear thrust no.1 | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | ID 33.5 OD 46 T 0.8 |
-| 29 | 41331-87701 | Gear, differential side | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | SERRATION Z 23; Superseded by 41331-B1010 |
-| 35 | 41342-87202 | Shaft, differential pinion | 1 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 41342-97204 |
-| 35 | 41342-87202 | Shaft, differential pinion | 1 | 5MT | 01.1992 - 01.1995 |  | Superseded by 41342-97204 |
-| 12 | 90043-11260 | Seal, type t oil | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | DIFF SIDE LH(ID 37 OD 68 S 15.5) |
-| 12 | 90043-11271 | Seal, type t oil | 1 | 660 850 5MT | 03.1990 - 01.1995 |  | DIFF SIDE RH ID 37.1 OD 68 |
-| 44 | 41366-87701 | Washer, differential side bearing thrust | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | T 2.5 |
-| 44 | 41367-87701 | Washer, differential side bearing thrust | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | T 2.60 |
-| 44 | 41368-87701 | Washer, differential side bearing thrust | 2 | 660 850 5MT | 03.1990 - 01.1995 |  | T 2.7 |
-| 26 | 97100-06008 | Bearing, tapered roller (for differential case side) | 2 | 660 850 5MT | 03.1990 - 01.1995 |  |  |
-| 23 | 41311-87213 | Case, differential | 1 | 660 850 5MT | 03.1990 - 08.1994 |  | Superseded by 41311-87223 |
-| 17 | 41221-87233 | Gear, differential ring | 1 | 660 | 03.1990 - 08.1994 |  | Z 85; Superseded by 41221-87239 |
-| 17 | 41221-87229 | Gear, differential ring | 1 | 850 5MT | 06.1990 - 08.1994 |  | Z 87 |
-|  | 90042-54011 | Pin | 1 | 660 850 5MT |  |  |  |
-|  | 90041-05129 |  | 6 | 660 850 5MT |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 32 | 41341-87704 | Pinion, differential | 2 | 03.1990 - 01.1995 |  |  |
+| 41 | 41361-87201 | Washer, differential side gear thrust no.1 | 2 | 03.1990 - 01.1995 |  | ID 33.5 OD 46 T 0.8 |
+| 29 | 41331-87701 | Gear, differential side | 2 | 03.1990 - 01.1995 |  | SERRATION Z 23; Superseded by 41331-B1010 |
+| 35 | 41342-87202 | Shaft, differential pinion | 1 | 03.1990 - 01.1995 |  | Superseded by 41342-97204 |
+| 12 | 90043-11260 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  | DIFF SIDE LH(ID 37 OD 68 S 15.5) |
+| 12 | 90043-11271 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  | DIFF SIDE RH ID 37.1 OD 68 |
+| 44 | 41366-87701 | Washer, differential side bearing thrust | 2 | 03.1990 - 01.1995 |  | T 2.5 |
+| 44 | 41367-87701 | Washer, differential side bearing thrust | 2 | 03.1990 - 01.1995 |  | T 2.60 |
+| 44 | 41368-87701 | Washer, differential side bearing thrust | 2 | 03.1990 - 01.1995 |  | T 2.7 |
+| 26 | 97100-06008 | Bearing, tapered roller (for differential case side) | 2 | 03.1990 - 01.1995 |  |  |
+| 23 | 41311-87213 | Case, differential | 1 | 03.1990 - 08.1994 |  | Superseded by 41311-87223 |
+| 17 | 41221-87233 | Gear, differential ring | 1 | 03.1990 - 08.1994 |  | Z 85; Superseded by 41221-87239 |
+|  | 90042-54011 | Pin | 1 |  |  |  |
+|  | 90041-05129 |  | 6 |  |  |  |
+
+<a id="fig-32-10-amayama-eur"></a>
+
+## Fig. 32-10 Differential (MTM) (850 Five-Speed)
+
+Applies to `(9003-9501) L2#··MTM`.
+
+![113-3210-01](../../figures/parts/32/113-3210-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 32 | 41341-87704 | Pinion, differential | 2 | 03.1990 - 01.1995 |  |  |
+| 41 | 41361-87201 | Washer, differential side gear thrust no.1 | 2 | 03.1990 - 01.1995 |  | ID 33.5 OD 46 T 0.8 |
+| 29 | 41331-87701 | Gear, differential side | 2 | 03.1990 - 01.1995 |  | SERRATION Z 23; Superseded by 41331-B1010 |
+| 35 | 41342-87202 | Shaft, differential pinion | 1 | 01.1992 - 01.1995 |  | Superseded by 41342-97204 |
+| 12 | 90043-11260 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  | DIFF SIDE LH(ID 37 OD 68 S 15.5) |
+| 12 | 90043-11271 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  | DIFF SIDE RH ID 37.1 OD 68 |
+| 44 | 41366-87701 | Washer, differential side bearing thrust | 2 | 03.1990 - 01.1995 |  | T 2.5 |
+| 44 | 41367-87701 | Washer, differential side bearing thrust | 2 | 03.1990 - 01.1995 |  | T 2.60 |
+| 44 | 41368-87701 | Washer, differential side bearing thrust | 2 | 03.1990 - 01.1995 |  | T 2.7 |
+| 26 | 97100-06008 | Bearing, tapered roller (for differential case side) | 2 | 03.1990 - 01.1995 |  |  |
+| 23 | 41311-87213 | Case, differential | 1 | 03.1990 - 08.1994 |  | Superseded by 41311-87223 |
+| 17 | 41221-87229 | Gear, differential ring | 1 | 06.1990 - 08.1994 |  | Z 87 |
+|  | 90042-54011 | Pin | 1 |  |  |  |
+|  | 90041-05129 |  | 6 |  |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [32-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3201), [32-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3202), [32-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3203), [32-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3204), [32-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3205), [32-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3206), [32-10](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/chassis/3210).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [32-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3201), [32-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3202), [32-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3203), [32-04](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3204), [32-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3205), [32-06](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3206), [32-10](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/chassis/3210).
 - Perodua parts catalogue (printed), read 2026-12-30: Fig. 32-02.

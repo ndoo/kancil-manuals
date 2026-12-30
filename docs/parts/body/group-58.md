@@ -8,56 +8,106 @@ description: "Figures 58-01 Floor Panel & Lower Back Panel, 58-02 Floor Insulato
 
 <a id="fig-58-01-amayama-gen"></a>
 
-## Fig. 58-01 Floor Panel & Lower Back Panel
+## Fig. 58-01 Floor Panel & Lower Back Panel (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-5801-01](../../figures/parts/58/113-5801-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 123 | 90048-71116 | Plug, hole, no.2 | 6 | 660 850 | 03.1990 - 02.1993 |  | BLACK OD 33.5 H 7 |
-| 123 | 90048-71116 | Plug, hole, no.2 | 12 | 660 850 | 01.1993 - 01.1995 |  | BLACK OD 33.5 H 7 |
-| 122 | 90048-71099 | Plug, hole | 3 | 660 850 | 03.1990 - 02.1993 |  | BLACK, OD 24, T 5.4; Superseded by 90048-71292 |
-| 122 | 90048-71099 | Plug, hole | 4 | 660 850 | 01.1993 - 01.1995 |  | BLACK, OD 24, T 5.4; Superseded by 90048-71292 |
-| 13 | 57417-87204 | Reinforcement, front floor under | 2 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 23 | 58101-87279 | Pan sub-assy, front floor | 1 | 660 | 03.1990 - 08.1992 |  | Superseded by 58101-87B21 |
-| 23 | 58101-87B21 | Pan sub-assy, front floor | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 39 | 58307-87220 | Panel sub-assy, body lower back | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 82 | 90044-68215 | Clip, jack handle | 3 | 660 850 | 04.1990 - 05.1992 |  | W/SEAL PACKING |
-| 82 | 90044-68230 | Clip, jack handle | 3 | 660 850 | 06.1992 - 03.1994 |  |  |
-| 124 | 90048-71141 | Plug, hole | 2 | 660 850 | 03.1990 - 01.1995 |  | OD 48.5 |
-| 11 | 90048-74011 | Cover, hole | 2 | 660 850 | 08.1992 - 01.1995 |  | D 20; Superseded by 90048-74004 |
-| 11 | 90048-74011 | Cover, hole | 7 | 660 850 | 03.1990 - 01.1995 |  | D 20; Superseded by 90048-74004 |
-| 74 | 90044-67064 | Clip | 3 | 660 850 | 03.1990 - 01.1995 |  | BLACK; Superseded by 90044-67064-010 |
-| 84 | 90048-71222 | Plug, hole (for rear floor) | 2 | 660 850 | 08.1992 - 04.1993 |  | OD 16.2,H 7 |
-| 84 | 90048-71253 | Plug, hole (for rear floor) | 2 | 660 850 | 04.1993 - 01.1995 |  | OD 18,H 7.5 |
-| 41 | 58301-87266 | Pan, rear floor | 1 | 660 | 03.1990 - 08.1992 |  |  |
-| 41 | 58301-87B10 | Pan, rear floor | 1 | 660 | 08.1992 - 01.1995 |  | Superseded by 58301-87B12 |
-|  | 90041-59271 | Screw |  | 660 850 |  |  |  |
-|  | 90041-89020 |  |  | 660 850 |  |  |  |
-| 23 | 58101-87B11 | Pan sub-assy, front floor | 1 | 850 | 06.1990 - 08.1992 |  |  |
-| 41 | 58301-87271 | Pan, rear floor | 1 | 850 | 08.1990 - 08.1992 |  |  |
-| 41 | 58301-87B12 | Pan, rear floor | 1 | 850 | 08.1992 - 08.1994 |  |  |
-|  | 91666-60620 | Bolt, M6 x 20, 6T | 1 | 660 850 |  |  | (9003-9303) |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 123 | 90048-71116 | Plug, hole, no.2 | 6 | 03.1990 - 02.1993 |  | BLACK OD 33.5 H 7 |
+| 123 | 90048-71116 | Plug, hole, no.2 | 12 | 01.1993 - 01.1995 |  | BLACK OD 33.5 H 7 |
+| 122 | 90048-71099 | Plug, hole | 3 | 03.1990 - 02.1993 |  | BLACK, OD 24, T 5.4; Superseded by 90048-71292 |
+| 122 | 90048-71099 | Plug, hole | 4 | 01.1993 - 01.1995 |  | BLACK, OD 24, T 5.4; Superseded by 90048-71292 |
+| 13 | 57417-87204 | Reinforcement, front floor under | 2 | 03.1990 - 01.1995 |  |  |
+| 23 | 58101-87279 | Pan sub-assy, front floor | 1 | 03.1990 - 08.1992 |  | Superseded by 58101-87B21 |
+| 23 | 58101-87B21 | Pan sub-assy, front floor | 1 | 08.1992 - 01.1995 |  |  |
+| 39 | 58307-87220 | Panel sub-assy, body lower back | 1 | 03.1990 - 01.1995 |  |  |
+| 82 | 90044-68215 | Clip, jack handle | 3 | 04.1990 - 05.1992 |  | W/SEAL PACKING |
+| 82 | 90044-68230 | Clip, jack handle | 3 | 06.1992 - 03.1994 |  |  |
+| 124 | 90048-71141 | Plug, hole | 2 | 03.1990 - 01.1995 |  | OD 48.5 |
+| 11 | 90048-74011 | Cover, hole | 2 | 08.1992 - 01.1995 |  | D 20; Superseded by 90048-74004 |
+| 11 | 90048-74011 | Cover, hole | 7 | 03.1990 - 01.1995 |  | D 20; Superseded by 90048-74004 |
+| 74 | 90044-67064 | Clip | 3 | 03.1990 - 01.1995 |  | BLACK; Superseded by 90044-67064-010 |
+| 84 | 90048-71222 | Plug, hole (for rear floor) | 2 | 08.1992 - 04.1993 |  | OD 16.2,H 7 |
+| 84 | 90048-71253 | Plug, hole (for rear floor) | 2 | 04.1993 - 01.1995 |  | OD 18,H 7.5 |
+| 41 | 58301-87266 | Pan, rear floor | 1 | 03.1990 - 08.1992 |  |  |
+| 41 | 58301-87B10 | Pan, rear floor | 1 | 08.1992 - 01.1995 |  | Superseded by 58301-87B12 |
+|  | 90041-59271 | Screw |  |  |  |  |
+|  | 90041-89020 |  |  |  |  |  |
+|  | 91666-60620 | Bolt, M6 x 20, 6T | 1 |  |  | (9003-9303) |
+
+<a id="fig-58-01-amayama-eur"></a>
+
+## Fig. 58-01 Floor Panel & Lower Back Panel (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5801-01](../../figures/parts/58/113-5801-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 18 rows are absent from the Asia-market catalogue's Fig. 58-01 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 123 | 90048-71116 | Plug, hole, no.2 | 6 | 03.1990 - 02.1993 |  | BLACK OD 33.5 H 7 |
+| 123 | 90048-71116 | Plug, hole, no.2 | 12 | 01.1993 - 01.1995 |  | BLACK OD 33.5 H 7 |
+| 122 | 90048-71099 | Plug, hole | 3 | 03.1990 - 02.1993 |  | BLACK, OD 24, T 5.4; Superseded by 90048-71292 |
+| 122 | 90048-71099 | Plug, hole | 4 | 01.1993 - 01.1995 |  | BLACK, OD 24, T 5.4; Superseded by 90048-71292 |
+| 13 | 57417-87204 | Reinforcement, front floor under | 2 | 03.1990 - 01.1995 |  |  |
+| 23 | 58101-87B36 | Pan sub-assy, front floor | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
+| 39 | 58307-87220 | Panel sub-assy, body lower back | 1 | 03.1990 - 01.1995 |  |  |
+| 82 | 90044-68230 | Clip, jack handle | 3 | 06.1992 - 03.1994 |  |  |
+| 124 | 90048-71141 | Plug, hole | 2 | 03.1990 - 01.1995 |  | OD 48.5 |
+| 11 | 90048-74011 | Cover, hole | 2 | 08.1992 - 01.1995 |  | D 20; Superseded by 90048-74004 |
+| 11 | 90048-74011 | Cover, hole | 7 | 03.1990 - 01.1995 |  | D 20; Superseded by 90048-74004 |
+| 84 | 90048-71222 | Plug, hole (for rear floor) | 2 | 08.1992 - 04.1993 |  | OD 16.2,H 7 |
+| 84 | 90048-71253 | Plug, hole (for rear floor) | 2 | 04.1993 - 01.1995 |  | OD 18,H 7.5 |
+| 41 | 58301-87271 | Pan, rear floor | 1 | 08.1990 - 08.1992 |  |  |
+| 41 | 58301-87B12 | Pan, rear floor | 1 | 08.1992 - 08.1994 |  |  |
+|  | 90041-59271 | Screw |  |  |  |  |
+|  | 90041-89020 |  |  |  |  |  |
+|  | 91666-60620 | Bolt, M6 x 20, 6T | 1 |  |  | (9003-9303) |
 
 <a id="fig-58-02-amayama-gen"></a>
 
-## Fig. 58-02 Floor Insulator
+## Fig. 58-02 Floor Insulator (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-5802-01](../../figures/parts/58/113-5802-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 11 | 58151-87204 | Insulator, front floor heat, no.1 | 1 | 660 | 07.1991 - 01.1995 |  |  |
-| 11 | 58151-87204 | Insulator, front floor heat, no.1 | 1 | 850 | 03.1990 - 01.1995 |  |  |
-|  | 91621-40612 | Bolt, M6 x 12, 4T | 3 | 660 850 |  |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 58151-87204 | Insulator, front floor heat, no.1 | 1 | 07.1991 - 01.1995 |  |  |
+|  | 91621-40612 | Bolt, M6 x 12, 4T | 3 |  |  |  |
+
+<a id="fig-58-02-amayama-eur"></a>
+
+## Fig. 58-02 Floor Insulator (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5802-01](../../figures/parts/58/113-5802-01.png)
+
+:::info
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 11 | 58151-87204 | Insulator, front floor heat, no.1 | 1 | 07.1991 - 01.1995 |  |  |
+|  | 91621-40612 | Bolt, M6 x 12, 4T | 3 |  |  |  |
 
 <a id="fig-58-03-amayama-gen"></a>
 
-## Fig. 58-03 Floor Mat & Carpet
+## Fig. 58-03 Floor Mat & Carpet (660 Four-Speed)
 
 Applies to `(9003-9501) L2#; (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE`.
 
@@ -65,61 +115,110 @@ Applies to `(9003-9501) L2#; (9003-9501) L2# 50ファスナ パイル 50 FASTENE
 
 ![113-5803-10](../../figures/parts/58/113-5803-10.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 13 | 58530-87214-230 | Carpet assy, floor | 1 | 660 850 | 08.1992 - 07.1993 |  | GRAY (CS46); Superseded by 58530-87213-130 |
-| 13 | 58530-87224-010 | Carpet assy, floor | 1 | 660 | 07.1991 - 08.1992 |  | BLACK (CN11,R263); Superseded by 58530-87240-010 |
-| 13 | 58530-87224-010 | Carpet assy, floor | 1 | 660 | 08.1993 - 01.1995 |  | BLACK (CN11,R263); Superseded by 58530-87240-010 |
-| 13 | 58530-87224-010 | Carpet assy, floor | 1 | 850 | 08.1993 - 08.1994 |  | BLACK (CN11,R263); Superseded by 58530-87240-010 |
-| 50 | 58558-87206-010 | Fastener, pile | 2 | 660 850 | 08.1992 - 01.1995 |  | BLACK(R263),OD 25,H 11 & OD 25,H 4.3 |
-| 50 | 58558-87206-010 | Fastener, pile | 4 | 660 | 03.1990 - 08.1992 |  | BLACK(R263),OD 25,H 11 & OD 25,H 4.3 |
-| 50 | 58558-87502-010 | Fastener, pile | 2 | 660 | 03.1990 - 08.1992 |  | BLACK(R263),OD 25,H 6; Superseded by 58558-87501-B0 |
-| 50 | 58558-87502-130 | Fastener, pile | 2 | 660 850 | 08.1992 - 10.1992 |  | GRAY(RS20),OD 25,H 6; Superseded by 58558-87502-13 |
-| 38 | 90044-68139 | Clip | 8 | 660 850 | 06.1990 - 01.1995 |  | L 12,W 18,T 3 |
-| 26 | 58570-87249-010 | Mat, floor, rear | 1 | 660 | 03.1990 - 01.1995 |  | BLACK (MN02) |
-| 26 | 58570-87249-010 | Mat, floor, rear | 1 | 850 | 08.1992 - 01.1995 |  | BLACK (MN02) |
-| 26 | 58570-87250-010 | Mat, floor, rear | 1 | 660 850 | 08.1992 - 08.1994 |  | BLACK (MN02) |
-| 13 | 58530-87213-030 | Carpet assy, floor | 1 | 850 | 05.1991 - 08.1992 |  | Superseded by 58530-87213-130 |
-| 13 | 58530-87213-130 | Carpet assy, floor | 1 | 850 | 08.1992 - 07.1993 |  | GRAY (CS46) |
-| 13 | 58530-87214-030 | Carpet assy, floor | 1 | 850 | 05.1991 - 08.1992 |  | Superseded by 58530-87213-130 |
-| 13 | 58530-87223-010 | Carpet assy, floor | 1 | 850 | 08.1993 - 08.1994 |  | BLACK (CN11,R263); Superseded by 58530-87240-010 |
-| 13 | 58530-87240-030 | Carpet assy, floor | 1 | 850 | 06.1990 - 05.1991 |  | GRAY (CS35,RS16) |
-| 13 | 58530-87249-030 | Carpet assy, floor | 1 | 850 | 06.1990 - 05.1991 |  | GRAY (CS35,RS16); Superseded by 58530-87240-030 |
-| 50 | 58558-87206-030 | Fastener, pile | 4 | 850 | 03.1990 - 08.1992 |  | GRAY(RS12),OD 25,H 11 & OD 25,H 4.3; Superseded by 58558-87206-010 |
-| 38 | 90044-68099 | Clip | 8 | 850 | 03.1990 - 06.1990 |  |  |
-| 26 | 58570-87249-030 | Mat, floor, rear | 1 | 850 | 03.1990 - 08.1992 |  | GRAY (MS08); Superseded by 58570-87249-010 |
-| 26 | 58570-87250-030 | Mat, floor, rear | 1 | 850 | 06.1990 - 08.1992 |  | GRAY (MS08); Superseded by 58570-87250-010 |
-|  | 93385-15012 | Bolt | 2 | 660 850 | (9003-9501) L2# |  |  |
-|  | 58558-87206 |  |  | 660 850 | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
-|  | 58558-87207 |  |  | 660 850 | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
-|  | 58558-87501 |  |  | 660 850 | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
-|  | 58558-87502 |  |  | 660 850 | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 58530-87214-230 | Carpet assy, floor | 1 | 08.1992 - 07.1993 |  | GRAY (CS46); Superseded by 58530-87213-130 |
+| 13 | 58530-87224-010 | Carpet assy, floor | 1 | 07.1991 - 08.1992 |  | BLACK (CN11,R263); Superseded by 58530-87240-010 |
+| 13 | 58530-87224-010 | Carpet assy, floor | 1 | 08.1993 - 01.1995 |  | BLACK (CN11,R263); Superseded by 58530-87240-010 |
+| 50 | 58558-87206-010 | Fastener, pile | 2 | 08.1992 - 01.1995 |  | BLACK(R263),OD 25,H 11 & OD 25,H 4.3 |
+| 50 | 58558-87206-010 | Fastener, pile | 4 | 03.1990 - 08.1992 |  | BLACK(R263),OD 25,H 11 & OD 25,H 4.3 |
+| 50 | 58558-87502-010 | Fastener, pile | 2 | 03.1990 - 08.1992 |  | BLACK(R263),OD 25,H 6; Superseded by 58558-87501-B0 |
+| 50 | 58558-87502-130 | Fastener, pile | 2 | 08.1992 - 10.1992 |  | GRAY(RS20),OD 25,H 6; Superseded by 58558-87502-13 |
+| 38 | 90044-68139 | Clip | 8 | 06.1990 - 01.1995 |  | L 12,W 18,T 3 |
+| 26 | 58570-87249-010 | Mat, floor, rear | 1 | 03.1990 - 01.1995 |  | BLACK (MN02) |
+| 26 | 58570-87250-010 | Mat, floor, rear | 1 | 08.1992 - 08.1994 |  | BLACK (MN02) |
+|  | 93385-15012 | Bolt | 2 | (9003-9501) L2# |  |  |
+|  | 58558-87206 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+|  | 58558-87207 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+|  | 58558-87501 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+|  | 58558-87502 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+
+<a id="fig-58-03-amayama-eur"></a>
+
+## Fig. 58-03 Floor Mat & Carpet (850 Five-Speed)
+
+Applies to `(9003-9501) L2#; (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE`.
+
+![113-5803-01](../../figures/parts/58/113-5803-01.png)
+
+![113-5803-10](../../figures/parts/58/113-5803-10.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 2 of the 14 rows are absent from the Asia-market catalogue's Fig. 58-03 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 13 | 58530-87213-130 | Carpet assy, floor | 1 | 08.1992 - 07.1993 |  | GRAY (CS46) |
+| 13 | 58530-87223-010 | Carpet assy, floor | 1 | 08.1993 - 08.1994 |  | BLACK (CN11,R263); Superseded by 58530-87240-010 |
+| 13 | 58530-87B15-010 | Carpet assy, floor | 1 | 08.1992 - 01.1995 |  | BLACK (CN11); Not in the Asia-market figure; Superseded by 58530-87240-010 |
+| 13 | 58530-87B16-010 | Carpet assy, floor | 1 | 08.1992 - 01.1995 |  | BLACK (CN11); Not in the Asia-market figure; Superseded by 58530-87240-010 |
+| 50 | 58558-87206-010 | Fastener, pile | 2 | 08.1992 - 01.1995 |  | BLACK(R263),OD 25,H 11 & OD 25,H 4.3 |
+| 50 | 58558-87502-130 | Fastener, pile | 2 | 08.1992 - 10.1992 |  | GRAY(RS20),OD 25,H 6; Superseded by 58558-87502-13 |
+| 38 | 90044-68139 | Clip | 8 | 08.1992 - 01.1995 |  | L 12,W 18,T 3 |
+| 26 | 58570-87249-010 | Mat, floor, rear | 1 | 08.1992 - 01.1995 |  | BLACK (MN02) |
+| 26 | 58570-87250-010 | Mat, floor, rear | 1 | 08.1992 - 08.1994 |  | BLACK (MN02) |
+|  | 93385-15012 | Bolt | 2 | (9003-9501) L2# |  |  |
+|  | 58558-87206 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+|  | 58558-87207 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+|  | 58558-87501 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
+|  | 58558-87502 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
 
 <a id="fig-58-05-amayama-gen"></a>
 
-## Fig. 58-05 Dash Silencer Board & Floor Silencer Pad
+## Fig. 58-05 Dash Silencer Board & Floor Silencer Pad (660 Four-Speed)
 
 Applies to `(9003-9501) L2#`.
 
 ![113-5805-01](../../figures/parts/58/113-5805-01.png)
 
-| Ref | Part number | Name | Qty | Model | Period | Confirmed by | Notes |
-|---|---|---|---|---|---|---|---|
-| 39 | 58673-87202 | Pad, rear floor silencer, no.1 | 1 | 660 | 03.1990 - 08.1992 |  |  |
-| 16 | 58612-87208 | Sheet, front floor silencer, no.2 | 2 | 660 850 | 03.1990 - 08.1992 |  |  |
-| 16 | 58612-87208 | Sheet, front floor silencer, no.2 | 4 | 660 850 | 08.1992 - 01.1995 |  |  |
-| 15 | 58611-87213 | Sheet, front floor silencer, no.1 | 2 | 660 850 | 09.1993 - 01.1995 |  | Superseded by 58611-87219 |
-| 15 | 58611-87214 | Sheet, front floor silencer, no.1 | 2 | 660 | 07.1991 - 08.1993 |  | Superseded by 58611-87219 |
-| 15 | 58611-87214 | Sheet, front floor silencer, no.1 | 2 | 850 | 03.1990 - 08.1993 |  | Superseded by 58611-87219 |
-| 18 | 58614-87206 | Sheet, front floor silencer, no.4 | 1 | 660 850 | 03.1990 - 01.1995 |  |  |
-| 22 | 58655-87209 | Sheet, under rear seat silencer | 2 | 660 850 | 03.1990 - 01.1995 |  | T 1.50 |
-| 19 | 58651-87206 | Sheet, rear floor silencer | 1 | 660 | 07.1991 - 01.1995 |  | T 2.7 |
-| 19 | 58651-87206 | Sheet, rear floor silencer | 1 | 850 | 03.1990 - 01.1995 |  | T 2.7 |
-| 11 | 55210-87219 | Board sub-assy, dash panel silencer | 1 | 660 850 | 09.1993 - 01.1995 |  |  |
-| 11 | 55210-87220 | Board sub-assy, dash panel silencer | 1 | 660 850 | 03.1990 - 08.1993 |  | Superseded by 55210-87219 |
-| 24 | 58613-87213 | Sheet, front floor silencer, no.3 | 1 | 660 850 | 03.1990 - 01.1995 |  | Superseded by 58613-87217 |
-| 24 | 58613-87217 | Sheet, front floor silencer, no.3 | 1 | 660 850 | 08.1992 - 01.1995 |  |  |
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 39 | 58673-87202 | Pad, rear floor silencer, no.1 | 1 | 03.1990 - 08.1992 |  |  |
+| 16 | 58612-87208 | Sheet, front floor silencer, no.2 | 2 | 03.1990 - 08.1992 |  |  |
+| 16 | 58612-87208 | Sheet, front floor silencer, no.2 | 4 | 08.1992 - 01.1995 |  |  |
+| 15 | 58611-87213 | Sheet, front floor silencer, no.1 | 2 | 09.1993 - 01.1995 |  | Superseded by 58611-87219 |
+| 15 | 58611-87214 | Sheet, front floor silencer, no.1 | 2 | 07.1991 - 08.1993 |  | Superseded by 58611-87219 |
+| 18 | 58614-87206 | Sheet, front floor silencer, no.4 | 1 | 03.1990 - 01.1995 |  |  |
+| 22 | 58655-87209 | Sheet, under rear seat silencer | 2 | 03.1990 - 01.1995 |  | T 1.50 |
+| 19 | 58651-87206 | Sheet, rear floor silencer | 1 | 07.1991 - 01.1995 |  | T 2.7 |
+| 11 | 55210-87219 | Board sub-assy, dash panel silencer | 1 | 09.1993 - 01.1995 |  |  |
+| 11 | 55210-87220 | Board sub-assy, dash panel silencer | 1 | 03.1990 - 08.1993 |  | Superseded by 55210-87219 |
+| 24 | 58613-87213 | Sheet, front floor silencer, no.3 | 1 | 03.1990 - 01.1995 |  | Superseded by 58613-87217 |
+| 24 | 58613-87217 | Sheet, front floor silencer, no.3 | 1 | 08.1992 - 01.1995 |  |  |
+
+<a id="fig-58-05-amayama-eur"></a>
+
+## Fig. 58-05 Dash Silencer Board & Floor Silencer Pad (850 Five-Speed)
+
+Applies to `(9003-9501) L2#`.
+
+![113-5805-01](../../figures/parts/58/113-5805-01.png)
+
+:::warning[Possible non-Malaysian parts]
+
+Read from the catalogue's Europe edition, the closest variant to the Malaysian 850 five-speed. 1 of the 12 rows are absent from the Asia-market catalogue's Fig. 58-05 and may be European specification. The Notes column marks them.
+
+:::
+
+| Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
+|---|---|---|---|---|---|---|
+| 16 | 58612-87208 | Sheet, front floor silencer, no.2 | 4 | 08.1992 - 01.1995 |  |  |
+| 15 | 58611-87213 | Sheet, front floor silencer, no.1 | 2 | 09.1993 - 01.1995 |  | Superseded by 58611-87219 |
+| 15 | 58611-87214 | Sheet, front floor silencer, no.1 | 2 | 07.1991 - 08.1993 |  | Superseded by 58611-87219 |
+| 18 | 58614-87206 | Sheet, front floor silencer, no.4 | 1 | 03.1990 - 01.1995 |  |  |
+| 22 | 58655-87209 | Sheet, under rear seat silencer | 2 | 03.1990 - 01.1995 |  | T 1.50 |
+| 19 | 58651-87206 | Sheet, rear floor silencer | 1 | 07.1991 - 01.1995 |  | T 2.7 |
+| 11 | 55210-87219 | Board sub-assy, dash panel silencer | 1 | 03.1990 - 08.1992 |  |  |
+| 11 | 55210-87219 | Board sub-assy, dash panel silencer | 1 | 09.1993 - 01.1995 |  |  |
+| 11 | 55210-87220 | Board sub-assy, dash panel silencer | 1 | 08.1992 - 08.1993 |  | Superseded by 55210-87219 |
+| 11 | 55210-87221 | Board sub-assy, dash panel silencer | 1 | 06.1990 - 08.1994 |  | Not in the Asia-market figure |
+| 24 | 58613-87213 | Sheet, front floor silencer, no.3 | 1 | 03.1990 - 01.1995 |  | Superseded by 58613-87217 |
+| 24 | 58613-87217 | Sheet, front floor silencer, no.3 | 1 | 08.1992 - 01.1995 |  |  |
 
 ## Sources
 
 - Amayama genuine catalogue, Daihatsu Cuore / Mira L200, L201, read 2026-12-30: Fig. [58-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5801), [58-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5802), [58-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5803), [58-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l200-l201-gen-113/l200rsgkds/body/5805).
+- Amayama genuine catalogue, Daihatsu Cuore / Mira L201, read 2026-12-30: Fig. [58-01](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5801), [58-02](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5802), [58-03](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5803), [58-05](https://www.amayama.com/en/genuine-catalogs/epc/daihatsu-overall/cuore-mira/l201-eur-113/l201rsgmdsw/body/5805).
