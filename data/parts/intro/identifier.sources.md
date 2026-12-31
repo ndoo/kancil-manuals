@@ -1,5 +1,14 @@
 - Sizes, strength marks and measuring points: the service manual, pages [EM-118](../1990-2001/l200/em.md#em-118), [EM-119](../1990-2001/l200/em.md#em-119) and [EM-120](../1990-2001/l200/em.md#em-120).
 - Shapes, springs and gaskets: the catalogue drawings, listed in the [Figure Index](figures.md).
-- Washer type and the size reading of the `93xxx` screws: Overland Metric, Toyota Part Number Hardware Database, read 2026-12-31.
-- Colour of eleven standard fasteners, the air cleaner knob and a radiator drain plug: sellers' photographs of parts with the same number, viewed 2026-12-31.
+- Washer type, plain washer diameter and the size reading of the `93xxx` screws: Overland Metric, Toyota Part Number Hardware Database, read 2026-12-31.
+- Shape and tip by number series: the Standard Hardware Index of an older Toyota parts catalogue, photographed in the IH8MUD thread "Understanding Toyota Hardware Part Numbers", which also gives the meaning of `936xx`. Read 2026-12-31.
+- Head shape of the `93269`, `93560`, `93566`, `93567` and `93568` screws: sellers' photographs of screws in those series, viewed 2026-12-31. The `93540` head was measured on photographs of `93540-54010` and `93540-56020` and matched to the JIS binding head in URK's tables.
+- Washers of the `91656`, `91665` and `91666` bolts: the number that replaced them, or a photograph of the series, on a parts seller's page read 2026-12-31. The `91622` and `91652` bolts are taken to match `91621` and `91651`, as the index draws the `1` and `2` numbers alike.
+- ISO 7049 head widths: the table in the identical Indian standard IS 18480.
+- Colour of twenty standard fasteners, the air cleaner knob and a radiator drain plug: sellers' photographs of parts with the same number, viewed 2026-12-31.
+- JIS washer sizes: Tomita Rashi's table of washer-assembled bolts and Neji Trivia's list of JIS B 1256 editions, whose 1963 sizes are the ones quoted. ISO washer sizes: the table in the published preview of ISO 10644:2009. NF E 25-513 sizes: the tables of fasten.it and CP Innovation, which agree for series M and L. All read 2026-12-31.
+- Tapping screw pitches by class: URK and Morishouji dimension tables for JIS B 1122 threads. ISO sizes: ISO 1478 values as published by fasteners.eu, all read 2026-12-31.
+- ISO and DIN numbers: titles and scopes from the standards' published previews and fasteners.eu, read 2026-12-31. The full standards were not read.
+- Pitch of the tapping screws: threads counted on sellers' photographs of `93510-14012`, `93540-14012`, `93540-55012`, `93560-54014`, `93560-55014`, `93560-16016`, `93567-15014`, `93567-15018`, `93568-54512`, `93568-55014` and `93568-55016`, scaled by a ruler in the picture or the length in the number, viewed 2026-12-31.
+- Pitch of the wheel nuts: taken from the wheel studs they fit, `90049-12035` and `90049-12043`.
 - Material of the radiator drain plug and the air cleaner knob: parts inspected by the maintainer.

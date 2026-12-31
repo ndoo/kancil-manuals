@@ -23,6 +23,26 @@ PITCH = {6: "1.0", 8: "1.25", 10: "1.25", 12: "1.25"}
 SMALL_PITCH = {"3": "0.5", "4": "0.7", "5": "0.8"}
 # ISO 898-1 property class whose minimum tensile strength covers each strength division.
 CLASS = {"4": "4.8", "5": "5.8", "6": "6.8", "7": "8.8"}
+COARSE = {**SMALL_PITCH, "6": "1.0", "8": "1.25", "10": "1.5", "12": "1.75", "16": "2.0"}
+# Per JIS tapping screw diameter: next ISO 1478 size that is no thinner, and the class 1 and class 2 pitches.
+TAPPING = {
+    "3": ("ST3.5", "1.1", "1.1"),
+    "3.5": ("ST3.5", "1.4", "1.3"),
+    "4": ("ST4.2", "1.6", "1.4"),
+    "4.5": ("ST4.8", "1.8", "1.6"),
+    "5": ("ST5.5", "2.1", "1.6"),
+    "6": ("ST6.3", "2.5", "1.8"),
+}
+# Plain washer diameters by thread: JIS polished round, and NF E 25-513 series M and L.
+JIS_WASHER = {"4": 10, "5": 12, "6": 13, "8": 18, "10": 22}
+NF_WASHER = {"4": (10, 14), "5": (12, 16), "6": (14, 18), "8": (18, 22), "10": (22, 27)}
+HEADS = {
+    "pan": "pan head",
+    "binding": "binding head",
+    "pan washer": "pan washer head",
+    "countersunk": "CSK",
+    "oval": "raised CSK",
+}
 # Engine oil columns: base in engine_oils.csv, and the change interval printed under its heading.
 OIL_BASES = {
     "mineral": "5,000 km or 3 months",
@@ -205,16 +225,112 @@ def _figure_link(figure: dict, sections: dict[str, str], up: str = "") -> str:
     return f"[{figure['fig_no']} {figure['label']}]({target})"
 
 
-def _generic(f: dict) -> str:
-    """Off-the-shelf description: metric thread with pitch, length and covering ISO class."""
-    if f["generic_spec"] or not f["thread_mm"].isdigit():
-        return f["generic_spec"]
-    pitch = f["pitch_mm"] or PITCH.get(int(f["thread_mm"]))
-    grade = CLASS.get(f["strength"][:1])
-    if not pitch or not grade:
-        return ""
-    size = f"M{f['thread_mm']} x {pitch}" + (f" x {f['length_mm']}" if f["length_mm"] else "")
-    return f"{size}, class {grade[0] if f['type'] == 'nut' else grade} or higher"
+def _pitch(f: dict) -> str:
+    """Printed pitch, or the standard one, which is assumed for standard part numbers only."""
+    if f["pitch_mm"] or f["basis"] not in ("number", "series"):
+        return f["pitch_mm"]
+    return SMALL_PITCH.get(f["thread_mm"]) or PITCH.get(int(f["thread_mm"]), "")
+
+
+def _class(f: dict) -> str:
+    grade = CLASS.get(f["strength"][:1], "")
+    return {"8.8": "8"}.get(grade, "6") if grade and f["type"] == "nut" else grade
+
+
+def _replacement(f: dict, shape: dict) -> tuple[str, str]:
+    """(direct substitute, ISO alternative); the second is for parts that no ISO standard matches."""
+    if f["generic_spec"] or not f["thread_mm"]:
+        return f["generic_spec"], ""
+    kind, head = f["type"], shape.get("head", "")
+    cross = shape.get("drive") == "cross"
+    length = f" x {f['length_mm']}" if f["length_mm"] else ""
+    if f["form"] == "self-tapping":
+        size, coarse, fine = TAPPING[f["thread_mm"]]
+        words = [f"{f['thread_mm']}{length}", HEADS.get(head, ""), "tapping screw"]
+        counted = shape.get("tap_pitch_mm")
+        if counted == coarse:
+            thread = f"JIS B 1122 thread class 1 ({coarse} mm pitch)"
+        elif counted == fine:
+            thread = f"JIS B 1122 thread class 2 ({fine} mm pitch)"
+        elif counted:
+            thread = f"{counted} mm pitch, which is not a JIS size"
+        else:
+            thread = f"JIS B 1122 thread class 1 ({coarse} mm pitch) or class 2 ({fine} mm pitch)"
+        direct = " ".join(w for w in words if w) + f", {thread}"
+        standard = {
+            "pan": "ISO 7049",
+            "binding": "ISO 7049",
+            "pan washer": "DIN 968",
+            "countersunk": "ISO 7050",
+        }.get(head)
+        if standard and cross:
+            return direct, f"{standard} - {size}{length}"
+        return direct, " ".join(w for w in (size + length, HEADS.get(head, ""), "tapping screw") if w)
+    pitch = _pitch(f)
+    if not pitch or (kind == "screw" and not shape.get("thread_kind")):
+        return "", ""
+    coarse = pitch == COARSE.get(f["thread_mm"])
+    size = f"M{f['thread_mm']}" + ("" if coarse else f" x {pitch}")
+    noun, standard = kind, ""
+    if kind == "stud":
+        noun, length = f"stud, {f['length_mm']} mm long", ""
+    elif kind == "plug":
+        noun = "threaded plug"
+    elif kind == "nut":
+        lock = "lock " if f["form"] == "lock" else ""
+        noun = {"hexagon": "hex ", "hexagon flange": "hex flange ", "cap": "cap "}.get(
+            head, ""
+        ) + f"{lock}nut"
+        if f["form"] == "hexagon":
+            standard = "ISO 4032" if coarse else "ISO 8673"
+    elif kind == "bolt" and head == "hexagon" and cross:
+        noun = "cross recess hex head bolt"
+    elif kind == "bolt" and head == "hexagon":
+        noun, standard = "HHCS", "ISO 4017" if coarse else "ISO 8676"
+    elif kind == "bolt" and head == "hexagon flange":
+        noun, standard = "hex flange bolt", "ISO 15071" if coarse else "ISO 15072"
+    elif kind == "screw":
+        noun = f"{HEADS.get(head, '')} screw".strip()
+        machine = {"pan": "ISO 7045", "pan washer": "DIN 967", "countersunk": "ISO 7046", "oval": "ISO 7047"}
+        standard = machine.get(head, "") if cross else ""
+    if f["basis"] == "catalogue":
+        return f"{size}{length} {noun}, special part", ""
+    grade = _class(f)
+    if f["form"] == "with washer" and shape.get("washer") != "spring":
+        return _washer_assembly(f, shape, f"{size}{length}", noun, standard)
+    if f["form"] == "with washer":
+        noun += " with spring washer"
+    direct = [f"{size}{length} {noun}", standard, f"class {grade} or higher" if grade else ""]
+    return ", ".join(d for d in direct if d), ""
+
+
+def _washer_assembly(f: dict, shape: dict, size: str, noun: str, standard: str) -> tuple[str, str]:
+    """A fitted plain washer follows JIS sizes, which no ISO washer matches."""
+    grade, thread = _class(f), f["thread_mm"]
+    across = int(shape.get("washer_mm") or 0)
+    spring = "spring washer and " if shape.get("washer") == "spring and plate" else ""
+    plain = (
+        f"{across} mm plain washer"
+        if across
+        else "plain washer"
+        if shape.get("washer") != "captive"
+        else "washer"
+    )
+    jis = ""
+    if standard and across and abs(across - JIS_WASHER[thread]) <= 1:
+        jis = "JIS B 1187" if f["type"] == "bolt" else "JIS B 1188"
+    direct = [f"{size} {noun} SEMS with {spring}{plain}", jis, f"class {grade} or higher" if grade else ""]
+    if not standard:
+        return ", ".join(d for d in direct if d), ""
+    loose = f"{standard} - {size}" + (f" - {grade}" if grade else "") + f" with a loose {spring}"
+    if across:
+        medium, large = NF_WASHER[thread]
+        # The recorded diameter is good to 1 mm, and a narrower washer would raise the pressure.
+        series, wide = ("M", medium) if across - medium <= 1 else ("L", large)
+        loose += f"plain washer NF E 25-513 {series} ({wide} mm)"
+    else:
+        loose += f"{plain} of the original size"
+    return ", ".join(d for d in direct if d), loose
 
 
 def _size(f: dict) -> str:
@@ -255,13 +371,13 @@ def identifier_data(tables: dict[str, list[dict]]) -> str:
     for s in tables["fastener_shapes"]:
         pn = s["part_number"]
         f = fasteners.get(pn, dict.fromkeys(fasteners[next(iter(fasteners))], ""))
+        name = parts[pn]["name"]
         types = [s["type"]]
-        # Cross-recessed hexagon heads, hand-turned screws and studs named as bolts go by both names.
-        if s["type"] == "bolt" and s["drive"] == "cross":
+        # Bolt and screw overlap, so the catalogue name or the head can add the other type.
+        if s["type"] == "bolt" and (s["drive"] == "cross" or re.search(r"\bscrew\b", name, re.I)):
             types.append("screw")
-        if s["type"] == "screw" and s["head"] in ("butterfly", "knob"):
-            types.append("bolt")
-        elif s["type"] != "bolt" and re.search(r"\bbolt\b", parts[pn]["name"], re.I):
+        hand_turned = s["type"] == "screw" and s["head"] in ("butterfly", "knob")
+        if hand_turned or (s["type"] != "bolt" and re.search(r"\bbolt\b", name, re.I)):
             types.append("bolt")
         standard = ""
         if not f["pitch_mm"] and s["thread_kind"] != "self-tapping" and f["thread_mm"]:
@@ -293,18 +409,21 @@ def identifier_data(tables: dict[str, list[dict]]) -> str:
                     "washer": s["washer"],
                     "kind": s["thread_kind"],
                     "extent": s["thread_extent"],
+                    "tip": s["tip"],
                     "d": number(f["thread_mm"]),
-                    "p": number(f["pitch_mm"] or standard),
-                    "pStandard": bool(standard) or None,
+                    "p": number(f["pitch_mm"] or standard or s["tap_pitch_mm"]),
+                    "pStandard": bool(standard or s["tap_pitch_mm"]) or None,
                     "l": number(f["length_mm"]),
                     "tl": number(s["thread_length_mm"]),
                     "od": number(s["outside_mm"]),
+                    "wd": number(s["washer_mm"]),
                     "strength": f["strength"],
                     "finish": s["finish"],
                     "material": s["material"],
                     "spring": paired(s["spring"]),
                     "seal": paired(s["seal"]),
-                    "generic": _generic(f),
+                    "direct": _replacement(f, s)[0],
+                    "alternative": _replacement(f, s)[1],
                     "basis": f["basis"],
                     "shapeBasis": s["shape_basis"],
                     "detailBasis": s["detail_basis"],
@@ -420,6 +539,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
     out = {}
     where = {g["group"]: g["section"] for g in tables["groups"]}
 
+    shapes = {s["part_number"]: s for s in tables["fastener_shapes"]}
     rows = []
     for f in sorted(
         tables["fasteners"], key=lambda f: (f["type"], float(f["thread_mm"] or 0), float(f["length_mm"] or 0))
@@ -440,7 +560,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
                 f["form"],
                 f["basis"],
                 "<br />".join(swaps),
-                _generic(f),
+                "<br />Alternative: ".join(filter(None, _replacement(f, shapes.get(number, {})))),
                 ", ".join(_figure_link(g, where) for g in used.get(number, [])),
             ]
         )
@@ -452,7 +572,7 @@ def pages(tables: dict[str, list[dict]]) -> dict[str, str]:
         "Form",
         "Basis",
         "Interchange",
-        "Generic specification",
+        "Direct substitute",
         "Figures",
     ]
     body = f"{_intro('fasteners')}\n\n{_table(head, rows)}{_footer('fasteners')}"

@@ -19,9 +19,13 @@ export const MARKS = {
   'three lines': ['7T'],
 };
 
-// Hand-turned heads that one person calls a butterfly and another a knob.
-const HAND_TURNED = ['butterfly', 'knob'];
-const alike = (have, want) => HAND_TURNED.includes(have) && HAND_TURNED.includes(want);
+// Heads that are easily taken for each other.
+const ALIKE = [
+  ['butterfly', 'knob'],
+  ['pan', 'pan washer'],
+  ['pan', 'binding'],
+];
+const alike = (have, want) => have !== want && ALIKE.some((pair) => pair.includes(have) && pair.includes(want));
 
 const same = (have, want) => (have ? (have === want ? YES : NO) : UNKNOWN);
 const near = (have, want, within) =>
@@ -33,9 +37,10 @@ const TESTS = {
   head: (f, v) =>
     NO_HEAD.includes(f.type)
       ? NO
-      : f.washer === UNCLEAR && f.head === 'hexagon' && v === 'hexagon flange'
+      : f.washer === UNCLEAR &&
+          ((f.head === 'hexagon' && v === 'hexagon flange') || (f.head === 'pan' && v === 'pan'))
         ? UNKNOWN
-        : f.head !== v && alike(f.head, v)
+        : alike(f.head, v)
           ? UNKNOWN
           : same(f.head, v),
   drive: (f, v) => (f.type === 'nut' || NO_HEAD.includes(f.type) ? NO : same(f.drive, v)),

@@ -10,7 +10,7 @@ const PAGE = 20;
 const ENOUGH = 20;
 const TYPES = ['bolt', 'screw', 'stud', 'nut', 'threaded plug', 'hole plug', 'screw grommet'];
 const NUT_HEADS = ['cap', 'wing', 'castle', 'clip', 'weld'];
-const HEADS = ['hexagon', 'hexagon flange', 'pan', 'countersunk', 'oval', 'round', 'square', 'headless', 'butterfly', 'knob'];
+const HEADS = ['hexagon', 'hexagon flange', 'pan', 'binding', 'pan washer', 'countersunk', 'oval', 'round', 'square', 'headless', 'butterfly', 'knob'];
 const WASHERS = ['none', 'spring', 'plate', 'spring and plate'];
 const KEYS = [...FILTERS, 'tol', 'model', 'area'];
 const NAMES = {
@@ -41,6 +41,7 @@ const DETAIL_BASIS = {
   manual: 'from the manual',
   measured: 'from a part in hand',
   photo: 'from photographs of parts with this number',
+  series: 'from the number series',
 };
 
 const WASHER_TEXT = {
@@ -119,8 +120,10 @@ function describe(f) {
     f.head && f.head !== 'other' && `${f.head}${f.type === 'nut' ? '' : ' head'}`,
     f.drive && f.drive !== 'none' && `${f.drive} drive`,
     f.washer && f.washer !== 'none' && WASHER_TEXT[f.washer],
+    f.wd && `plain washer about ${f.wd} mm across`,
     f.kind === 'self-tapping' && 'self-tapping',
     f.extent && `${f.extent} thread`,
+    f.tip && `${f.tip} tip`,
     f.tl && `${f.tl} mm of thread`,
     f.od && `${f.od} mm across`,
     f.finish,
@@ -164,7 +167,16 @@ function Card({f, uses, unknown}) {
           ))}
         </div>
       ))}
-      {f.generic && <div>Generic replacement: {f.generic}</div>}
+      {f.direct && (
+        <div>
+          Direct substitute: <strong>{f.direct}</strong>
+        </div>
+      )}
+      {f.alternative && (
+        <div>
+          {f.kind === 'self-tapping' ? 'Alternative that re-cuts the thread' : 'ISO alternative'}: {f.alternative}
+        </div>
+      )}
       {f.notes && <div>{f.notes}</div>}
       <details open={figures.length <= 3}>
         <summary>
