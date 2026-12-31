@@ -46,7 +46,7 @@ When the Test terminal of the diagnosis connector is connected with the earth te
 
 <a id="ef-4"></a>
 
-#### Readingout of Diagnosis Code <!-- Sic -->
+#### Reading Out of Diagnosis Code
 
 ![DEF00007-00006](../../figures/ed-de-a/ef/def00007-00006.png)
 
@@ -111,7 +111,7 @@ When the Test terminal of the diagnosis connector is connected with the earth te
       :::note[NOTE]
 
       - After the diagnosis codes have been read, remove the SST at the check connector.
-      - It is possible to complete this erasing for approximately 30 seconds. In some cases, however, it may take longer.
+      - It is possible to complete this erasing in approximately 30 seconds. In some cases, however, it may take longer.
 
         Furthermore, the erasing can be made by disconnecting the circuit, such as the battery power supply and fusible link. In cases where the battery terminal is to be disconnected, record the radio channels in advance. After completion of the operation, set the radio channels the same as before.
 
@@ -168,7 +168,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
 <a id="ef-8"></a>
 
-2. Most of troubles related to the EFI system are merely caused by poor wire connections.
+2. Most of the troubles related to the EFI system are merely caused by poor wire connections.
 
    Ensure that connectors are connected securely.
 
@@ -217,11 +217,11 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
    ![DEF00024-00019](../../figures/ed-de-a/ef/def00024-00019.png)
 
-   (c) Check that there is continuity between the terminals 3 and 4 when a voltage of 12 V is applied to across the terminals 1 and 2.
+   (c) Check that there is continuity between the terminals 3 and 4 when a voltage of 12 V is applied across the terminals 1 and 2.
 
    :::note[NOTE]
 
-   - Even when the trouble has not been solved by repair-
+   - Even when the trouble has not been solved by repair-<!-- sic -->
 
    :::
 
@@ -237,7 +237,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
    Check that there is continuity between the terminals 1 and 2.<br />
    Specified Resistance: 74 - 117 Ω
 
-   (c) Check that there is continuity between the terminals 3 and 4 when a voltage of 12 V is applied to across the terminals 1 and 2.
+   (c) Check that there is continuity between the terminals 3 and 4 when a voltage of 12 V is applied across the terminals 1 and 2.
 
 #### D. Inspection of Ignition System
 
@@ -288,7 +288,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
    :::note[NOTE]
 
-   - f<!-- sic --> the gap fails to conform to the specification, replace the plug.
+   - If the gap fails to conform to the specification, replace the plug.
 
    :::
 
@@ -318,7 +318,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 #### F. Inspection of Fuel Flow
 
 1. Loosen the hose band at the fuel pipe. Then remove the fuel hose from the fuel pipe.
-2. Connect a suitable fuel hose (about 2 meter long) to the fuel pipe.
+2. Connect a suitable fuel hose (about 2 meters long) to the fuel pipe.
 
    ![DEF00034-00029](../../figures/ed-de-a/ef/def00034-00029.png)
 
@@ -333,7 +333,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
 <a id="ef-11"></a>
 
-4. Temporarily remove the fuel pump relay. Then, connect the terminal with a jump wire as illustration.
+4. Temporarily remove the fuel pump relay. Then, connect the terminal with a jump wire as illustrated.
 
    ![DEF00035-00030](../../figures/ed-de-a/ef/def00035-00030.png)
 
@@ -373,7 +373,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
    :::note[NOTE]
 
    - If a sound scope is not available, apply a screwdriver or the like to the injector. So you can feel an operating vibration.
-   - If the injector emits no operating sound, check the wiring or connectors.Then, perform the following procedure.
+   - If the injector emits no operating sound, check the wiring or connectors. Then, perform the following procedure.
 
    :::
 
@@ -402,7 +402,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
 <a id="ef-12"></a>
 
-6. Using a test lamp (12V 6W), check to see if the lamp will illuminate as illustration when the engine is being cranked.<br />
+6. Using a test lamp (12V 6W), check to see if the lamp will illuminate as illustrated when the engine is being cranked.<br />
    If not, check the wiring harness and ECU output.
 
    ![DEF00039-00034](../../figures/ed-de-a/ef/def00039-00034.png)
@@ -486,7 +486,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
    :::note[NOTE]
 
-   - Turn off the all electrical accessory switches.
+   - Turn off all the electrical accessory switches.
    - The transmission control lever should be in the N or P range.
 
    :::
@@ -510,7 +510,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 #### J. Inspection of Rotary ISC Valve.
 
 1. Connect a tachometer to the terminal of the diagnosis connector.
-2. Check to see is<!-- sic --> the fast idle revolution speed is within the reference value.<br />
+2. Check to see if the fast idle revolution speed is within the reference value.<br />
    Reference Value: Around 1300 - 1900 rpm/25°C
 
    :::note[NOTE]
@@ -538,7 +538,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
 ## Precautions
 
-1. When resistance or voltage measurement is conducted at the connector section, insert a measuring probe from the back of the connector, being very careful not to damage the harness of terminal connections.
+1. When resistance or voltage measurement is conducted at the connector section, insert a measuring probe from the back of the connector, being very careful not to damage the harness of<!-- sic --> terminal connections.
 
    ![DEF00053-00047](../../figures/ed-de-a/ef/def00053-00047.png)
 
@@ -559,7 +559,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
    ![DEF00055-00049](../../figures/ed-de-a/ef/def00055-00049.png)
 
 3. Tachometer connection<br />
-   Connect the tachometer probe to the measuring terminal of the diagnosis connecter<!-- sic -->.
+   Connect the tachometer probe to the measuring terminal of the diagnosis connector.
 
    :::caution[CAUTION]
 
@@ -573,7 +573,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
 4. Precautions during oxygen sensor handling
 
-   1. Do not drop the oxygen sensor or hit it to other objects.
+   1. Do not drop the oxygen sensor or hit it against other objects.
    2. Do not immerse the sensor in water or do not cool it by water.
 
 5. Do not open the cover of the ECU proper.<br />
@@ -632,7 +632,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
 ![DEF00063-00056](../../figures/ed-de-a/ef/def00063-00056.png)
 
-### Connector a
+### Connector A
 
 <a id="def00064-00000"></a>
 
@@ -650,7 +650,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 | 36 | N+ | Cam angle sensor (+) |
 | 37 | — |  |
 | 38 | PIM | Pressure sensor signal |
-| 39 | OX | Oxygen sensor / Variable resister<!-- sic --> sensor |
+| 39 | OX | Oxygen sensor / Variable resistor sensor |
 | 40 | — |  |
 | 41 | VTH | Linear throttle sensor |
 | 42 | — |  |
@@ -821,7 +821,7 @@ When the diagnosis system detects malfunctions, the check engine lamp will go on
       :::note[NOTE]
 
       - The generating voltage should be measured, using the AC range of a volt meter.
-      - f<!-- sic --> the measured value does not conform to the specification, adjust the gap. See the IG section.
+      - If the measured value does not conform to the specification, adjust the gap. See the IG section.
 
       :::
 
@@ -860,7 +860,7 @@ When the diagnosis system detects malfunctions, the check engine lamp will go on
 
    4. Measure the resistance between the SST terminals 36 and 60.
 
-      Specified Value: 950 - 1250 W at 20°C
+      Specified Value: 950 - 1250 W<!-- sic --> at 20°C
 
       :::note[NOTE]
 
@@ -942,7 +942,7 @@ However, this code is emitted on the assumption that the pressure sensor system 
    1. Warm up the engine completely.
    2. Connect the test terminal and the earth terminal with a jump wire at the diagnosis connector.
    3. Keep the engine revolution speed at 3000 rpm for four minutes so as to warm up the oxygen sensor.
-   4. Measure the voltage between the VF terminal and the earth terminal as illustration while keeping the engine revolution speed at 1200 rpm or more.<br />
+   4. Measure the voltage between the VF terminal and the earth terminal as illustrated while keeping the engine revolution speed at 1200 rpm or more.<br />
       Specified Voltage: 0 ⇆ 5 V
 
    <a id="ef-26"></a>
@@ -1025,10 +1025,10 @@ However, this code is emitted on the assumption that the pressure sensor system 
       | --- | --- |
       | 0 V | 1) Check the oxygen sensor circuit for open wire or short circuit. |
       | The measured voltage varies mainly within a range under 0.45 V. | Remedy causes for too-lean fuel mixture.<br />• Pressure sensor<br />• Pressure regulator<br />• Fuel line<br />• Fuel filter<br />• Fuel pump<br />• Injector |
-      | The measured voltage varies within a range of 0 - 1.0 V, centering around 0.45 V.<br />However, the reaction speed the <!-- sic --> is low.<br />(The pointer of the voltmeter swings less than 8 times within 10 seconds.) | Check the ECU. (Go to page [EF-42](#ef-42), REPLACEMENT OF ECU.) |
+      | The measured voltage varies within a range of 0 - 1.0 V, centering around 0.45 V.<br />However, the reaction speed is low.<br />(The pointer of the voltmeter swings less than 8 times within 10 seconds.) | Check the ECU. (Go to page [EF-42](#ef-42), REPLACEMENT OF ECU.) |
       | The measured voltage varies mainly within a range above 0.45 V. | Remedy causes for too-rich fuel mixture.<br />• Pressure sensor<br />• Fuel line<br />• Pressure regulator<br />• Injector |
       | 1.0 V | Remedy causes for too-rich fuel mixture.<br />• Pressure sensor<br />• Fuel line<br />• Pressure regulator<br />• Injector |
-      | More than 1.0 V | Check the oxygen sensor circuit for short circuit with other positive line.<br /><br />Repair or replace the wiring harness. |
+      | More than 1.0 V | Check the oxygen sensor circuit for short circuit with another positive line.<br /><br />Repair or replace the wiring harness. |
 
       :::note[NOTE]
 
@@ -1072,7 +1072,7 @@ However, this code is emitted on the assumption that the pressure sensor system 
       | 1500 | 84.5 (634) | 2.11 - 2.56 |
       | 2000 | 79.5 (596) | 2.02 - 2.46 |
 
-   4. Ensure that measuring voltage will drops <!-- sic --> when engine starts.
+   4. Ensure that measuring voltage will drop when engine starts.
 
       ![DEF00102-00089](../../figures/ed-de-a/ef/def00102-00089.png)
 
@@ -1123,12 +1123,12 @@ However, this code is emitted on the assumption that the pressure sensor system 
 
 ![DEF00107-00094](../../figures/ed-de-a/ef/def00107-00094.png)
 
-1. Check to see if the connected properly.
+1. Check to see if the connector is connected properly.
 2. Check of wire harness.
 
    1. Connect the SST between the ECU connectors and the wire harness connectors.
    2. Ensure that the voltage between the SST terminals 62 and 14 is within the specified value when the ignition switch is turned to the ON position.<br />
-      Specified Valve: <!-- sic --> 0.2 - 4.8 V<br />
+      Specified Value: 0.2 - 4.8 V<br />
       (Reference: 1.8 - 2.9 V at 20°C)
 
       :::note[NOTE]
@@ -1195,7 +1195,7 @@ However, this code is emitted on the assumption that the pressure sensor system 
    ![DEF00112-00099](../../figures/ed-de-a/ef/def00112-00099.png)
 
    1. Turn off the ignition switch.
-   2. Disconnect the connector of the water temperature sensor.
+   2. Disconnect the connector of the water temperature sensor<!-- sic -->.
    3. Check that the resistance between the terminals X33 and X34 of the intake air temperature sensor is within the specified value.
 
    <a id="def00113-00000"></a>
@@ -1283,12 +1283,12 @@ However, this code is emitted on the assumption that the pressure sensor system 
    :::note[NOTE]
 
    - This code will not be memorized.
-   - The diagnosis code will be indicated only when the test terminal is connected with the earth terminal as illustration.
+   - The diagnosis code will be indicated only when the test terminal is connected with the earth terminal as illustrated.
 
    :::
 
 2. Check of wire harness and switches.
-   1. Connector<!-- sic --> the SST between the ECU connectors and the wire harness connectors.
+   1. Connect the SST between the ECU connectors and the wire harness connectors.
    2. Check the voltage between the SST terminals 56 and 18 when the A/T shift lever is shifted to the P or N position and the ignition switch is turned on.<br />
       Specified Value: 1V or less
 
@@ -1315,7 +1315,7 @@ However, this code is emitted on the assumption that the pressure sensor system 
 
       ![DEF00124-00110](../../figures/ed-de-a/ef/def00124-00110.png)
 
-   7. Check the resistance between the terminals XT1 and XT0 of the linear throttle sensor. When the throttle valve is fully opened.<br />
+   7. Check the resistance between the terminals XT1 and XT0 of the linear throttle sensor when the throttle valve is fully opened.<br />
       Specified Value: 1.7 - 4.2 kΩ
 
    :::note[NOTE]
@@ -1334,14 +1334,14 @@ However, this code is emitted on the assumption that the pressure sensor system 
 
 #### Circuit Description
 
-A vehicle speed sensor driven by microcomputer is used. Signal driven by the microcomputer in combination meter are inputted into the EFI ECU, based on the signals from the vehicle speed sensor mounted on the transaxle in the case of other vehicles.The EFI ECU determines the vehicle speed based on the frequency of these pulse signals.
+A vehicle speed sensor driven by microcomputer is used. Signals driven by the microcomputer in combination meter are inputted into the EFI ECU, based on the signals from the vehicle speed sensor mounted on the transaxle in the case of other vehicles. The EFI ECU determines the vehicle speed based on the frequency of these pulse signals.
 
 ![EF-P0137-F2](../../figures/ed-de-a/ef/ef-p0137-f2.png)
 
 The EFI ECU determines the vehicle speed based on the frequency of these pulse signals.
 
-1. Check to see if the harness are<!-- sic --> connected properly.
-2. Turn of<!-- sic --> the ignition switch.
+1. Check to see if the harness is connected properly.
+2. Turn off the ignition switch.
 3. Check of wire harness.
    1. Connect the SST between the ECU connectors and the wire harness connector.
    2. Check that the voltage between the SST terminals 30 and 18 is within the following specified value when the vehicle moves and the ignition switch is turned to ON position.<br />
@@ -1361,7 +1361,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
    :::
 
    - YES → 2
-   - NO → Check of vehicle speed sensor circuit and combination meter (Refer to sections HW)
+   - NO → Check of vehicle speed sensor circuit and combination meter (Refer to section HW)
 
 2. Check of input signal to EFI ECU
 
@@ -1391,7 +1391,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 
    ![EF-P0138-F3](../../figures/ed-de-a/ef/ef-p0138-f3.png)
 
-   - YES → Replace the combination meter).<!-- sic -->
+   - YES → Replace the combination meter.
    - NO → Repair or replace the harness or connector.
 
 <a id="ef-41"></a>
@@ -1439,7 +1439,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 2. Measurement of voltage or resistance
 
    1. Measure the voltage or resistance between respective terminals.
-   2. Check to see if the measured voltage or resistance conform to the specifications in accordance with the following “CHARACTERISTICS OF ECU OUTPUT” table.
+   2. Check to see if the measured voltage or resistance conforms to the specifications in accordance with the following “CHARACTERISTICS OF ECU OUTPUT” table.
 
 <a id="ef-43"></a>
 
@@ -1476,7 +1476,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
     <tr>
       <td>Earth group</td>
       <td>15<br />14<br />18</td>
-      <td>All time</td>
+      <td>All times</td>
       <td>1 Ω or less</td>
       <td>Check earth of wiring harness.</td>
     </tr>
@@ -1536,7 +1536,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
       <td>Vehicle speed sensor</td>
       <td>30 – 14</td>
       <td>Ignition switch is turned on.<br />When vehicle is moved.<br />(Measured voltage changes 4 times for movement of 1.6 m)</td>
-      <td>Change in voltage between 0 V or less and apporox.<!-- sic --> 12 V</td>
+      <td>Change in voltage between 0 V or less and approx. 12 V</td>
       <td>Check speed sensor.</td>
     </tr>
     <tr>
@@ -1557,7 +1557,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
       <td>Fuel pump drive</td>
       <td>6 – 18<br />27 – 18</td>
       <td>Ignition switch is turned on.</td>
-      <td>Voltage is 1 V or less for two second after ignition switch has been turned on. Then, voltage becomes battery voltage.</td>
+      <td>Voltage is 1 V or less for two seconds after ignition switch has been turned on. Then, voltage becomes battery voltage.</td>
       <td>Check fuel pump relay<br />The terminal 6 is for immobilizer system.</td>
     </tr>
     <tr>
@@ -1633,7 +1633,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
     </tr>
     <tr>
       <td rowspan="2">65 – 18</td>
-      <td>Engine is running and steering wheel is neutral position</td>
+      <td>Engine is running and steering wheel is in neutral position</td>
       <td>Approx. battery voltage</td>
       <td>Replace ECU.</td>
     </tr>
@@ -1644,12 +1644,12 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
     </tr>
     <tr>
       <td rowspan="2">28 – 18</td>
-      <td>Engine is running and radiator fun<!-- sic --> motor is operated.</td>
+      <td>Engine is running and radiator fan motor is operated.</td>
       <td>1 V or less</td>
-      <td>Check wire harness or fun<!-- sic --> motor and relay.</td>
+      <td>Check wire harness or fan motor and relay.</td>
     </tr>
     <tr>
-      <td>Engine is running and radiator fun<!-- sic --> motor is not operated.</td>
+      <td>Engine is running and radiator fan motor is not operated.</td>
       <td>Approx. battery voltage</td>
       <td>Replace ECU.</td>
     </tr>
@@ -1763,7 +1763,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 ![DEF00145-00126](../../figures/ed-de-a/ef/def00145-00126.png)
 
 1. Warm up the engine completely.
-2. Turn OFF The ignition switch.
+2. Turn OFF the ignition switch.
 3. Connect the SST between the EFI terminals and the wire harness terminals.
 4. Start the engine.
 5. Measure the voltage between the SST terminals 34, 55 and 18 and measure the idling speed when the A/C switch is in the following condition while heater blower is being turned on.
@@ -1852,7 +1852,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 
    ![DEF00147-00130](../../figures/ed-de-a/ef/def00147-00130.png)
 
-8. Measure the voltage between the SST terminals 28 and 18 when the radiator fan motor is following.
+8. Measure the voltage between the SST terminals 28 and 18 when the radiator fan motor is following<!-- sic -->.
 
    Specified Value:<br />
    Radiator fan OFF&emsp;Battery voltage<br />
@@ -1864,13 +1864,13 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 
    ![DEF00149-00132](../../figures/ed-de-a/ef/def00149-00132.png)
 
-10. Measure the voltage between the SST terminals 57 and 18 when the defogger switch is following.
+10. Measure the voltage between the SST terminals 57 and 18 when the defogger switch is following<!-- sic -->.
 
     Specified Value:<br />
     Defogger switch OFF&emsp;0.5 V or less<br />
     Defogger switch ON&emsp;Battery voltage
 
-11. Measure the voltage between the SST terminals 32 and 18 when the tail lamp switch is following.
+11. Measure the voltage between the SST terminals 32 and 18 when the tail lamp switch is following<!-- sic -->.
 
     Specified Value:<br />
     Tail lamp switch OFF&emsp;0.5 V or less<br />
@@ -1889,7 +1889,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
     :::note[NOTE]
 
     - The ISC valve incorporates an IC circuit, thereby converting the DUTY signal from the ECU into a driving circuit. Therefore, the check of coil resistance and unit check of operation cannot be carried out.
-    - Never connect the battery (+) B terminal to the terminals XU1 and XU2 nor connect an insulator resistance meter between the respective terminals of XU1 through XU2, for it would damage the inner circuit.
+    - Never connect the battery (+) B terminal to the terminals XU1 and XU2 nor connect an insulation resistance meter between the respective terminals of XU1 through XU2, for it would damage the inner circuit.
 
     :::
 
@@ -1985,7 +1985,7 @@ Specified Value: 0.2 - 3.0 Ω
 
    :::note[NOTE]
 
-   - Perform the installation, while aligning the hole of he<!-- sic --> bracket with the protruding section of the pump and the bracket with the mating mark on the fuel tank.
+   - Perform the installation, while aligning the hole of the bracket with the protruding section of the pump and the bracket with the mating mark on the fuel tank.
 
    :::
 
@@ -2196,7 +2196,7 @@ At this time, perform the trouble shooting progressively according to the system
 <td></td>
 </tr>
 <tr>
-<td>Variable resister sensor<!-- sic --></td>
+<td>Variable resistor sensor</td>
 <td></td>
 <td></td>
 <td></td>

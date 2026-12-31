@@ -1,7 +1,7 @@
 ---
 title: "Body"
 sidebar_position: 4
-description: "Instrument Panel, Front Door, Front Door Adjustment, Rear Door, Rear Door Adjustment, Back Door, Front Bumper & Rear Bumper, Front Fender, Hood & Hood Lock, Front Seat, Rear Seat, Seat Belt, Trim & Garnish, Roof Headlining, Front Windshield, Back Door Window, Hood Lock Control Cable, Roof Drip Molding, Accelerator Control Cable, Back Door Opener, Exhaust Pipe, Fuel Tank, Body Dimensions, Body Sectional Construction, Body Sealer, Whether Strips, Floor Carpet, Front Frame, Body Alignment Adjustment, Appendix"
+description: "Instrument Panel, Front Door, Front Door Adjustment, Rear Door, Rear Door Adjustment, Back Door, Front Bumper & Rear Bumper, Front Fender, Hood & Hood Lock, Front Seat, Rear Seat, Seat Belt, Trim & Garnish, Roof Headlining, Front Windshield, Back Door Window, Hood Lock Control Cable, Roof Drip Molding, Accelerator Control Cable, Back Door Opener, Exhaust Pipe, Fuel Tank, Body Dimensions, Body Sectional Construction, Body Sealer, Weather Strips, Floor Carpet, Front Frame, Body Alignment Adjustment, Appendix"
 ---
 
 <a id="bo-2"></a>
@@ -53,14 +53,14 @@ description: "Instrument Panel, Front Door, Front Door Adjustment, Rear Door, Re
    ![LBO00009-00008](../../figures/l200-l201-supplement/bo/lbo00009-00008.png)
 
 7. Removal of combination meter
-   1. Remove the combination meter by removing the three screws with short screwdriver philips.<!-- sic -->
-   2. Disconnect the connector of combination meter by pull out the clips.
+   1. Remove the combination meter by removing the three screws with short screwdriver Phillips.
+   2. Disconnect the connector of combination meter by pulling out the clips.
 
    ![LBO00010-00009](../../figures/l200-l201-supplement/bo/lbo00010-00009.png)
 
    :::caution[CAUTION]
 
-   Be careful do not broken<!-- sic --> the clip and pull it smoothly.
+   Be careful not to break the clip and pull it smoothly.
 
    :::
 
@@ -78,8 +78,8 @@ description: "Instrument Panel, Front Door, Front Door Adjustment, Rear Door, Re
    ![LBO00013-00012](../../figures/l200-l201-supplement/bo/lbo00013-00012.png)
 
 10. Removal of instrument panel
-    1. Disconnect the connector of side mirror switch, rear wiper motor and rear deffoger.<!-- sic -->(Refer to BE section)
-    2. Remove the the<!-- sic --> heater control assy. from instrument panel by removing the set screws.
+    1. Disconnect the connector of side mirror switch, rear wiper motor and rear defogger. (Refer to BE section)
+    2. Remove the heater control assy. from instrument panel by removing the set screws.
 
     ![LBO00015-00014](../../figures/l200-l201-supplement/bo/lbo00015-00014.png)
 
@@ -450,13 +450,13 @@ Reverse the removal procedure to perform the installation.
 
    1. Using the regulator handle (or the power switch) turn the regulator in such a way that the rail section may come to the service hole position.
    2. Remove door glass run.
-   3. Remove the devision<!-- sic --> bar attaching bolt and screw.
+   3. Remove the division bar attaching bolt and screw.
 
 7. Removal of regulator
 
    ![LBO00066-00063](../../figures/l200-l201-supplement/bo/lbo00066-00063.png)
 
-   1. Lowered the regulator to the lowest position and remove the four regulator set bolts.
+   1. Lower the regulator to the lowest position and remove the four regulator set bolts.
    2. Remove the regulator assembly by removing the roller from the rail section of the door glass channel.
 
 <a id="bo-16"></a>
@@ -667,7 +667,7 @@ Reverse the removal procedure to perform the installation.
 
    <a id="bo-22"></a>
 
-3. Removal of back door service cover hole
+3. Removal of back door service hole cover
    1. Remove the inner panel by removing the eight set screws and two grommets.
 
    ![LBO00096-00094](../../figures/l200-l201-supplement/bo/lbo00096-00094.png)
@@ -697,13 +697,13 @@ Reverse the removal procedure to perform the installation.
 
 7. Removal of license plate lamp
    1. Pry out and push the license plate lamp clip from back door garnish.
-   2. Disconnnect<!-- sic --> the connector of the license plate lamp by push out the clip.
+   2. Disconnect the connector of the license plate lamp by pushing out the clip.
 
    ![LBO00220-00205](../../figures/l200-l201-supplement/bo/lbo00220-00205.png)
 
    <a id="bo-23"></a>
 
-   2. Remove the license plate lamp lence<!-- sic --> from the housing by push out the clips.
+   2. Remove the license plate lamp lens from the housing by pushing out the clips.
 
    ![LBO00221-00206](../../figures/l200-l201-supplement/bo/lbo00221-00206.png)
 
@@ -806,7 +806,7 @@ Reverse the disassembling procedure to perform the assembly.
 1. Removal of signal lamp.
 
    1. Look for the service hole behind the bumper and underneath the lamp (use a flashlight if necessary). Insert a screwdriver through the hole and use it to push and pry the lamp out.
-   2. Disconnect the connector of signal by turn it anticlock wise<!-- sic -->.
+   2. Disconnect the connector of signal by turning it anticlockwise.
 
    ![LBO00111-00109](../../figures/l200-l201-supplement/bo/lbo00111-00109.png)
 
@@ -822,7 +822,7 @@ Reverse the removal procedure to perform the installation.
 
 :::note[NOTE]
 
-- During the installation, care must be exercised so that the bumper-to-fender gap and the bumper-to-hood gap may be uniformed.
+- During the installation, care must be exercised so that the bumper-to-fender gap and the bumper-to-hood gap may be uniform.
 - Do not scratch the FR bumper.
 
 :::
@@ -853,7 +853,7 @@ Reverse the removal procedure to perform the installation.
 
 :::note[NOTE]
 
-- During the installation, care must be exercised so that the outer back door gap may be uniformed.
+- During the installation, care must be exercised so that the outer back door gap may be uniform.
 - Be careful not to scratch the bumper.
 
 :::
@@ -876,7 +876,7 @@ Reverse the removal procedure to perform the installation.
 
 2. Removal of mud guard
 
-   1. Remove the mud guard by removing the three tapping set screw.
+   1. Remove the mud guard by removing the three tapping set screws.
 
    ![LBO00119-00116](../../figures/l200-l201-supplement/bo/lbo00119-00116.png)
 
@@ -908,7 +908,7 @@ Reverse the removal procedure to perform the installation.
 
 - Be sure to use the painted bolt at its original position.
 - Be sure to connect wiring securely at the turn signal lamp.
-- During the installation, care must be exercised so that the engine hood-to-fender gap may be uniformed between the right and left.
+- During the installation, care must be exercised so that the engine hood-to-fender gap may be uniform between the right and left.
 
   Specified Value Ⓐ: 2.5 - 5.5 mm<br />
   Specified Value Ⓑ: 1.7 - 4.7 mm<br />
@@ -949,7 +949,7 @@ Reverse the removal procedure to perform the installation.
 
 1. Engine hood gap adjustment in right-and-left and fore-and-aft directions
 
-   1. Loosen the hinge bolts and perform the adjustment in such a way that the gaps in right-and-left and fore-and-aft directions may be uniformed.
+   1. Loosen the hinge bolts and perform the adjustment in such a way that the gaps in right-and-left and fore-and-aft directions may be uniform.
 
       Specified Value of Engine Hood-to-Fender Gap:<br />
       2.7 - 5.7 mm
@@ -1149,11 +1149,11 @@ Reverse the removal procedure to perform the installation.
 
       ![LBO00154-00147](../../figures/l200-l201-supplement/bo/lbo00154-00147.png)
 
-   2. Remove the center pillar upper by puling<!-- sic --> the part from body panel.
+   2. Remove the center pillar upper by pulling the part from body panel.
 
    <!-- -->
 
-   1. Remove the center pillar lower by puling<!-- sic --> one side. (Follow the arrow)
+   1. Remove the center pillar lower by pulling one side. (Follow the arrow)
 
 5. Removal of deck side trim
    1. Remove the rear seatback. (Refer to the section under “Rear Seat.”)
@@ -1201,7 +1201,7 @@ Reverse the removal procedure to perform the installation.
 
    :::note[NOTE]
 
-   - Make sure to wiped off completely a shell assy body using by solvent or the like for the preparation of the installation.
+   - Make sure to wipe off completely a shell assy body using solvent or the like for the preparation of the installation.
 
    :::
 
@@ -1265,7 +1265,7 @@ Reverse the removal procedure to perform the installation.
 
    :::note[NOTE]
 
-   - Be very careful not to scratch the body paint finish surface. Remove the front door glass weatherstrip from the front door glass.
+   - Be very careful not to scratch the body paint finish surface. Remove the front door<!-- sic --> glass weatherstrip from the front door glass.
 
    :::
 
@@ -1279,8 +1279,8 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
 
 ### Installation
 
-1. Install the front door glass weatherstrip to the front door glass.
-2. Install the front door glass, as follows:
+1. Install the front door<!-- sic --> glass weatherstrip to the front door glass.
+2. Install the front door<!-- sic --> glass, as follows:
 
    1. Set an operation rope to the weatherstrip.
 
@@ -1303,8 +1303,8 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
       ![BO00100-99999](../../figures/l200-l201-supplement/bo/bo00100-99999.png)
 
    4. Hold the one end of the rope that is suspending in the vehicle interior. Pull the rope in such an angle that allows the weatherstrip to cross over the flange. While so doing, pound the surface of the glass at points adjacent to the weatherstrip using one's palm from the outside of the vehicle in order that the windshield may be installed into position.
-   5. Furthermore, pound the surface of the glass using one's palm from the outside of the vehicle so that the windshield may be settle<!-- sic --> in place.
-   6. Apply non-drying window sealer to those contact surface between the weatherstrip and the body.
+   5. Furthermore, pound the surface of the glass using one's palm from the outside of the vehicle so that the windshield may be settled in place.
+   6. Apply non-drying window sealer to those contact surfaces between the weatherstrip and the body.
 
       Glass x Weatherstrip:<br />
       Periphery (dotted line section)<br />
@@ -1423,7 +1423,7 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
 
 ### Installation
 
-1. Install the hood lock control cable assembly from the vehicle interior side as illustration in the right figure.
+1. Install the hood lock control cable assembly from the vehicle interior side as illustrated in the right figure.
 
    ![BO00005-99999](../../figures/l200-l201-supplement/bo/bo00005-99999.png)
 
@@ -1439,7 +1439,7 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
 
 ## Roof Drip Molding
 
-### Tolls<!-- Sic -->, Grease and Others
+### Tools, Grease and Others
 
 <a id="bo000110-99999"></a>
 
@@ -1502,9 +1502,9 @@ Length: The bar must be long enough for it to be held by one hand. About 20 cm
 
    ![BO00113-99999](../../figures/l200-l201-supplement/bo/bo00113-99999.png)
 
-4. After the adhesive agent has been applied, within three minutes affix the molding. This attachment must be performed by aligning the molding with the affixing reference lines at the front and rear ends. Then, press the molding, using fingers or tolls<!-- sic -->.
+4. After the adhesive agent has been applied, within three minutes affix the molding. This attachment must be performed by aligning the molding with the affixing reference lines at the front and rear ends. Then, press the molding, using fingers or tools.
 5. Push the center molding into the rear end of the front molding. (Overlapping length: about 10 mm)
-6. Push the entire parts of the molding into the roof groove so as to secure the,<!-- sic --> molding.
+6. Push the entire parts of the molding into the roof groove so as to secure the molding.
 
 #### Handling Instructions on Beta Seal 552
 
@@ -1526,7 +1526,7 @@ Length: The bar must be long enough for it to be held by one hand. About 20 cm
 
 1. Remove the accelerator control cable from the accelerator pedal.
 2. Detach the two bolts from the accelerator pedal support bracket.
-3. Remove the E-ring by using with the common minus screwdriver.
+3. Remove the E-ring by using the common minus screwdriver.
 4. Remove the accelerator pedal support bracket.
 5. Remove the torsion spring.
 
@@ -1547,7 +1547,7 @@ Length: The bar must be long enough for it to be held by one hand. About 20 cm
 
 ## Back Door Opener
 
-For easy open of the back door, the back door opener and fuel opener have been employed.
+For easy opening of the back door, the back door opener and fuel opener have been employed.
 
 ![BO00120-99999](../../figures/l200-l201-supplement/bo/bo00120-99999.png)
 
@@ -1611,7 +1611,7 @@ For easy open of the back door, the back door opener and fuel opener have been e
 
    :::note[NOTE]
 
-   - Never reuse the removed all gaskets.
+   - Never reuse all the removed gaskets.
 
    :::
 
@@ -1717,7 +1717,7 @@ For easy open of the back door, the back door opener and fuel opener have been e
    4. Disconnect the connector. Take out the connector together with the grommet to the vehicle exterior.
 
 5. Detach clip from the fuel inlet pipe subassembly.<br />
-   Remove the fuel inlet pipe subassembly with installed the fuel shutter valve assembly where inserted at the inside of the fuel inlet pipe.
+   Remove the fuel inlet pipe subassembly with the installed fuel shutter valve assembly where inserted at the inside of the fuel inlet pipe.
 
    ![BO00138-99999](../../figures/l200-l201-supplement/bo/bo00138-99999.png)
 
@@ -1750,7 +1750,7 @@ For easy open of the back door, the back door opener and fuel opener have been e
 ![BO00142-99999](../../figures/l200-l201-supplement/bo/bo00142-99999.png)
 
 1. Install the fuel sender gauge assembly, using a new gasket.
-2. Install the fuel hose and, pipes with clips.
+2. Install the fuel hose and pipes with clips.
 3. Tighten the sender gauge assembly to the fuel tank.
 
    Tightening Torque: (1.5 - 2.5 N.m)<br />
@@ -1773,9 +1773,9 @@ For easy open of the back door, the back door opener and fuel opener have been e
 
    ![BO00144-99999](../../figures/l200-l201-supplement/bo/bo00144-99999.png)
 
-   1. Disconnect the main fuel hose ........................ (A)
-   2. Disconnect the return fuel hose ...................... (B)
-   3. Disconnect the fuel inlet hose ......................... (D)
+   1. Disconnect<!-- sic --> the main fuel hose ........................ (A)
+   2. Disconnect<!-- sic --> the return fuel hose ...................... (B)
+   3. Disconnect<!-- sic --> the fuel inlet hose ......................... (D)
 
 6. Place the fuel shutter valve assembly to the fuel inlet upper pipe subassembly.
 
@@ -1844,7 +1844,7 @@ Unit: mm (inch)
 
 <table>
 <tbody>
-<tr><th>Point code</th><th>Measuring position</th><th>Hold<!-- sic --> diameter</th></tr>
+<tr><th>Point code</th><th>Measuring position</th><th>Hole diameter</th></tr>
 <tr><td>A, a</td><td>Fender installation hole, front (nut)</td><td>7 (0.28)</td></tr>
 <tr><td>B, b</td><td>Front spring support hole, front</td><td>11 × 8.5 (0.43 × 0.33)</td></tr>
 <tr><td>C, c</td><td>Fender installation hole rear (nut)</td><td>7 (0.28)</td></tr>
@@ -1863,7 +1863,7 @@ Unit: mm (inch)
 
 <table>
 <tbody>
-<tr><th>Point code</th><th>Measuring position</th><th>Hold<!-- sic --> diameter</th></tr>
+<tr><th>Point code</th><th>Measuring position</th><th>Hole diameter</th></tr>
 <tr><td>G, g</td><td>Front frame installation hole front</td><td>15 (0.59)</td></tr>
 <tr><td>H, h</td><td>Front frame installation hole rear</td><td>15 (0.59)</td></tr>
 <tr><td>I, i</td><td>Front floor reinforcement based hole</td><td>15 (0.59)</td></tr>
@@ -1911,7 +1911,7 @@ The following is the main section at various sections of the body. This construc
 
 ## Body Sealer
 
-Body sealer is applied to the body panel mating surface and door to hemming sections so that rust preventive and water-proof characteristic may be strengthened.
+Body sealer is applied to the body panel mating surface and door to<!-- sic --> hemming sections so that rust preventive and water-proof characteristic may be strengthened.
 
 ![BO00154-99999](../../figures/l200-l201-supplement/bo/bo00154-99999.png)
 
@@ -1936,9 +1936,9 @@ Body sealer is applied to the body panel mating surface and door to hemming sect
 
 <a id="bo-67"></a>
 
-## Whether Strips<!-- Sic -->
+## Weather Strips
 
-The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type so that the water-proof and the reducing of wind noise have been improved as indicated.
+The front weather strip employs the hollowed type so that the water-proof and the reducing of wind noise have been improved as indicated.
 
 <a id="bo00157-99999"></a>
 
@@ -2055,7 +2055,7 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
 
 | Figure | Parts number | Parts name | |
 | --- | --- | --- | --- |
-| ![BO00215-99999-R2C1](../../figures/l200-l201-supplement/bo/bo00215-99999-r2c1.png) | 09812-00010-000 | Door hinge set bolt wrench | Adjustment of frond<!-- sic --> door panel |
+| ![BO00215-99999-R2C1](../../figures/l200-l201-supplement/bo/bo00215-99999-r2c1.png) | 09812-00010-000 | Door hinge set bolt wrench | Adjustment of front door panel |
 
 <a id="bo-73"></a>
 
@@ -2067,7 +2067,7 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
    Ⓐ Front door-to-front fender specified gap:<br />
    3.7 - 5.7 mm (0.15 - 0.22 inch)<br />
    Differences in various points:<br />
-   Not exceed<!-- sic --> 1.0 mm (0.04 inch)<br />
+   Not to exceed 1.0 mm (0.04 inch)<br />
    Differences in height:<br />
    0 - 1.5 mm (0 - 0.06 inch)<br />
    Ⓑ Front door-to-rear door panel specified gap:<br />
@@ -2079,7 +2079,7 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
 
    ![BO00217-99999](../../figures/l200-l201-supplement/bo/bo00217-99999.png)
 
-2. Adjustment of the front door-to rocker panel gap and the front door-to-roof panel gap.<br />
+2. Adjustment of the front door-to-rocker panel gap and the front door-to-roof panel gap.<br />
    Loosen the bolts (b). Perform the adjustment by moving the door panel in an up-and-down direction.<br />
    SST: 09812-00010-000
 
@@ -2162,9 +2162,9 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
    2. If the adjustment cannot be performed properly, loosen the nut (b) at the vehicle interior and perform the adjustment.
 
       Back door-to-roof panel specified gap:<br />
-      At both side<!-- sic --> of hinge section:<br />
+      At both sides of hinge section:<br />
       6.1 - 9.1 mm (0.24 - 0.36 inch)<br />
-      Diferences<!-- sic --> in various points:<br />
+      Differences in various points:<br />
       Not to exceed 1.5 mm (0.06 inch)<br />
       Back door-to-quarter panel gap:<br />
       Differences in various points:<br />
@@ -2174,7 +2174,7 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
       Back door-to-rear bumper specified gap:<br />
       At center section:<br />
       12.5 - 15.5 mm (0.49 - 0.61 inch)<br />
-      At both sides sections:<br />
+      At both side sections:<br />
       5.8 - 8.8 mm (0.23 - 0.35 inch)<br />
       Differences in various points:<br />
       Not to exceed 1.5 mm (0.06 inch)
@@ -2200,7 +2200,7 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
 <tbody>
 <tr><td>Back door stay x Body</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
 <tr><td>Back door stay x Back door</td><td>5.9 - 8.8</td><td>0.6 - 0.9</td><td>4.3 - 6.5</td></tr>
-<tr><td>Exhaust front pipe x Exhaust manifold</td><td>39.2 - 53. 9</td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
+<tr><td>Exhaust front pipe x Exhaust manifold</td><td>39.2 - 53. 9<!-- sic --></td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
 <tr><td>Exhaust front pipe x Tail pipe</td><td>39.2 - 58.8</td><td>4.0 - 6.0</td><td>28.9 - 43.4</td></tr>
 <tr><td>Fuel tank x Drain plug</td><td>34.3 - 39.2</td><td>3.5 - 4.0</td><td>25.3 - 28.9</td></tr>
 <tr><td>Fuel tank x Body</td><td>16.7 - 21.6</td><td>1.7 - 2.2</td><td>12.3 - 15.9</td></tr>
@@ -2216,6 +2216,6 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
 <tr><td>Rear seat belt x Body</td><td>28.4 - 52.9</td><td>2.9 - 5.4</td><td>21.0 - 39.0</td></tr>
 <tr><td>Front frame x Insulator subassembly engine mount front</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
 <tr><td>Front frame x Member subassembly engine mounting</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
-<tr><td>Front frame x Stay engine mouting<!-- sic --> rear</td><td>17.6 - 25.5</td><td>1.8 - 2.6</td><td>13.0 - 18.8</td></tr>
+<tr><td>Front frame x Stay engine mounting rear</td><td>17.6 - 25.5</td><td>1.8 - 2.6</td><td>13.0 - 18.8</td></tr>
 </tbody>
 </table>

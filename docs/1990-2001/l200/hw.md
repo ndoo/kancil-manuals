@@ -34,7 +34,7 @@ When you conduct continuity checks or voltage checks using a circuit tester, if 
 
 #### Removal
 
-1. From the aperture, insert a miniature type common screwdriver into between the locking lug and the terminal.
+1. From the aperture, insert a miniature type common screwdriver between the locking lug and the terminal.
 
    ![HW00004-99999](../../figures/l200/hw/hw00004-99999.png)
 
@@ -69,7 +69,7 @@ When you conduct continuity checks or voltage checks using a circuit tester, if 
 
    - Ensure that the clamp will not be detached when it is pulled lightly in the arrow-headed direction.<br />
      (Prevention of interference due to the detachment of the clamp)
-   - In the case of metal sheet welded clamps, be sure to assemble to harness in such a way that the harness will not come in contact with the welded surface.<br />
+   - In the case of metal sheet welded clamps, be sure to assemble the harness in such a way that the harness will not come in contact with the welded surface.<br />
      (Prevention of wire harness damage due to welding burrs)
 
      ![HW00009-99999](../../figures/l200/hw/hw00009-99999.png)
@@ -96,7 +96,7 @@ When you conduct continuity checks or voltage checks using a circuit tester, if 
   ![HW00013-99999](../../figures/l200/hw/hw00013-99999.png)
 
   - When the tightening torque is specified, be sure to observe the specification strictly.<br />
-    (The tightening toque<!-- sic --> is posted in the table separately.)
+    (The tightening torque is posted in the table separately.)
   - Ensure that the staked section may not come on the assembling surface.
   - After completion of the tightening operation, lightly pull out the terminal. Ensure that there is no slackness.
 - When performing other operations, care must be exercised to ensure that no connected connector is detached by pulling out the wire harness forcibly.
@@ -143,7 +143,7 @@ Prevention of clamps being cut or scratched
 
 - The wire color comes in two kinds: single color and composite color. In the case of single color, the whole outer coat of the harness is of a single color.<br />
   In the case of composite color, a fine line of the second color is drawn on the harness basic color.<br />
-  In this cse<!-- sic -->, the code is composed of the basic color code which comes first and the second color code which comes after a hyphen.
+  In this case, the code is composed of the basic color code which comes first and the second color code which comes after a hyphen.
 
   ![HW00018-99999](../../figures/l200/hw/hw00018-99999.png)
 
@@ -299,7 +299,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>W</td>
       <td>L22</td>
-      <td>Outer vent value <!-- sic --> (+)</td>
+      <td>Outer vent valve (+)</td>
     </tr>
     <tr>
       <td>7</td>
@@ -631,19 +631,19 @@ Prevention of clamps being cut or scratched
       <td>Heater SW (Lo)</td>
       <td>K3</td>
       <td>K4</td>
-      <td>Heater register (Lo)</td>
+      <td>Heater resistor (Lo)</td>
     </tr>
     <tr>
       <td>Heater SW (Me. 1)</td>
       <td>K11</td>
       <td>K12</td>
-      <td>Heater register (Me. 1)</td>
+      <td>Heater resistor (Me. 1)</td>
     </tr>
     <tr>
       <td>Heater SW (Me. 2)</td>
       <td>K5</td>
       <td>K6</td>
-      <td>Heater motor (Me. 2)</td>
+      <td>Heater motor (Me. 2)<!-- sic --></td>
     </tr>
     <tr>
       <td>Heater SW (Hi)</td>
@@ -655,7 +655,7 @@ Prevention of clamps being cut or scratched
       <td>Connect to K7~K8</td>
       <td>K7</td>
       <td>K9</td>
-      <td>Heater register (Hi)</td>
+      <td>Heater resistor (Hi)</td>
     </tr>
     <tr>
       <td>Defogger SW (L)</td>
@@ -904,7 +904,7 @@ Prevention of clamps being cut or scratched
       <td>Fr RH Door (Electro magnetic lock SW (Lock)</td>
     </tr>
     <tr>
-      <td>Elecro <!-- sic --> magnetic lock Relay (Unlock)</td>
+      <td>Electro magnetic lock Relay (Unlock)</td>
       <td>Q4</td>
       <td>Q5</td>
       <td>Fr RH Door (Electro magnetic lock SW (Unlock)</td>
@@ -931,7 +931,7 @@ Prevention of clamps being cut or scratched
       <td>Electro magnetic motor lock relay (Unlock)</td>
       <td>Q8</td>
       <td>Q12</td>
-      <td>Floor (Elecro <!-- sic --> magnetic lock motor (Unlock)</td>
+      <td>Floor (Electro magnetic lock motor (Unlock)</td>
     </tr>
     <tr>
       <td>Connect to Q6~Q10</td>
@@ -961,7 +961,7 @@ Prevention of clamps being cut or scratched
       <td>Inst. (J/B Side lamp SW (L))</td>
       <td>C21</td>
       <td>C22</td>
-      <td>Central looking <!-- sic --> &amp; alarm</td>
+      <td>Central locking &amp; alarm</td>
     </tr>
     <tr>
       <td>Lock relay fuse (15A)</td>
@@ -1105,7 +1105,7 @@ Prevention of clamps being cut or scratched
       <td>Body earth</td>
       <td></td>
       <td>Z3</td>
-      <td>Z15Meter <!-- sic --> (Speed (-))</td>
+      <td>Z15 Meter (Speed (-))</td>
     </tr>
     <tr>
       <td>Body earth</td>
@@ -1189,7 +1189,7 @@ Prevention of clamps being cut or scratched
       <td>Body earth LH</td>
       <td>Z1</td>
       <td>Z67</td>
-      <td>Fan meter (-)</td>
+      <td>Fan motor (-)</td>
     </tr>
   </tbody>
 </table>

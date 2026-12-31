@@ -17,7 +17,7 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 | Item | MT |
 | --- | --- |
 | Type | Downdraft, single-barrel |
-| Air born<!-- sic --> inner diameter (mm) | 45 |
+| Air horn inner diameter (mm) | 45 |
 | Throttle bore diameter (mm) | 30 |
 | Outer venturi diameter (mm) | 23 |
 | Inner venturi diameter (mm) | 11.8 |
@@ -31,13 +31,13 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
 ## Precautions
 
 1. Before working on the fuel system, be sure to disconnect the ground cable from the negative (-) terminal of the battery.
-2. When working on the fuel system, never allow any naked fire to be brought near the working site, Also, never smoke cigarette or the like.
+2. When working on the fuel system, never allow any naked fire to be brought near the working site. Also, never smoke cigarettes or the like.
 3. Do not allow the fuel to get to any parts made of rubber or resin.
 4. Do not work on the fuel system of more than one vehicle at the same time.
 5. Be certain to keep each part of the fuel system from contamination.
-6. Be very careful not to allow any dirt or the like be mixed into the fuel system during the servicing operation.
-7. Make sure to keep the working site clean. Also, be sure not to loose<!-- sic --> any part, specifically small parts.
-8. Never loose<!-- sic --> nor mix up those pins, clips and springs with each other.
+6. Be very careful not to allow any dirt or the like to be mixed into the fuel system during the servicing operation.
+7. Make sure to keep the working site clean. Also, be sure not to lose any part, specifically small parts.
+8. Never lose nor mix up those pins, clips and springs with each other.
 
 <a id="fu-4"></a>
 
@@ -204,7 +204,7 @@ description: "Carburetor Schematic Diagram, Precautions, Fuel Pump, SSTs, Tighte
       <td></td>
     </tr>
     <tr>
-      <td>Outervent<!-- sic --> solenoid</td>
+      <td>Outer vent solenoid</td>
       <td>2.0 ± 0.5</td>
       <td>0.20 ± 0.05</td>
       <td>1.4 ± 0.4</td>

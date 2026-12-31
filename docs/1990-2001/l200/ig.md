@@ -28,7 +28,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
 :::note[NOTE]
 
-- When adjusting the ignition timing, be sure to disconnect,<!-- sic --> the vacuum hoses from the vacuum advancer.
+- When adjusting the ignition timing, be sure to disconnect the vacuum hoses from the vacuum advancer.
 - The engine speed should not exceed the specified engine speed. Also, the ignition timing should be stable.
 
 :::
@@ -41,13 +41,13 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    :::note[NOTE]
 
-   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil.
+   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil.<!-- sic -->
 
    :::
 
    :::caution[CAUTION]
 
-   - Never allow the tachometer terminal to touch with the ground. It could result in damage to the ignition coil.
+   - Never allow the tachometer terminal to touch the ground. It could result in damage to the ignition coil.
    - As some tachometers are not compatible with this ignition system, it is recommended to confirm the compatibility of your tachometer with this system prior to use.
 
    :::
@@ -131,7 +131,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    Maximum resistance: 15 kΩ
 
-   If the resistance exceeds the amximum<!-- sic --> limit, check the distributor cap terminals.
+   If the resistance exceeds the maximum limit, check the distributor cap terminals.
 
    ![IG00017-99999](../../figures/l200/ig/ig00017-99999.png)
 
@@ -182,7 +182,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
       :::caution[CAUTION]
 
-      - Since the spak<!-- sic --> plugs are hot, care must be exercised to avoid getting scalded.
+      - Since the spark plugs are hot, care must be exercised to avoid getting scalded.
 
       :::
 
@@ -190,14 +190,14 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
          ![IG00021-99999](../../figures/l200/ig/ig00021-99999.png)
 
-         If the electrode is dry: Satisfactory<br />If the electrod<!-- sic --> is wet: Proceed to the steep<!-- sic --> 5.
+         If the electrode is dry: Satisfactory<br />If the electrode is wet: Proceed to the step 5.
 
 3. Remove the spark plug.
 4. Visual inspection of spark plug
 
    ![IG00022-99999](../../figures/l200/ig/ig00022-99999.png)
 
-   Visually inspect the spark plug for elecrode<!-- sic --> wear, thread or insulator damage.
+   Visually inspect the spark plug for electrode wear, thread or insulator damage.
 
    Replace the spark plug if it exhibits damage.
 
@@ -209,7 +209,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    Measure the electrode gap, using a plug gap gauge.
 
-   If the electrod<!-- sic --> gap of a used spark plug is not within the specification, replace the spark plug with a new one. If the electrode gap of a new spark plug is not within the specification, adjust the gap by bending the base of the ground electrode, being careful no<!-- sic --> to touch the center electrode.
+   If the electrode gap of a used spark plug is not within the specification, replace the spark plug with a new one. If the electrode gap of a new spark plug is not within the specification, adjust the gap by bending the base of the ground electrode, being careful not to touch the center electrode.
 
    <table>
    <thead>
@@ -242,7 +242,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    :::note[NOTE]
 
-   - All three plugs should be the same heat range and be ones manufacturer<!-- sic --> by the same manufacturer.
+   - All three plugs should be the same heat range and be ones manufactured by the same manufacturer.
 
    :::
 
@@ -252,7 +252,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    If the electrode has traces of wet carbon, dry the electrode and clean it with a spark plug cleaner.
 
-   Air pressure: Not to exceeds<!-- sic --> 588 kPa (6 kgf/cm²)<br />Duration: Less than 20 seconds
+   Air pressure: Not to exceed 588 kPa (6 kgf/cm²)<br />Duration: Less than 20 seconds
 
    :::note[NOTE]
 
@@ -315,9 +315,9 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    Measure the resistance of the secondary coil across the positive (+) terminal of the ignition coil and the resistive cord connecting terminal.
 
-   Secondary Coil Resistance: (at 20°C): 22 - 30 kΩ
+   Secondary Coil Resistance (at 20°C): 22 - 30 kΩ
 
-   If the measured resistance fails to conform to the spacification<!-- sic -->, replace the ignition coil.
+   If the measured resistance fails to conform to the specification, replace the ignition coil.
 
 5. Check of insulation
 
@@ -325,7 +325,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    Ensure that no continuity exists between the positive and negative terminals of the ignition coil and the body ground.
 
-   If contuinity<!-- sic --> exists, replace the ignition coil.
+   If continuity exists, replace the ignition coil.
 
    Insulation Resistance: More than 1000 kΩ<br />(Infinity)
 
@@ -335,7 +335,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    Check to see if the resistance of the external resistor is within the specified range.
 
-   Resistance:1.5 - 1.9Ω
+   Resistance: 1.5 - 1.9Ω
 
    If the measured resistance fails to conform to the specification, replace the external resistor.
 
@@ -356,7 +356,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    Specified Dwell Angle: 62° ± 3°
 
-   If the dwell angle fails to conform the specified value, adjust the heel gap.
+   If the dwell angle fails to conform to the specified value, adjust the heel gap.
 
 2. Check of breaker point surface
 
@@ -431,7 +431,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
 5. Removal of breaker points
 
-   1. Loose<!-- sic --> the terminal attaching nut.
+   1. Loosen the terminal attaching nut.
 
       ![IG00043-99999](../../figures/l200/ig/ig00043-99999.png)
 
@@ -474,7 +474,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
       ![IG00049-99999](../../figures/l200/ig/ig00049-99999.png)
 
-   2. Adjust the heel gap in such a way that the clearance between the cam and the heel conforms to the specified valve<!-- sic -->, using a filler<!-- sic --> gauge or a thickness gauge.
+   2. Adjust the heel gap in such a way that the clearance between the cam and the heel conforms to the specified value, using a feeler gauge or a thickness gauge.
 
       Heel Gap: 0.45 mm
 
@@ -578,7 +578,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 10. Remove the snap washer.
 11. Remove the retaining screw with the condenser.
 12. Remove the vacuum advancer.
-13. Remove the stationery<!-- sic --> plate by the removing the plate washers.
+13. Remove the stationary plate by removing the plate washers.
 
     ![IG00062-99999](../../figures/l200/ig/ig00062-99999.png)
 
@@ -608,13 +608,13 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
 ### Inspection of Distributor
 
-1. Inspection of stationery<!-- sic --> plate.
+1. Inspection of stationary plate.
 
    ![IG00067-99999](../../figures/l200/ig/ig00067-99999.png)
 
-   Check to see if the stationery<!-- sic --> inner plate rotates on the outer plate smoothly.
+   Check to see if the stationary inner plate rotates on the outer plate smoothly.
 
-   Replace the stationery<!-- sic --> plate if it will not rotate smoothly.
+   Replace the stationary plate if it will not rotate smoothly.
 
 2. Inspection of distributor housing.
 
@@ -680,7 +680,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    <a id="ig-19"></a>
 
-   2. Gradually apply a negative pressure to the subdiaphragm of the vacuum advancer. Ensure that the rod of the vacuum advancer is drawn into the diaphragm room side, corressponding<!-- sic --> to the negative pressure.
+   2. Gradually apply a negative pressure to the subdiaphragm of the vacuum advancer. Ensure that the rod of the vacuum advancer is drawn into the diaphragm room side, corresponding to the negative pressure.
 
       Replace the vacuum advancer if the rod will not be drawn.
 
@@ -690,7 +690,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    ![IG00077-99999](../../figures/l200/ig/ig00077-99999.png)
 
-   Check the centercarbon<!-- sic --> contacting surface and electrode for damage, such as wear, electrolytic corrosion and cracks.
+   Check the center carbon contacting surface and electrode for damage, such as wear, electrolytic corrosion and cracks.
 
    Replace the rotor, as required, if the surface or electrode exhibits damage.
 
@@ -706,7 +706,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    ![IG00079-99999](../../figures/l200/ig/ig00079-99999.png)
 
-   1. Check the breaker points surfaces for roughness and damage.
+   1. Check the breaker point surfaces for roughness and damage.
 
       Replace the points if the surfaces exhibit roughness or damage.
 
@@ -844,7 +844,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    ![IG00092-99999](../../figures/l200/ig/ig00092-99999.png)
 
-2. Rotate the crankshaft, until the mating mark of the camshaft timing belt pulley aligns the cut-out section of the timing belt cover hole.
+2. Rotate the crankshaft, until the mating mark of the camshaft timing belt pulley aligns with the cut-out section of the timing belt cover hole.
 
    ![IG00093-99999](../../figures/l200/ig/ig00093-99999.png)
 
@@ -897,7 +897,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 | --- | --- | --- |
 | Ignition coil | Resistance (at 20 °C)<br />Primary coil (Ω)<br />Secondary coil (kΩ) | <br />1.08 - 1.32<br />22 - 30 |
 | Resistive cord | Resistance (kΩ) | 10 - 22 |
-| Spark plug | Recommanded<!-- sic --> spark plug gap (mm)<br />NIPPONDENSO W16EX-U, W16EXR-U<br />NGK BP5ES, BPR5ES | <br />1.7 - 0.8<br />0.7 - 0.8 |
+| Spark plug | Recommended spark plug gap (mm)<br />NIPPONDENSO W16EX-U, W16EXR-U<br />NGK BP5ES, BPR5ES | <br />1.7 - 0.8<br />0.7 - 0.8 |
 | Distributor | Ignition timing EF-CL (B.T.D.C. °/rpm) | 7.0 ± 2.0 / 900 |
 
 ## Tightening Torque

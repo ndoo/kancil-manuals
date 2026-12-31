@@ -8,7 +8,7 @@ description: "Maintenance Schedule, Maintenance Operations, Suspension System, R
 
 ## Maintenance Schedule
 
-The maintenance should be carried out, depending upon the distance or the period which has been covered, whicever<!-- sic --> comes first, unless otherwise specified.
+The maintenance should be carried out, depending upon the distance or the period which has been covered, whichever comes first, unless otherwise specified.
 
 After 100,000 km, follow the schedule given below.
 
@@ -68,7 +68,7 @@ O... Check or inspect &emsp; ●... Change or replace
 <tbody>
 <tr>
 <td rowspan="20">Engine</td>
-<td>Engine noise<br />Engine starting idling and acceleration<br />Exhaust gas</td>
+<td>Engine noise<br />Engine starting, idling and acceleration<br />Exhaust gas</td>
 <td colspan="3">Condition</td>
 <td>O</td>
 <td></td>
@@ -597,7 +597,7 @@ O... Check or inspect &emsp; ●... Change or replace
 </tr>
 <tr>
 <td>Suspension arm, control arm and dust cover</td>
-<td colspan="3">Tightness<br />Damage of arm<br />Rattle of conncting<!-- sic --> section</td>
+<td colspan="3">Tightness<br />Damage of arm<br />Rattle of connecting section</td>
 <td></td>
 <td></td>
 <td></td>
@@ -1439,7 +1439,7 @@ O... Check or inspect &emsp; ●... Change or replace
 
    Remove the air filter element.
 
-   Visually inspect the air filter element for being excessively dirty, damage or oil.
+   Visually inspect the air filter element for being excessively dirty, damaged or oily.
 
    ![MA00008-99999](../../figures/l200/ma/ma00008-99999.png)
 
@@ -1477,7 +1477,7 @@ O... Check or inspect &emsp; ●... Change or replace
 
    2. Throttle valve operation
 
-      Ensure that the throttle valve is opened fully when the acccelerator<!-- sic --> pedal is depressed fully.
+      Ensure that the throttle valve is opened fully when the accelerator pedal is depressed fully.
 
       ![MA00012-99999](../../figures/l200/ma/ma00012-99999.png)
 
@@ -1529,7 +1529,7 @@ O... Check or inspect &emsp; ●... Change or replace
       3. Close the drain plug.
       4. Fill the system with water.
       5. Start the engine for two to three minutes and stop it.
-      6. Repeat the steps 2 through 5 to<!-- sic --> or three times.
+      6. Repeat the steps 2 through 5 two or three times.
       7. Drain the coolant.
       8. Close the drain plug with a new O-ring interposed.
       9. Drain the coolant from the reserve tank.
@@ -1607,7 +1607,7 @@ O... Check or inspect &emsp; ●... Change or replace
 
 3. Acceleration
 
-   Accelerate the engine gradually from the idle speed. Ensure that the accelerator pedal exhibits no abnormality, such as binding , during the acceleration. Also, check that the engine speed rises smoothly without any abnormal noise, such as knocking.
+   Accelerate the engine gradually from the idle speed. Ensure that the accelerator pedal exhibits no abnormality, such as binding, during the acceleration. Also, check that the engine speed rises smoothly without any abnormal noise, such as knocking.
 
 4. Exhaust gas condition
 
@@ -1687,7 +1687,7 @@ O... Check or inspect &emsp; ●... Change or replace
 
          :::
 
-      8. Pour engine oil to the engine until it comes to the upper level of the oil level gauge.
+      8. Pour engine oil into the engine until it comes to the upper level of the oil level gauge.
 
          ![MA00034-99999](../../figures/l200/ma/ma00034-99999.png)
 
@@ -1757,7 +1757,7 @@ O... Check or inspect &emsp; ●... Change or replace
 
       :::
 
-   3. Remove the all spark plugs, using the following SST {plug wrench (16 mm)}.
+   3. Remove all the spark plugs, using the following SST {plug wrench (16 mm)}.
 
       SST: 09268-87703-000
 
@@ -1811,13 +1811,13 @@ O... Check or inspect &emsp; ●... Change or replace
 
       ![MA00046-99999](../../figures/l200/ma/ma00046-99999.png)
 
-      - If adding oil helps the compression to improve, chances are that the piston rings and/or cylinder bores are worn or damage.
+      - If adding oil helps the compression to improve, chances are that the piston rings and/or cylinder bores are worn or damaged.
       - If the pressure remains low after the operation described in the step (5) has been performed, the valve may be sticking or seated improperly, or there may be leakage past the gasket.
 
    6. Install the spark plugs into position.
 
       Tightening Torque: 14.7 - 20.6 N.m<br />
-      1.5 - 2.1 kgf-m, 10.8 - 15.2 ft-lb)
+      (1.5 - 2.1 kgf-m, 10.8 - 15.2 ft-lb)
 
       ![MA00047-99999](../../figures/l200/ma/ma00047-99999.png)
 
@@ -1948,7 +1948,7 @@ Check the spline section for excessive play by turning the drive shaft by hand.
 
 ### Springs
 
-#### Inspection Damage<!-- Sic -->
+#### Inspection of Damage
 
 Visually inspect each coil spring for breakage and cracks.
 
@@ -2018,7 +2018,7 @@ Check the installing section of each shock absorber for excessive play by rockin
 
   :::note[NOTE]
 
-  - Care must be exercised as to the wear indicator mark. (When the remaining groove depth is reduced to less than 1.6 mm (0.063 in.), the wear indicator mark will become visible.
+  - Care must be exercised as to the wear indicator mark. (When the remaining groove depth is reduced to less than 1.6 mm (0.063 in.), the wear indicator mark will become visible.)
 
   :::
 
@@ -2038,7 +2038,7 @@ Check that the tread section and side wall section are free from cracks and dama
 
 #### Object Caught in Tire Pattern
 
-Ensure that no nail, metal chip, grave<!-- sic --> or other foreign matters lodge at the grooves of each tire, or none of them sticks into the tire.
+Ensure that no nail, metal chip, gravel or other foreign matters lodge at the grooves of each tire, or none of them sticks into the tire.
 
 ![MA00069-99999](../../figures/l200/ma/ma00069-99999.png)
 
@@ -2055,7 +2055,7 @@ Check the wheel lug nuts for looseness, using a wheel nut wrench.
 Tightening Torque: 88.2 - 118 N.,<!-- sic -->\
 (9.0 - 12.0 kgf-m, 65.1 - 86.8 ft-lb)
 
-#### Damage Or<!-- Sic --> Rim and Disc
+#### Damage of Rim and Disc
 
 Check that the rim and disc are free from damage.
 
@@ -2071,13 +2071,13 @@ Check that the rim and disc are free from damage.
 
 - Ensure that no abnormal sound is emitted when the wheel is rotated.
 - If excessive rattle is found, perform the check while the brake pedal is being depressed.
-- If the rattle disappears, it indicates that the wheel bearing is loose. If the rattle persists, it indicates that the knuckle section or other suspension parts a<!-- sic --> loose.
+- If the rattle disappears, it indicates that the wheel bearing is loose. If the rattle persists, it indicates that the knuckle section or other suspension parts are loose.
 
 ### Steering System
 
 #### Steering Wheel Free Play
 
-Set the vehicle ia<!-- sic --> a straight-ahead condition. Inspect the steering wheel play by turning it lightly with your fingers.
+Set the vehicle in a straight-ahead condition. Inspect the steering wheel play by turning it lightly with your fingers.
 
 ![MA00073-99999](../../figures/l200/ma/ma00073-99999.png)
 
@@ -2117,8 +2117,8 @@ Specified Value\
 
 ![MA00076-99999](../../figures/l200/ma/ma00076-99999.png)
 
-]: With the engine stopped, first reduce the vacuum in the booster by depressing the brake pedal more than ten times.\
-Then lightly and slowly depress the pedal by hand untill<!-- sic --> you feel resistance and measure the free play.
+]: <!-- sic --> With the engine stopped, first reduce the vacuum in the booster by depressing the brake pedal more than ten times.\
+Then lightly and slowly depress the pedal by hand until you feel resistance and measure the free play.
 
 #### Reserve Travel
 
@@ -2130,7 +2130,7 @@ Specified Value: Not less than 85 mm (3.3 inches)
 
 #### Effectiveness
 
-Check that the brakes are functioning effectively, either by using a brake tester or by conducting roads<!-- sic --> tests on a level road. Ensure that the brakes are functioning normally without any side pull.
+Check that the brakes are functioning effectively, either by using a brake tester or by conducting road tests on a level road. Ensure that the brakes are functioning normally without any side pull.
 
 <a id="ma-24"></a>
 
@@ -2197,7 +2197,7 @@ Inspection of brake booster function
 
 1. Inspect the brake drum for damage, wear, scores and uneven wear.
 
-   Specififed<!-- sic --> Diameter: 165 mm (6.50 inch)<br />
+   Specified Diameter: 165 mm (6.50 inch)<br />
    Allowable limit: 166.6 mm (6.56 inch)
 
 2. Inspect the brake shoe and lining for damage and deformation.
@@ -2205,7 +2205,7 @@ Inspection of brake booster function
    Specified Thickness: 4.0 mm (0.16 inch)<br />
    Allowable Limit: 1.0 mm (0.04 inch)
 
-3. Inspection of disc-to-pad clearance
+3. Inspection of disc-to-pad clearance <!-- sic -->
    Depress the brake pedal several times. Turn the wheel and check to see if it turns smoothly.
 
    ![MA00083-99999](../../figures/l200/ma/ma00083-99999.png)
@@ -2236,7 +2236,7 @@ Inspection of brake booster function
 
 #### Tightness and Damage of Installation
 
-Check that the attaching section of the exhaust pipe and muffler as well as their connecting section for looseness, using a spanner or by moving them by hand.
+Check the attaching section of the exhaust pipe and muffler as well as their connecting section for looseness, using a spanner or by moving them by hand.
 Visually inspect the exhaust pipes and mufflers for damage or leak of exhaust gas. Also, ensure that there is no possibility of interference with any other parts.
 
 ![MA00086-99999](../../figures/l200/ma/ma00086-99999.png)
@@ -2268,7 +2268,7 @@ Ensure that the muffler operates properly by changing the engine revolution spee
 
 - Check the bolts and nuts on the cross member, etc. for looseness, using a spanner or the like. Also, visually inspect the cross member, etc. for damage.
 - Check each hinge provided on the side doors and back door for looseness by moving it by hand.
-- Check the hinge of the engine hood for looseness by moving it by hands. Also, visually inspect the hinges for damage.
+- Check the hinge of the engine hood for looseness by moving it by hand. Also, visually inspect the hinges for damage.
 
 ### Seat Belt
 
@@ -2335,7 +2335,7 @@ Check to see if the battery terminals exhibit corrosion and/or loose condition.
 ![MA00096-99999](../../figures/l200/ma/ma00096-99999.png)
 
 1. Ensure that each lamp goes on when the lever is operated.
-2. Check lightness of the headlamps and the headlamp aiming.
+2. Check lightness<!-- sic --> of the headlamps and the headlamp aiming.
 
 #### Dimmer Switch and Passing Light
 
@@ -2374,7 +2374,7 @@ When the brake pedal is depressed, ensure that the stop lamp goes on. Also, chec
 
 #### Backup Lamp
 
-When the shift lever is shifted into the reverse positions with the engine switch set to the ON position, ensure that the backup lamp goes on.
+When the shift lever is shifted into the reverse position with the engine switch set to the ON position, ensure that the backup lamp goes on.
 
 ![MA00102-99999](../../figures/l200/ma/ma00102-99999.png)
 
@@ -2398,14 +2398,14 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 ![MA00105-99999](../../figures/l200/ma/ma00105-99999.png)
 
-1. Ensure that the horn functions properly when any position of the horn button are pushed.
+1. Ensure that the horn functions properly when any position of the horn button is pushed.
 2. Check horn volume and tone.
 
 #### Wiper Switch and Windshield Washer Switch
 
 ![MA00106-99999](../../figures/l200/ma/ma00106-99999.png)
 
-1. When the wiper switch is operated with the engine switch turned to the ON position, ensure that the wiper operates properly at each position of INT, LO and HI positions.
+1. When the wiper switch is operated with the engine switch turned to the ON position, ensure that the wiper operates properly at each position of INT, LO and HI.
 2. When the wiper is operated, check that the wiping condition is good.
 3. When the wiper switch is turned to the OFF position, ensure that the wiper is returned to the original position automatically.
 4. Squirt the washer, then check its direction and height.
@@ -2414,7 +2414,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 ![MA00107-99999](../../figures/l200/ma/ma00107-99999.png)
 
-1. When the blower fan switch is ON and the air outlet control lever is moved to the position with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
+1. When the blower fan switch is ON and the air outlet control lever is moved to the position <!-- sic --> with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
 2. Check that the air amount is changed in accordance with the operation of the blower fan switch.
 
 ### Meter & Gauge
@@ -2436,6 +2436,6 @@ Check that the pointer is at the starting point when the engine is cold and it m
 
 #### Fuel Gauge
 
-When the engine switch is ON position, check that the pointer indicates fuel amount. Also, ensure that the pointer returns to the starting point when the engine switch is turned to the OFF position.
+When the engine switch is in the ON position, check that the pointer indicates fuel amount. Also, ensure that the pointer returns to the starting point when the engine switch is turned to the OFF position.
 
 ![MA00110-99999](../../figures/l200/ma/ma00110-99999.png)

@@ -36,7 +36,7 @@ The abbreviation codes that appear in this service manual stand for the followin
   <tr><td>STD</td><td>Standard</td></tr>
   <tr><td>SD</td><td>Spark Delay</td></tr>
   <tr><td>S/A</td><td>Sub-Assembly</td></tr>
-  <tr><td>SAE</td><td>Society Automotive Engineers</td></tr>
+  <tr><td>SAE</td><td>Society of Automotive Engineers</td></tr>
   <tr><td>TDC</td><td>Top Dead Center</td></tr>
   <tr><td>TP</td><td>Throttle Positioner</td></tr>
   <tr><td>T</td><td>Torque</td></tr>
@@ -79,7 +79,7 @@ The abbreviation codes that appear in this service manual stand for the followin
   <tr><td colspan="3">Blow-by gas recirculating system</td><td colspan="2">Closed type</td></tr>
   <tr><td rowspan="7">Lubricating system</td><td colspan="3">Lubricating method</td><td colspan="2">Fully-forced method</td></tr>
   <tr><td colspan="3">Oil pump type</td><td colspan="2">Trochoid type</td></tr>
-  <tr><td colspan="3">Oil filter type</td><td colspan="2">Fully-flow filter type, filter paper type</td></tr>
+  <tr><td colspan="3">Oil filter type</td><td colspan="2">Full-flow filter type, filter paper type</td></tr>
   <tr><td rowspan="3">Lubrication capacity dm<sup>3</sup></td><td colspan="2">Whole</td><td colspan="2">2.6</td></tr>
   <tr><td colspan="2">When only oil is changed</td><td colspan="2">2.2 (Low level: 1.4)</td></tr>
   <tr><td colspan="2">When oil and oil filter are changed</td><td colspan="2">2.48</td></tr>
@@ -111,7 +111,7 @@ The abbreviation codes that appear in this service manual stand for the followin
   <tr><td colspan="2">Type</td><td>Battery ignition type</td></tr>
   <tr><td colspan="2">Ignition timing °/rpm</td><td>B.T.D.C. 5° ± 2°/900<sup>+100</sup><sub>-50</sub></td></tr>
   <tr><td colspan="2">Firing order</td><td>1 - 2 - 3</td></tr>
-  <tr><td rowspan="4"></td><td>Distributor</td><td colspan="2">Distributor type</td><td>Full transistorized type</td></tr>
+  <tr><td rowspan="4"></td><td>Distributor</td><td colspan="2">Distributor type</td><td>Fully transistorized type</td></tr>
   <tr><td rowspan="3">Spark plug</td><td rowspan="2">Type/Gap</td><td>NIPPONDENSO</td><td>W20EXR-U/0.7 - 0.8</td></tr>
   <tr><td>NGK</td><td>BP6EY/0.8 - 0.9</td></tr>
   <tr><td colspan="2">Thread</td><td>M14 × 1.25</td></tr>
@@ -148,7 +148,7 @@ The abbreviation codes that appear in this service manual stand for the followin
 
    :::caution[CAUTION]
 
-   - Never allow the tachometer terminal to touch with the ground. It could result in damage to the ignitor or ignition coil.
+   - Never allow the tachometer terminal to touch the ground. It could result in damage to the ignitor or ignition coil.
    - As some tachometers are not compatible with this ignition system, it is recommended to confirm the compatibility of your tachometer with this system prior to use.
 
    :::
@@ -258,7 +258,7 @@ The abbreviation codes that appear in this service manual stand for the followin
    ![EM-P0025-F1](../../figures/l201-supplement-b/em/em-p0025-f1.png)
 
 2. Install the tachometer.
-3. Turn the Air Conditioner switch to A/C mode and set the blower fan to it's <!-- sic --> maximum position.
+3. Turn the Air Conditioner switch to A/C mode and set the blower fan to its maximum position.
 4. Turn the A/C Idle Up adjustment screw one way or the other to specified engine revolution.
 
    Specified A/C Idle Up Speed: 1200 ± 100 rpm.
@@ -271,7 +271,7 @@ The abbreviation codes that appear in this service manual stand for the followin
 
 :::note[NOTE]
 
-- After completion of the engine turn-up<!-- sic -->, if the engine exhibits lack of power, excessive oil consumption or poor fuel economy, measure the cylinder compression pressure.
+- After completion of the engine tune-up, if the engine exhibits lack of power, excessive oil consumption or poor fuel economy, measure the cylinder compression pressure.
 - Perform the check after warming up the engine completely.
 
 :::
@@ -373,7 +373,7 @@ The abbreviation codes that appear in this service manual stand for the followin
    If the measured value is less than the specified value, replace the timing belt pulley.
 
 2. Visually inspect the timing belt pulley for damage.<br />
-   If nessary<!-- sic -->, replace the timing belt pulley.
+   If necessary, replace the timing belt pulley.
 
    ![EM-P0028-F3](../../figures/l201-supplement-b/em/em-p0028-f3.png)
 
@@ -398,11 +398,11 @@ Repair any water leakage or oil leakage, if necessary.
 
    ![EM-P0029-F2](../../figures/l201-supplement-b/em/em-p0029-f2.png)
 
-4. Install the camshaft timing belt pulley on the camkshaft<!-- sic -->.
+4. Install the camshaft timing belt pulley on the camshaft.
 
    ![EM-P0029-F3](../../figures/l201-supplement-b/em/em-p0029-f3.png)
 
-5. Install the camshaft timing belt pulley flange and attaching bolts of the camshaft timing belt pulley. Tighten the attaching bolts while preventing the pulley from turning the following with SST.
+5. Install the camshaft timing belt pulley flange and attaching bolts of the camshaft timing belt pulley. Tighten the attaching bolts while preventing the pulley from turning with the following SST.
 
    Tightening Torque:<br />
    73.5 ± 14.7 N.m (7.50 ± 1.50 kgf-m)
@@ -425,17 +425,17 @@ Repair any water leakage or oil leakage, if necessary.
 
    <a id="em-13"></a>
 
-   1. Aligned<!-- sic --> the drilled mark of the camshaft timing belt pulley with the pressed line mark of the timing belt cover.
+   1. Align the drilled mark of the camshaft timing belt pulley with the pressed line mark of the timing belt cover.
 
       ![EM-P0030-F1](../../figures/l201-supplement-b/em/em-p0030-f1.png)
 
-   2. Aligned<!-- sic --> the drilled mark of the crankshaft timing belt pulley with the indicator.
+   2. Align the drilled mark of the crankshaft timing belt pulley with the indicator.
    3. Assemble the timing belt in such a way that the two mating marks on the timing belt may be aligned with the corresponding drilled marks on the crankshaft timing belt pulley and camshaft timing belt pulley.
 
       :::note[NOTE]
 
       - When the timing belt is reused, install the timing belt in such a way that there exist teeth of the belt between the drilled marks of the crankshaft timing belt pulley and camshaft timing belt pulley.
-      - When the timing belt is reused, install the timing belt in such a way that the arrowhead which was put during disassembly comes rotational direction of the timing belt.
+      - When the timing belt is reused, install the timing belt in such a way that the arrowhead which was put during disassembly comes in the rotational direction of the timing belt.
 
       :::
 
@@ -451,7 +451,7 @@ Repair any water leakage or oil leakage, if necessary.
 
       :::
 
-   6. Using your hand, install a M6 screw (with a pitch of 1 mm and a length of 20 to 30 mm) fully into the hole from which the resin plug has been removed.
+   6. Using your hand, install an M6 screw (with a pitch of 1 mm and a length of 20 to 30 mm) fully into the hole from which the resin plug has been removed.
 
       ![EM-P0030-F3](../../figures/l201-supplement-b/em/em-p0030-f3.png)
 
@@ -477,12 +477,12 @@ Repair any water leakage or oil leakage, if necessary.
       :::caution[CAUTION]
 
       - At this time, never turn the crankshaft reversely.
-      - Make sure that the belt is not titled<!-- sic --> between the crankshaft timing belt pulley and the camshaft timing belt pulley.
+      - Make sure that the belt is not tilted between the crankshaft timing belt pulley and the camshaft timing belt pulley.
 
       :::
 
-   10. Ensure that the timing belt is not titled<!-- sic -->.<br />
-       If it is titled<!-- sic -->, repeat the operation described in the step (9).
+   10. Ensure that the timing belt is not tilted.<br />
+       If it is tilted, repeat the operation described in the step (9).
 
        ![EM-P0031-F2](../../figures/l201-supplement-b/em/em-p0031-f2.png)
 
@@ -501,7 +501,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        When belt is deflected 5 mm
 
-       If the belt tension does not conform to the specification, after loosening the tensioner attaching bolt, adjust the M6 screw so that the tension of the timing belt may conform<!-- sic --> the specified value.
+       If the belt tension does not conform to the specification, after loosening the tensioner attaching bolt, adjust the M6 screw so that the tension of the timing belt may conform to the specified value.
 
        ![EM-P0031-F5](../../figures/l201-supplement-b/em/em-p0031-f5.png)
 
@@ -528,7 +528,7 @@ Repair any water leakage or oil leakage, if necessary.
 
    16. Check the timing belt tension.<br />
        [See step (12)]<br />
-       If the timing belt tension does not confirm<!-- sic --> to the specification, readjust the timing belt tension.<br />
+       If the timing belt tension does not conform to the specification, readjust the timing belt tension.<br />
        [See step (12)]
    17. Remove the M6 screw.
    18. Install the resin plug.
@@ -591,7 +591,7 @@ Repair any water leakage or oil leakage, if necessary.
 
 ## Cylinder Head
 
-### Inspection of Valve Stem-To-Guide Bushing Oil Clearance
+### Inspection of Valve Stem-to-Guide Bushing Oil Clearance
 
 ![EM-P0034-F1](../../figures/l201-supplement-b/em/em-p0034-f1.png)
 
@@ -777,8 +777,8 @@ Exhaust 0.110 mm
    ![EM-P0037-F3](../../figures/l201-supplement-b/em/em-p0037-f3.png)
 
    - Using a dial gauge, measure the inner diameter of the valve rocker arm in two directions, 90° apart from each other.
-   - Using a micrometer, measure the outer diameter of the valve rocker arm attaching position of the camshaft in two directions, 90° apart from each other.
-   - Calculate the oil clearance by substructing<!-- sic --> the rocker shaft diameter from the rocker arm diameter.
+   - Using a micrometer, measure the outer diameter of the valve rocker arm attaching position of the camshaft <!-- sic --> in two directions, 90° apart from each other.
+   - Calculate the oil clearance by subtracting the rocker shaft diameter from the rocker arm diameter.
 
      Oil Clearance\
      Specified Value: 0.012 - 0.050 mm\
@@ -796,7 +796,7 @@ Exhaust 0.110 mm
 
    ![EM-P0037-F4](../../figures/l201-supplement-b/em/em-p0037-f4.png)
 
-   Support the camshaft at its both ends with V-shaped blocks. Set a dial gauge to the mid-point of the center journal section of the camshaft. Turn the camshaft one turn, making sure that the camshaft will not move in the axial direction. Take a reading on the dial gauge during the turning. Calculate the maximum runout, i.e. the difference between the maximum and minimum readings.
+   Support the camshaft at both its ends with V-shaped blocks. Set a dial gauge to the mid-point of the center journal section of the camshaft. Turn the camshaft one turn, making sure that the camshaft will not move in the axial direction. Take a reading on the dial gauge during the turning. Calculate the maximum runout, i.e. the difference between the maximum and minimum readings.
 
    Maximum Runout: 0.03 mm
 
@@ -928,12 +928,12 @@ Exhaust 0.110 mm
 
       :::note[NOTE]
 
-      - This measurement should be conducted at point 45 mm measured from the upper surface of the cylinder block. Also, the measurement should be performed in a direction perpendicular to the crankshaft.
+      - This measurement should be conducted at a point 45 mm measured from the upper surface of the cylinder block. Also, the measurement should be performed in a direction perpendicular to the crankshaft.
 
       :::
 
 5. Removal of cylinder ridges
-   If ridges are formed at the upper parts of the cylinder bores, use a ridges reamer to remove the ridges.
+   If ridges are formed at the upper parts of the cylinder bores, use a ridge reamer to remove the ridges.
 
    ![EM-P0041-F3](../../figures/l201-supplement-b/em/em-p0041-f3.png)
 
@@ -983,7 +983,7 @@ Exhaust 0.110 mm
 
       :::note[NOTE]
 
-      - Be very careful no<!-- sic --> to scratch the piston.
+      - Be very careful not to scratch the piston.
 
       :::
 
@@ -995,7 +995,7 @@ Exhaust 0.110 mm
 
       ![EM-P0042-F4](../../figures/l201-supplement-b/em/em-p0042-f4.png)
 
-   2. Calculation of piston-to-cylinder bore clearance Subtract the measured piston outer diameter from the measured cylinder bore diameter. Ensure that this piston-to-cylinder bore clearance is less than 0.11 mm.
+   2. Calculation of piston-to-cylinder bore clearance. Subtract the measured piston outer diameter from the measured cylinder bore diameter. Ensure that this piston-to-cylinder bore clearance is less than 0.11 mm.
 
       Piston-to-Cylinder Bore Clearance<br />
       Specified Value: 0.035 - 0.055 mm<br />
@@ -1019,7 +1019,7 @@ Exhaust 0.110 mm
 | Compression ring No. 1 | 0.03 - 0.07 | 0.12 |
 | Compression ring No. 2 | 0.02 - 0.06 | 0.11 |
 
-If the piston side clearance exceeds the allowable limit, measure the piston ring thickness. Referring to the piston ring standard thicknesses given below, replace the piston ring or piston so that the piston ring side clearance may become less than the allowable limit.
+If the piston ring side clearance exceeds the allowable limit, measure the piston ring thickness. Referring to the piston ring standard thicknesses given below, replace the piston ring or piston so that the piston ring side clearance may become less than the allowable limit.
 
 #### Piston Ring Specified Thickness
 
@@ -1039,7 +1039,7 @@ If the piston side clearance exceeds the allowable limit, measure the piston rin
 7. Inspection of piston ring end gap
    1. Apply engine oil to the cylinder walls.
    2. Insert the piston rings into the cylinder bore.
-   3. Using a piston, push down the piston ring to a point 45 mm measured from the cylinder block upped<!-- sic --> surface.
+   3. Using a piston, push down the piston ring to a point 45 mm measured from the cylinder block upper surface.
 
       ![EM-P0043-F4](../../figures/l201-supplement-b/em/em-p0043-f4.png)
 
@@ -1152,7 +1152,7 @@ Unit: mm
    ![EM-P0046-F3](../../figures/l201-supplement-b/em/em-p0046-f3.png)
 
    1. Oil orifice
-      Press the oil orifice into the section A as indicated in Fig. 1, unit<!-- sic --> it is recessed 1.2 to 2.0 mm from the upper surface of the cylinder block.
+      Press the oil orifice into the section A as indicated in Fig. 1, until it is recessed 1.2 to 2.0 mm from the upper surface of the cylinder block.
 
       :::note[NOTE]
 
@@ -1180,7 +1180,7 @@ Unit: mm
 
       ![EM-P0047-F2](../../figures/l201-supplement-b/em/em-p0047-f2.png)
 
-4. Assembly Parts at Front and Rear Sides
+4. Assembling Parts at Front and Rear Sides
 
    ![EM-P0047-F3](../../figures/l201-supplement-b/em/em-p0047-f3.png)
 
@@ -1221,12 +1221,12 @@ Unit: mm
 
 <table>
 <thead>
-<tr><th rowspan="2">King<!-- sic --> of bearing</th><th rowspan="2">Specified journal diameter</th><th colspan="2">Oil clearance</th></tr>
+<tr><th rowspan="2">Kind of bearing</th><th rowspan="2">Specified journal diameter</th><th colspan="2">Oil clearance</th></tr>
 <tr><th>Specified value</th><th>Maximum limit</th></tr>
 </thead>
 <tbody>
 <tr><td>Replacement standard bearing</td><td>45.976 - 46.00</td><td rowspan="2">0.020 - 0.044</td><td rowspan="2">0.07</td></tr>
-<tr><td>Underside<!-- sic --> bearing</td><td>45.734 - 45.742</td></tr>
+<tr><td>Undersize bearing</td><td>45.734 - 45.742</td></tr>
 </tbody>
 </table>
 
@@ -1238,12 +1238,12 @@ Unit: mm
 
 <table>
 <thead>
-<tr><th rowspan="2">King<!-- sic --> of bearing</th><th rowspan="2">Specified journal diameter</th><th colspan="2">Oil clearance</th></tr>
+<tr><th rowspan="2">Kind of bearing</th><th rowspan="2">Specified journal diameter</th><th colspan="2">Oil clearance</th></tr>
 <tr><th>Specified value</th><th>Maximum limit</th></tr>
 </thead>
 <tbody>
 <tr><td>Replacement standard bearing</td><td>39.976 - 40.000</td><td rowspan="2">0.020 - 0.044</td><td rowspan="2">0.07</td></tr>
-<tr><td>Underside<!-- sic --> bearing</td><td>39.734 - 39.742</td></tr>
+<tr><td>Undersize bearing</td><td>39.734 - 39.742</td></tr>
 </tbody>
 </table>
 
@@ -1301,7 +1301,7 @@ Unit: mm
 <tr><td colspan="2">No. 3</td><td>40.94 - 40.96 mm</td></tr>
 <tr><td colspan="2">No. 4</td><td>29.95 - 29.97 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Thrust clearance</td><td>STD</td><td>0.05 - 0.30 mm</td></tr>
-<tr><td>Minimum limit</td><td>0.45 mm</td></tr>
+<tr><td>Minimum limit <!-- sic --></td><td>0.45 mm</td></tr>
 <tr><td colspan="3">Runout</td><td>0.06 mm</td></tr>
 <tr><td colspan="3">[Bend]</td><td>[0.03 mm]</td></tr>
 <tr><td colspan="2">Uneven wear of camshaft journal</td><td>Maximum limit</td><td>0.04 mm</td></tr>
@@ -1309,11 +1309,11 @@ Unit: mm
 <tr><td colspan="2">Intake manifold side</td><td>0.1 mm</td></tr>
 <tr><td colspan="2">Exhaust manifold side</td><td>0.1 mm</td></tr>
 <tr><td colspan="3">Cylinder head lower surface grinding tolerance</td><td>Grinding may be performed with cylinder head height of 99.8 mm as limit</td></tr>
-<tr><td colspan="2" rowspan="2">Valve seat angel<!-- sic --></td><td>Intake</td><td>30° - 45° - 70°</td></tr>
+<tr><td colspan="2" rowspan="2">Valve seat angle</td><td>Intake</td><td>30° - 45° - 70°</td></tr>
 <tr><td>Exhaust</td><td>20° - 45° - 70°</td></tr>
-<tr><td colspan="3">Valve contacting angel<!-- sic --></td><td>45°</td></tr>
+<tr><td colspan="3">Valve contacting angle</td><td>45°</td></tr>
 <tr><td colspan="2" rowspan="2">Valve seat contacting width</td><td>STD</td><td>1.2 - 1.6 mm</td></tr>
-<tr><td>Minimum limit</td><td>2.3 mm</td></tr>
+<tr><td>Minimum limit <!-- sic --></td><td>2.3 mm</td></tr>
 <tr><td rowspan="11">Valve guide bushes</td><td rowspan="3">Inner diameter</td><td colspan="2">Intake</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Exhaust</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Replacement part</td><td>6.4 - 6.6 mm</td></tr>
@@ -1352,7 +1352,7 @@ Unit: mm
 <tr><td colspan="2">No. 3</td><td>40.94 - 40.96 mm</td></tr>
 <tr><td colspan="2">No. 4</td><td>29.95 - 29.97 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Thrust clearance</td><td>STD</td><td>0.05 - 0.30 mm</td></tr>
-<tr><td>Minimum limit</td><td>0.45 mm</td></tr>
+<tr><td>Minimum limit <!-- sic --></td><td>0.45 mm</td></tr>
 <tr><td colspan="3">Runout</td><td>0.06 mm</td></tr>
 <tr><td colspan="3">[Bend]</td><td>[0.03 mm]</td></tr>
 <tr><td colspan="2">Uneven wear of camshaft journal</td><td>Maximum limit</td><td>0.04 mm</td></tr>
@@ -1360,11 +1360,11 @@ Unit: mm
 <tr><td colspan="2">Intake manifold side</td><td>0.1 mm</td></tr>
 <tr><td colspan="2">Exhaust manifold side</td><td>0.1 mm</td></tr>
 <tr><td colspan="3">Cylinder head lower surface grinding tolerance</td><td>Grinding may be performed with cylinder head height of 99.8 mm as limit</td></tr>
-<tr><td colspan="2" rowspan="2">Valve seat angel<!-- sic --></td><td>Intake</td><td>30° - 45° - 70°</td></tr>
+<tr><td colspan="2" rowspan="2">Valve seat angle</td><td>Intake</td><td>30° - 45° - 70°</td></tr>
 <tr><td>Exhaust</td><td>20° - 45° - 70°</td></tr>
-<tr><td colspan="3">Valve contacting angel<!-- sic --></td><td>45°</td></tr>
+<tr><td colspan="3">Valve contacting angle</td><td>45°</td></tr>
 <tr><td colspan="2" rowspan="2">Valve seat contacting width</td><td>STD</td><td>1.2 - 1.6 mm</td></tr>
-<tr><td>Minimum limit</td><td>2.3 mm</td></tr>
+<tr><td>Minimum limit <!-- sic --></td><td>2.3 mm</td></tr>
 <tr><td rowspan="11">Valve guide bushes</td><td rowspan="3">Inner diameter</td><td colspan="2">Intake</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Exhaust</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Replacement part</td><td>6.4 - 6.6 mm</td></tr>
@@ -1402,7 +1402,7 @@ Unit: mm
 <tr><td>O/S 0.50</td><td>67.055 - 67.085 mm</td></tr>
 <tr><td>O/S 0.75</td><td>67.305 - 67.355<!-- sic --> mm</td></tr>
 <tr><td>O/S 1.00</td><td>67.555 - 67.585 mm</td></tr>
-<tr><td colspan="3">NOTE:<br />The boring and/or honing operation should be carries<!-- sic --> out in accordance with the size of the replacement piston.</td><td></td></tr>
+<tr><td colspan="3">NOTE:<br />The boring and/or honing operation should be carried out in accordance with the size of the replacement piston.</td><td></td></tr>
 <tr><td rowspan="4">Piston ring groove-to-piston ring side clearance</td><td rowspan="2">STD</td><td>No. 1</td><td>0.03 - 0.07 mm</td></tr>
 <tr><td>No. 2</td><td>0.02 - 0.06 mm</td></tr>
 <tr><td rowspan="2">Maximum limit</td><td>No. 1</td><td>0.12 mm</td></tr>
@@ -1416,7 +1416,7 @@ Unit: mm
 <tr><td colspan="2" rowspan="2">Piston-to-piston pin oil clearance</td><td>STD</td><td>0.005 - 0.011mm</td></tr>
 <tr><td>Maximum limit</td><td>0.05 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Piston pin-to-connecting rod interference fit</td><td>STD</td><td>0.012 - 0.044mm</td></tr>
-<tr><td>Maximum limit</td><td>0.012 mm</td></tr>
+<tr><td>Maximum limit <!-- sic --></td><td>0.012 mm</td></tr>
 <tr><td colspan="3">Reference<br />Piston pin outer diameter</td><td>17.991 - 17.994 mm</td></tr>
 <tr><td rowspan="5">Connecting rod</td><td colspan="2" rowspan="2">Big end thrust clearance</td><td>STD</td><td>0.15 - 0.25 mm</td></tr>
 <tr><td>Maximum limit</td><td>0.3 mm</td></tr>
@@ -1444,11 +1444,11 @@ Unit: mm
 <tr><td>U/S 0.25 (When undersize bearing is used)</td><td>45.734 - 45.742 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Crankshaft thrust clearance</td><td>STD</td><td>0.02 - 0.22 mm</td></tr>
 <tr><td>Maximum limit</td><td>0.30 mm</td></tr>
-<tr><td rowspan="4">Timing belt pulley</td><td colspan="2" rowspan="2">Camkshaft<!-- sic --> timing belt pulley outer diameter</td><td>STD</td><td>110.633 - 110.813 mm</td></tr>
+<tr><td rowspan="4">Timing belt pulley</td><td colspan="2" rowspan="2">Camshaft timing belt pulley outer diameter</td><td>STD</td><td>110.633 - 110.813 mm</td></tr>
 <tr><td>Minimum limit</td><td>110.57 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Crankshaft timing belt pulley outer diameter</td><td>STD</td><td>54.701 - 54.801 mm</td></tr>
 <tr><td>Minimum limit</td><td>54.64 mm</td></tr>
-<tr><td>Fly wheel</td><td colspan="2">Run out</td><td>Maximum limit</td><td>0.1 mm</td></tr>
+<tr><td>Flywheel</td><td colspan="2">Runout</td><td>Maximum limit</td><td>0.1 mm</td></tr>
 <tr><td rowspan="6">Oil pump</td><td colspan="2" rowspan="2">Body clearance</td><td>STD</td><td>0.06 - 0.12 mm</td></tr>
 <tr><td>Maximum limit</td><td>0.25 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Tip clearance</td><td>STD</td><td>0.17 - 0.24 mm</td></tr>

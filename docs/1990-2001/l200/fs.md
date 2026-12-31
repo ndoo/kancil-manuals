@@ -39,7 +39,7 @@ description: "Front Axle, Front Shock Absorber and Coil Spring, Front Stabilizer
    ![FS00005-99999](../../figures/l200/fs/fs00005-99999.png)
 
    1. Remove the cotter pin.
-   2. Remove the castle nut, using the folowing<!-- sic --> SST.
+   2. Remove the castle nut, using the following SST.
 
       SST: 09511-87202-000
 
@@ -102,7 +102,7 @@ description: "Front Axle, Front Shock Absorber and Coil Spring, Front Stabilizer
 
    <a id="fs-5"></a>
 
-   2. Remove the inner (outer) "Type" T oil seal, using the following SST.
+   2. Remove the inner (outer) "T" type oil seal, using the following SST.
 
       ![FS00012-99999](../../figures/l200/fs/fs00012-99999.png)
 
@@ -136,11 +136,11 @@ Inspect the following parts.
 
 1. Assembly of front axle inner (outer) bearings
 
-   1. Apply the amix chassis grease for "T type oil seals" and "bearings", prior to install them.
+   1. Apply the amix chassis grease for "T type oil seals" and "bearings", prior to installing them.
 
       ![FS00016-99999](../../figures/l200/fs/fs00016-99999.png)
 
-   (2), (4) Press the radial ball bearing, until the outer race of the bearing is brought into a contact with the holding section, using the following SST.
+   (2), (4) Press the radial ball bearing, until the outer race of the bearing is brought into contact with the holding section, using the following SST.
 
    ![FS00017-99999](../../figures/l200/fs/fs00017-99999.png)
 
@@ -173,7 +173,7 @@ Inspect the following parts.
 
       ![FS00020-99999](../../figures/l200/fs/fs00020-99999.png)
 
-      Tightenig<!-- sic --> torque: 83.3 - 108 N.m<br />(8.5 - 11.0 kgf-m, 61.5 - 79.5 ft-lb)
+      Tightening torque: 83.3 - 108 N.m<br />(8.5 - 11.0 kgf-m, 61.5 - 79.5 ft-lb)
 
    4. Install the lower ball joint. Tighten the new bolt and new nut temporarily.
 
@@ -185,7 +185,7 @@ Inspect the following parts.
 
    ![FS00022-99999](../../figures/l200/fs/fs00022-99999.png)
 
-   1. Attach the tie-rod end to the staeering<!-- sic --> knuckle and tighten the castle nut.
+   1. Attach the tie-rod end to the steering knuckle and tighten the castle nut.
 
       Tightening torque: 39.2 - 53.9 N.m<br />(4.0 - 5.5 kgf-m, 28.9 - 39.8 ft-lb)
 
@@ -233,7 +233,7 @@ Inspect the following parts.
 
 7. Lower the vehicle. Rock the front suspension of the vehicle in up and down direction two or three times so as to settle the suspension.
 
-   With the vehicle in an unloaded state(lower arm is horizontal), tighten the bolt and nut.
+   With the vehicle in an unloaded state (lower arm is horizontal), tighten the bolt and nut.
 
    Tightening torque: 83.3 - 1.8 N<br />8.5 - 11.0 kgf-m, 79.5ft-lb)
 
@@ -251,7 +251,7 @@ Inspect the following parts.
 
 ### Removal
 
-1. Jack up the vhicle.<!-- sic -->
+1. Jack up the vehicle.
 
    :::note[NOTE]
 
@@ -334,14 +334,14 @@ Inspect the following parts.
 
    ![FS00038-99999](../../figures/l200/fs/fs00038-99999.png)
 
-   1) While pushing the piston rod, check that the pull through out<!-- sic --> the stroke is even, and there is no abnormal resistance or noise.
+   1) While pushing the piston rod, check that the pull throughout the stroke is even, and there is no abnormal resistance or noise.
    2) Push the piston rod in fully and release it.
-      Check that it returns at a constant speed throught<!-- sic --> out.
-   3) If the absorber operations is malfunctioning, replace the absorber, as an assembly.
+      Check that it returns at a constant speed throughout.
+   3) If the absorber operation is malfunctioning, replace the absorber, as an assembly.
 
    :::caution[CAUTION]
 
-   - Release the gas completely, before dicarding<!-- sic --> the shock absorber.
+   - Release the gas completely, before discarding the shock absorber.
 
    :::
 
@@ -433,7 +433,7 @@ Inspect the following parts.
 
    :::note[NOTE]
 
-   - Make sure that no flexible hose to get twist during installation.
+   - Make sure that no flexible hose gets twisted during installation.
 
    :::
 
@@ -511,7 +511,7 @@ Inspect the following parts.
       :::note[NOTE]
 
       - The attaching bolts and nuts for the lower arm and stabilizer bar are special bolts and nuts on which a friction stabilizing agent has been coated.\
-        Hence, be certain no<!-- sic --> to reuse them.
+        Hence, be certain not to reuse them.
 
       :::
 
@@ -614,7 +614,7 @@ Inspect the following parts
 
       :::
 
-   2. When assembling the lower ball joint dust cover, apply grease to the inside of the dust cover as the Illustration.
+   2. When assembling the lower ball joint dust cover, apply grease to the inside of the dust cover as in the Illustration.
 
       :::note[NOTE]
 
@@ -873,7 +873,7 @@ Inspect the following parts.
 
 1. Prior to assembling the front drive shaft, check the differential oil seal. Replace the oil seal if it exhibits any damage.
 
-   1. Remove the oil seal, using a screwdriver.. <!-- sic -->
+   1. Remove the oil seal, using a screwdriver.
    2. Drive the oil seals into position, using the following SST.
 
       SST: 09517-87203-000 (Right side)<br />
@@ -984,7 +984,7 @@ Inspect the following parts.
 
 ### Checks Prior to Wheel Alignment Measurement
 
-1. Checks <!-- sic --> of tires for wear.
+1. Check of tires for wear.
 2. Check of tires for correct air pressure.
 
    <table>
@@ -1026,19 +1026,19 @@ Inspect the following parts.
 
    2. If the tire exhibits an excessive amount of play, perform the following check while the brake pedal is being depressed.
 
-      - The excessive amount of play disappear: <!-- sic --><br />
+      - The excessive amount of play disappears:<br />
         This indicates that the front wheel bearing is loose.
-      - The excessive amount of play still persits: <!-- sic --><br />
+      - The excessive amount of play still persists:<br />
         This indicates that the knuckle section, axle carrier section or suspension is loose.
 
    <a id="fs-31"></a>
 
-   3. If the wheel bearing is judge <!-- sic --> as being loose, proceed to check the play in the axial direction, using the following SST and a dial gauge.
+   3. If the wheel bearing is judged as being loose, proceed to check the play in the axial direction, using the following SST and a dial gauge.
 
       SST: 09510-87301-000
 
       (Front and rear wheel bearings)<br />
-      Specified Value: Not to exceeds <!-- sic --> 0.2 mm (0.008 inch)<br />
+      Specified Value: Not to exceed 0.2 mm (0.008 inch)<br />
       Maximum Limit: Specified value 0.5 mm (0.02 inch)
 
       ![FS00106-99999](../../figures/l200/fs/fs00106-99999.png)
@@ -1113,9 +1113,9 @@ Inspect the following parts.
    :::note[NOTE]
 
    - Perform the check on a level floor.
-   - Then <!-- sic --> a portable type turning radius gauge is employed, a plate having the same thickness as that of the gauge should be placed under the rear wheel so that the vehicle levelness may be maintained.
-   - Make sure that the wheels are in their staright-ahead <!-- sic --> conditions.
-   - Keep the vehicle in an unloaded state. In order to prevent the vehicle from moving during the check, be sure to apply that <!-- sic --> the foot brake, using a brake pedal pusher or the like.
+   - When a portable type turning radius gauge is employed, a plate having the same thickness as that of the gauge should be placed under the rear wheel so that the vehicle levelness may be maintained.
+   - Make sure that the wheels are in their straight-ahead conditions.
+   - Keep the vehicle in an unloaded state. In order to prevent the vehicle from moving during the check, be sure to apply the foot brake, using a brake pedal pusher or the like.
    - Remove the stop lamp fuse so as to prevent the stop lamp from staying on.
 
    :::
@@ -1165,7 +1165,7 @@ Inspect the following parts.
 
    ![FS00112-99999](../../figures/l200/fs/fs00112-99999.png)
 
-4. Check of chamber, <!-- sic --> caster and kingpin angles
+4. Check of camber, caster and kingpin angles
 
    1. Perform the measurement, using the following SST (attachment).
 
@@ -1222,7 +1222,7 @@ Inspect the following parts.
 
       :::note[NOTE]
 
-      - Be sure not to tamper the caster adjusting screw of the gauge.
+      - Be sure not to tamper with the caster adjusting screw of the gauge.
 
       :::
 
@@ -1251,7 +1251,7 @@ Inspect the following parts.
    5. Check of caster and kingpin angles.\
       (Right wheel)
 
-      - Turn the steering wheel to the right side, until the right front tire comes at a point where the turning radius registers 20 degrees.
+      - Turn the steering wheel to the right side, until the right front tire comes at a point where the turning radius gauge registers 20 degrees.
       - Turn each of the caster and kingpin adjusting screws so that the respective air bubble may be aligned with the zero point.
       - Turn the steering wheel to the left side, until the right front tire comes at a point where the turning radius gauge registers 20 degrees.
       - Take the gauge readings of the caster and kingpin angles.
@@ -1425,7 +1425,7 @@ Out 3 - In 7 mm (Out 0.12 - In 0.28 inch) per 1 metre (3.28 ft)
 
       </td>
       <td>09511-87202-000</td>
-      <td>Break drum stopper <!-- sic --></td>
+      <td>Brake drum stopper</td>
     </tr>
     <tr>
       <td rowspan="2">

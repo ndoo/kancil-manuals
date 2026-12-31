@@ -16,7 +16,7 @@ PRECAUTION:
 
 #### Disconnection
 
-The lock type of the connector comes in a push release type, a pull release type, a spring lock type, an one-way lock type and so on.
+The lock type of the connector comes in a push release type, a pull release type, a spring lock type, a one-way lock type and so on.
 
 ![BE00003-99999](../../figures/l200-l201-supplement/be/be00003-99999.png)
 
@@ -47,9 +47,9 @@ After the connection has been made, ensure that the lock is engaged positively.
 
 #### Inspection
 
-##### Tester (Volt/ohmmeter)
+##### Tester (Volt/Ohmmeter)
 
-For the inspection, use a tester having an internal resistance of more than 10 kW/V.
+For the inspection, use a tester having an internal resistance of more than 10 kW/V<!-- sic -->.
 
 ![BE00005-99999](../../figures/l200-l201-supplement/be/be00005-99999.png)
 
@@ -73,7 +73,7 @@ Be very careful not to apply excessive force to the terminal at the connector si
 
 As an alternative method, insert a male or female terminal into the connector terminal or connect an adequate attachment. Then, connect the measuring probe.
 
-#### Terminal Removal/installation
+#### Terminal Removal/Installation
 
 ##### Removal of Terminal
 
@@ -274,10 +274,10 @@ Prevention of clamps being cut or scratched
 <table>
   <tr><th colspan="2">Name and purpose</th><th>Symbol</th><th>Function</th></tr>
   <tr><td rowspan="2">Indicator lamp</td><td>High beam indicator</td><td rowspan="2">![BE00027-99999-R2C3](../../figures/l200-l201-supplement/be/be00027-99999-r2c3.png)</td><td>Glows when upper beams of headlamps are turned ON.</td></tr>
-  <tr><td>Turn signal indicator</td><td>Flashes when turn signal switch of<!-- sic --> hazard warning switch is turned ON</td></tr>
+  <tr><td>Turn signal indicator</td><td>Flashes when turn signal switch or hazard warning switch is turned ON</td></tr>
   <tr><td rowspan="3">Warning lamp</td><td>Brake</td><td>![BE00027-99999-R4C3](../../figures/l200-l201-supplement/be/be00027-99999-r4c3.png)</td><td>Glows when brake fluid level becomes too low, and/or when parking brake is applied.</td></tr>
   <tr><td>Charge</td><td>![BE00027-99999-R5C3](../../figures/l200-l201-supplement/be/be00027-99999-r5c3.png)</td><td>Glows when charging system is encountered with abnormality while engine is running.</td></tr>
-  <tr><td>Oil</td><td>![BE00027-99999-R6C3](../../figures/l200-l201-supplement/be/be00027-99999-r6c3.png)</td><td>Glows when oil pressure becomes to<!-- sic --> low.</td></tr>
+  <tr><td>Oil</td><td>![BE00027-99999-R6C3](../../figures/l200-l201-supplement/be/be00027-99999-r6c3.png)</td><td>Glows when oil pressure becomes too low.</td></tr>
 </table>
 
 ### Removal and Installation
@@ -316,13 +316,13 @@ Prevention of clamps being cut or scratched
 
    ![PBE00033-00000](../../figures/l200-l201-supplement/be/pbe00033-00000.png)
 
-2. Remove the speedometer sensor assembly from sub-assembly speedometer drive by turn<!-- sic --> it anticlockwise.
+2. Remove the speedometer sensor assembly from sub-assembly speedometer drive by turning it anticlockwise.
 
 #### Installation
 
 1. Install the speedometer sensor to subassembly speedometer drive.
 
-   Tightening Torque: 3.0 - 5.0 Nm (0.3-0.5 kgf/m)
+   Tightening Torque: 3.0 - 5.0 Nm (0.3-0.5 kgf/m<!-- sic -->)
 
    ![PBE00034-00000](../../figures/l200-l201-supplement/be/pbe00034-00000.png)
 
@@ -421,7 +421,7 @@ See the SR Section.
 
 ### Ignition Key Switch
 
-For the removal and installation procedures for the ignition key switch lock cylinder assembly. See the SR Section.
+For the removal and installation procedures for the ignition key switch lock cylinder assembly, see the SR Section.
 
 ![BE00043-99999](../../figures/l200-l201-supplement/be/be00043-99999.png)
 
@@ -525,7 +525,7 @@ The bulb can be replaced from the engine compartment without a need of removing 
 
 :::caution[CAUTION]
 
-- The halogen bulb reaches a very high temperature while it is put into use. If any oil and/or dust gets on the bulb surface, it will result in significantly reduced lamp life. Hence, be very careful not to allow your fingers, etc. to touch with the glass portion during the replacement. Be sure to hold the flange section to replace the bulb.
+- The halogen bulb reaches a very high temperature while it is put into use. If any oil and/or dust gets on the bulb surface, it will result in significantly reduced lamp life. Hence, be very careful not to allow your fingers, etc. to touch the glass portion during the replacement. Be sure to hold the flange section to replace the bulb.
 
 :::
 
@@ -547,11 +547,11 @@ The bulb can be replaced from the engine compartment without a need of removing 
 
    ![BE00055-99999](../../figures/l200-l201-supplement/be/be00055-99999.png)
 
-2. Remove the bulb. Be very careful not to allow your fingers, to touch with the glass portion during the replacement under high temperature.
+2. Remove the bulb. Be very careful not to allow your fingers to touch the glass portion during the replacement under high temperature.
 
 ##### Installation of Bulb
 
-1. When the bulb is burn<!-- sic --> out, install the new bulb with the designated wattage.
+1. When the bulb is burned out, install the new bulb with the designated wattage.
 
    ![BE00056-99999](../../figures/l200-l201-supplement/be/be00056-99999.png)
 
@@ -568,7 +568,7 @@ The bulb can be replaced from the engine compartment without a need of removing 
 :::note[NOTE]
 
 - Perform the following operations in advance.
-- Seat one person (weighing about 75 kg) at the driver's seat. Set the tire inflation pressure to the specified one. Ensure that a spare tire, tools, a jack are mounted at the specified points.
+- Seat one person (weighing about 75 kg) at the driver's seat. Set the tire inflation pressure to the specified one. Ensure that a spare tire, tools and a jack are mounted at the specified points.
 - Check to see if the engine oil, transmission oil, window washer fluid, etc. are filled to the specified levels. Fill them, as required.
 - Rock the vehicle in up-&-down and right-&-left directions so that the suspensions may support the load evenly and the vehicle may assume the proper vehicle posture.
 - For your reference, the right figure shows the height of the wheel arch section above the ground level when the vehicle assumes the standard posture.
@@ -588,7 +588,7 @@ The bulb can be replaced from the engine compartment without a need of removing 
 1. Setting of reference points on screen (R.H.D. vehicle)
 
    a. Measure the center height “H” of the headlamps.\
-   (At 3 mm from the headlamp)\
+   (At 3 mm<!-- sic --> from the headlamp)\
    Draw an adjustment line on the screen at a height 26 mm below the center height “H”.
 
    ![BE00058-99999](../../figures/l200-l201-supplement/be/be00058-99999.png)
@@ -647,7 +647,7 @@ The bulb can be replaced from the engine compartment without a need of removing 
 
    ![BE00065-99999](../../figures/l200-l201-supplement/be/be00065-99999.png)
 
-2. Disconnects<!-- sic --> the wire connection.
+2. Disconnect the wire connection.
 3. Take out the lens by inserting the end of a screwdriver into the water-draining hole of the light case and pushing it strongly.
 
    ![BE00066-99999](../../figures/l200-l201-supplement/be/be00066-99999.png)
@@ -672,11 +672,11 @@ The bulb can be replaced from the engine compartment without a need of removing 
 
 <a id="be-25"></a>
 
-### Stop Lamp/tail Lamp/high-Mount Stop Lamp/license Lamp
+### Stop Lamp/Tail Lamp/High-Mount Stop Lamp/License Lamp
 
 ![BE00070-99999](../../figures/l200-l201-supplement/be/be00070-99999.png)
 
-#### Stop Lamp/tail Lamp
+#### Stop Lamp/Tail Lamp
 
 ##### Removal
 
@@ -700,7 +700,7 @@ The bulb can be replaced from the engine compartment without a need of removing 
 
 :::note[NOTE]
 
-- When replacing the bulb, disassemble the lamp assembly before taking out the bulb is not adviseable<!-- sic -->.
+- When replacing the bulb, disassemble the lamp assembly before taking out the bulb is not advisable<!-- sic -->.
 
 :::
 
@@ -724,12 +724,12 @@ The bulb can be replaced from the engine compartment without a need of removing 
 
    ![BE-P0164-F1](../../figures/l200-l201-supplement/be/be-p0164-f1.png)
 
-2. Remove the license plate lamp assembly from back rear garnish. Inserting the tip end of a screw driver into between the case and prying the lense<!-- sic --> case softly.
-3. Detach the lens by inserting the end if<!-- sic --> a screwdriver into the end of clips hole of the license plate case and pull it strongly.
+2. Remove the license plate lamp assembly from back rear garnish. Insert the tip end of a screwdriver into between the case and pry the lens case softly.
+3. Detach the lens by inserting the end of a screwdriver into the end of clips hole of the license plate case and pull it strongly.
 
    ![BE-P0164-F2](../../figures/l200-l201-supplement/be/be-p0164-f2.png)
 
-4. Remove the bulb by holding it at the both side<!-- sic -->.
+4. Remove the bulb by holding it at both sides.
 
    ![BE-P0164-F3](../../figures/l200-l201-supplement/be/be-p0164-f3.png)
 
@@ -739,7 +739,7 @@ Reverse the removal procedure to perform the installation.
 
 :::note[NOTE]
 
-- During the installation, care must be exercised so that the license plate lamp assembly is fixing<!-- sic --> strongly.
+- During the installation, care must be exercised so that the license plate lamp assembly is fixed strongly.
 - Do not scratch the back door rear garnish.
 
 :::
@@ -779,8 +779,8 @@ Reverse the removal procedure to perform the installation.
 
    ![BE00080-99999](../../figures/l200-l201-supplement/be/be00080-99999.png)
 
-2. Check the voltage. If it is no voltage, check the open wire for the horn, fuse or wire harness and connectors.
-3. Open the engine food<!-- sic -->.
+2. Check the voltage. If there is no voltage, check the open wire for the horn, fuse or wire harness and connectors.
+3. Open the engine hood.
 
    ![BE00081-99999](../../figures/l200-l201-supplement/be/be00081-99999.png)
 
@@ -825,7 +825,7 @@ Reverse the removal procedure to perform the installation.
 
 1. **Low speed operation check**
 
-   Connect the terminal (+1) to the positive : terminal of the battery; the body to the negative; terminal of the battery. Ensure the wiper operates at the low speed.
+   Connect the terminal (+1) to the positive terminal of the battery; the body to the negative terminal of the battery. Ensure the wiper operates at the low speed.
 
    ![BE00089-99999](../../figures/l200-l201-supplement/be/be00089-99999.png)
 
@@ -833,18 +833,18 @@ Reverse the removal procedure to perform the installation.
 
 2. **High speed operation check**
 
-   Connect the terminal (+2) to the positive : terminal of the battery; the body to the negative : terminal of the battery. Ensure that the wiper operates at the high speed.
+   Connect the terminal (+2) to the positive terminal of the battery; the body to the negative terminal of the battery. Ensure that the wiper operates at the high speed.
 
    ![BE00090-99999](../../figures/l200-l201-supplement/be/be00090-99999.png)
 
 3. **OFF operation check**
 
-   With the wiper motor body connected to the negative; terminal of the battery, perform the following checks.
+   With the wiper motor body connected to the negative terminal of the battery, perform the following checks.
 
    ![BE00091-99999](../../figures/l200-l201-supplement/be/be00091-99999.png)
 
-   1. Connect the terminal (B) to the positive: terminal of the battery.
-   2. Operate the wiper at the low speed by connecting the terminal (+1) to the positive: terminal of the battery
+   1. Connect the terminal (B) to the positive terminal of the battery.
+   2. Operate the wiper at the low speed by connecting the terminal (+1) to the positive terminal of the battery
    3. Under the operating conditions in the step 2, disconnect the terminal (+1) so as to interrupt the wiper motor operation.
 
       ![BE00092-99999](../../figures/l200-l201-supplement/be/be00092-99999.png)
@@ -924,19 +924,19 @@ The front wiper control relay is located at the upper side of the fuse block.
 
 2. **Relay operation check**
 
-   Connect the terminal ④ to the positive: terminal of the battery; terminal ① to the negative; terminal of the battery.<br />
+   Connect the terminal ④ to the positive terminal of the battery; terminal ① to the negative terminal of the battery.<br />
    Ensure that the relay emits an operating sound (clicking sound).
 
    ![BE-P0172-F2](../../figures/l200-l201-supplement/be/be-p0172-f2.png)
 
 3. **Intermittent operation check**
 
-   a. Connect the terminal ④ to the positive: terminal of the battery; terminal ① to the negative; terminal of the battery.<br />
+   a. Connect the terminal ④ to the positive terminal of the battery; terminal ① to the negative terminal of the battery.<br />
    (At this time, the relay emits an operating sound.): The relay is turned ON.
 
    ![BE-P0172-F3](../../figures/l200-l201-supplement/be/be-p0172-f3.png)
 
-   b. Connect the terminal ③ to the positive: terminal of the battery for about one second. Then, ground the terminal ③.<br />
+   b. Connect the terminal ③ to the positive terminal of the battery for about one second. Then, ground the terminal ③.<br />
    (The relay emits an operating sound.): The relay is turned OFF.
 
    ![BE00102-99999](../../figures/l200-l201-supplement/be/be00102-99999.png)

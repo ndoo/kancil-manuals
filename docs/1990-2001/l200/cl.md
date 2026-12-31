@@ -129,7 +129,7 @@ Inspect the parts for wear or damage, and replace any defective parts.
 
 ### Removal
 
-1. Remove the clucth<!-- sic --> pedal assembly.<br />
+1. Remove the clutch pedal assembly.<br />
    (See page [CL-2](#cl-2)).
 
 2. Remove the clutch release cable from the pedal bracket (A), using a deep socket wrench (B).
@@ -312,7 +312,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
    ![CL00038-99999](../../figures/l200/cl/cl00038-99999.png)
 
 5. Install the clutch release lever yoke and clutch release bearing hub subassembly to the clutch housing.
-6. Apply multi-purpose grease (NLGI NO. 2) or equivalent of MP grease to the inner and outer peripheries of the bush No. 1. (A). Install the bush No. 1 to the clutch release lever rod supporting section at the outside of the clutch housing.
+6. Apply multi-purpose grease (NLGI NO. 2) or equivalent of MP grease to the inner and outer peripheries of the bush No. 1 (A). Install the bush No. 1 to the clutch release lever rod supporting section at the outside of the clutch housing.
 
    ![CL00039-99999](../../figures/l200/cl/cl00039-99999.png)
 
@@ -377,7 +377,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 
    ![CL00045-99999](../../figures/l200/cl/cl00045-99999.png)
 
-   1. Check the diaphragm spring tips for variation in height, using a thickness gaguge<!-- sic --> in combination with the following SST.
+   1. Check the diaphragm spring tips for variation in height, using a thickness gauge in combination with the following SST.
 
       SST: 09302-87701-000
 
@@ -500,7 +500,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 <td><a href="#cl-5">CL-5</a></td>
 </tr>
 <tr>
-<td>• Excessive clutch disc runout, or damage lining</td>
+<td>• Excessive clutch disc runout, or damaged lining</td>
 <td>• Check clutch disc</td>
 <td><a href="#cl-13">CL-13</a></td>
 </tr>
@@ -564,7 +564,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 </tr>
 <tr>
 <td>• Worn or contaminated release bearing</td>
-<td>• Replace releasing bearing</td>
+<td>• Replace release bearing</td>
 <td><a href="#cl-10">CL-10</a></td>
 </tr>
 <tr>
@@ -594,7 +594,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 | --- | --- | --- |
 | ![CL00051-00000-R2C1](../../figures/l200/cl/cl00051-00000-r2c1.png) | 09301-00012-000 | Clutch diaphragm spring aligner tool set |
 | ![CL00051-00000-R3C1](../../figures/l200/cl/cl00051-00000-r3c1.png) | 09301-87701-000 | Clutch guide tool |
-| ![CL00051-00000-R4C1](../../figures/l200/cl/cl00051-00000-r4c1.png) | 09302-87701-000 | Clutch diphragm<!-- sic --> spring height No. 4 gauge |
+| ![CL00051-00000-R4C1](../../figures/l200/cl/cl00051-00000-r4c1.png) | 09302-87701-000 | Clutch diaphragm spring height No. 4 gauge |
 
 ### Service Specifications
 
@@ -625,7 +625,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 </tr>
 <tr>
 <td>Clutch cover</td>
-<td colspan="2">Variaton<!-- sic --> in height of diaphragm spring</td>
+<td colspan="2">Variation in height of diaphragm spring</td>
 <td>—</td>
 <td>0.7 (0.028)</td>
 <td></td>
@@ -692,7 +692,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 <td>7.2 - 11.6</td>
 </tr>
 <tr>
-<td>Clutch release cabel<!-- sic --> x Dash panel</td>
+<td>Clutch release cable x Dash panel</td>
 <td>3.9 - 6.9</td>
 <td>0.4 - 0.7</td>
 <td>2.9 - 5.1</td>

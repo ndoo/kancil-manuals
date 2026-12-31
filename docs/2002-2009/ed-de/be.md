@@ -56,7 +56,7 @@ description: "Combination Meter, Circuit Diagram for Combination Meter, Pin Layo
 ![DBE00027-99999-R2C3B](../../figures/ed-de-a/be/dbe00027-99999-r2c3b.png)
 
 </td>
-<td>Flashes when turn signal switch of<!-- sic --> hazard warning switch is turned ON</td>
+<td>Flashes when turn signal switch or hazard warning switch is turned ON</td>
 </tr>
 <tr>
 <td rowspan="4">Warning lamp</td>
@@ -84,7 +84,7 @@ description: "Combination Meter, Circuit Diagram for Combination Meter, Pin Layo
 ![DBE00027-99999-R3C3C](../../figures/ed-de-a/be/dbe00027-99999-r3c3c.png)
 
 </td>
-<td>Glows when oil pressure becomes to<!-- sic --> low.</td>
+<td>Glows when oil pressure becomes too low.</td>
 </tr>
 <tr>
 <td>Check Engine</td>

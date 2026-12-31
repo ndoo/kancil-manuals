@@ -15,8 +15,8 @@ description: "Specifications, Service Instructions, Trouble Shooting, In-Vehicle
 | Gear type | Rack and pinion |
 | Maximum turns from lock to lock | 3.9 |
 | Rack stroke mm (inch) | 119 (4.69) |
-| Number of steering pinion tooth | 5 |
-| Number of rack tooth | 25 |
+| Number of steering pinion teeth | 5 |
+| Number of rack teeth | 25 |
 | Turning angle | Outer: 33° 00', Inner: 37° 50' |
 | Minimum turning radius m (ft) | 4.4 (14.8) |
 
@@ -35,11 +35,11 @@ Improper servicing on the steering section affects the steering function and may
     <tr><th>Item</th><th>Possible cause</th><th>Remedies</th><th>Page</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="8">Excessive turning effort</td><td>Tire not properly inflated.</td><td>Adjusted tire air inflation pressure.</td><td>See Owner's Manual</td></tr>
+    <tr><td rowspan="8">Excessive turning effort</td><td>Tire not properly inflated.</td><td>Adjust tire air inflation pressure.</td><td>See Owner's Manual</td></tr>
     <tr><td>Poor lubrication.</td><td>Check and repair lubricating points.</td><td><a href="#sr-15">SR-15</a></td></tr>
     <tr><td>Excessive caster angle.</td><td>Adjust front wheel alignment.</td><td>See FS section</td></tr>
     <tr><td>Steering system joint faulty.</td><td>Check and repair joint.</td><td><a href="#sr-15">SR-15</a></td></tr>
-    <tr><td>Lower ar<!-- sic --> ball joint faulty.</td><td>Replace lower arm.</td><td>See FS section</td></tr>
+    <tr><td>Lower arm ball joint faulty.</td><td>Replace lower arm.</td><td>See FS section</td></tr>
     <tr><td>Steering column deformed.</td><td>Check and repair steering column.</td><td><a href="#sr-6">SR-6</a></td></tr>
     <tr><td>Steering gear rack guide improperly adjusted.</td><td>Adjust pushing force of steering gear rack guide.</td><td><a href="#sr-15">SR-15</a></td></tr>
     <tr><td>Steering gear deformed.</td><td>Check and repair steering gear.</td><td><a href="#sr-15">SR-15</a></td></tr>
@@ -51,7 +51,7 @@ Improper servicing on the steering section affects the steering function and may
     <tr><td>Steering gear deformed.</td><td>Check and repair steering gear.</td><td><a href="#sr-15">SR-15</a></td></tr>
     <tr><td rowspan="6">Excessive play</td><td>Front wheel bearing worn.</td><td>Replace front wheel bearing.</td><td>See FS section</td></tr>
     <tr><td>Worn spline at shaft connecting section.</td><td>Replace parts which have worn spline.</td><td><a href="#sr-6">SR-6</a></td></tr>
-    <tr><td>Worn ball joint at lower arm worn.</td><td>Replacer<!-- sic --> lower arm.</td><td>See FS section</td></tr>
+    <tr><td>Worn ball joint at lower arm.</td><td>Replace lower arm.</td><td>See FS section</td></tr>
     <tr><td>Worn joint section at steering system.</td><td>Replace worn parts.</td><td><a href="#sr-15">SR-15</a></td></tr>
     <tr><td>Steering gear rack guide improperly adjusted.</td><td>Adjust pushing force of steering gear rack guide.</td><td><a href="#sr-15">SR-15</a></td></tr>
     <tr><td>Steering gear deformed.</td><td>Check and repair steering gear.</td><td><a href="#sr-15">SR-15</a></td></tr>
@@ -148,7 +148,7 @@ Improper servicing on the steering section affects the steering function and may
 
 ### Disassembly
 
-1. Remove shaft snap ring with snaping<!-- sic --> expander.
+1. Remove shaft snap ring with snap ring expander.
 
    ![SR00015-99999](../../figures/l200/sr/sr00015-99999.png)
 
@@ -157,7 +157,7 @@ Improper servicing on the steering section affects the steering function and may
 
    ![SR00016-99999](../../figures/l200/sr/sr00016-99999.png)
 
-4. Remove steering mainshaft after pushing out the locking groove by - screw driver.
+4. Remove steering mainshaft after pushing out the locking groove by -<!-- sic --> screwdriver.
 5. Remove upper E-ring, needle roller bearing and washer from steering mainshaft.
 
 <a id="sr-9"></a>
@@ -177,8 +177,8 @@ Check each component for wear, damage, deformation or flattened condition.
    ![SR00018-99999](../../figures/l200/sr/sr00018-99999.png)
 
 2. Install upper and lower E-ring to the mainshaft.
-3. Install steering mainshaft until the edge of needle roller bearing fit with the steering column tube end.
-4. Knock the locking groove with minus screw driver.
+3. Install steering mainshaft until the edge of needle roller bearing fits with the steering column tube end.
+4. Knock the locking groove with minus screwdriver.
 
    :::note[NOTE]
 
@@ -280,7 +280,7 @@ Check each component for wear, damage, deformation or flattened condition.
 
    :::note[NOTE]
 
-   - Before tightening the steering wheel securely, confirm that the steering wheel assumes a proper position in the vehicle's straightahead position. Adjust the position of the steering wheel, asrequired.<!-- sic -->
+   - Before tightening the steering wheel securely, confirm that the steering wheel assumes a proper position in the vehicle's straight-ahead position. Adjust the position of the steering wheel, as required.
 
    :::
 
@@ -345,12 +345,12 @@ Check the steering gear assembly for the following items.
 1. Measure the rack starting force in the rack axial direction.
 
    Specified Value: 127 - 206 N\
-   (13 - 21 kgf-m, 28.6 - 46.3 lb)
+   (13 - 21 kgf-m<!-- sic -->, 28.6 - 46.3 lb)
 
 2. Measure the pinion turning torque (preload) at the rack full-stroke.
 
-   Specifiead<!-- sic --> Value: 63.7 - 127 N.cm\
-   (6.5 - 13 kgf-cm,0.47 - 0.94 ft-lb)
+   Specified Value: 63.7 - 127 N.cm\
+   (6.5 - 13 kgf-cm, 0.47 - 0.94 ft-lb)
 
 3. Visually inspect the steering gear assembly for damage or deformation.
 
@@ -388,7 +388,7 @@ Check the steering gear assembly for the following items.
 
    :::caution[CAUTION]
 
-   - Positevely<!-- sic --> insert the steering shaft joint down to the lower end of the steering gear pinion spline section.
+   - Positively insert the steering shaft joint down to the lower end of the steering gear pinion spline section.
 
    :::
 
@@ -423,7 +423,7 @@ Check the steering gear assembly for the following items.
     Tightening Torque: 29.4 - 44.1 N.m\
     (3.0 - 4.5 kgf-m, 21.7 - 32.5 ft-lb)
 
-13. Place the steering wheel in the straightahead condition.
+13. Place the steering wheel in the straight-ahead condition.
 
 <a id="sr-16"></a>
 
@@ -431,13 +431,13 @@ Check the steering gear assembly for the following items.
 
 :::note[NOTE]
 
-- If it becomes to secure the steering gear with a vice in the operation, clamp the steering gear at the mounting section of the steering rack housing with copper or aluminium plates interposed.
+- If it becomes necessary to secure the steering gear with a vice in the operation, clamp the steering gear at the mounting section of the steering rack housing with copper or aluminium plates interposed.
 
 :::
 
 ### Disassembly
 
-1. Remove the steering rack hosing<!-- sic --> grommets from the steering rack housing.
+1. Remove the steering rack housing grommets from the steering rack housing.
 
    ![SR00042-99999](../../figures/l200/sr/sr00042-99999.png)
 
@@ -445,7 +445,7 @@ Check the steering gear assembly for the following items.
 
    ![SR00043-99999](../../figures/l200/sr/sr00043-99999.png)
 
-   1. Before the steering tie rod end is removed, put a mark on the raack<!-- sic --> end section in order that this mark may be used as a guide to ensure easier toe-in adjustment during the reassembly.
+   1. Before the steering tie rod end is removed, put a mark on the rack end section in order that this mark may be used as a guide to ensure easier toe-in adjustment during the reassembly.
    2. Slacken the lock nut. Remove the tie rod end from the rack end.
 
 3. Remove the steering rack boot band No. 2 & No. 3. Pull out the steering rack boots from the steering rack end.
@@ -486,7 +486,7 @@ Check the steering gear assembly for the following items.
 
    ![SR00048-99999](../../figures/l200/sr/sr00048-99999.png)
 
-8. Remove the oil seal from the stering<!-- sic --> rack housing, using a screwdriver or the like.
+8. Remove the oil seal from the steering rack housing, using a screwdriver or the like.
 
    :::note[NOTE]
 
@@ -522,7 +522,7 @@ Check the steering gear assembly for the following items.
 
     :::note[NOTE]
 
-    - Be sure to pull out the rack from the pinion installing side so that no damage is made to the rack bush by the rack tooth.
+    - Be sure to pull out the rack from the pinion installing side so that no damage is made to the rack bush by the rack teeth.
     - Pull out the rack straight without turning it.
 
     :::
@@ -533,13 +533,13 @@ Check the steering gear assembly for the following items.
 
 ## Inspection
 
-Check the following sections and replace ant<!-- sic --> defective part.
+Check the following sections and replace any defective part.
 
 ![SR00055-99999](../../figures/l200/sr/sr00055-99999.png)
 
 ### Assembly
 
-1. Apply thedesignated<!-- sic --> grease to the points given below.
+1. Apply the designated grease to the points given below.
 
    Designated Grease: Molybdenum disulphide lithium base grease (NLGI No. 2)\
    Grease: 999-2404-8483-00
@@ -550,9 +550,9 @@ Check the following sections and replace ant<!-- sic --> defective part.
 
    :::note[NOTE]
 
-   - Be sure to insert the rack from the pinion installing side so that no damage is made to the rack bush by the rack tooth.
+   - Be sure to insert the rack from the pinion installing side so that no damage is made to the rack bush by the rack teeth.
    - Insert the rack straight without turning it.
-   - Becareful<!-- sic --> not to avoid getting grease on both ends of the rack.
+   - Be careful not to avoid<!-- sic --> getting grease on both ends of the rack.
 
    :::
 
@@ -585,7 +585,7 @@ Check the following sections and replace ant<!-- sic --> defective part.
 
    :::note[NOTE]
 
-   - Be very careful not to damage the oil seal lip with the pinion serration section while the oil seal being inserted into the steering pinion.
+   - Be very careful not to damage the oil seal lip with the pinion serration section while the oil seal is being inserted into the steering pinion.
 
    :::
 
@@ -621,7 +621,7 @@ Check the following sections and replace ant<!-- sic --> defective part.
    3. Loosen the rack guide spring cap once. Tighten the cap again to the following torque.
 
       Tightening Torque: 10.8 - 13.7 N.m\
-      (1.1 - 1.4 kgf-m, 8.0 - 1.0 ft-lb)
+      (1.1 - 1.4 kgf-m, 8.0 - 1.0 ft-lb<!-- sic -->)
 
       :::note[NOTE]
 
@@ -634,7 +634,7 @@ Check the following sections and replace ant<!-- sic --> defective part.
 
       SST: 09616-87701-000
 
-      Specified Value: 63.7 - 12.7 N.cm\
+      Specified Value: 63.7 - 12.7 N.cm<!-- sic -->\
       (6.5 - 13 kgf-cm, 0.47 - 0.94 ft-lb)
 
       :::note[NOTE]
@@ -734,7 +734,7 @@ Check the following sections and replace ant<!-- sic --> defective part.
 | --- | --- | --- |
 | Steering wheel play | Within 10 mm (0.39 inch) | |
 | Steering column play in bearing stopper axial direction | Less than 0.1 mm (0.0039 inch) | |
-| Steering rack starting force | 127 - 206 N.cm (13 - 21 kgf) | with rack boots |
+| Steering rack starting force | 127 - 206 N.cm<!-- sic --> (13 - 21 kgf) | with rack boots |
 | Steering pinion preload | 63.7 - 127 N.cm (6.5 - 13 kgf-cm) | |
 
 ## Tightening Torques
@@ -755,7 +755,7 @@ Check the following sections and replace ant<!-- sic --> defective part.
 <tr><td>Steering wheel x Steering main shaft</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
 <tr><td>Steering gear assembly x Frame</td><td>39.2 - 53.9</td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
 <tr><td>Tie rod end x Steering knuckle</td><td>39.2 - 53.9</td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
-<tr><td>Tie rod end lock nut x (temporary tightening)</td><td>9.8 - 19.6</td><td>1.0 - 2.0</td><td>7.2 - 14.5</td></tr>
+<tr><td>Tie rod end lock nut x<!-- sic --> (temporary tightening)</td><td>9.8 - 19.6</td><td>1.0 - 2.0</td><td>7.2 - 14.5</td></tr>
 <tr><td>Tie rod end lock nut</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
 <tr><td>Rack guide spring cap lock nut</td><td>34.3 - 44.1</td><td>3.5 - 4.5</td><td>25.3 - 32.5</td></tr>
 <tr><td>Rack end nut x Steering rack</td><td>49.0 - 63.7</td><td>5.0 - 6.5</td><td>36.2 - 47.0</td></tr>

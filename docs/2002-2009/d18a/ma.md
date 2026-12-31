@@ -8,7 +8,7 @@ description: "Maintenance Schedule, Maintenance Operations"
 
 ## Maintenance Schedule
 
-The maintenance should be carried out, depending upon the distance or the period which has been covered, whicever<!-- sic --> comes first, unless otherwise specified.
+The maintenance should be carried out, depending upon the distance or the period which has been covered, whichever comes first, unless otherwise specified.
 
 After 100,000 km, follow the schedule given below.
 
@@ -68,7 +68,7 @@ O... Check or inspect &emsp; ●... Change or replace
 <tbody>
 <tr>
 <td rowspan="20">Engine</td>
-<td>Engine noise<br />Engine starting idling and acceleration<br />Exhaust gas</td>
+<td>Engine noise<br />Engine starting, idling and acceleration<br />Exhaust gas</td>
 <td colspan="3">Condition</td>
 <td>O</td>
 <td></td>
@@ -567,7 +567,7 @@ O... Check or inspect &emsp; ●... Change or replace
 </tr>
 <tr>
 <td>Suspension arm, control arm and dust cover</td>
-<td colspan="3">Tightness<br />Damage of arm<br />Rattle of conncting<!-- sic --> section</td>
+<td colspan="3">Tightness<br />Damage of arm<br />Rattle of connecting section</td>
 <td></td>
 <td></td>
 <td></td>
@@ -1369,7 +1369,7 @@ O... Check or inspect &emsp; ●... Change or replace
 
 #### Steering Wheel Free Play
 
-Set the vehicle ia<!-- sic --> a straight-ahead condition. Inspect the steering wheel play by turning it lightly with your fingers.
+Set the vehicle in a straight-ahead condition. Inspect the steering wheel play by turning it lightly with your fingers.
 
 Specified Value: Less than 10 mm (0.39 inch).
 
@@ -1385,7 +1385,7 @@ When the brake pedal is depressed, ensure that the stop lamp goes on. Also, chec
 
 #### Backup Lamp
 
-When the shift lever is shifted into the reverse positions with the engine switch set to the ON position, ensure that the backup lamp goes on.
+When the shift lever is shifted into the reverse position with the engine switch set to the ON position, ensure that the backup lamp goes on.
 
 ![MA00102-99999](../../figures/l200-l201-supplement/ma/ma00102-99999.png)
 
@@ -1407,7 +1407,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 #### Horn
 
-1. Ensure that the horn functions properly when any position of the horn button are pushed.
+1. Ensure that the horn functions properly when any position of the horn button is pushed.
 
    ![MA00105-99999](../../figures/l200-l201-supplement/ma/ma00105-99999.png)
 
@@ -1415,7 +1415,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 #### Wiper Switch and Windshield Washer Switch
 
-1. When the wiper switch is operated with the engine switch turned to the ON position, ensure that the wiper operates properly at each position of INT, LO and HI positions.
+1. When the wiper switch is operated with the engine switch turned to the ON position, ensure that the wiper operates properly at each position of INT, LO and HI.
 
    ![MA00106-99999](../../figures/l200-l201-supplement/ma/ma00106-99999.png)
 
@@ -1425,7 +1425,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 #### Defroster
 
-1. When the blower fan switch is ON and the air outlet control lever is moved to the position with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
+1. When the blower fan switch is ON and the air outlet control lever is moved to the position <!-- sic --> with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
 
    ![MA00107-99999](../../figures/l200-l201-supplement/ma/ma00107-99999.png)
 
@@ -1453,6 +1453,6 @@ Check that the pointer is at the starting point when the engine is cold and it m
 
 #### Fuel Gauge
 
-When the engine switch is ON position, check that the pointer indicates fuel amount. Also, ensure that the pointer returns to the starting point when the engine switch is turned to the OFF position.
+When the engine switch is in the ON position, check that the pointer indicates fuel amount. Also, ensure that the pointer returns to the starting point when the engine switch is turned to the OFF position.
 
 ![MA00111-99999](../../figures/l200-l201-supplement/ma/ma00111-99999.png)

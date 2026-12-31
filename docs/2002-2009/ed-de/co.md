@@ -85,7 +85,7 @@ description: "Electric Cooling Fan, Specifications, Tightening Torque, SST"
 
 ![DCO00041-00038](../../figures/ed-de-a/co/dco00041-00038.png)
 
-1. Ensure that continuity exists between the terminals when the water temperature is above 95°C.If no continuity exists, replace the radiator thermo control switch.
+1. Ensure that continuity exists between the terminals when the water temperature is above 95°C. If no continuity exists, replace the radiator thermo control switch.
 2. Gradually drop the water temperature. Ensure that continuity no longer exists between the terminals when the water temperature drops below 83°C. If continuity still exists, replace the radiator thermo control switch.
 
 <a id="co-14"></a>
@@ -115,11 +115,11 @@ description: "Electric Cooling Fan, Specifications, Tightening Torque, SST"
 | Water pump cover × Water pump body | 4.9 - 8.9 | 0.5 - 0.7 |
 | Water pump body × Cylinder block<br />(except alternator adjusting bar attaching bolt) | 19.0 ± 3.8 | 1.95 ± 0.39 |
 | Water pump drain bolt × Water pump | 9.8 - 19.6 | 1.0 - 2.0 |
-| Adsuting<!-- sic --> bar × Cylinder block | 29.0 ± 5.8 | 3.0 ± 0.6 |
+| Adjusting bar × Cylinder block | 29.0 ± 5.8 | 3.0 ± 0.6 |
 | Water inlet × Cylinder head | 19.0 ± 3.8 | 1.95 ± 0.39 |
 | Fan motor × Fan shroud | 2.55 ± 0.78 | 0.26 ± 0.08 |
 | Fan motor × Fan | 6.17 ± 1.27 | 0.63 ± 0.13 |
-| Fan shuroud<!-- sic --> × Radiator | 8.0 ± 1.6 | 0.8 ± 0.16 |
+| Fan shroud × Radiator | 8.0 ± 1.6 | 0.8 ± 0.16 |
 | Coolant reserve tank × Fan motor | 8.0 ± 1.6 | 0.8 ± 0.16 |
 | Oil cooler tube × Radiator (A/T) | 17.7 ± 3.5 | 1.8 ± 0.4 |
 

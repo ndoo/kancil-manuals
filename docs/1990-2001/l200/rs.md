@@ -80,7 +80,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 
       ![RS00010-99999](../../figures/l200/rs/rs00010-99999.png)
 
-   5. Remove the trailing subassembly from the vehicle.
+   5. Remove the trailing arm subassembly from the vehicle.
    6. Remove the rear spring bumper by removing the nut.
 
 8. Remove the bushes for trailing arm and rear suspension arm, using the following SST.
@@ -119,7 +119,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 
       | | |
       | --- | :---: |
-      | Ⓐ Maximum length width<!-- sic --> tension load of 1960 N.m (200 kgf) | 458 (17.87) |
+      | Ⓐ Maximum length with tension load of 1960 N.m (200 kgf) | 458 (17.87) |
       | Ⓑ Minimum length | 279 (11.06) |
       | Ⓒ Inner diameter | 12 (0.47) |
       | Ⓓ Outer diameter | 36.5 (1.45) |
@@ -152,7 +152,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 
 ![RS00019-99999](../../figures/l200/rs/rs00019-99999.png)
 
-1. Apply Genuine Amix MP grease or equivalent, prior to install them.
+1. Apply Genuine Amix MP grease or equivalent, prior to installing them.
 2. Install the inner bearing, using the following SST.
 
    SST: 09608-30011-000
@@ -176,7 +176,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 <a id="rs-7"></a>
 
 5. Assembly of trailing arm subassembly.
-   1. Apply the sunpar-150 (SUNOCO®) or equivalent around bush, then press the bush for trailing arm and rear suspension arm, using the following SST.
+   1. Apply the sunpar-150 (SUNOCO®) or equivalent around the bush, then press the bush for trailing arm and rear suspension arm, using the following SST.
 
       SST: 09726-87201-000<br />
       09515-87501-000
@@ -258,7 +258,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 
    <a id="rs-9"></a>
 
-   5. Install the rear wheel retainer grease with the 15 gram MP grease applied.
+   5. Install the rear wheel retainer grease<!-- sic --> with the 15 gram MP grease applied.
 
       ![RS00031-99999](../../figures/l200/rs/rs00031-99999.png)
 
@@ -270,7 +270,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 
     :::note[NOTE]
 
-    - Make sure that no flexible hose get to twist during installation.
+    - Make sure that no flexible hose gets twisted during installation.
 
     :::
 

@@ -46,7 +46,7 @@ All rights reserved. This material may not be reproduced or copied, in whole or 
 
 - If you sell your Perodua, leave this manual in the vehicle. The future owner will also need it.
 
-- The model and the engine types described in this vehicle.
+- The model and the engine types described in this vehicle<!-- sic -->.
 
   <a id="ole-00002"></a>
 
@@ -77,7 +77,7 @@ The vehicle identification numbers are given on the place as shown in the illust
 
 ![INTRO-P0010-M1](../../figures/owner/intro/intro-p0010-m1.png)
 
-The engine identificatios <!-- sic --> are given on the places as shown in the illustration.
+The engine identifications are given on the places as shown in the illustration.
 
 <a id="iv"></a>
 
@@ -88,7 +88,7 @@ We, the undersigned:
 <table>
 <tbody>
 <tr><td>Company</td><td>TRB Limited</td></tr>
-<tr><td>Address, City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbugshire, <!-- sic --> LL17 OJB</td></tr>
+<tr><td>Address, City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbighshire, LL17 OJB</td></tr>
 <tr><td>Country</td><td>United Kingdom</td></tr>
 </tbody>
 </table>
@@ -98,7 +98,7 @@ Certify and declare under our sole responsibility that the following equipment:
 <table>
 <tbody>
 <tr><td>Product description / Intended use</td><td>Immobilizer system/Anti-theft of the vehicles</td></tr>
-<tr><td>EU / EFTA member states intended for use</td><td>EU: Austria, Belgium, Denmark, Finland, France, Germany Greece, Ireland, Italy, Luxembourg, the Netherlands, Portugal, Spain, Sweden, United kingdom<br />EFTA: Switzerland, Iceland, Liechtenstein, Norway</td></tr>
+<tr><td>EU / EFTA member states intended for use</td><td>EU: Austria, Belgium, Denmark, Finland, France, Germany, Greece, Ireland, Italy, Luxembourg, the Netherlands, Portugal, Spain, Sweden, United kingdom<br />EFTA: Switzerland, Iceland, Liechtenstein, Norway</td></tr>
 <tr><td>Restrictive use</td><td>None</td></tr>
 <tr><td>Manufacturer</td><td>Tokai Rika Co., Ltd.</td></tr>
 <tr><td>Brand</td><td>Tokai Rika</td></tr>
@@ -112,13 +112,13 @@ is tested to and conforms with the essential requirements for protection of heal
 | --- | --- |
 | 74/61/EEC (last amended by 95/56/EC), sections Annex V, section 5.2.1 and Annex VI, Section 5.2.12.<br />EN 60950 under 73/23/EEC | December 1973 (November 1995)<br /><br />(1992), incl. A1 (1993), A2 (1993), A3 (1995), A4 (1997) |
 
-and is tested to and conforms with the essential radio test suites so that it effectively uses the frequency spectrum allocated to terrestrial/space radio communication and orbital resources so to as <!-- sic --> to avoid harmfull <!-- sic --> interference, as included in folowing <!-- sic --> standards:
+and is tested to and conforms with the essential radio test suites so that it effectively uses the frequency spectrum allocated to terrestrial/space radio communication and orbital resources so as to avoid harmful interference, as included in following standards:
 
 | Standard | Issue date |
 | --- | --- |
 | 1-ETS 300 330 | December 1994 |
 
-and therefore complies with the essential requirements and provisions of the Directive 1999/5/EC for the European Parliament and of the council of 9 march 1999 on Radio equipment and Telecommunications Terminal Equipment and the mutual recognition of their comformity <!-- sic --> and with the provisions of Annex IV (Conformity Assessment procedure referred to in article 10).
+and therefore complies with the essential requirements and provisions of the Directive 1999/5/EC of the European Parliament and of the council of 9 march 1999 on Radio equipment and Telecommunications Terminal Equipment and the mutual recognition of their conformity and with the provisions of Annex IV (Conformity Assessment procedure referred to in article 10).
 
 The following Notified Bodies have been consulted in the Conformity Assessment procedure:
 
@@ -131,7 +131,7 @@ The technical documentation as required by the Conformity Assessment procedure i
 <table>
 <tbody>
 <tr><td>Company</td><td>TRB Limited</td></tr>
-<tr><td>Adress, <!-- sic --> City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbugshire, <!-- sic --> LL17 OJB</td></tr>
+<tr><td>Address, City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbighshire, LL17 OJB</td></tr>
 <tr><td>Country</td><td>United Kingdom</td></tr>
 </tbody>
 </table>
@@ -144,12 +144,12 @@ The technical documentation as required by the Conformity Assessment procedure i
 ![INTRO-P0009-M1](../../figures/owner/intro/intro-p0009-m1.png)
 
 </td>
-<td><strong>Important Notice:</strong><br />This equipment is a 0. 1342 MHz low power RF device intended for normal use in all EU member states, however operating on a non harmonized frequency band.</td>
+<td><strong>Important Notice:</strong><br />This equipment is a 0. 1342<!-- sic --> MHz low power RF device intended for normal use in all EU member states, however operating on a non harmonized frequency band.</td>
 </tr>
 </tbody>
 </table>
 
-This is immobilizer system, model RI-11GDH is in compliance with the essential requirements and other provisions of the Directive 1999/5/EC.
+This immobilizer system, model RI-11GDH, is in compliance with the essential requirements and other provisions of the Directive 1999/5/EC.
 
 <a id="vi"></a>
 
@@ -196,4 +196,4 @@ This is immobilizer system, model RI-11GDH is in compliance with the essential r
 ⑬ Power windows (page [2-3](./s02.md#2-3))
 
 ⑭ Radio control panel<br />
-(refer radio cassette booklet)
+(refer to radio cassette booklet)

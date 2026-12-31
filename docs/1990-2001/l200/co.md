@@ -61,7 +61,7 @@ description: "Service Specifications, Cooling System Outline, Radiator and Radia
 - Radiator cap tester*
 - Torque wrench, etc.
 
-#### Recommenced<!-- Sic --> Radiator Cap Tester
+#### Recommended Radiator Cap Tester
 
 <a id="co00116-00000"></a>
 
@@ -77,7 +77,7 @@ description: "Service Specifications, Cooling System Outline, Radiator and Radia
 
 The cooling system is a water-cooled, forced circulation type. In this system, the radiator is cooled mainly by the air flow developed by the forward motion of the vehicle, and is cooled forcibly by a fan motor (electric motor) for only a limited period of time.
 
-The cooling system is includes<!-- sic --> the following components: the radiator, water pump, thermostat, various water jackets of the cylinder, cylinder head and intake manifold, water hoses connecting these components to each other, radiator thermo-control switch and fan motor.
+The cooling system includes the following components: the radiator, water pump, thermostat, various water jackets of the cylinder, cylinder head and intake manifold, water hoses connecting these components to each other, radiator thermo-control switch and fan motor.
 
 #### [Cooling System Layout]
 
@@ -99,7 +99,7 @@ The cooling system is includes<!-- sic --> the following components: the radiato
 
 ### Water Pump
 
-For reduce<!-- sic --> weight, the body of the water pump employs an aluminium alloy.
+For reduced weight, the body of the water pump employs an aluminium alloy.
 
 In order to increase the clearance between the timing belt and water pump, the seal seating position for the timing belt cover of the water pump body has been changed.
 
@@ -119,7 +119,7 @@ The outer diameter of the water pump pulley and the dimension of the belt instal
 
 ### Water Inlet Pipe
 
-For improved corrosion-ressistant<!-- sic --> properties, the surface treatment of the water inlet pipe has been changed.
+For improved corrosion-resistant properties, the surface treatment of the water inlet pipe has been changed.
 
 ![CO00007-99999](../../figures/l200/co/co00007-99999.png)
 
@@ -157,7 +157,7 @@ For improved fluid characteristics of the cooling water, the location of the scr
 
 The radiator employs a corrugated fin type radiator.
 
-On vehicles mounted with Type EF-CL engine, the hirtherto-employed<!-- sic --> single-row type radiator (having a core height of 350 mm), which is used for manual transmission vehickes<!-- sic --> is installed.
+On vehicles mounted with Type EF-CL engine, the hitherto-employed single-row type radiator (having a core height of 350 mm), which is used for manual transmission vehicles is installed.
 
 ![CO000011-99999](../../figures/l200/co/co000011-99999.png)
 
@@ -165,7 +165,7 @@ On vehicles mounted with Type EF-CL engine, the hirtherto-employed<!-- sic --> s
 
 ### Radiator Cap
 
-For easier water filling, the radiator cap of the NIPPONDENSO made radiator to be used.
+For easier water filling, the radiator cap of the NIPPONDENSO made radiator is to be used.
 
 ![CO000012-99999](../../figures/l200/co/co000012-99999.png)
 
@@ -197,7 +197,7 @@ The forced cooling system consists of a radiator thermo-control switch, a fan mo
 
 When the temperature of the cooling system drops below a certain level, the fan motor relay is turned OFF.
 
-Then, the fan motor will cease its operation. In this way, an optimum temperature for the engine coolant can be kept at all time<!-- sic -->.
+Then, the fan motor will cease its operation. In this way, an optimum temperature for the engine coolant can be kept at all times.
 
 ![CO00015-99999](../../figures/l200/co/co00015-99999.png)
 
@@ -239,7 +239,7 @@ In line with the change in body shape, the bending shape of the radiator hoses h
 
 ## Precautions
 
-- As regards to be used as cooling water, use soft water which does not contain salts of minerals, calcium, magnesium and so forth.
+- As regards water to be used as cooling water, use soft water which does not contain salts of minerals, calcium, magnesium and so forth.
 - If the coolant gets to the vehicle body, immediately flush away the coolant using water.
 - Never open the radiator cap when the cooling water is still hot.
 - The inside of the radiator is under a pressurized condition when the cooling water is hot. Therefore, if the radiator cap should be removed, the cooling water will blow off, possibly causing injuries such as scald.
@@ -299,7 +299,7 @@ In line with the change in body shape, the bending shape of the radiator hoses h
    4. Close the drain plug.
    5. Fill the system with water
    6. Start the engine, and stop it.
-   7. Repeat the step (2) through (6) two or three times.
+   7. Repeat the steps (2) through (6) two or three times.
 
       <a id="co-13"></a>
 
@@ -338,7 +338,7 @@ In line with the change in body shape, the bending shape of the radiator hoses h
 
        :::note[NOTE]
 
-       - Here, the coolant refers to the mixture of water and antifreeze that has been mixed in accordance with the insructions<!-- sic --> of the antifreeze manufacturer.
+       - Here, the coolant refers to the mixture of water and antifreeze that has been mixed in accordance with the instructions of the antifreeze manufacturer.
 
        :::
 
@@ -389,7 +389,7 @@ In line with the change in body shape, the bending shape of the radiator hoses h
 
 1. Check the water pump pulley for damage or deformation.
 
-   Replace the water pump if it exhibits damage or
+   Replace the water pump if it exhibits damage or deformation.
 
    ![CO00036-99999](../../figures/l200/co/co00036-99999.png)
 
@@ -404,7 +404,7 @@ In line with the change in body shape, the bending shape of the radiator hoses h
 
    ![CO00038-99999](../../figures/l200/co/co00038-99999.png)
 
-4. Check the water pump cover section of the cylinder block for damage or wear,
+4. Check the water pump cover section of the cylinder block for damage or wear.
 
    Replace the cylinder block if the water pump cover section exhibits damage or wear.
    (Refer to the EM section)
@@ -571,7 +571,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
 - When using a high-pressure type cleaner, be very careful not to deform the radiator core fins.
 - Keep a distance of more than 40 - 50 cm between the radiator core and the cleaner nozzle when the cleaner nozzle pressure is 2.9 - 4.9 MPa (30 - 50 kgf/cm²).
-- Also, the injection angle of pressurized water should be right angles to the radiator.
+- Also, the injection angle of pressurized water should be at right angles to the radiator.
 - Failure to observe this caution will cause the radiator fins to be deformed.
 
 :::
@@ -635,7 +635,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
    :::caution[CAUTION]
 
-   - Never open the the<!-- sic --> radiator cap or drain cap when the coolant is still hot. Failure to observe this caution will cause you to get scalded.
+   - Never open the radiator cap or drain cap when the coolant is still hot. Failure to observe this caution will cause you to get scalded.
 
    :::
 
@@ -645,7 +645,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
    ![CO00072-99999](../../figures/l200/co/co00072-99999.png)
 
-   1. Disconnect the positive cable terminal from the positve<!-- sic --> (+) terminal of the battery.
+   1. Disconnect the positive cable terminal from the positive (+) terminal of the battery.
    2. Detach the hold-down clamp.
    3. Remove the battery.
 
@@ -706,7 +706,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
    ![CO00083-99999](../../figures/l200/co/co00083-99999.png)
 
-8. Disconnect the reserve tank hose to the radiator.
+8. Disconnect<!-- sic --> the reserve tank hose to the radiator.
 9. Connect the radiator hoses and attach new hose bands.
 10. Installation of battery
 
@@ -855,7 +855,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
 3. Ensure that no continuity exists when the coolant is below 83°c.
    If continuity exists, replace the radiator thermo-control switch.
-4. Start the engine. Ensure that continuity exists when the the <!-- sic --> coolant temperature rises above 94°C.
+4. Start the engine. Ensure that continuity exists when the coolant temperature rises above 94°C.
    If no continuity exists, replace the radiator thermo-control switch.
 
 ### Unit Inspection of Radiator Thermo-Control Switch
@@ -869,7 +869,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
    ![CO00105-99999](../../figures/l200/co/co00105-99999.png)
 
-   1. Connect an ohmmeter to the radaitor <!-- sic --> thermo-control switch.
+   1. Connect an ohmmeter to the radiator thermo-control switch.
    2. Submerge the heat sensing section of the radiator thermo-control switch into water whose temperature is below 83°C. Ensure that no continuity exists.
       If continuity exists, replace the radiator thermo-control switch.
 
@@ -885,7 +885,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
    ![CO00107-99999](../../figures/l200/co/co00107-99999.png)
 
    1. Clean the threaded portion of the radiator thermo-control switch. Wind seal tape around the threaded portion.
-   2. Install the the <!-- sic --> radiator thermo-control switch to the water inlet.
+   2. Install the radiator thermo-control switch to the water inlet.
       Tightening Torque: 29.4 ± 4.9 N.m (3.0 ± 0.5 kgf-m)
    3. Fill coolant.
    4. Connect the ground cable to the negative (-) terminal of the battery.
@@ -1041,7 +1041,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 - Radiator cap tester\*
 - Torque wrench, etc.
 
-### Recommenced <!-- Sic --> Radiator Cap Tester
+### Recommended Radiator Cap Tester
 
 
 | Shape | Part number and part name | Purpose |

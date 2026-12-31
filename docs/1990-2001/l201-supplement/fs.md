@@ -23,7 +23,7 @@ description: "Checks and Adjustments of Front Wheel Alignment"
     <tr><th colspan="3">Vehicle model<br />Item</th><th>M/T</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="7">Front<br />wheel<br />aligment<!-- sic --></td><td colspan="2">Camber angle</td><td>0°30' <sup>+60'</sup><sub>-30'</sub></td></tr>
+    <tr><td rowspan="7">Front<br />wheel<br />alignment</td><td colspan="2">Camber angle</td><td>0°30' <sup>+60'</sup><sub>-30'</sub></td></tr>
     <tr><td colspan="2">Caster angle</td><td>2°50' ± 60'</td></tr>
     <tr><td colspan="2">Kingpin angle</td><td>12°45' ± 60'</td></tr>
     <tr><td colspan="2">Toe-in mm (inch)</td><td>-1 - +3 (-0.04 - +0.12)</td></tr>
@@ -48,7 +48,7 @@ description: "Checks and Adjustments of Front Wheel Alignment"
    :::note[NOTE]
 
    - Perform the check on a level floor.
-   - Then a portable type turning radius gauge is employed, a plate having the same thickness as that of the gauge should be placed under the rear wheel so that vehicle levelness may be maintained.
+   - When a portable type turning radius gauge is employed, a plate having the same thickness as that of the gauge should be placed under the rear wheel so that vehicle levelness may be maintained.
    - Make sure that the wheels are in their straight-ahead conditions.
    - Keep the vehicle in an unloaded state. In order to prevent the vehicle from moving during the check, be sure to apply the foot brake, using a brake pedal pusher or the like.
    - Remove the stop lamp fuse so as to prevent the stop lamp from staying on.
@@ -76,7 +76,7 @@ description: "Checks and Adjustments of Front Wheel Alignment"
     <tr><th colspan="3">Vehicle model<br />Item</th><th>M/T</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="7">Front<br />wheel<br />aligment<!-- sic --></td><td colspan="2">Camber angle</td><td>0°30' <sup>+60'</sup><sub>-30'</sub></td></tr>
+    <tr><td rowspan="7">Front<br />wheel<br />alignment</td><td colspan="2">Camber angle</td><td>0°30' <sup>+60'</sup><sub>-30'</sub></td></tr>
     <tr><td colspan="2">Caster angle</td><td>2°50' ± 60'</td></tr>
     <tr><td colspan="2">Kingpin angle</td><td>12°45' ± 60'</td></tr>
     <tr><td colspan="2">Toe-in mm (inch)</td><td>-1 - +3 (-0.04 - +0.12)</td></tr>
@@ -101,7 +101,7 @@ description: "Checks and Adjustments of Front Wheel Alignment"
    :::note[NOTE]
 
    - Perform the check on a level floor.
-   - Then a portable type turning radius gauge is employed, a plate having the same thickness as that of the gauge should be placed under the rear wheel so that vehicle levelness may be maintained.
+   - When a portable type turning radius gauge is employed, a plate having the same thickness as that of the gauge should be placed under the rear wheel so that vehicle levelness may be maintained.
    - Make sure that the wheels are in their straight-ahead conditions.
    - Keep the vehicle in an unloaded state. In order to prevent the vehicle from moving during the check, be sure to apply the foot brake, using a brake pedal pusher or the like.
    - Remove the stop lamp fuse so as to prevent the stop lamp from staying on.

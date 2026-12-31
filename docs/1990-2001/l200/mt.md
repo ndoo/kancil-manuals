@@ -51,7 +51,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
    Designated Oil: CASTROL M TEC GEAR OIL
 
 8. After completion of assembling, make sure that all the following movements are smooth; the rotation of the input shaft, the shift & select operation in each gear, the movement of the clutch release lever, the movement of the clutch release hub.
-9. After completion the assembling, make sure that no oil leakage or oozing is present at each of the mating surfaces and plug sections.
+9. After completion of the assembling, make sure that no oil leakage or oozing is present at each of the mating surfaces and plug sections.
 10. After mounting the transmission on the vehicle, fill the transmission with the specified amount of designated oil.
 
     Designated Oil: CASTROL M TEC GEAR OIL<br />
@@ -73,7 +73,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 | Problem | Possible causes | Remedies | Page |
 | --- | --- | --- | --- |
 | Noise | • Transmission or differential faulty<br />• Wrong oil grade<br />• Oil level too low | • Overhaul transmission unit<br />• Change oil<br />• Add oil | [MT-5](#mt-5)<br />MA section<br />MA section |
-| Oil leakage | • Oil level too high<br />• Oil seal, O-ring or gasket worn out or damage | • Drain oil<br />• Replace incorrect parts | MA section<br />[MT-5](#mt-5) |
+| Oil leakage | • Oil level too high<br />• Oil seal, O-ring or gasket worn out or damaged | • Drain oil<br />• Replace incorrect parts | MA section<br />[MT-5](#mt-5) |
 | Hard shifting | • Shift lever assembly malfunctioning<br />• Control cable malfunctioning<br />• Shift mechanism in transmission malfunctioning | • Overhaul shift lever<br />• Replace control cable<br />• Overhaul transmission unit | [MT-40](#mt-40)<br />[MT-40](#mt-40)<br />[MT-5](#mt-5) |
 | Slipping out of gear | • Transmission malfunctioning | • Overhaul transmission unit | [MT-5](#mt-5) |
 
@@ -130,7 +130,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
    :::note[NOTE]
 
    - Remove the oil seal and O-ring from the speedometer shaft sleeve subassembly, as required.
-   - Never reused<!-- sic --> the removed oil seal and O-ring.
+   - Never reuse the removed oil seal and O-ring.
 
    :::
 
@@ -175,7 +175,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
    ![MT00016-99999](../../figures/l200/mt/mt00016-99999.png)
 
    1. Pull out the slotted spring pin from the 5th shift fork.
-   2. Move the 5th shift fork in the arrow-headed direction in the right figure so that the synchronizer hub sleeve may mash<!-- sic --> with the synchonizer<!-- sic -->.
+   2. Move the 5th shift fork in the arrow-headed direction in the right figure so that the synchronizer hub sleeve may mesh with the synchronizer.
    3. Tilt the shift outer lever in the arrow-headed direction in the right figure so as to interlock two gears at the same time.
    4. Release the staked state of the lock nuts of the input shaft and output shaft, respectively. Remove the lock nut at the input shaft. Loosen the lock nut at the output shaft.
 
@@ -197,7 +197,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
    :::note[NOTE]
 
-   - If the needle roller bearing and 5th gear exhibits no abnormality (section A in the right figure), it is not necessary to remove the bearing.
+   - If the needle roller bearing and 5th gear exhibit no abnormality (section A in the right figure), it is not necessary to remove the bearing.
 
    :::
 
@@ -257,7 +257,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
     :::note[NOTE]
 
     1. When pulling the shift fork shafts, be sure to apply a cloth against the hole A in the right figure so that the balls and springs may not jump out from the hole.
-    2. Never reused<!-- sic --> the removed slotted spring pins.
+    2. Never reuse the removed slotted spring pins.
 
     :::
 
@@ -272,7 +272,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
     :::note[NOTE]
 
-    - Never reused<!-- sic --> the remove<!-- sic --> gasket.
+    - Never reuse the removed gasket.
 
     :::
 
@@ -364,7 +364,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
    :::note[NOTE]
 
-   - Positively insert the both ends of the torsion spring into the shift lever holder subassembly and the spring stopper, respectively, as shown in the right figure.
+   - Positively insert both ends of the torsion spring into the shift lever holder subassembly and the spring stopper, respectively, as shown in the right figure.
 
    :::
 
@@ -484,7 +484,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
     :::note[NOTE]
 
     1. Be sure that the roller (small) is inserted.
-    2. Assembled<!-- sic --> the 3rd & 4th shift fork in such a way that it is fitted with the shift inner lever.
+    2. Assemble the 3rd & 4th shift fork in such a way that it is fitted with the shift inner lever.
     3. Insert the shift fork shaft, while pushing down the ball with a suitable rod at the section A in the right figure.
     4. With the cut-out section of the shift fork shaft facing toward such a direction that the cut-out section is engaged with the ball, insert the shaft up to the neutral position.
 
@@ -497,7 +497,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
     :::note[NOTE]
 
     1. Insert the shift fork shaft, while pushing down the ball with a suitable rod at the section A in the right figure.
-    2. With the cutOout<!-- sic --> section of the shift fork shaft facing toward such a direction that the cut-out section is engaged with the ball, insert the shaft up to the neutral position.
+    2. With the cut-out section of the shift fork shaft facing toward such a direction that the cut-out section is engaged with the ball, insert the shaft up to the neutral position.
 
     :::
 
@@ -511,8 +511,8 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
     :::note[NOTE]
 
-    - Fit the reverse idler gear with the reverse shift arm subassemly<!-- sic --> during the assembling.
-    - Operate the shift & select outer lever. Be sure that the each<!-- sic --> shift fork operates normally.
+    - Fit the reverse idler gear with the reverse shift arm subassembly during the assembling.
+    - Operate the shift & select outer lever. Be sure that each shift fork operates normally.
 
     :::
 
@@ -526,7 +526,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
     :::note[NOTE]
 
-    - When assembling the differential gear assembly onto the transmission case, select a suitable thrust washer from the table below so that the thrust washer-to-bearing clearance in the thrust direction may not exceeds<!-- sic --> 0.1 mm (0.004 inch)
+    - When assembling the differential gear assembly onto the transmission case, select a suitable thrust washer from the table below so that the thrust washer-to-bearing clearance in the thrust direction may not exceed 0.1 mm (0.004 inch)
 
     <a id="mt00052-00000"></a>
 
@@ -579,7 +579,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
     1. Apply the liquid sealer to the inside of each hole, excluding those bolt holes.
     2. Be sure to perform the assembling within five minutes after the application of the liquid sealer.
     3. Make sure to dry the thinner completely.
-    4. The liquid gasket starts to cure when it reacts with the moisture in the atmosphere. Hence, upon completion of the work, be sure to expel any<!-- sic --> trapped in the tube and tighten the tube cap securely.
+    4. The liquid gasket starts to cure when it reacts with the moisture in the atmosphere. Hence, upon completion of the work, be sure to expel any air trapped in the tube and tighten the tube cap securely.
     5. As regards the storage place for this liquid gasket, avoid such places where high temperature or high humidity prevails or those exposed to direct sunrays. Make sure to store it in a dry, cold and dark place.\
        (The allowable limit for use is approximately six months.)
 
@@ -763,7 +763,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
     ![MT00072-99999](../../figures/l200/mt/mt00072-99999.png)
 
-28. With the new gasket interposed, tighten the oil filler plug (A) and oil drain plug (B) to the tranmission<!-- sic --> case.
+28. With the new gasket interposed, tighten the oil filler plug (A) and oil drain plug (B) to the transmission case.
 
     Tightening Torque:<br />
     29.4 - 49.0 N.m (3.0 - 5.0 kgf-m, 21.7 - 36.2 ft-lb)
@@ -807,7 +807,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
    :::note[NOTE]
 
-   1. Do not remove those bearings which exhibit no abnormaity<!-- sic -->.
+   1. Do not remove those bearings which exhibit no abnormality.
    2. Never reuse any bearing once it has been removed.
    3. As for the bearing at the case cover side of the 4-speed transmission, press the center of the shaft with a suitable rod (A) (about 17 mm diameter) interposed.
 
@@ -900,7 +900,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
    <a id="mt-26"></a>
 
-7. Remove the following parts from the output shaft;1st gear synchronizer ring, reverse gear, synchromesh shifting key springs, synchromesh shifting keys, 1st & 2nd synchronizer hub and 2nd gear synchronizer ring.
+7. Remove the following parts from the output shaft; 1st gear synchronizer ring, reverse gear, synchromesh shifting key springs, synchromesh shifting keys, 1st & 2nd synchronizer hub and 2nd gear synchronizer ring.
 
    ![MT00086-99999](../../figures/l200/mt/mt00086-99999.png)
 
@@ -994,7 +994,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 
    1. Drive the friction damper in the correct direction.
       (See the right figure)
-   2. Apply multi-purpose grease (NLGI No. 2) MP grease to the whole peripheral inner section of the friction damper lid.
+   2. Apply multi-purpose grease (NLGI No. 2) MP grease to the whole peripheral inner section of the friction damper lip.
       (See the right figure)
    3. Drive the friction damper to a position 1 - 1.5 mm (0.04 - 0.06 inch) from the end surface of the 2nd gear bush.
 
@@ -1028,9 +1028,9 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
     :::
 
 11. Install the following parts to the output shaft; 1st gear bearing inner race, 1st needle roller bearing and 1st gear.
-    (See the page 5 in DISASSEMBLY procedure)
+    (See the page<!-- sic --> 5 in DISASSEMBLY procedure)
 12. Install the 1st gear thrust washer to the output shaft.
-    (See the page 4 in DISASSEMBLY procedure)
+    (See the page<!-- sic --> 4 in DISASSEMBLY procedure)
 
 <a id="mt-29"></a>
 
@@ -1121,13 +1121,13 @@ Tightening Torque:<br />
 
 #### Disassembly
 
-Drive off the slotted spring pin (A) and pull out the pinion shaft (B). Disassembled the parts in the case.
+Drive off the slotted spring pin (A) and pull out the pinion shaft (B). Disassemble the parts in the case.
 
 ![MT00105-99999](../../figures/l200/mt/mt00105-99999.png)
 
 :::note[NOTE]
 
-1. As for side gear at the ring gear side, firts<!-- sic --> remove the parts except for the side gear. Then, turn the side gear over and take it out from the case.
+1. As for side gear at the ring gear side, first remove the parts except for the side gear. Then, turn the side gear over and take it out from the case.
 2. Never reuse the removed slotted spring pin.
 
 :::
@@ -1235,9 +1235,9 @@ Unit: mm (inch)
   <tr><td>4th</td><td>35.0 <sup>+0.025</sup><sub>-0</sub> (1.378 <sup>+0.0010</sup><sub>-0</sub>)</td><td>—</td><td>35.04 (1.380)</td><td>—</td></tr>
   <tr><td colspan="2">Tapered section ②</td><td rowspan="3" colspan="4">Visually check to see if any excessive damage or wear is present.</td></tr>
   <tr><td colspan="2">Gear section ③</td></tr>
-  <tr><td colspan="2">Both side surface of gear ④</td></tr>
+  <tr><td colspan="2">Both side surfaces of gear ④</td></tr>
   <tr><td colspan="2">Hub-to-sleeve fitting section ⑤</td><td colspan="4">Check to see if any excessive looseness, broken-off part or sagging is present.</td></tr>
-  <tr><td colspan="2">Fitting condition of output shaft 5th gear oil slinger</td><td colspan="4">Check to see if any looseness of staking position.</td></tr>
+  <tr><td colspan="2">Fitting condition of output shaft 5th gear oil slinger</td><td colspan="4">Check to see if any looseness of staking position is present.</td></tr>
 </table>
 
 ![MT00114-99999](../../figures/l200/mt/mt00114-99999.png)
@@ -1281,7 +1281,7 @@ Unit: mm (inch)
 <table>
   <tr><th>Part</th><th>Specified value</th><th>Allowable limit</th></tr>
   <tr><td>Shift fork groove width ①</td><td>7.0 <sup>-0.2</sup><sub>-0.4</sub><br />(0.276 <sup>-0.0047</sup><sub>-0.0020</sub>)</td><td>7.3<br />(0.287)</td></tr>
-  <tr><td>Gear-fitting section ②</td><td rowspan="2" colspan="2">Visually check to see if any excessive damage wear, or broken-off part or sagging is present.</td></tr>
+  <tr><td>Gear-fitting section ②</td><td rowspan="2" colspan="2">Visually check to see if any excessive damage, wear, or broken-off part or sagging is present.</td></tr>
   <tr><td>Reverse gear tooth surface ③</td></tr>
 </table>
 
@@ -1352,7 +1352,7 @@ Unit: mm (inch)
   <tr><td>Reverse shift fork contact surface ⑤ (4 speed)</td><td>12.0 <sup>-0.02</sup><sub>-0.20</sub><br />(0.472 <sup>-0.0008</sup><sub>-0.0079</sub>)</td><td>11.5<br />(0.453)</td></tr>
 </table>
 
-### Damage or Wear of Reverse Shift Arm Hear<!-- Sic --> & Reverse Shift Arm Pin
+### Damage or Wear of Reverse Shift Arm Head & Reverse Shift Arm Pin
 
 Unit: mm (inch)
 
@@ -1374,7 +1374,7 @@ Unit: mm (inch)
 | --- | --- |
 | Cam & pin holder section ③ | Check to see if any damage or wear is present. |
 | Spring ④ | Check to see if any excessive wear or damage is present. |
-| Spring stopper ⑤ | Check to see if any excessive wear or damage. |
+| Spring stopper ⑤ | Check to see if any excessive wear or damage is present. |
 
 #### Damage or Wear of Shift Inner Lever
 
@@ -1528,7 +1528,7 @@ Visually check to see if any excessive wear or damage is present.
 
    :::note[NOTE]
 
-   - Be careful not to loose<!-- sic --> the plate washers at both sides of the cable connecting section.
+   - Be careful not to lose the plate washers at both sides of the cable connecting section.
 
    :::
 
@@ -1686,7 +1686,7 @@ Check each component for wear, damage, deformation or flattened condition.
 
    :::
 
-2. Be careful not to avoid getting grease on the outer periphery of the bush.
+2. Be careful not to avoid<!-- sic --> getting grease on the outer periphery of the bush.
 
 <a id="mt-47"></a>
 
@@ -1698,7 +1698,7 @@ Check each component for wear, damage, deformation or flattened condition.
 
    :::note[NOTE]
 
-   1. Apply multi-purpose grease (NLGI No. 2) or equivalent of MP grease to between the shift lever and the shift lever ball seat.
+   1. Apply multi-purpose grease (NLGI No. 2) or equivalent of MP grease between the shift lever and the shift lever ball seat.
    2. Install the control shift lever stopper in the correct direction.
 
    :::
@@ -1710,7 +1710,7 @@ Check each component for wear, damage, deformation or flattened condition.
    Tightening Torque:<br />
    4.9 - 7.8 N.m (0.5 - 0.8 kgf-m, 3.6 - 5.8 ft-lb)
 
-5. Assemble the control rod joint , control select lever guide, solid bushes and torsion spring to the control select lever.
+5. Assemble the control rod joint, control select lever guide, solid bushes and torsion spring to the control select lever.
 
    ![MT00160-99999](../../figures/l200/mt/mt00160-99999.png)
 
@@ -1826,7 +1826,7 @@ Unit: mm (inch)
 <tr><td rowspan="3">Reverse idler gear, shaft and spring</td><td colspan="2">Shaft outer diameter</td><td>15 <sup>-0.032</sup><sub>-0.059</sub><br />(0.591 <sup>-0.0013</sup><sub>-0.0023</sub>)</td><td>14.90<br />(0.587)</td><td></td></tr>
 <tr><td colspan="2">Groove width</td><td>8 <sup>+0.058</sup><sub>+0</sub><br />(0.315 <sup>+0.0023</sup><sub>+0</sub>)</td><td>8.2<br />(0.322)</td><td></td></tr>
 <tr><td colspan="2">Free length of spring for idler gear</td><td>50<br />(1.97)</td><td>48<br />(1.89)</td><td></td></tr>
-<tr><td colspan="3">Wear or both end surface contact position with gear</td><td>—</td><td>0.2<br />(0.0079)</td><td></td></tr>
+<tr><td colspan="3">Wear of both end surface contact position with gear</td><td>—</td><td>0.2<br />(0.0079)</td><td></td></tr>
 <tr><td rowspan="3">Shift fork &amp; reverse shift head</td><td rowspan="2">Thickness of fork tip-end</td><td>1st, 2nd &amp; 5th</td><td>7.0 <sup>+0</sup><sub>-0.4</sub><br />(0.276 <sup>+0</sup><sub>-0.0157</sub>)</td><td>6.3<br />(0.248)</td><td></td></tr>
 <tr><td>3rd &amp; 4th</td><td>6.96 <sup>+0</sup><sub>-0.4</sub><br />(0.274 <sup>+0</sup><sub>-0.0157</sub>)</td><td>6.3<br />(0.248)</td><td></td></tr>
 <tr><td colspan="2">Groove width of shift inner lever contact section</td><td>12.1 <sup>+0.1</sup><sub>+0</sub><br />(0.476 <sup>+0.0079</sup><sub>+0</sub>)</td><td>12.7<br />(0.500)</td><td></td></tr>

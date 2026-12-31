@@ -2,7 +2,7 @@
 title: "Buku Panduan Pemilik"
 lang: ms
 sidebar_position: 1
-description: "Buku Panduan Pemilik, Tanggungjawab Anda Menjalankan Penyelenggaraan, Identifikasi Kenderaan, Identifikasi Enjin, Declaration of Conformity, Pandangan Luar, Sudut Pandangan dalam, Gambaran Keseluruhan Panel Peralatan"
+description: "Buku Panduan Pemilik, Tanggungjawab Anda Menjalankan Penyelenggaraan, Identifikasi Kenderaan, Identifikasi Enjin, Declaration of Conformity, Pandangan Luar, Sudut Pandangan Dalam, Gambaran Keseluruhan Panel Peralatan"
 ---
 
 <a id="ii"></a>
@@ -124,7 +124,7 @@ This is immobilizer system, model RI-11GDH is in compliance with the essential r
 
 <a id="vii"></a>
 
-## Sudut Pandangan dalam
+## Sudut Pandangan Dalam
 
 ![INTRO-P0163-M1](../../figures/owner-bm/intro/intro-p0163-m1.png)
 

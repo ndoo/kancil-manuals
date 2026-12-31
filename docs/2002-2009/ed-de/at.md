@@ -53,7 +53,7 @@ The purpose of this test is to check the overall performance of the automatic tr
 
 (c) Wait at least one minute before the switching is made from the D range to the R range.
 
-(d) Be sure to turn OFF the air conditioner (if equipped so on).
+(d) Be sure to turn OFF the air conditioner (if equipped so on<!-- sic -->).
 
 :::
 
@@ -152,7 +152,7 @@ Stall R.P.M.: 2700 - 3300 rpm (ED-DE Engine)
 
 5. Measurement of governor pressure
 
-   (a) Warm up the transmission fluid. (70 - 90°C).
+   (a) Warm up the transmission fluid (70 - 90°C).
 
    (b) Jack up the vehicle.
 
@@ -301,7 +301,7 @@ Stall R.P.M.: 2700 - 3300 rpm (ED-DE Engine)
 
    :::note[NOTE]
 
-   - Be sure to remove the bolts evenly and uniformity.<!-- sic -->
+   - Be sure to remove the bolts evenly and uniformly.
    - The numerals in the right illustration indicate the nominal length of the bolt.
 
    :::
@@ -373,7 +373,7 @@ Stall R.P.M.: 2700 - 3300 rpm (ED-DE Engine)
 
     :::
 
-    5. Install the hole snap ring, using the standard plier.
+    5. Install the hole snap ring, using the standard pliers.
 
        ![DAT00219-00204](../../figures/ed-de-a/at/dat00219-00204.png)
 

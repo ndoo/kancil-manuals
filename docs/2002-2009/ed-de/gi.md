@@ -10,13 +10,13 @@ description: "Vehicle Models, Specifications, Outline of Engine Construction, Ou
 
 ### Important Safety Notice
 
-The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazard.<!-- sic --> However, one can handle it safely if he has the required knowledge.
+The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazardous. However, one can handle it safely if he has the required knowledge.
 
 Correct service methods and repair procedures are very vital for assuring not only the safety and reliability of a vehicle, but also the safety of service personnel concerned.
 
 The methods and procedures contained in this manual describe in a general way the techniques which the manufacturer has recommended. Thus, they will contribute to ensuring the reliability of the products. The contents of the servicing operations come in a wide variety of ways. Moreover, techniques, tools and parts necessary for each operation are different widely from each other.
 
-This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, any one who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
+This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, anyone who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
 
 Therefore, one should not perform any service if he is not capable of making responsible selection and/or if he can not understand the contents herein described, for this manual has been prepared for experienced service personnel.
 
@@ -80,8 +80,8 @@ All these symbols have their specific purposes, respectively.
     <tr><td>Capacity</td><td>4.0</td></tr>
     <tr><td colspan="2">Brake fluid Grade</td><td>DOT 3 or SEA J1703</td></tr>
     <tr><td colspan="2">Brake pedal free play mm (inch)</td><td>7 - 12 (0.27 - 0.47) while engine is stopped</td></tr>
-    <tr><td colspan="2">Parking brake lever</td><td>Should "set" within 2 - 6 notches when apply 20 kgf by hand</td></tr>
-    <tr><td rowspan="2">Exhaust emission concentration<br />concentration (At tail pipe)</td><td>Idle CO Vol. %</td><td>0.2 No adjust</td></tr>
+    <tr><td colspan="2">Parking brake lever</td><td>Should "set" within 2 - 6 notches when applying 20 kgf by hand</td></tr>
+    <tr><td rowspan="2">Exhaust emission concentration<br />(At tail pipe)</td><td>Idle CO Vol. %</td><td>0.2 No adjust</td></tr>
     <tr><td>Idle HC Max. ppm</td><td>200 No adjust</td></tr>
   </tbody>
 </table>
@@ -109,11 +109,11 @@ All these symbols have their specific purposes, respectively.
     <tr><td>Exhaust</td><td>0.30 ± 0.05 (0.0118 ± 0.0020)</td></tr>
     <tr><td>Spark plug type</td><td>NGK</td><td>BKR-5E 11</td></tr>
     <tr><td>Spark plug gap<br />mm (inch)</td><td>NGK</td><td>1.0 - 1.1</td></tr>
-    <tr><td colspan="2">Coolant capacity (including reserver<!-- sic --> tank)</td><td>3.1</td></tr>
+    <tr><td colspan="2">Coolant capacity (including reserve tank)</td><td>3.1</td></tr>
     <tr><td colspan="2">Coolant reserve tank (Low, full)</td><td>0.15, 0.35</td></tr>
     <tr><td colspan="2">Max. output power kW/rpm</td><td>31.5 kw/5200 rpm</td></tr>
     <tr><td colspan="2">Max. output torque N.m/rpm</td><td>36.7 kw (50 ps/5200 rpm)</td></tr>
-    <tr><td colspan="2">Recommendation fuel</td><td>Octane No.90 (RON) or higher</td></tr>
+    <tr><td colspan="2">Recommended fuel</td><td>Octane No.90 (RON) or higher</td></tr>
     <tr><td colspan="2">Fuel tank capacity</td><td>32</td></tr>
     <tr><td rowspan="2"></td><td rowspan="2" colspan="2"></td><td>Three forward speeds, one reverse gear, planetary gear type.</td></tr>
     <tr><td>Governor and throttle pressure shift control method.</td></tr>
@@ -136,12 +136,12 @@ All these symbols have their specific purposes, respectively.
     <tr><td>4th gear</td><td>-</td></tr>
     <tr><td>5th gear</td><td>-</td></tr>
     <tr><td>Reverse gear</td><td>2.290</td></tr>
-    <tr><td colspan="2">Fine<!-- sic --> drive ratio</td><td>3.966</td></tr>
+    <tr><td colspan="2">Final drive ratio</td><td>3.966</td></tr>
     <tr><td rowspan="2">SUSPENSION</td><td colspan="2">Front suspension</td><td>Independent, Macpherson strut with stabilizer</td></tr>
     <tr><td colspan="2">Rear suspension</td><td>Independent, Semi-trailing</td></tr>
     <tr><td rowspan="2">STEERING</td><td colspan="2">Type</td><td>Rack & Pinion (Constant gear)</td></tr>
     <tr><td colspan="2">Gear ratio</td><td>17.8 (Overall)</td></tr>
-    <tr><td rowspan="2">BRAKES</td><td colspan="2">System</td><td>Power-assisted, front/rear sprit<!-- sic --> hydraulic circuits</td></tr>
+    <tr><td rowspan="2">BRAKES</td><td colspan="2">System</td><td>Power-assisted, front/rear split hydraulic circuits</td></tr>
     <tr><td colspan="2">Type</td><td>Front disc, Rear drum</td></tr>
     <tr><td>WHEEL & TIRE</td><td colspan="2">Tire size</td><td>155/70R12</td></tr>
   </tbody>
@@ -153,7 +153,7 @@ All these symbols have their specific purposes, respectively.
 
 ### Engine ED-DE
 
-Type engine is a 4-cycle, water cooled, in-line 3 cylinder, DOHC, electronic fuel injection system engine.
+Type ED-DE engine is a 4-cycle, water cooled, in-line 3 cylinder, DOHC, electronic fuel injection system engine.
 
 ![DGI00019-99999](../../figures/ed-de-a/gi/dgi00019-99999.png)
 
@@ -161,7 +161,7 @@ Type engine is a 4-cycle, water cooled, in-line 3 cylinder, DOHC, electronic fue
 
 ## Outline of ED-DE Engine Construction
 
-Type ED-DE engine has been developed, based on type ED-20 & EJ engine which has won excellent reputation. Type ED-DE engine has a greater engine displacement. In order to achieve higher reliability and more efficient engine. Type ED-DE engine employs various systems, such as DOHC and DLI. Thus, this engine has the following features.
+Type ED-DE engine has been developed, based on type ED-20 & EJ engine which has won excellent reputation. Type ED-DE engine has a greater engine displacement. In order to achieve higher reliability and more efficient engine, type ED-DE engine employs various systems, such as DOHC and DLI. Thus, this engine has the following features.
 
 ### Features
 
@@ -179,7 +179,7 @@ Stainless steel exhaust manifold
 | Item \ Engine type | ED-DE |
 | --- | --- |
 | Kind | Gasoline-fueled, water-cooled 4-cycle |
-| Valve arrangement and number of cylinders | 3-cylinder in line, transversely maunted<!-- sic --> |
+| Valve arrangement and number of cylinders | 3-cylinder in line, transversely mounted |
 | Valve actuating mechanism | DOHC belt driven (2 intake valves, 2 exhaust valves) |
 | Shape of combustion chamber | Pent roof |
 | Intake and exhaust layout | Cross-flow type |
@@ -226,7 +226,7 @@ Stainless steel exhaust manifold
 | S01 | Metallic Smoke Silver |
 | B27 | Metallic Dark Blue |
 | T06 | Metallic Milenia Gold |
-| Y12 | Metallic Cooper Tone |
+| Y12 | Metallic Copper Tone |
 
 <a id="gi-10"></a>
 
@@ -236,7 +236,7 @@ Stainless steel exhaust manifold
 
 The cooling system is a water-cooled, forced-circulation type.
 
-This system, employs an inlet thermo control method in which the cooling water temperature is controlled at a place where the cooling water is entering the engine.
+This system employs an inlet thermo control method in which the cooling water temperature is controlled at a place where the cooling water is entering the engine.
 
 Furthermore, when the cooling water that has been cooled by the radiator returns to the water pump, the cooling water flows through a passage provided inside the cylinder head.
 
@@ -248,7 +248,7 @@ Furthermore, when the cooling water that has been cooled by the radiator returns
 
 The lubrication system employs a full-forced feed, filtering method.
 
-In this lubrication system, the oil sucked from the oil pan by means of the oil pump which is driven directly by the crankshaft. Having been filtered by the oil filter, the oil flows through various passages in the cylinder block. One stream of oil lubricates the piston-related parts through various parts of the crankshaft. The other stream of oil is sent to the No. 1 camshaft (intake side), passing through the inside of the shaft and lubricating each journal. The oil passes through a groove provided at the No. 2 camshaft bearing cap, thus lubricating the No. 2, No. 3 and No. 4 journals of the No. 2 camshaft (exhaust side). The No. 1 journal of the No. 2 camshaft is lubricated by means of the line which runs through the oil filter bracket and oil pipe and goes to the No. 1 camshaft bearing cap.
+In this lubrication system, the oil is sucked from the oil pan by means of the oil pump which is driven directly by the crankshaft. Having been filtered by the oil filter, the oil flows through various passages in the cylinder block. One stream of oil lubricates the piston-related parts through various parts of the crankshaft. The other stream of oil is sent to the No. 1 camshaft (intake side), passing through the inside of the shaft and lubricating each journal. The oil passes through a groove provided at the No. 2 camshaft bearing cap, thus lubricating the No. 2, No. 3 and No. 4 journals of the No. 2 camshaft (exhaust side). The No. 1 journal of the No. 2 camshaft is lubricated by means of the line which runs through the oil filter bracket and oil pipe and goes to the No. 1 camshaft bearing cap.
 
 ![DGI00025-99999](../../figures/ed-de-a/gi/dgi00025-99999.png)
 
@@ -358,7 +358,7 @@ Moreover, this EFI system incorporates diagnosis and fail-safe function.
 
 The fuel system is a system which supplies the injectors with fuel necessary for combustion. This system is composed of the fuel pump, fuel pipes, fuel filter, pressure regulator, fuel delivery pipe and injectors.
 
-Fuel sucked up from the fuel tank by means of the fuel pump is sent under a pressurized condition to the pressure at a value about 299 kPa (2.99kg/cm²) higher then<!-- sic --> the intake manifold inner pressure. Such difference between the intake manifold inner pressure and the fuel line inner pressure prevents any variation in the fuel injection rate of each injector.
+Fuel sucked up from the fuel tank by means of the fuel pump is sent under a pressurized condition to the pressure at a value about 299 kPa (2.99kg/cm²) higher than the intake manifold inner pressure. Such difference between the intake manifold inner pressure and the fuel line inner pressure prevents any variation in the fuel injection rate of each injector.
 
 Any excess fuel returns to the fuel tank through the pressure regulator. This makes it possible for the fuel at a comparatively low temperature in the fuel tank to be supplied into the fuel line, thus preventing percolation. The fuel pump is driven by the ECU.
 
@@ -374,7 +374,7 @@ Then, the air goes through the intake manifold into each cylinder.
 
 The control system is a system which controls the fuel amount, using the ECU, by detecting the engine conditions and vehicle running conditions, based on signals inputted from the various sensors to the ECU.
 
-#### Fuel Pump Control (Fc)
+#### Fuel Pump Control (FC)
 
 This system controls the fuel pump operation. This system drives the fuel pump for two seconds when the ignition key switch is turned ON and/or the ignition signal is inputted. It also drives the fuel pump when the starter switch is turned ON.
 
@@ -390,19 +390,19 @@ In this electronic ignition timing control, based on signals sent from various s
 
 ### Self Diagnosis Function.
 
-If signal inputted from main sensor system to the ECU do not conform to the specified values memorized in the ECU, this malfunction is memorized.
+If signals inputted from main sensor system to the ECU do not conform to the specified values memorized in the ECU, this malfunction is memorized.
 
 (There are some items which are not memorized)
 
 Since the memorized malfunction code is retained by the back-up power supply from the battery, the code remains memorized when the ignition key switch is turned OFF.
 
-The memorized malfunction code can be reset by cutting of the power supply to the ECU.
+The memorized malfunction code can be reset by cutting off the power supply to the ECU.
 
-When any malfunction concerned with the important items occurs, the check engine lamp provided inside the combination meter is turned ON, thereby warning the driver of such malfunction. The check engine lamp remains illuminated as long as the malfunction concerned with the important item persists. However, if the encountered malfunction takes place temporarily and the normal state is restored, the check engine lamp goes out. In this case, however the malfunction that has once occured<!-- sic --> is memorized to the ECU, using the pertinent code number.
+When any malfunction concerned with the important items occurs, the check engine lamp provided inside the combination meter is turned ON, thereby warning the driver of such malfunction. The check engine lamp remains illuminated as long as the malfunction concerned with the important item persists. However, if the encountered malfunction takes place temporarily and the normal state is restored, the check engine lamp goes out. In this case, however the malfunction that has once occurred is memorized to the ECU, using the pertinent code number.
 
 There are eight malfunction codes including the items showing the normal state.
 
-To indicate the malfunction code during the inspection, short the test terminal of the check connector located at the dashboard of the engine compartment with the ground terminal. The check engine lamp inside the combination meter flashes as many time<!-- sic --> as the number of the corresponding malfunction code.
+To indicate the malfunction code during the inspection, short the test terminal of the check connector located at the dashboard of the engine compartment with the ground terminal. The check engine lamp inside the combination meter flashes as many times as the number of the corresponding malfunction code.
 
 With the aid of the diagnosis code, the checking operator can perform trouble shooting efficiently.
 

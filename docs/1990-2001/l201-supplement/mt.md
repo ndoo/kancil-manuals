@@ -46,7 +46,7 @@ description: "Sectional View, Specifications, Service Instructions, Troubleshoot
    Designated Oil: Castrol Oil 80W GL 4
 
 8. After completion of assembling, make sure that all the following movements are smooth; the rotation of the input shaft, the shift & select operation in each gear, the movement of the clutch release lever, the movement of the clutch release hub.
-9. After completion of assembling, make sure that no oil leakage or oozing is present at each of the matting <!-- sic --> surfaces and plug sections.
+9. After completion of assembling, make sure that no oil leakage or oozing is present at each of the mating surfaces and plug sections.
 10. After mounting the transmission on the vehicle, fill the transmission with the specified amount of the designated oil.
 
     Designated Oil: Castrol Oil 80W GL 4<br />
@@ -54,7 +54,7 @@ description: "Sectional View, Specifications, Service Instructions, Troubleshoot
 
     :::note[NOTE]
 
-    - Refer the MA section
+    - Refer to the MA section
 
     :::
 
@@ -66,7 +66,7 @@ description: "Sectional View, Specifications, Service Instructions, Troubleshoot
 | --- | --- | --- | --- |
 | Noise | • Transmission or differential faulty<br />• Wrong oil grade<br />• Oil level too low | • Overhaul transmission unit<br />• Change oil<br />• Add oil | MT (L200)<br />MA (L200)<br />MA (L200) |
 | Oil leakage | • Oil level too high<br />• Oil seal, O-ring or gasket worn out or damaged | • Drain oil<br />• Replace incorrect parts | MA (L200)<br />MT (L200) |
-| Hard shifting | • Shift level <!-- sic --> assembly malfunctioning<br />• Control cable malfunctioning<br />• Shift mechanism in transmission malfunctioning | • Overhaul shift lever<br />• Replace control cable<br />• Overhaul transmission unit | MT (L200)<br />MT (L200)<br />MT (L200) |
+| Hard shifting | • Shift lever assembly malfunctioning<br />• Control cable malfunctioning<br />• Shift mechanism in transmission malfunctioning | • Overhaul shift lever<br />• Replace control cable<br />• Overhaul transmission unit | MT (L200)<br />MT (L200)<br />MT (L200) |
 | Slipping out of gear | • Transmission malfunctioning | • Overhaul transmission unit | MT (L200) |
 
 <a id="mt-5"></a>
@@ -115,7 +115,7 @@ Unit: mm (inch)
   <tr><td rowspan="3">Reverse idler gear, shaft and spring</td><td colspan="2">Shaft outer diameter</td><td>15 <sup>-0.032</sup><sub>-0.059</sub><br />(0.591 <sup>-0.0013</sup><sub>-0.0023</sub>)</td><td>14.90<br />(0.587)</td><td></td></tr>
   <tr><td colspan="2">Groove width</td><td>8 <sup>+0.058</sup><sub>+0</sub><br />(0.315 <sup>+0.0023</sup><sub>+0</sub>)</td><td>8.2<br />(0.322)</td><td></td></tr>
   <tr><td colspan="2">Free length of spring for idler gear</td><td>50<br />(1.97)</td><td>48<br />(1.89)</td><td></td></tr>
-  <tr><td colspan="3">Wear of both end surface contact position with gear</td><td>—</td><td>0.2<br />(0.0079)</td><td></td></tr>
+  <tr><td colspan="3">Wear of both end surface contact positions with gear</td><td>—</td><td>0.2<br />(0.0079)</td><td></td></tr>
   <tr><td rowspan="3">Shift fork &amp; reverse shift head</td><td rowspan="2">Thickness of fork tip-end</td><td>1st, 2nd &amp; 5th</td><td>7.0 <sup>+0</sup><sub>-0.4</sub><br />(0.276 <sup>+0</sup><sub>-0.0157</sub>)</td><td>6.3<br />(0.248)</td><td></td></tr>
   <tr><td>3rd &amp; 4th</td><td>6.96 <sup>+0</sup><sub>-0.4</sub><br />(0.274 <sup>+0</sup><sub>-0.0157</sub>)</td><td>6.3<br />(0.248)</td><td></td></tr>
   <tr><td colspan="2">Groove width of shift inner lever contact section</td><td>12.1 <sup>+0.1</sup><sub>+0</sub><br />(0.476 <sup>+0.0079</sup><sub>+0</sub>)</td><td>12.7<br />(0.500)</td><td></td></tr>
@@ -149,11 +149,11 @@ Unit: mm (inch)
   <tr><th>N·m</th><th>kgf-m</th><th>ft-lb</th></tr>
   <tr><td>Control shaft cover × Shift &amp; select lever shaft support</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
   <tr><td>Shift &amp; select lever shaft support × Transmission case</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
-  <tr><td>Shift inner lever × Shift &amp; select lever shift <!-- sic --> (Bolt)</td><td>39.2 - 49.0</td><td>4.0 - 5.0</td><td>28.9 - 36.2</td></tr>
+  <tr><td>Shift inner lever × Shift &amp; select lever shaft (Bolt)</td><td>39.2 - 49.0</td><td>4.0 - 5.0</td><td>28.9 - 36.2</td></tr>
   <tr><td>Shift inner lever × Shift &amp; select lever shaft (Nut)</td><td>19.6 - 29.4</td><td>2.0 - 3.0</td><td>14.5 - 21.7</td></tr>
   <tr><td>Reverse restrict pin × Transmission case</td><td>29.4 - 49.0</td><td>3.0 - 5.0</td><td>21.7 - 36.2</td></tr>
   <tr><td>Oil guide pipe × Transmission case</td><td>3.9 - 6.9</td><td>0.4 - 0.7</td><td>2.9 - 5.1</td></tr>
-  <tr><td>Transmission upper case × Trasmission <!-- sic --> lower case (M8 bolt)</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
+  <tr><td>Transmission upper case × Transmission lower case (M8 bolt)</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
   <tr><td>Transmission upper case × Transmission lower case (M10 bolt)</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
   <tr><td>Input and output shaft × Lock nut</td><td>78.4 - 88.2</td><td>8.0 - 9.0</td><td>62.8 - 69.6</td></tr>
   <tr><td>Backup lamp switch × Transmission case cover</td><td>29.4 - 49.0</td><td>3.0 - 5.0</td><td>21.7 - 32.5</td></tr>

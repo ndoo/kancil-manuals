@@ -1,14 +1,14 @@
 ---
 title: "Engine Mechanicals"
 sidebar_position: 3
-description: "Abbreviation Codes, Engine Specifications, Engine Tune-Up, Inspection of Ignition Timing, Timing Belt, Cylinder Head, Cylinder Block, Tightening Torque for Main Components, Method Identify Strength Division of Bolts, Tightening Torque Table for General Standard Bolts & Nuts, Tightening Torque, Service Specifications, SSTs"
+description: "Abbreviation Codes, Engine Specifications, Engine Tune-Up, Inspection of Ignition Timing, Timing Belt, Cylinder Head, Cylinder Block, Tightening Torque for Main Components, Method to Identify Strength Division of Bolts, Tightening Torque Table for General Standard Bolts & Nuts, Tightening Torque, Service Specifications, SSTs"
 ---
 
 <a id="em-2"></a>
 
 ## Abbreviation Codes
 
-The abbreviation codes that appear in this service manual stand for the following, respectivelly. <!-- sic -->
+The abbreviation codes that appear in this service manual stand for the following, respectively.
 
 <table>
 <tbody>
@@ -17,7 +17,7 @@ The abbreviation codes that appear in this service manual stand for the followin
 <tr><td>BDC</td><td>Bottom Dead Center</td></tr>
 <tr><td>BTDC</td><td>Before Top Dead Center</td></tr>
 <tr><td>C/O</td><td>Choke Opener</td></tr>
-<tr><td>CB</td><td>Chock Braker <!-- sic --></td></tr>
+<tr><td>CB</td><td>Choke Breaker</td></tr>
 <tr><td>EX</td><td>Exhaust (Manifold , Valve)</td></tr>
 <tr><td>EVAP</td><td>Fuel Evaporative Emission Control</td></tr>
 <tr><td>FL</td><td>Fusible Link</td></tr>
@@ -37,14 +37,14 @@ The abbreviation codes that appear in this service manual stand for the followin
 <tr><td>STD</td><td>Standard</td></tr>
 <tr><td>SD</td><td>Spark Delay</td></tr>
 <tr><td>S/A</td><td>Sub-Assembly</td></tr>
-<tr><td>SAE</td><td>Society Automotive Engineers</td></tr>
+<tr><td>SAE</td><td>Society of Automotive Engineers</td></tr>
 <tr><td>TDC</td><td>Top Dead Center</td></tr>
 <tr><td>TP</td><td>Throttle Positioner</td></tr>
 <tr><td>T</td><td>Torque</td></tr>
 <tr><td>TVSV</td><td>Thermostatic Vacuum Switching Valve</td></tr>
 <tr><td>U/S</td><td>Under Size</td></tr>
 <tr><td>VSV</td><td>Vacuum Switching Valve</td></tr>
-<tr><td>VTV</td><td>Vacuum Transmiting <!-- sic --> Valve</td></tr>
+<tr><td>VTV</td><td>Vacuum Transmitting Valve</td></tr>
 <tr><td>W/</td><td>With</td></tr>
 <tr><td>W/O</td><td>Without</td></tr>
 </tbody>
@@ -82,12 +82,12 @@ The abbreviation codes that appear in this service manual stand for the followin
 <tr><td colspan="4">Blow-by gas recirculating system</td><td>Closed type</td></tr>
 <tr><td rowspan="7">Lubricating system</td><td colspan="4">Lubricating method</td><td>Fully-forced method</td></tr>
 <tr><td colspan="4">Oil pump type</td><td>Trochoid type</td></tr>
-<tr><td colspan="4">Oil filter type</td><td>Fully-flow filter type, filter paper type</td></tr>
+<tr><td colspan="4">Oil filter type</td><td>Full-flow filter type, filter paper type</td></tr>
 <tr><td rowspan="3" colspan="2">Lubrication capacity dm<sup>3</sup></td><td colspan="2">Whole</td><td>2.6</td></tr>
 <tr><td colspan="2">When only oil is changed</td><td>2.2 (Low level: 1.4)</td></tr>
 <tr><td colspan="2">When oil and oil filter are changed</td><td>2.48</td></tr>
 <tr><td colspan="4">Recommended oil (SE or higher)</td><td>10W-30</td></tr>
-<tr><td rowspan="5">Cooling system</td><td colspan="4">Cooling method</td><td>Water cooled, electomotor <!-- sic --> type</td></tr>
+<tr><td rowspan="5">Cooling system</td><td colspan="4">Cooling method</td><td>Water cooled, electromotor type</td></tr>
 <tr><td colspan="4">Radiator type</td><td>Corrugation type, forced circulation</td></tr>
 <tr><td colspan="4">Coolant capacity<br />[including 0.35 litre for reserve tank] dm<sup>3</sup></td><td>2.95</td></tr>
 <tr><td colspan="4">Water pump type</td><td>Centrifugal type, V belt-driven</td></tr>
@@ -106,11 +106,11 @@ The abbreviation codes that appear in this service manual stand for the followin
 <tr><td rowspan="9">Fuel system</td><td rowspan="2" colspan="2">Fuel tank</td><td colspan="2">Capacity dm<sup>3</sup></td><td colspan="2">32</td></tr>
 <tr><td colspan="2">Location</td><td colspan="2">Mounted underneath rear seat floor</td></tr>
 <tr><td colspan="4">Fuel pipe material</td><td colspan="2">Steel tube and rubber tube</td></tr>
-<tr><td colspan="4">Fuel pump type</td><td colspan="2">Mecanical <!-- sic --></td></tr>
+<tr><td colspan="4">Fuel pump type</td><td colspan="2">Mechanical</td></tr>
 <tr><td colspan="4">Fuel filter type</td><td colspan="2">Paper filter type</td></tr>
-<tr><td rowspan="4" colspan="2">Carburetor</td><td colspan="2">Type</td><td colspan="2">Down-draft, single- barrel</td></tr>
-<tr><td colspan="2">Throttle bore diamater <!-- sic --> mm</td><td colspan="2">30</td></tr>
-<tr><td colspan="2">Venturi diamater <!-- sic --> mm</td><td colspan="2">21</td></tr>
+<tr><td rowspan="4" colspan="2">Carburetor</td><td colspan="2">Type</td><td colspan="2">Down-draft, single-barrel</td></tr>
+<tr><td colspan="2">Throttle bore diameter mm</td><td colspan="2">30</td></tr>
+<tr><td colspan="2">Venturi diameter mm</td><td colspan="2">21</td></tr>
 <tr><td colspan="2">Choke valve type</td><td colspan="2">Automatic (wax) type butterfly-shaped valve</td></tr>
 <tr><td rowspan="11">Engine electrical system</td><td rowspan="4" colspan="2">Ignition system</td><td colspan="2">Voltage Volts</td><td colspan="2">12 (Negative ground)</td></tr>
 <tr><td colspan="2">Type</td><td colspan="2">Battery ignition type</td></tr>
@@ -205,7 +205,7 @@ The abbreviation codes that appear in this service manual stand for the followin
    Specified Belt Deflection
 
    At inspection (after the drive belt has been seated properly in the pulley groove):<br />
-   8.5 - 12.0 mm [with a force of 98 N (10 kgf) applied at the point shown in the figure\} <!-- sic -->
+   8.5 - 12.0 mm [with a force of 98 N (10 kgf) applied at the point shown in the figure]
 
    At adjustment (when the drive belt is not seated properly in the pulley groove i.e. the belt deflection value is required to be adjusted):
 
@@ -273,7 +273,7 @@ The abbreviation codes that appear in this service manual stand for the followin
 
    <a id="em-9"></a>
 
-   8. Pour engine oil to the engine until it comes to the upper level of the oil level gauge.
+   8. Pour engine oil into the engine until it comes to the upper level of the oil level gauge.
 
       ![EM00020-99999](../../figures/l200/em/em00020-99999.png)
 
@@ -296,9 +296,9 @@ The abbreviation codes that appear in this service manual stand for the followin
        | | |
        | --- | :---: |
        | Whole (dm³) | 2.6 |
-       | When only oil is change (dm³) | 2.2 (Lowel<!-- sic --> level 1.4) |
-       | When oil and oil filter are change (dm³) | 2.48 |
-       | Recommanded<!-- sic --> oil (SE or higher) | 10W-30 |
+       | When only oil is changed (dm³) | 2.2 (Low level 1.4) |
+       | When oil and oil filter are changed (dm³) | 2.48 |
+       | Recommended oil (SE or higher) | 10W-30 |
 
 ### Air Filter Element
 
@@ -307,9 +307,9 @@ The abbreviation codes that appear in this service manual stand for the followin
    ![EM00022-99999](../../figures/l200/em/em00022-99999.png)
 
 2. Remove the air filter element.
-3. Visually inspect that the air filter element is excessively dirty, damaged or oily.
+3. Visually inspect that <!-- sic --> the air filter element is excessively dirty, damaged or oily.
 
-   Replace the oil filter element, if necessary.
+   Replace the oil filter element <!-- sic -->, if necessary.
 
    ![EM00023-99999](../../figures/l200/em/em00023-99999.png)
 
@@ -386,7 +386,7 @@ Visually inspect the resistive cords for loose connection, deterioration, cracks
 
       ![EM00030-99999](../../figures/l200/em/em00030-99999.png)
 
-   4. Check the distributor gasket for damage. If the distributor gasket exhibits damage, replace with new one.
+   4. Check the distributor gasket for damage. If the distributor gasket exhibits damage, replace with a new one.
 
    5. Install the distributor cap to the distributor.
 
@@ -399,7 +399,7 @@ Visually inspect the resistive cords for loose connection, deterioration, cracks
 
    ![EM00032-99999](../../figures/l200/em/em00032-99999.png)
 
-   1. Disconnect the vacuum hose from the vaccum<!-- sic --> advancer.
+   1. Disconnect the vacuum hose from the vacuum advancer.
    2. Remove the distributor cap.
    3. Connect a MityVac to the vacuum advancer.
 
@@ -435,7 +435,7 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
 
 ![EM00035-99999](../../figures/l200/em/em00035-99999.png)
 
-#### Recommanded<!-- Sic --> Spark Plugs
+#### Recommended Spark Plugs
 
 | Manufacturer | Type | Plug gap (mm) |
 | --- | :---: | :---: |
@@ -460,7 +460,7 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
       ![EM00038-99999](../../figures/l200/em/em00038-99999.png)
 
    3. Remove the air cleaner cap.
-   4. Remove tha<!-- sic --> air cleaner element.
+   4. Remove the air cleaner element.
    5. Remove the air cleaner case attaching bolts.
 
       ![EM00039-99999](../../figures/l200/em/em00039-99999.png)
@@ -501,12 +501,12 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
 
    :::note[NOTE]
 
-   - Before tightening the adjusting nut, apply engine oil to between the lock nuts and the attaching surface of the rocker arm adjusting bolts.
+   - Before tightening the adjusting nut, apply engine oil between the lock nuts and the attaching surface of the rocker arm adjusting bolts.
 
    :::
 
    1. Remove the rubber plug attached to the timing belt cover.
-   2. Turn the crankshaf,<!-- sic --> until the drill hole of the timing belt pulley aligns with the hole of the timing belt cover.
+   2. Turn the crankshaft, until the drill hole of the timing belt pulley aligns with the hole of the timing belt cover.
 
       ![EM00043-99999](../../figures/l200/em/em00043-99999.png)
 
@@ -561,7 +561,7 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
       <tr><th colspan="2">Cylinder<br />Crank angle</th><th>1</th><th>2</th><th>3</th></tr>
       </thead>
       <tbody>
-      <tr><td rowspan="2">When No. 1 piston is set at<br />end of compression stroke.</td><td>IN</td><td></td><td>O</td><td></td></tr>
+      <tr><td rowspan="2">When No. 1 piston is set at<br />end of compression stroke. <!-- sic --></td><td>IN</td><td></td><td>O</td><td></td></tr>
       <tr><td>EX</td><td></td><td></td><td>O</td></tr>
       </tbody>
       </table>
@@ -655,7 +655,7 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
 
    :::caution[CAUTION]
 
-   - Never allow the tachometer terminal to touch with the ground. It could result in damage to the ignition coil.
+   - Never allow the tachometer terminal to touch the ground. It could result in damage to the ignition coil.
    - As some tachometers are not compatible with this ignition system, it is recommended to confirm the compatibility of your tachometer with this system prior to use.
 
    :::
@@ -716,7 +716,7 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
 16. Adjust the idle engine speed.<br />
     (See page [EM-19](#em-19))
 17. Check the oil level.<br />
-    (Refer the LU section)
+    (Refer to the LU section)
 18. Ensure that the engine exhibits no oil leakage.<br />
     If any oil leakage is present, perform repairs, as required.
 
@@ -735,7 +735,7 @@ Preparation to be made prior to idle speed adjustment
 - Warm up the engine thoroughly. (Continue engine warming-up for another 10 minutes after the cooling fan motor has started its operation).
 - Ensure that all accessory switches are turned OFF.
 - Ensure that the air cleaner element is installed.
-- Ensure that the all vacuum hoses are connected.
+- Ensure that all the vacuum hoses are connected.
 - Ensure that the intake system exhibits no air leakage.
 - Ensure that the exhaust system exhibits no air leakage.
 - On the manual transmission vehicle, the gear shift lever is placed in the neutral range.
@@ -757,7 +757,7 @@ Preparation to be made prior to idle speed adjustment
 
    :::caution[CAUTION]
 
-   - Never allow the tachometer terminal to touch with the ground as it could result in damage to the ignition coil
+   - Never allow the tachometer terminal to touch the ground as it could result in damage to the ignition coil
    - As some tachometers are not compatible with this ignition system, it is imperative to confirm the compatibility of your meter before it is used.
 
    :::
@@ -768,25 +768,25 @@ Preparation to be made prior to idle speed adjustment
 
 3. Adjust the throttle adjusting screw so that the engine idle speed may become the specified value.
 
-   Specified Idle Speed: 900 <sup>+100</sup><sub>-500</sub> rpm
+   Specified Idle Speed: 900 <sup>+100</sup><sub>-500</sub> rpm <!-- sic -->
 
 4. Turn OFF the ignition switch.
 5. Remove the tachometer and SST.
 
 <a id="em-20"></a>
 
-### Adjustment of Idle Co/hc Concentrations
+### Adjustment of Idle CO/HC Concentrations
 
 ![EM00064-99999](../../figures/l200/em/em00064-99999.png)
 
-1. Observe the engine idle speed adjustment completely.
-2. Install the sampling pipe of the CO/HC meter into the tail pipe, measure the CO/HC concentrations.
+1. Observe <!-- sic --> the engine idle speed adjustment completely.
+2. Install the sampling pipe of the CO/HC meter into the tail pipe, and measure the CO/HC concentrations.
 
    Specified Value:<br />
    CO: 1.5 <sup>+1.0</sup><sub>-0.5</sub> %<br />
    HC: Less than 800 p.p.m.
 
-   If the measured concentration fails to conform to the specification, perform the adjustments described in next step.
+   If the measured concentration fails to conform to the specification, perform the adjustments described in the next step.
 
 3. Remove the idle limit cap from the mixture adjusting screw.
 
@@ -799,18 +799,18 @@ Preparation to be made prior to idle speed adjustment
    CO: 1.5 <sup>+1.0</sup><sub>-0.5</sub> %<br />
    HC: Less than 800 p.p.m.
 
-6. If the engine occurs unstable idling, recheck the CO concentration and engine idling, and adjust the engine idle speed at upper level of the specified speed.
+6. If the engine exhibits unstable idling, recheck the CO concentration and engine idling, and adjust the engine idle speed at the upper level of the specified speed.
 
    ![EM00066-99999](../../figures/l200/em/em00066-99999.png)
 
 7. Install the idle limit cap to the mixture adjusting screw.
-8. Ensure that the CO and HC concentrations will reduce, when the air suction hose connect to the air cleaner.
+8. Ensure that the CO and HC concentrations will reduce, when the air suction hose is connected to the air cleaner.
 
 ### Compression Check
 
 :::note[NOTE]
 
-- After completion of the engine turn-up<!-- sic -->, if the engine exhibits lack of power, excessive oil consumption or poor fuel economy, measure the cylinder compression pressure.
+- After completion of the engine tune-up, if the engine exhibits lack of power, excessive oil consumption or poor fuel economy, measure the cylinder compression pressure.
 
 :::
 
@@ -830,7 +830,7 @@ Preparation to be made prior to idle speed adjustment
 
    ![EM00070-99999](../../figures/l200/em/em00070-99999.png)
 
-6. Removal the spark plugs
+6. Removal of the spark plugs
    1. Remove the resistive cords from the clamp.
    2. Disconnect the resistive cord at spark plug side.
 
@@ -882,7 +882,7 @@ Preparation to be made prior to idle speed adjustment
 
       ![EM00074-99999](../../figures/l200/em/em00074-99999.png)
 
-      - If adding oil helps for compression to improve, chances are that the piston rings and/or cylinder bores are worn or damaged.
+      - If adding oil helps compression to improve, chances are that the piston rings and/or cylinder bores are worn or damaged.
       - If the pressure remains low after the operation described in the step (5) has been performed, the valve may be sticking or seated improperly, or there may be leakage past the gasket.
 
       ![EM00075-99999](../../figures/l200/em/em00075-99999.png)
@@ -895,7 +895,7 @@ Preparation to be made prior to idle speed adjustment
 
    8. Connect the resistive cords to the spark plugs.
    9. Attach the resistive cords to the clamp.
-   10. Connect the fuel inlet hose to the fuel pump. install the new clamp.
+   10. Connect the fuel inlet hose to the fuel pump. Install the new clamp.
 
        ![EM00076-99999](../../figures/l200/em/em00076-99999.png)
 
@@ -914,7 +914,7 @@ Preparation to be made prior to idle speed adjustment
 1. Disconnect the battery ground cable from the negative (-) terminal of the battery.
 2. Remove the air cleaner assembly with air intake duct.
 3. Pull out the oil level gauge.
-4. Loosen the all attaching bolts of the water pump pulley, utilizing the tension of the belt.
+4. Loosen all the attaching bolts of the water pump pulley, utilizing the tension of the belt.
 
    ![EM00079-99999](../../figures/l200/em/em00079-99999.png)
 
@@ -983,7 +983,7 @@ Preparation to be made prior to idle speed adjustment
 
     :::caution[CAUTION]
 
-    - If the camshaft alone should be turned, damage may be made to the engine because of interference of the pistons with the valves. Hence, never turn the camshaft alond<!-- sic -->
+    - If the camshaft alone should be turned, damage may be made to the engine because of interference of the pistons with the valves. Hence, never turn the camshaft alone.
 
     :::
 
@@ -1090,7 +1090,7 @@ Repair any water leakage or oil leakage, if necessary.
    - Do not bend the belt at a sharp angle or turn the belt inside out.
    - Perform the engine turning operation at the crankshaft side.
    - Do not utilize the tension of the timing belt when tightening the set bolt of the timing belt pulley.
-   - When the timing belt is reused, install the timing belt in such away<!-- sic --> that the direction of the arrow put during the removal may match with the engine rotation direction.
+   - When the timing belt is reused, install the timing belt in such a way that the direction of the arrow put during the removal may match with the engine rotation direction.
    - Never turn the camshaft or the crankshaft alone.
 
    :::
@@ -1107,7 +1107,7 @@ Repair any water leakage or oil leakage, if necessary.
    :::note[NOTE]
 
    - When the timing belt is reused, install the timing belt in such a way that there exist teeth of the belt between the drilled marks of the crankshaft timing belt pulley and the camshaft timing belt pulley.
-   - When the timing belt is reused, install the timing belt in such a way that the arrowhead which has put during disassembly comes rotational direction of the timing belt.
+   - When the timing belt is reused, install the timing belt in such a way that the arrowhead which has been put during disassembly comes in the rotational direction of the timing belt.
 
    :::
 
@@ -1123,7 +1123,7 @@ Repair any water leakage or oil leakage, if necessary.
 
       :::
 
-   6. Using your hand, install a M6 screw (with a pitch of 1 mm and a length of 20 to 30 mm) fully into the hole from which the resin plug has been removed.
+   6. Using your hand, install an M6 screw (with a pitch of 1 mm and a length of 20 to 30 mm) fully into the hole from which the resin plug has been removed.
 
       :::note[NOTE]
 
@@ -1146,7 +1146,7 @@ Repair any water leakage or oil leakage, if necessary.
 
    <a id="em-29"></a>
 
-   9. Turn the crankshaft 2 turns in the normal direction (clockwise as viewed from the timing belt side) so that the drilled mark of the camshaft timing belt pulley is aligned with the pressed line mark of the timing belt.
+   9. Turn the crankshaft 2 turns in the normal direction (clockwise as viewed from the timing belt side) so that the drilled mark of the camshaft timing belt pulley is aligned with the pressed line mark of the timing belt. <!-- sic -->
 
       ![EM00103-99999](../../figures/l200/em/em00103-99999.png)
 
@@ -1169,7 +1169,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        ![EM00105-99999](../../figures/l200/em/em00105-99999.png)
 
-       Specified Pushing Force: 19.6 - 29.4N (2 - 3 kgf-m)<br />
+       Specified Pushing Force: 19.6 - 29.4N (2 - 3 kgf-m) <!-- sic --><br />
        When belt is deflected 5 mm
 
        If the belt tension does not conform to the specification, after loosening the tensioner attaching bolt, adjust the M6 screw so that the tension of the timing belt may conform to the specified value.
@@ -1186,7 +1186,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        ![EM00107-99999](../../figures/l200/em/em00107-99999.png)
 
-       Tighten Torque: 39.2 ± 7.8 N.m<br />
+       Tightening Torque: 39.2 ± 7.8 N.m<br />
        (4.00 ± 0.80 kgf-m)
 
    14. Remove the M6 screw.
@@ -1211,7 +1211,7 @@ Repair any water leakage or oil leakage, if necessary.
 
    - Ensure that the gasket exhibits no damage.
      If the gasket is damaged, replace it with a new one.
-     Affix the gasket onto the cover, using and<!-- sic --> adhesive agent.
+     Affix the gasket onto the cover, using an adhesive agent.
 
    :::
 
@@ -1224,7 +1224,7 @@ Repair any water leakage or oil leakage, if necessary.
 
     :::caution[CAUTION]
 
-    - Be careful not to damage the starter installation surface:
+    - Be careful not to damage the starter installation surface.
 
     :::
 
@@ -1240,7 +1240,7 @@ Repair any water leakage or oil leakage, if necessary.
     ![EM00112-99999](../../figures/l200/em/em00112-99999.png)
 
 13. Install the V-belt.
-14. Adjust the V-belt tension,using the following SST.
+14. Adjust the V-belt tension, using the following SST.
 
     SST: 09286-87201-000
 
@@ -1359,7 +1359,7 @@ Repair any water leakage or oil leakage, if necessary.
 
     :::note[NOTE]
 
-    - Do not hold the cord portion during the disconnection of the resisitive<!-- sic --> cord. Be sure to disconnect the cord by holding the rubber boot.
+    - Do not hold the cord portion during the disconnection of the resistive cord. Be sure to disconnect the cord by holding the rubber boot.
 
     :::
 
@@ -1377,7 +1377,7 @@ Repair any water leakage or oil leakage, if necessary.
 
     :::note[NOTE]
 
-    - Place a suitable cloth or the like below the connecting section between the distributor, and the cylinder head so as to receive any flowing oil.
+    - Place a suitable cloth or the like below the connecting section between the distributor and the cylinder head so as to receive any flowing oil.
 
     :::
 
@@ -1588,7 +1588,7 @@ Repair any water leakage or oil leakage, if necessary.
 
    ![EM00153-99999](../../figures/l200/em/em00153-99999.png)
 
-   Using a dye penetration, check the combustion chamber, intake and exhaust ports, cylinder head surface and top of the cylinder head for cracks.
+   Using a dye penetrant, check the combustion chamber, intake and exhaust ports, cylinder head surface and top of the cylinder head for cracks.
 
    If a crack is found, replace the cylinder head.
 
@@ -1690,7 +1690,7 @@ Repair any water leakage or oil leakage, if necessary.
 
     2. Visually inspect the valve head for melting or damage.<br />
        If the valve head exhibits any melting or damage, replace the valve.<br />
-       If the roughness on the contact surface can be corrected, grinding the valve seat contact surface with a valve refacer.
+       If the roughness on the contact surface can be corrected, grind the valve seat contact surface with a valve refacer.
 
        ![EM00162-99999](../../figures/l200/em/em00162-99999.png)
 
@@ -1701,7 +1701,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        :::note[NOTE]
 
-       - Make sure the valve are<!-- sic --> ground to the correct valve face angle.
+       - Make sure the valves are ground to the correct valve face angle.
 
        :::
 
@@ -1709,7 +1709,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        ![EM00164-99999](../../figures/l200/em/em00164-99999.png)
 
-       If the valve stem and<!-- sic --> exhibits abnormal wear, correct the stem end with a valve refacer. However, this correction should be made within a limit of 0.2 mm from the standard length.
+       If the valve stem end exhibits abnormal wear, correct the stem end with a valve refacer. However, this correction should be made within a limit of 0.2 mm from the standard length.
 
        ![EM00165-99999](../../figures/l200/em/em00165-99999.png)
 
@@ -1742,7 +1742,7 @@ Repair any water leakage or oil leakage, if necessary.
 <a id="em-44"></a>
 
 11. Inspection and cleaning of valve seats
-    1. Using a 45-degree valve seal<!-- sic --> cutter, reface the valve seats. Remove only enough metal stock to clean the seats.
+    1. Using a 45-degree valve seat cutter, reface the valve seats. Remove only enough metal stock to clean the seats.
 
        ![EM00167-99999](../../figures/l200/em/em00167-99999.png)
 
@@ -1771,7 +1771,7 @@ Repair any water leakage or oil leakage, if necessary.
 
           ![EM00170-99999](../../figures/l200/em/em00170-99999.png)
 
-       2. Using a 30-degree cutter, cut the valve seat in such a way that the circumference of the surface refaced by the 45-degree cutter may become specified value.
+       2. Using a 30-degree cutter, cut the valve seat in such a way that the circumference of the surface refaced by the 45-degree cutter may become the specified value.
 
           Specified Value: (mm)
 
@@ -1798,7 +1798,7 @@ Repair any water leakage or oil leakage, if necessary.
 
           ![EM00174-99999](../../figures/l200/em/em00174-99999.png)
 
-       2. Using a 20-degree cutter, cut the valve seat in such a way that the circumference of the surface refaced by the 45-degree cutter may become specified value.
+       2. Using a 20-degree cutter, cut the valve seat in such a way that the circumference of the surface refaced by the 45-degree cutter may become the specified value.
 
           Specified Value: (mm)
 
@@ -1857,7 +1857,7 @@ Repair any water leakage or oil leakage, if necessary.
 
     3. Calculation of oil clearance<br />
        Calculate the oil clearance of each valve according to the following formula.<br />
-       Oil clearance = Inner diamater<!-- sic --> of valve stem guide<br />
+       Oil clearance = Inner diameter of valve stem guide<br />
        \- Outer diameter of valve stem
 
        <a id="emt00181-00000"></a>
@@ -1887,7 +1887,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        ![EM00182-99999](../../figures/l200/em/em00182-99999.png)
 
-       1. Drive out the valve guide bush from the combustion chamber side, using the following STS<!-- sic -->.<br />
+       1. Drive out the valve guide bush from the combustion chamber side, using the following SST.<br />
           SST: 09201-87203-000
 
           ![EM00183-99999](../../figures/l200/em/em00183-99999.png)
@@ -2034,7 +2034,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        - Using a dial gauge, measure the inner diameter of the valve rocker arm in two directions, 90 degrees apart from each other.
        - Using a micrometer, measure the outer diameter of the valve rocker arm attaching position of the valve rocker shaft in two directions, 90 degrees apart from each other.
-       - Calculate the oil clearance by substracting<!-- sic --> the rocker shaft diameter from the rocker arm diameter.
+       - Calculate the oil clearance by subtracting the rocker shaft diameter from the rocker arm diameter.
 
        Oil Clearance\
        Specified Value: 0.012 - 0.050 mm\
@@ -2075,7 +2075,7 @@ Repair any water leakage or oil leakage, if necessary.
 
     1. Checking camshaft for runout
 
-       Support the camshaft at its both ends with V-shaped blocks. Set a dial gauge to the mid-point of the center journal section of the camshaft. Turn the camshaft one turn, making sure that the camshaft will not move in the axial direction. Take a reading on the dial gauge during the turning. Calculate the maximum runout, i.e. the difference between the maximum and minimum readings.
+       Support the camshaft at both its ends with V-shaped blocks. Set a dial gauge to the mid-point of the center journal section of the camshaft. Turn the camshaft one turn, making sure that the camshaft will not move in the axial direction. Take a reading on the dial gauge during the turning. Calculate the maximum runout, i.e. the difference between the maximum and minimum readings.
 
        Maximum Runout: 0.06 mm
 
@@ -2113,7 +2113,7 @@ Repair any water leakage or oil leakage, if necessary.
 
           Minimum Limit: 36 mm
 
-          If thus-measured value is less than the specified value, replace the camshaft.
+          If the thus-measured value is less than the specified value, replace the camshaft.
 
           ![EM00201-99999](../../figures/l200/em/em00201-99999.png)
 
@@ -2266,7 +2266,7 @@ Repair any water leakage or oil leakage, if necessary.
    :::note[NOTE]
 
    - Care must be exercised as to the installing position. Do not pull out the valve once it has been inserted.
-   - If the inserted valve should be pulled out, replace the valve stem oil seal with new one.
+   - If the inserted valve should be pulled out, replace the valve stem oil seal with a new one.
 
    :::
 
@@ -2276,7 +2276,7 @@ Repair any water leakage or oil leakage, if necessary.
 
    1. Assemble the valve spring in such a way that the painted side (the side having a larger pitch) comes at the valve spring retainer.
 
-   2. Install the valve spring retainer to the valce<!-- sic --> spring. Install the valve spring retainer locks while compressing the valve spring retainer, using the following SST.
+   2. Install the valve spring retainer to the valve spring. Install the valve spring retainer locks while compressing the valve spring retainer, using the following SST.
 
       SST: 09202-87002-000\
       09202-87002-0A0
@@ -2289,7 +2289,7 @@ Repair any water leakage or oil leakage, if necessary.
 
       :::warning[WARNING]
 
-      - During this operation, care must be exercised to ensure that the valve spring retainer or retainer locks may not be jumped out.
+      - During this operation, care must be exercised to ensure that the valve spring retainer or retainer locks may not jump out.
       - Protect your eyes with safety goggles during this operation.
 
       :::
@@ -2394,7 +2394,7 @@ Repair any water leakage or oil leakage, if necessary.
 
       <a id="em-58"></a>
 
-    - Make sure that all the bolts are tightened uniformly to a constant level, not only there are tightened within the specified torque.
+    - Make sure that all the bolts are tightened uniformly to a constant level, not only they are tightened within the specified torque.
 
     :::
 
@@ -2452,11 +2452,11 @@ Repair any water leakage or oil leakage, if necessary.
 
        ![EM00239-99999](../../figures/l200/em/em00239-99999.png)
 
-    4. Ensure that the oil seals protrusion amount from the end surface of the cylinder head is within the specified value.
+    4. Ensure that the oil seal protrusion amount from the end surface of the cylinder head is within the specified value.
 
        Oil Seal Protrusion Amount: 0.20 ± 0.25 mm
 
-       If the protrusion amount does not meet the specification, take out the oil seal by removing the camshaft, and reassemble them. At this time, be sure to apply silicone bont <!-- sic --> to the periphery of the oil seal.
+       If the protrusion amount does not meet the specification, take out the oil seal by removing the camshaft, and reassemble them. At this time, be sure to apply silicone bond to the periphery of the oil seal.
 
 23. Installation of timing belt cover No. 2
 
@@ -2467,7 +2467,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        :::note[NOTE]
 
-       - If the grommet exhibits damage, repalce <!-- sic --> it with a new part.
+       - If the grommet exhibits damage, replace it with a new part.
 
        :::
 
@@ -2697,7 +2697,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
 2. Disconnect the wires of the positive (+) terminal from the battery positive terminal.
 
-3. Remove the engine hoods, as follows:
+3. Remove the engine hood, as follows:
 
    1. Disconnect the windshield washer hose from the three way joint. Remove the hose from the clamp of the engine hood.
    2. Remove the hood, being very careful not to scratch the body and hood.
@@ -2790,7 +2790,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
 <a id="em-68"></a>
 
-23. Disconnect of clutch cable
+23. Disconnection of clutch cable
     (Refer to the CL section)
 
     1. Disconnect the clutch cable from the clutch pedal.
@@ -2798,7 +2798,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
     ![EM00276-99999](../../figures/l200/em/em00276-99999.png)
 
-24. disconnect the accelerator cable from the engine.
+24. Disconnect the accelerator cable from the engine.
 
     ![EM00277-99999](../../figures/l200/em/em00277-99999.png)
 
@@ -2981,7 +2981,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
     :::note[NOTE]
 
-    - If the runout does not conform to the specification, confirm the tightening torque of the flywheel. Only case where the tightening torque conforms to the specified value, replace the flywheel.\
+    - If the runout does not conform to the specification, confirm the tightening torque of the flywheel. Only in the case where the tightening torque conforms to the specified value, replace the flywheel.\
       Specified Runout Limit: Less than 0.1 mm
 
     :::
@@ -3063,7 +3063,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
     <a id="em00315-99999"></a>
 
-    | Width of big end connecting rod in thrust direction | Side width of crankpin |
+    | Width of big end of connecting rod in thrust direction | Side width of crankpin |
     | :---: | :---: |
     | 19.85 - 19.80 mm | 20.0 - 20.05 mm |
     | ![EM00315-99999-R3C1](../../figures/l200/em/em00315-99999-r3c1.png) | ![EM00315-99999-R3C2](../../figures/l200/em/em00315-99999-r3c2.png) |
@@ -3077,7 +3077,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
     2. Daub a mate mark with an oily paint on the side so that the parts can be assembled correctly in the original combination.\
        (Also, ensure that the cylinder number may be identified during the assembly)
     3. Turn the crankshaft, until the connecting rod bearing cap to be removed comes at the oil pan side.
-    4. Lock the flywheel to the prevent<!-- sic --> the crankshaft from turning, using the following SST.
+    4. Lock the flywheel to prevent the crankshaft from turning, using the following SST.
 
        SST: 09210-87701-000
 
@@ -3088,7 +3088,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
        :::note[NOTE]
 
-       - Repair or replace the crankshaft if the crankpin journals exhibit damages, such as seizure.
+       - Repair or replace the crankshaft if the crankpin journals exhibit damage, such as seizure.
 
        :::
 
@@ -3185,7 +3185,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
 <a id="em-80"></a>
 
-24. Check of cranshaft<!-- sic --> thrust clearance
+24. Check of crankshaft thrust clearance
 
     :::note[NOTE]
 
@@ -3199,7 +3199,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
     ![EM00328-99999](../../figures/l200/em/em00328-99999.png)
 
-    If the thrust clearance exceeds the maximum limit, measure the width of the crankshaft thrust bearing contact surface. If the measure value is less than 22.63 mm, replace the thrust washer with a standard thrust washer or a suitable oversize thrust washer. If the measured value exceeds 22.63 mm, replace the crankshaft and thrust washer.
+    If the thrust clearance exceeds the maximum limit, measure the width of the crankshaft thrust bearing contact surface. If the measured value is less than 22.63 mm, replace the thrust washer with a standard thrust washer or a suitable oversize thrust washer. If the measured value exceeds 22.63 mm, replace the crankshaft and thrust washer.
 
     Reference:\
     The oversize thrust washer comes in two thicknesses of 0.125 mm and 0.25 mm. However, this figure represents the amount of oversize for each thrust washer.
@@ -3210,7 +3210,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
        ![EM00329-99999](../../figures/l200/em/em00329-99999.png)
 
-    2. With the main bearing cap bolts inserted into the bolt holes of the main bearing cap, wiggle the beaaring<!-- sic --> cap back and forth. Remove the bearing cap together with the lower bearing.
+    2. With the main bearing cap bolts inserted into the bolt holes of the main bearing cap, wiggle the bearing cap back and forth. Remove the bearing cap together with the lower bearing.
 
        :::note[NOTE]
 
@@ -3242,7 +3242,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
     <a id="em-81"></a>
 
     5. Check the main journals and bearings for pitting or scratches.
-       If the main journals exhibits damage, repair or replace the crankshaft.
+       If the main journals exhibit damage, repair or replace the crankshaft.
        If the main journal bearings are damaged, replace the main journal bearings.
 
        ![EM00333-99999](../../figures/l200/em/em00333-99999.png)
@@ -3257,7 +3257,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
        :::
 
-    7. Support the both ends of the crankshaft with a V-block. Measure the crankshaft runout with a dial gauge at No. 3 journal.
+    7. Support both ends of the crankshaft with a V-block. Measure the crankshaft runout with a dial gauge at No. 3 journal.
        Allowable Limit of Runout: 0.06 mm
 
        ![EM00335-99999](../../figures/l200/em/em00335-99999.png)
@@ -3328,14 +3328,14 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 ### Inspection of the Cylinder Block
 
 1. Removal of gasket material
-   Removal all gasket materials from the cylinder block.
+   Remove all gasket materials from the cylinder block.
 
    ![EM00342-99999](../../figures/l200/em/em00342-99999.png)
 
 2. Cleaning of cylinder block
    Clean the cylinder block, using a soft brush and cleaning solvent.
 3. Inspection of top surface of cylinder block
-   Using a precission<!-- sic --> straightedge and a thickness gauge, check the surface contacting the cylinder head gasket for warp in the six directions as shown in the figure.
+   Using a precision straightedge and a thickness gauge, check the surface contacting the cylinder head gasket for warp in the six directions as shown in the figure.
 
    ![EM00343-99999](../../figures/l200/em/em00343-99999.png)
 
@@ -3354,7 +3354,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
    ![EM00345-99999](../../figures/l200/em/em00345-99999.png)
 
-   1. Measure the bore diameter of each cylinder at the six points shown in the right figure. Ensure that the difference between the maximum and minimum bore diamaters<!-- sic --> of each cylinder is within 0.03 mm.
+   1. Measure the bore diameter of each cylinder at the six points shown in the right figure. Ensure that the difference between the maximum and minimum bore diameters of each cylinder is within 0.03 mm.
 
    If the difference between the maximum and minimum values exceeds 0.03 mm, perform boring and/or honing for the cylinder bore in accordance with the oversized piston.
    The honing angle is 35° ± 5°. The surface coarse degree is 1 - 4Z.
@@ -3369,14 +3369,14 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
    Reference:
 
-   - The table below shows the cylinder bore diameter when ovesized<!-- sic --> pistons are used.
+   - The table below shows the cylinder bore diameter when oversized pistons are used.
    - However, after the diameter of the replacement piston has been measured, perform the finishing in accordance with the piston diameter.
 
    <a id="em00346-00000"></a>
 
    (mm)
 
-   | Kind | Piston outer diamater<!-- sic --> | Cylinder bore |
+   | Kind | Piston outer diameter | Cylinder bore |
    | --- | --- | --- |
    | STD | 67.965 - 67.995 | 68.000 - 68.030 |
    | 0.25 | 68.215 - 68.245 | 68.250 - 68.280 |
@@ -3451,7 +3451,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
       :::
 
 4. Inspection of pistons
-   Visually inspect the piston ring cracks, damage or seizure. Replace the piston, if necessary.
+   Visually inspect the piston ring<!-- sic --> cracks, damage or seizure. Replace the piston, if necessary.
 
    ![EM00352-99999](../../figures/l200/em/em00352-99999.png)
 
@@ -3465,7 +3465,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
       Specified Value: 0.025 - 0.045 mm<br />
       Allowable Limit: 0.10 mm
 
-      If the piston-to-cylinder bore clearance exceeds the allowable limit, perform boring and honing on the cylinder bores so that the cylinder bore diamater<!-- sic --> may match with the oversized piston.
+      If the piston-to-cylinder bore clearance exceeds the allowable limit, perform boring and honing on the cylinder bores so that the cylinder bore diameter may match with the oversized piston.
       However, when the cylinder bore diameter exceeds 69.030 mm, replace the cylinder block.
 
 6. Inspection of piston ring groove side clearance
@@ -3527,7 +3527,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
 <a id="em-87"></a>
 
-### Assembly/disassembly of Piston and Connecting Rod
+### Assembly/Disassembly of Piston and Connecting Rod
 
 1. Disassembly of piston and connecting rod
    Use the following SSTs for the disassembling operation.
@@ -3585,7 +3585,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
       ![EM00364-99999](../../figures/l200/em/em00364-99999.png)
 
-   3. Determine the interference fit by substracting<!-- sic --> the outer diameter of the piston pin from the inner diameter of the connecting rod.
+   3. Determine the interference fit by subtracting the outer diameter of the piston pin from the inner diameter of the connecting rod.
 
       Interference Fit: 0.012 - 0.044 mm
 
@@ -3603,7 +3603,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
       SST: 09221-87206-000
 
-   2. Install the piston and connecting rod in the SST in a way shown in the right figure . Insert the SST with the piston pin installed into the piston pin hole.
+   2. Install the piston and connecting rod in the SST in a way shown in the right figure. Insert the SST with the piston pin installed into the piston pin hole.
 
       ![EM00366-99999](../../figures/l200/em/em00366-99999.png)
 
@@ -3781,7 +3781,7 @@ The table below indicates those sizes corresponding to each selection code No.
 
       ![EM00383-99999](../../figures/l200/em/em00383-99999.png)
 
-4. Assembly parts at front and rear sides.
+4. Assembling parts at front and rear sides.
 
    ![EM00384-99999](../../figures/l200/em/em00384-99999.png)
 
@@ -3792,7 +3792,7 @@ The table below indicates those sizes corresponding to each selection code No.
 
    <a id="em-93"></a>
 
-   3. Press the straight pin into the section C (two points) as indicated in the right figure,until the amount of protrusion becomes 5.5 to 7.5 mm.
+   3. Press the straight pin into the section C (two points) as indicated in the right figure, until the amount of protrusion becomes 5.5 to 7.5 mm.
 
       ![EM00387-99999](../../figures/l200/em/em00387-99999.png)
 
@@ -3867,7 +3867,7 @@ The table below indicates those sizes corresponding to each selection code No.
 
       ![EM00397-99999](../../figures/l200/em/em00397-99999.png)
 
-   4. Apply engine oil to the oil pump relief valve. Insert the oil pump releief<!-- sic --> valve into the oil pump body.
+   4. Apply engine oil to the oil pump relief valve. Insert the oil pump relief valve into the oil pump body.
       Check to see if the valve slides smoothly.
       Replace the oil pump body if the valve fails to slide smoothly.
 
@@ -3889,7 +3889,7 @@ The table below indicates those sizes corresponding to each selection code No.
 
    <a id="em-96"></a>
 
-   3. Measure the tip clerance<!-- sic --> of the rotor set, using a thickness gauge.
+   3. Measure the tip clearance of the rotor set, using a thickness gauge.
 
       ![EM00401-99999](../../figures/l200/em/em00401-99999.png)
 
@@ -4054,7 +4054,7 @@ Replace the ring gear if it exhibits defects.
 
 <a id="em-99"></a>
 
-### Removal/installation of Ring Gear
+### Removal/Installation of Ring Gear
 
 1. Place the flywheel on an adequate wooden block. Drive out the ring gear, using a chisel in combination with a hammer.
 
@@ -4100,7 +4100,7 @@ Replace the ring gear if it exhibits defects.
 
       :::note[NOTE]
 
-      - Do not touch with the front and back surfaces of each bearing.
+      - Do not touch the front and back surfaces of each bearing.
       - Be sure to hold the bearing at its edge surfaces.
 
       :::
@@ -4113,7 +4113,7 @@ Replace the ring gear if it exhibits defects.
 
       :::note[NOTE]
 
-      - Do not touch with the front and back surfaces of each bearing.
+      - Do not touch the front and back surfaces of each bearing.
       - Never apply engine oil to the crankshaft bearing caps.
 
       :::
@@ -4155,7 +4155,7 @@ Replace the ring gear if it exhibits defects.
 
       :::note[NOTE]
 
-      - Care must be exercised to ensure that no oil, ect.<!-- sic --> gets to the bolts or bolt holes.
+      - Care must be exercised to ensure that no oil, etc. gets to the bolts or bolt holes.
 
       :::
 
@@ -4219,11 +4219,11 @@ Replace the ring gear if it exhibits defects.
 
       :::
 
-   8. Install the connecting rod bearings on the connecting rod and connecting rod cap, making sure that your fingers will not touch with the front and back surfaces of the bearings.
+   8. Install the connecting rod bearings on the connecting rod and connecting rod cap, making sure that your fingers will not touch the front and back surfaces of the bearings.
 
       ![EM00432-99999](../../figures/l200/em/em00432-99999.png)
 
-   9. Cut an appropriate vinyl hose to a suitable length. Fit the vinyl hose to each connecting rod bolt sections.
+   9. Cut an appropriate vinyl hose to a suitable length. Fit the vinyl hose to each connecting rod bolt section.
 
       ![EM00433-99999](../../figures/l200/em/em00433-99999.png)
 
@@ -4250,8 +4250,8 @@ Replace the ring gear if it exhibits defects.
 
        :::note[NOTE]
 
-       - Be very careful not to avoid damaging the connecting rod bearings during the installation.
-       - Care must be exercised to ensure that the crankpin journals is not scratched by the connecting rod.
+       - Be very careful to avoid damaging the connecting rod bearings during the installation.
+       - Care must be exercised to ensure that the crankpin journals are not scratched by the connecting rod.
 
        :::
 
@@ -4263,7 +4263,7 @@ Replace the ring gear if it exhibits defects.
 
        :::note[NOTE]
 
-       - Do not touch with the bearing front surface.
+       - Do not touch the bearing front surface.
 
        :::
 
@@ -4310,11 +4310,11 @@ Replace the ring gear if it exhibits defects.
 
       :::note[NOTE]
 
-      - Embossed marks having a 5 mm diameter have been provided at the holdin<!-- sic --> positions.
+      - Embossed marks having a 5 mm diameter have been provided at the holding positions.
 
       :::
 
-   4. With the crankshafts<!-- sic --> two-flat sections for driving the oil pump aligned with the oil pump, install the oil pump to the cylinder block with a new gasket interposed.
+   4. With the crankshaft's two-flat sections for driving the oil pump aligned with the oil pump, install the oil pump to the cylinder block with a new gasket interposed.
 
       ![EM00442-99999](../../figures/l200/em/em00442-99999.png)
 
@@ -4358,7 +4358,7 @@ Replace the ring gear if it exhibits defects.
 
    ![EM00447-99999](../../figures/l200/em/em00447-99999.png)
 
-   1. Thoroughly remove any foreign matters (grease and water, ect.<!-- sic -->) from both the oil pan attaching surface of the cylinder block and the cylinder block attaching surface of the oil pan.
+   1. Thoroughly remove any foreign matters (grease and water, etc.) from both the oil pan attaching surface of the cylinder block and the cylinder block attaching surface of the oil pan.
    2. Apply Three Bond 1207F to the flange surface in such a way that the Three Bond sealing may be formed without any discontinued spot, in a size equivalent to a 3 mm to 4 mm diameter, following the procedure given in the right figure.
 
       :::note[NOTE]
@@ -4440,7 +4440,7 @@ Replace the ring gear if it exhibits defects.
 
        :::note[NOTE]
 
-       - At this time, the SST should be removed easily and smootly<!-- sic -->.
+       - At this time, the SST should be removed easily and smoothly.
        - If the SST can not be removed or it is hard to remove the SST, remove the pressure plate and redo the installation.
 
        :::
@@ -4477,7 +4477,7 @@ Replace the ring gear if it exhibits defects.
 
        :::
 
-    2. Apply soap water to the O-ring. Push the O-ring into the water pump inlet pipe straight, making sure that the O-ring not be twisted.
+    2. Apply soap water to the O-ring. Push the O-ring into the water pump inlet pipe straight, making sure that the O-ring is not twisted.
 
        <a id="em-108"></a>
 
@@ -4532,7 +4532,7 @@ Replace the ring gear if it exhibits defects.
 
    :::note[NOTE]
 
-   - Be sure align the gasket with the locating ring at the cylinder block side.
+   - Be sure to align the gasket with the locating ring at the cylinder block side.
 
    :::
 
@@ -4556,7 +4556,7 @@ Replace the ring gear if it exhibits defects.
 
    :::note[NOTE]
 
-   - The cylinder head bolt attaching holes provided on the cylinder block should be dry condition.
+   - The cylinder head bolt attaching holes provided on the cylinder block should be in dry condition.
 
    :::
 
@@ -4717,7 +4717,7 @@ Replace the ring gear if it exhibits defects.
 
     ![EM00488-99999](../../figures/l200/em/em00488-99999.png)
 
-18. Connect and adjust the clucth <!-- sic --> cable.<br />
+18. Connect and adjust the clutch cable.<br />
     (Refer to the CL section).
 
     ![EM00489-99999](../../figures/l200/em/em00489-99999.png)
@@ -4728,7 +4728,7 @@ Replace the ring gear if it exhibits defects.
 
     ![EM00490-99999](../../figures/l200/em/em00490-99999.png)
 
-20. Connect the fuel inlet and outlet hose to the engine.<br />
+20. Connect the fuel inlet and outlet hoses to the engine.<br />
     Secure the hoses with new hose bands.
 
     ![EM00491-99999](../../figures/l200/em/em00491-99999.png)
@@ -4815,9 +4815,9 @@ Replace the ring gear if it exhibits defects.
 
 1. When you want to find out a suitable tightening torque for a bolt, first determine the strength division of the said bolt, using the table below. Then, locate suitable tightening torque in the tightening torque table described later.
 2. As for the tightening torque for nut, find out suitable tightening torque in the same way as with the paragraph 1 above, based on the mating bolt.
-3. Tightening torque posted in the service manual is a standard value for steel fasteners. It is, therefore, necessary to modify these tightening torque when you tighten fasteners made of materials other than steel. This rule also applies to such instances where bolts are undergoing heat or other stress, such as vibratory loads and so forth.
+3. Tightening torque posted in the service manual is a standard value for steel fasteners. It is, therefore, necessary to modify these tightening torques when you tighten fasteners made of materials other than steel. This rule also applies to such instances where bolts are undergoing heat or other stress, such as vibratory loads and so forth.
 
-## Method Identify Strength Division of Bolts
+## Method to Identify Strength Division of Bolts
 
 ### Identification Method by Checking Bolts Themselves
 
@@ -4845,7 +4845,7 @@ Replace the ring gear if it exhibits defects.
 </thead>
 <tbody>
 <tr><td>Nominal diameter</td><td>3, 4, 5<br />12, 24</td><td>Others</td><td>3, 4, 5<br />12, 24</td><td>Others</td><td>3, 4, 5<br />12, 24</td><td>Others</td></tr>
-<tr><td>Cold press nuts</td><td>Nut having one semi-pherical <!-- sic --> recess at its upper surface</td><td>No mark</td><td>Nut having one semi-pherical <!-- sic --> recess</td><td>←</td><td>Nut having three semi-pherical <!-- sic --> recess</td><td>←</td></tr>
+<tr><td>Cold press nuts</td><td>Nut having one semi-spherical recess at its upper surface</td><td>No mark</td><td>Nut having one semi-spherical recess</td><td>←</td><td>Nut having three semi-spherical recesses</td><td>←</td></tr>
 <tr><td>Cutting machined nut</td><td>Nut having one recess or more at one side</td><td>No mark</td><td>Nut having one recess or more at two sides</td><td>Nut having cut-out section at hexagonal top surface</td><td>Nut having one recess or more at three sides</td><td>No mark</td></tr>
 </tbody>
 </table>
@@ -4862,7 +4862,7 @@ Replace the ring gear if it exhibits defects.
 
 :::note[NOTE]
 
-- Thetable <!-- sic --> below indicates the tightening torques for those standard bolts and nuts which are not posted in the tightening torque table.
+- The table below indicates the tightening torques for those standard bolts and nuts which are not posted in the tightening torque table.
 
 :::
 
@@ -4870,7 +4870,7 @@ Replace the ring gear if it exhibits defects.
 
 <table>
 <thead>
-<tr><th rowspan="3">Category</th><th rowspan="3">Nominal diameter<br />mm</th><th rowspan="3">Pitch<br />mm</th><th colspan="6">Standard tightenig <!-- sic --> torque</th></tr>
+<tr><th rowspan="3">Category</th><th rowspan="3">Nominal diameter<br />mm</th><th rowspan="3">Pitch<br />mm</th><th colspan="6">Standard tightening torque</th></tr>
 <tr><th colspan="3">Target value</th><th colspan="3">Tightening range</th></tr>
 <tr><th>N.m</th><th>kgf-m</th><th>fl-lb <!-- sic --></th><th>N.m</th><th>kgf-m</th><th>fl-lb <!-- sic --></th></tr>
 </thead>
@@ -5027,7 +5027,7 @@ The asterisked mark (\*) represents pitch conversion value.
     <tr><td>Cylinder head lower surface grinding tolerance</td><td>Grinding may be performed with cylinder head height of 99.8 mm as limit</td></tr>
     <tr><td>Valve seat angle (°) Intake<br />Exhaust</td><td>30 - 45 - 70<br />20 - 45 - 70</td></tr>
     <tr><td>Valve contacting angle (°)</td><td>45</td></tr>
-    <tr><td>Valce<!-- sic --> seat contacting width<br />STD<br />Maximum limit</td><td><br />1.2 - 1.6 mm<br />2.3 mm</td></tr>
+    <tr><td>Valve seat contacting width<br />STD<br />Maximum limit</td><td><br />1.2 - 1.6 mm<br />2.3 mm</td></tr>
     <tr><td rowspan="5">Valve guide bushes</td><td>Inner diameter<br />Intake<br />Exhaust<br />Replacement part</td><td><br />7.000 - 7.020 mm<br />7.000 - 7.020 mm<br />6.4 - 6.6 mm</td></tr>
     <tr><td>Outer diameter<br />Replacement part</td><td><br />12 mm</td></tr>
     <tr><td>Overall length<br />Intake<br />Exhaust</td><td><br />Approx. 50 mm<br />Approx. 48 mm</td></tr>
@@ -5050,15 +5050,15 @@ The asterisked mark (\*) represents pitch conversion value.
     <tr><td>Valve face angle</td><td></td></tr>
     <tr><td>Valve stock thickness<br />Intake STD<br />Maximum limit<br />Exhaust STD<br />Maximum limit</td><td><br />1.0 - 1.4 mm<br />0.9 mm<br />1.3 - 1.7 mm<br />1.1 mm</td></tr>
     <tr><td>Valve stem outer diameter<br />Intake STD<br />Exhaust STD</td><td><br />6.960 - 6.975 mm<br />6.955 - 6.970 mm</td></tr>
-    <tr><td>Oil clearance between valve stem to valve guide bush<br />Intake STD<br />Maximum limit<br />Exhaust STD<br />Maximum limit</td><td><br />0.025 - 0.060 mm<br />0.08 mm<br />0.030 - 0.065 mm<br />0.08 mm</td></tr>
-    <tr><td>Overall length<br />Intake STD<br />Exhaust STD<br />Reference<br />Valve stem and grinding tolerance</td><td><br />112.34 mm<br />112.64 mm<br /><br />0.2 mm</td></tr>
+    <tr><td>Oil clearance between valve stem and valve guide bush<br />Intake STD<br />Maximum limit<br />Exhaust STD<br />Maximum limit</td><td><br />0.025 - 0.060 mm<br />0.08 mm<br />0.030 - 0.065 mm<br />0.08 mm</td></tr>
+    <tr><td>Overall length<br />Intake STD<br />Exhaust STD<br />Reference<br />Valve stem and<!-- sic --> grinding tolerance</td><td><br />112.34 mm<br />112.64 mm<br /><br />0.2 mm</td></tr>
     <tr><td rowspan="2">Valve spring</td><td>Free length<br />Intake<br />Exhaust</td><td><br />44.3 mm<br />44.3 mm</td></tr>
     <tr><td>Squareness</td><td>1.5 mm</td></tr>
     <tr><td rowspan="2">Valve rocker arm and valve rocker shaft</td><td>Oil clearance between rocker arm and rocker shaft<br />STD<br />Maximum limit</td><td><br />0.012 - 0.050 mm<br />0.08 mm</td></tr>
     <tr><td>Reference<br />Valve rocker arm inner diameter<br />Valve rocker shaft outer diameter</td><td><br />16.000 - 16.018 mm<br />15.968 - 15.988 mm</td></tr>
     <tr><td>Exhaust manifold</td><td>Warpage</td><td>0.1 mm</td></tr>
     <tr><td>Intake manifold</td><td>Warpage</td><td>0.1 mm</td></tr>
-    <tr><td rowspan="3">Cylinder block</td><td>Flatness cylinder head gasket attaching surface<br />STD<br />Maximum limit</td><td><br />Less 0.05 mm<br />0.08 mm</td></tr>
+    <tr><td rowspan="3">Cylinder block</td><td>Flatness cylinder head gasket attaching surface<br />STD<br />Maximum limit</td><td><br />Less than 0.05 mm<br />0.08 mm</td></tr>
     <tr><td>Cylinder block height<br />STD<br />Maximum limit</td><td><br />219.9 - 220.1 mm<br />219.8 mm</td></tr>
     <tr><td>Cylinder bore out of roundness and taper<br />Maximum limit</td><td><br />0.03 mm</td></tr>
   </tbody>
@@ -5074,12 +5074,12 @@ The asterisked mark (\*) represents pitch conversion value.
     <tr><th>EF-CL</th></tr>
   </thead>
   <tbody>
-    <tr><td>Cylinder</td><td>Oil clearance between piston-to-cylinder<br />STD<br />Maximum limit<br /><br />Reference<br />Cylinder bore diameter<br />(when over size piston is used) STD<br />O/S 0.25<br />O/S 0.50<br />O/S 0.75<br />O/S 1.00<br /><br />NOTE:<br />The boring and/or honing operation should be carried out in accordance with the size of the replacement piston.</td><td><br />0.025 - 0.045 mm<br />0.10 mm<br /><br /><br /><br />68.000 - 68.030 mm<br />68.250 - 68.280 mm<br />68.500 - 68.530 mm<br />68.750 - 68.780 mm<br />69.000 - 69.030 mm</td></tr>
+    <tr><td>Cylinder</td><td>Oil clearance between piston and cylinder<br />STD<br />Maximum limit<br /><br />Reference<br />Cylinder bore diameter<br />(when oversize piston is used) STD<br />O/S 0.25<br />O/S 0.50<br />O/S 0.75<br />O/S 1.00<br /><br />NOTE:<br />The boring and/or honing operation should be carried out in accordance with the size of the replacement piston.</td><td><br />0.025 - 0.045 mm<br />0.10 mm<br /><br /><br /><br />68.000 - 68.030 mm<br />68.250 - 68.280 mm<br />68.500 - 68.530 mm<br />68.750 - 68.780 mm<br />69.000 - 69.030 mm</td></tr>
     <tr><td rowspan="5">Piston, piston pin and piston rings</td><td>Piston-to-cylinder bore oil clearance<br />STD<br />Maximum limit<br />Reference<br />Piston outer diameter STD<br />O/S 0.25<br />O/S 0.50<br />O/S 0.75<br />O/S 1.00<br /><br />NOTE:<br />The boring and/or honing operation should be carried out in accordance with the size of the replacement piston.</td><td><br />0.025 - 0.045 mm<br />0.10 mm<br /><br />67.965 - 67.995 mm<br />68.215 - 68.245 mm<br />68.465 - 68.495 mm<br />68.715 - 68.745 mm<br />68.965 - 68.995 mm</td></tr>
     <tr><td>Piston ring groove-to-piston ring side clearance<br />STD No. 1<br />No. 2<br />Maximum limit No. 1<br />No. 2</td><td><br />0.03 - 0.07 mm<br />0.02 - 0.06 mm<br />0.12 mm<br />0.11 mm</td></tr>
     <tr><td>Piston ring end gap<br />STD No. 1<br />No. 2<br />Oil<br />Maximum limit No. 1<br />No. 2<br />Oil</td><td><br />0.25 - 0.40 mm<br />0.40 - 0.55 mm<br />0.20 - 0.70 mm<br />0.65 mm<br />0.65 mm<br />1.00 mm</td></tr>
     <tr><td>Piston-to-piston pin oil clearance<br />STD<br />Maximum limit</td><td><br />0.005 - 0.011 mm<br />0.05 mm</td></tr>
-    <tr><td>Pinton<!-- sic --> pin-to-connecting rod interference fit<br />STD<br />Maximum limit<br />Reference<br />Piston pin outer diameter</td><td><br />0.012 - 0.044 mm<br />0.044 mm<br /><br />17.991 - 17.994 mm</td></tr>
+    <tr><td>Piston pin-to-connecting rod interference fit<br />STD<br />Maximum limit<br />Reference<br />Piston pin outer diameter</td><td><br />0.012 - 0.044 mm<br />0.044 mm<br /><br />17.991 - 17.994 mm</td></tr>
     <tr><td rowspan="2">Connecting rod</td><td>Big end thrust clearance<br />STD<br />Maximum limit<br />Reference<br />Big end thrust side width</td><td><br />0.15 - 0.25 mm<br />0.3 mm<br /><br />19.80 - 19.85 mm</td></tr>
     <tr><td>Maximum bend<br />Maximum twist</td><td>0.05 mm<br />0.05 mm</td></tr>
   </tbody>
@@ -5100,7 +5100,7 @@ The asterisked mark (\*) represents pitch conversion value.
     <tr><td>Main and crankpin journal<br />oil clearance STD<br />Maximum limit<br />Reference<br />Crankpin journal diameter<br />STD<br />U/S 0.25 (When undersize bearing is used)<br />Crankshaft main journal diameter<br />STD<br />U/S 0.25 (When undersize bearing is used)</td><td><br />0.02 - 0.044 mm<br />0.07 mm<br /><br /><br />36.976 - 37.000 mm<br />36.734 - 36.742 mm<br /><br />41.976 - 42.000 mm<br />41.734 - 41.742 mm</td></tr>
     <tr><td>Crankshaft thrust clearance<br />STD<br />Maximum limit</td><td><br />0.02 - 0.22 mm<br />0.30 mm</td></tr>
     <tr><td>Timing belt pulley</td><td>Camshaft timing belt pulley outer diameter<br />STD<br />Maximum limit<br />Crankshaft timing belt pulley outer diameter<br />STD<br />Maximum limit</td><td><br />110.673 - 110.793 mm<br />110.62 mm<br /><br />54.651 - 54.751 mm<br />54.60 mm</td></tr>
-    <tr><td>Fly wheel</td><td>Run out Maximum limit</td><td>0.1 mm</td></tr>
+    <tr><td>Flywheel</td><td>Runout Maximum limit</td><td>0.1 mm</td></tr>
     <tr><td>Oil pump</td><td>Body clearance<br />STD<br />Maximum limit<br />Tip clearance<br />STD<br />Maximum limit<br />Side clearance<br />STD<br />Maximum limit</td><td><br />0.06 - 0.12 mm<br />0.25 mm<br /><br />0.17 - 0.24 mm<br />0.35 mm<br /><br />0.035 - 0.070 mm<br />0.15 mm</td></tr>
   </tbody>
 </table>
@@ -5130,13 +5130,13 @@ The asterisked mark (\*) represents pitch conversion value.
 
 | Shape | Part number and part name | Purpose | Remarks |
 | --- | --- | --- | --- |
-| ![EM00514-00000-R2C1](../../figures/l200/em/em00514-00000-r2c1.png) | 09221-87202-000<br />Piston pin remover & replacer guide | Removal and installtion<!-- sic --> of piston pin | This remover & replacer is to be used in combination with body. |
+| ![EM00514-00000-R2C1](../../figures/l200/em/em00514-00000-r2c1.png) | 09221-87202-000<br />Piston pin remover & replacer guide | Removal and installation of piston pin | This remover & replacer is to be used in combination with body. |
 | ![EM00514-00000-R3C1](../../figures/l200/em/em00514-00000-r3c1.png) | 09228-87201-000<br />Oil filter wrench | Removal and installation of oil filter |  |
 | ![EM00514-00000-R4C1](../../figures/l200/em/em00514-00000-r4c1.png) | 09268-87703-000<br />Plug wrench | Removal/installation of spark plug |  |
 | ![EM00514-00000-R5C1](../../figures/l200/em/em00514-00000-r5c1.png) | 09278-87201-000<br />Timing belt pulley holding tool | Removal/installation of timing belt pulley |  |
 | ![EM00514-00000-R6C1](../../figures/l200/em/em00514-00000-r6c1.png) | 09286-87201-000<br />Alternator adjusting bar | Adjusting of V belt tension |  |
 | ![EM00514-00000-R7C1](../../figures/l200/em/em00514-00000-r7c1.png) | 09310-87701-001<br />Clutch guide tool | Installation of clutch disc |  |
-| ![EM00514-00000-R8C1](../../figures/l200/em/em00514-00000-r8c1.png) | 09608-87302-000<br />Axle hub & drive pinion bearing tool set | Installation of crankshaft rear oil |  |
+| ![EM00514-00000-R8C1](../../figures/l200/em/em00514-00000-r8c1.png) | 09608-87302-000<br />Axle hub & drive pinion bearing tool set | Installation of crankshaft rear oil seal |  |
 | ![EM00514-00000-R9C1](../../figures/l200/em/em00514-00000-r9c1.png) | 09707-87302-000<br />Spring bush remover & replacer | Installation of camshaft oil seal |  |
 | ![EM00514-00000-R10C1](../../figures/l200/em/em00514-00000-r10c1.png) | 09991-87604-000<br />Tachometer pulse pickup wire | Connecting engine tachometer |  |
 
@@ -5168,7 +5168,7 @@ LIST OF EQUIPMENT AND OTHER TOOLS REQUIRED
 - Vernier calipers
 - Dial gauge (with magnet base)
 - Dial caliper gauge (for bore measurement use)
-- Micrometers (foe<!-- sic --> bore measurement use and depth measurement use)
+- Micrometers (for bore measurement use and depth measurement use)
 - Thickness gauge
 - Tachometer and dwell angle tester
 - Ohmmeter, ammeter and voltmeter (Circuit tester)
@@ -5176,7 +5176,7 @@ LIST OF EQUIPMENT AND OTHER TOOLS REQUIRED
 - Connecting rod aligner
 - Measuring cylinder
 - Straightedge
-- Surfac eplate<!-- sic -->
+- Surface plate
 - Spring tester
 - Compression gauge
 - Hydrometer

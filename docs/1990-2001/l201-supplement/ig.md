@@ -52,13 +52,13 @@ ED-10 Engine
 
    :::note[NOTE]
 
-   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil.
+   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil. <!-- sic -->
 
    :::
 
    :::caution[CAUTION]
 
-   - Never allow the tachometer terminal to touch with the ground. It could result in damage to the ignition coil.
+   - Never allow the tachometer terminal to touch the ground. It could result in damage to the ignition coil.
    - As some tachometers are not compatible with this ignition system, it is recommended to confirm the compatibility of your tachometer with this system prior to use.
 
    :::
@@ -101,7 +101,7 @@ ED-10 Engine
 
    - If the distributor is turned clockwise, the timing will be advanced. Conversely, if the distributor is turned counterclockwise, the timing will be retarded.
 
-10. Tighten the distributor retaining bolt to the specified torque, make sure that the ignition timing is not disturbed.
+10. Tighten the distributor retaining bolt to the specified torque, making sure that the ignition timing is not disturbed.
 
     Tightening Torque:<br />
     19.1 ± 3.8 Nm<br />
@@ -172,7 +172,7 @@ ED-10 Engine
    ![IG-P0071-F1](../../figures/l201-supplement-b/ig/ig-p0071-f1.png)
 
 2. Install the tachometer.
-3. Turn the Air Conditioner switch to A/C mode and set the blower fan to it's<!-- sic --> maximum position.
+3. Turn the Air Conditioner switch to A/C mode and set the blower fan to its maximum position.
 4. Turn the A/C Idle Up adjustment screw one way or the other to specified engine revolution.
 
    ![IG-P0071-F2](../../figures/l201-supplement-b/ig/ig-p0071-f2.png)
@@ -193,7 +193,7 @@ ED-10 Engine
 
       Minimum Insulation Resistance: 15 MΩ
 
-      If the measure<!-- sic --> insulation resistance is less than 15 MΩ, proceed to the step 3.
+      If the measured insulation resistance is less than 15 MΩ, proceed to the step 3.
 
    2. When a megger is not available:
 
@@ -286,12 +286,12 @@ ED-10 Engine
 
    Install the spark plugs. Tighten them to the specified torque.
 
-   Tighten Torque: 17.7 ± 2.9 Nm<br />
+   Tightening Torque: 17.7 ± 2.9 Nm<br />
    (1.80 ± 0.30 kgf-m)
 
    :::note[NOTE]
 
-   - Since t he<!-- sic --> insulator strength of a small spark plug is comparatively, smaller than that of regular spark plugs, when tightening, be sure to use the tool exclusively used for this application. Also, when tightening, never use the wrench in a crooked way.
+   - Since the insulator strength of a small spark plug is comparatively smaller than that of regular spark plugs, when tightening, be sure to use the tool exclusively used for this application. Also, when tightening, never use the wrench in a crooked way.
 
    :::
 
