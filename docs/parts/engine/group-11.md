@@ -186,7 +186,7 @@ Applies to `(9003-9501) EFCL,EFXL,EFKL,ED#(2 VALVE)`.
 | 27 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
 | 26 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
 | 55 | 12180-87201 | Cap sub-assy, oil filler | 1 | 03.1990 - 01.1995 |  |  |
-| 13 | 90041-19431 | Bolt (for cylinder head set) | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
+| 13 | 90041-19431 | Bolt (for cylinder head set), M10 x 1.25 x 110 | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
 | 16 | 11115-87210 | Gasket, cylinder head | 1 | 03.1990 - 01.1995 |  | T 1.30 |
 |  | 90041-16314 |  | 1 |  |  |  |
 | *A | 90041-16433 |  | 4 |  |  |  |
@@ -217,7 +217,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 55 | 12180-87201 | Cap sub-assy, oil filler | 1 | 03.1990 - 01.1995 |  |  |
 | 88 | 90044-45663 | Hose | 1 | 03.1990 - 01.1995 |  | L 160, OD 7.5, ID 3.5; Superseded by 90044-45886 |
 | 44 | 11201-87290 | Cover sub-assy, cylinder head | 1 | 03.1990 - 01.1995 |  |  |
-| 13 | 90041-19431 | Bolt (for cylinder head set) | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
+| 13 | 90041-19431 | Bolt (for cylinder head set), M10 x 1.25 x 110 | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
 | 48 | 11213-87203 | Gasket, cylinder head cover | 1 | 03.1990 - 01.1995 |  |  |
 | 28 | 90045-20089 | Ring, shaft snap (for valve guide bush) | 3 | 03.1990 - 01.1995 |  | interior-section&exhaust-system housing |
 | 94 | 90044-41056 | Tube | 1 | 03.1990 - 01.1995 |  | OD 15.5 L 60 |
@@ -264,7 +264,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 27 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
 | 26 | 11124-87701 | Bush, valve guide exhaust repair | 3 | 03.1990 - 01.1995 |  | O/S 0.03 W/ SNAP RING |
 | 55 | 12180-87201 | Cap sub-assy, oil filler | 1 | 03.1990 - 01.1995 |  |  |
-| 13 | 90041-19431 | Bolt (for cylinder head set) | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
+| 13 | 90041-19431 | Bolt (for cylinder head set), M10 x 1.25 x 110 | 8 | 03.1990 - 01.1995 |  | L 110 M10-1.25 |
 | 16 | 11115-87212 | Gasket, cylinder head | 1 | 06.1990 - 08.1994 |  |  |
 |  | 90041-16314 |  | 1 |  |  |  |
 | *A | 90041-16433 |  | 4 |  |  |  |
@@ -285,18 +285,18 @@ Applies to `(9003-9501)EF#,ED#`.
 
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
-| 68 | 90043-45030 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | L 21 |
+| 68 | 90043-45030 | Plug, w/head straight screw, 21 mm long | 2 | 03.1990 - 01.1995 |  | L 21 |
 | 17 | 11401-87B05 | Block sub-assy, cylinder | 1 | 03.1990 - 01.1995 |  |  |
 | 39 | 11448-87201 | Orifice, cylinder block oil | 1 | 03.1990 - 01.1995 |  | L 4 OD 10 ID 1.5 |
 | 32 | 96411-13000 | Plug, tight, no.1 | 8 | 03.1990 - 01.1995 |  | OD 30; Superseded by 96411-43000 |
 | 85 | 90044-04052 | Union | 1 | 03.1990 - 01.1995 |  | L 52 L/O RING |
-| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set) | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
+| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set), M10 x 52 | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
 | 53 | 90044-07043 | Elbow | 1 | 03.1990 - 01.1995 |  |  |
 | 61 | 15301-87215 | Gage assy, oil level | 1 | 03.1990 - 01.1995 |  |  |
 | 49 | 12101-87283 | Pan sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
 | 51 | 90044-30221 | Gasket (for oil pan drain plug) | 1 | 03.1990 - 08.1992 |  | ID 12 OD 21.5 T 2; Superseded by 90044-30281 |
 | 51 | 90044-30281 | Gasket (for oil pan drain plug) | 1 | 08.1992 - 01.1995 |  | ID 12.2 OD 19 T 12.3 |
-| 50 | 90043-41041 | Plug (for oil pan drain) | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
+| 50 | 90043-41041 | Plug (for oil pan drain), M12 x 1.25 x 11 | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
 | *1 | 90042-53003 | Bush, steel | 2 |  |  |  |
 | *2 | 90042-50073 |  | 2 |  |  |  |
 | *3 | 90042-50122 | Pin | 4 |  |  |  |
@@ -321,18 +321,18 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
-| 68 | 90043-45030 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | L 21 |
+| 68 | 90043-45030 | Plug, w/head straight screw, 21 mm long | 2 | 03.1990 - 01.1995 |  | L 21 |
 | 17 | 11401-87B05 | Block sub-assy, cylinder | 1 | 03.1990 - 01.1995 |  |  |
 | 53 | 90044-07043 | Elbow | 1 | 03.1990 - 01.1995 |  |  |
 | 39 | 11448-87201 | Orifice, cylinder block oil | 1 | 03.1990 - 01.1995 |  | L 4 OD 10 ID 1.5 |
 | 32 | 96411-13000 | Plug, tight, no.1 | 8 | 03.1990 - 01.1995 |  | OD 30; Superseded by 96411-43000 |
 | 85 | 90044-04052 | Union | 1 | 03.1990 - 01.1995 |  | L 52 L/O ring |
-| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set) | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
+| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set), M10 x 52 | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
 | 61 | 15301-87215 | Gage assy, oil level | 1 | 03.1990 - 01.1995 |  | handle yellow,L 453,shaft metal(round bar:OD 2.3),O ring 2cover |
 | 49 | 12101-87283 | Pan sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
 | 51 | 90044-30221 | Gasket (for oil pan drain plug) | 1 | 03.1990 - 08.1992 |  | ID 12 OD 21.5 T 2; Superseded by 90044-30281 |
 | 51 | 90044-30281 | Gasket (for oil pan drain plug) | 1 | 08.1992 - 01.1995 |  | ID 12.2 OD 19 T 12.3 |
-| 50 | 90043-41041 | Plug (for oil pan drain) | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
+| 50 | 90043-41041 | Plug (for oil pan drain), M12 x 1.25 x 11 | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
 | *1 | 90042-53003 | Bush, steel | 2 |  |  |  |
 | *2 | 90042-50073 |  | 2 |  |  |  |
 | *3 | 90042-50122 | Pin | 4 |  |  |  |
@@ -357,18 +357,18 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
-| 68 | 90043-45030 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | L 21 |
+| 68 | 90043-45030 | Plug, w/head straight screw, 21 mm long | 2 | 03.1990 - 01.1995 |  | L 21 |
 | 17 | 11401-87B86 | Block sub-assy, cylinder | 1 | 06.1990 - 08.1994 |  | Superseded by 11401-87B97 |
 | 39 | 11448-87201 | Orifice, cylinder block oil | 1 | 03.1990 - 01.1995 |  | L 4 OD 10 ID 1.5 |
 | 32 | 96411-13000 | Plug, tight, no.1 | 8 | 03.1990 - 01.1995 |  | OD 30; Superseded by 96411-43000 |
 | 85 | 90044-04052 | Union | 1 | 03.1990 - 01.1995 |  | L 52 L/O RING |
-| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set) | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
+| 31 | 90048-01026 | Bolt (for crankshaft bearing cap set), M10 x 52 | 16 | 03.1990 - 01.1995 |  | L 52 M 10 |
 | 53 | 90044-07043 | Elbow | 1 | 03.1990 - 01.1995 |  |  |
 | 61 | 15301-87215 | Gage assy, oil level | 1 | 03.1990 - 01.1995 |  |  |
 | 49 | 12101-87283 | Pan sub-assy, oil | 1 | 03.1990 - 01.1995 |  |  |
 | 51 | 90044-30221 | Gasket (for oil pan drain plug) | 1 | 03.1990 - 08.1992 |  | ID 12 OD 21.5 T 2; Superseded by 90044-30281 |
 | 51 | 90044-30281 | Gasket (for oil pan drain plug) | 1 | 08.1992 - 01.1995 |  | ID 12.2 OD 19 T 12.3 |
-| 50 | 90043-41041 | Plug (for oil pan drain) | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
+| 50 | 90043-41041 | Plug (for oil pan drain), M12 x 1.25 x 11 | 1 | 03.1990 - 01.1995 |  | M12XP1.25 L 11 |
 | *1 | 90042-53003 | Bush, steel | 2 |  |  |  |
 | *2 | 90042-50073 |  | 2 |  |  |  |
 | *3 | 90042-50122 | Pin | 4 |  |  |  |
@@ -506,7 +506,7 @@ Applies to `(9003-9501) 2WD,4WS`.
 | 44 | 12306-87215 | Insulator, engine mounting, rear | 1 | 03.1994 - 01.1995 |  | Superseded by 12306-87216 |
 | 48 | 12373-87205 | Insulator, engine mounting, lower lh | 1 | 03.1990 - 02.1994 |  | Superseded by 12373-87210 |
 | 48 | 12373-87210 | Insulator, engine mounting, lower lh | 1 | 03.1994 - 01.1995 |  |  |
-|  | 93385-16020 |  |  |  |  |  |
+|  | 93385-16020 | Bolt, M6 x 20 |  |  |  |  |
 | *A | 91611-60816 | Bolt, M8 x 16, 6T | 5 |  |  | (VAN); (SED); Printed 2 times |
 | *B | 91611-60820 | Bolt, M8 x 20, 6T | 1 |  |  | (SED) |
 | *C | 90041-19723 |  | 2 |  |  |  |
@@ -542,7 +542,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 48 | 12373-87210 | Insulator, engine mounting, lower lh | 1 | 03.1994 - 01.1995 |  |  |
 | 44 | 12306-87203 | Insulator, engine mounting, rear | 1 | 03.1990 - 02.1994 |  | Superseded by 12306-87216 |
 | 44 | 12306-87215 | Insulator, engine mounting, rear | 1 | 03.1994 - 01.1995 |  | Superseded by 12306-87216 |
-|  | 93385-16020 |  |  |  |  |  |
+|  | 93385-16020 | Bolt, M6 x 20 |  |  |  |  |
 | *A | 91611-60816 | Bolt, M8 x 16, 6T | 5 |  |  | (VAN); (SED); Printed 2 times |
 | *B | 91611-60820 | Bolt, M8 x 20, 6T | 1 |  |  | (SED) |
 | *C | 90041-19723 |  | 2 |  |  |  |
@@ -578,7 +578,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 44 | 12306-87215 | Insulator, engine mounting, rear | 1 | 03.1994 - 01.1995 |  | Superseded by 12306-87216 |
 | 48 | 12373-87205 | Insulator, engine mounting, lower lh | 1 | 08.1992 - 02.1994 |  | Superseded by 12373-87210 |
 | 48 | 12373-87210 | Insulator, engine mounting, lower lh | 1 | 03.1994 - 01.1995 |  |  |
-|  | 93385-16020 |  |  |  |  |  |
+|  | 93385-16020 | Bolt, M6 x 20 |  |  |  |  |
 | *A | 91611-60816 | Bolt, M8 x 16, 6T | 5 |  |  | (VAN); (SED); Printed 2 times |
 | *B | 91611-60820 | Bolt, M8 x 20, 6T | 1 |  |  | (SED) |
 | *C | 90041-19723 |  | 2 |  |  |  |

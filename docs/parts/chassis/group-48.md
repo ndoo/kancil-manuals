@@ -134,11 +134,11 @@ Applies to `(9003-9501) L2#`.
 | 81 | 48811-87220 | Bar, stabilizer | 1 | 08.1992 - 08.1994 |  |  |
 | 87 | 48824-87203 | Bracket, stabilizer (for front) | 2 | 03.1990 - 01.1995 |  |  |
 | 131 | 90049-32003 | Cushion, stabilizer | 2 | 03.1990 - 01.1995 |  |  |
-|  | 94187-11200 | Nut | 1 |  |  |  |
+|  | 94187-11200 | Nut, M12 | 1 |  |  |  |
 |  | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
 |  | 90041-01471 |  | 2 |  |  |  |
 |  | 90041-70293 |  | 2 |  |  |  |
-|  | 94184-01200 | Nut | 2 |  |  | Printed 2 times |
+|  | 94184-01200 | Nut, M12 | 2 |  |  | Printed 2 times |
 |  | 90041-01526 | Bolt | 4 |  |  | Printed 2 times |
 
 <a id="fig-48-03-amayama-jdm"></a>
@@ -170,11 +170,11 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 50 | 48510-87B68 | Absorber assy, front shock, rh | 1 | 08.1992 - 01.1995 |  | showa; Not in the Asia-market figure |
 | 98 | 48520-87B67 | Absorber assy, front shock, lh | 1 | 08.1992 - 01.1995 |  | kyb; Not in the Asia-market figure; Superseded by 48520-87B74 |
 | 98 | 48520-87B68 | Absorber assy, front shock, lh | 1 | 08.1992 - 01.1995 |  | showa; Not in the Asia-market figure |
-|  | 94187-11200 | Nut | 1 |  |  |  |
+|  | 94187-11200 | Nut, M12 | 1 |  |  |  |
 |  | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
 |  | 90041-01471 |  | 2 |  |  |  |
 |  | 90041-70293 |  | 2 |  |  |  |
-|  | 94184-01200 | Nut | 2 |  |  | Printed 2 times |
+|  | 94184-01200 | Nut, M12 | 2 |  |  | Printed 2 times |
 |  | 90041-01526 | Bolt | 4 |  |  | Printed 2 times |
 
 <a id="fig-48-03-amayama-eur"></a>
@@ -204,11 +204,11 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 32 | 48331-87203 | Bumper, front spring | 2 | 08.1992 - 01.1995 |  | Superseded by 48331-87204 |
 | 19 | 48131-87225 | Spring, front | 2 | 08.1992 - 08.1993 |  | Superseded by 48131-87239 |
 | 19 | 48131-87239 | Spring, front | 2 | 08.1992 - 01.1995 |  |  |
-|  | 94187-11200 | Nut | 1 |  |  |  |
+|  | 94187-11200 | Nut, M12 | 1 |  |  |  |
 |  | 94180-40800 | Nut, M8, 4T | 2 |  |  |  |
 |  | 90041-01471 |  | 2 |  |  |  |
 |  | 90041-70293 |  | 2 |  |  |  |
-|  | 94184-01200 | Nut | 2 |  |  | Printed 2 times |
+|  | 94184-01200 | Nut, M12 | 2 |  |  | Printed 2 times |
 |  | 90041-01526 | Bolt | 4 |  |  | Printed 2 times |
 
 <a id="fig-48-04-amayama-gen"></a>
@@ -243,7 +243,7 @@ Applies to `(9003-9501) 2WD··2WS`.
 | 90 | 42424-87206 | Retainer, rear axle bearing, outer | 2 | 03.1990 - 01.1995 |  |  |
 | 86 | 42403-87217 | Drum, brake, rear | 2 | 07.1991 - 02.1994 |  | Superseded by 42403-87222 |
 | 86 | 42403-87222 | Drum, brake, rear | 2 | 03.1994 - 01.1995 |  |  |
-| 87 | 90049-12043 | Bolt, hub | 8 | 07.1991 - 01.1995 |  | Superseded by 90049-12044 |
+| 87 | 90049-12043 | Bolt, hub, M12 x 1.5 x 37 | 8 | 07.1991 - 01.1995 |  | Superseded by 90049-12044 |
 | 91 | 90043-63010 | Bearing (for outer retainer) | 2 | 03.1990 - 01.1995 |  | Superseded by 90043-63256 |
 | 92 | 42441-87202 | Cap, rear hub grease | 2 | 03.1990 - 01.1995 |  |  |
 | *A | 90041-79259 |  | 2 |  |  |  |
@@ -294,7 +294,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 79 | 48649-87205 | Bush, lower arm | 2 | 03.1990 - 01.1995 |  |  |
 | 89 | 90043-63012 | Bearing (for inner retainer) | 2 | 03.1990 - 01.1995 |  | NSK:OD 52,ID 20,S 15 |
 | 90 | 42424-87206 | Retainer, rear axle bearing, outer | 2 | 03.1990 - 01.1995 |  | OD 27.5 ID 17.5 L 31.7 |
-| 87 | 90049-12043 | Bolt, hub | 8 | 08.1992 - 01.1995 |  | M 12,P 1.5,L 37; Superseded by 90049-12044 |
+| 87 | 90049-12043 | Bolt, hub, M12 x 1.5 x 37 | 8 | 08.1992 - 01.1995 |  | M 12,P 1.5,L 37; Superseded by 90049-12044 |
 | 91 | 90043-63010 | Bearing (for outer retainer) | 2 | 03.1990 - 01.1995 |  | Superseded by 90043-63256 |
 | 86 | 42403-87217 | Drum, brake, rear | 2 | 08.1992 - 02.1994 |  | Superseded by 42403-87222 |
 | 86 | 42403-87222 | Drum, brake, rear | 2 | 03.1994 - 01.1995 |  |  |
@@ -344,7 +344,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 90 | 42424-87206 | Retainer, rear axle bearing, outer | 2 | 03.1990 - 01.1995 |  |  |
 | 86 | 42403-87217 | Drum, brake, rear | 2 | 08.1992 - 02.1994 |  | Superseded by 42403-87222 |
 | 86 | 42403-87222 | Drum, brake, rear | 2 | 03.1994 - 01.1995 |  |  |
-| 87 | 90049-12043 | Bolt, hub | 8 | 08.1992 - 01.1995 |  | Superseded by 90049-12044 |
+| 87 | 90049-12043 | Bolt, hub, M12 x 1.5 x 37 | 8 | 08.1992 - 01.1995 |  | Superseded by 90049-12044 |
 | 91 | 90043-63010 | Bearing (for outer retainer) | 2 | 03.1990 - 01.1995 |  | Superseded by 90043-63256 |
 | 92 | 42441-87202 | Cap, rear hub grease | 2 | 03.1990 - 01.1995 |  |  |
 | *A | 90041-79259 |  | 2 |  |  |  |

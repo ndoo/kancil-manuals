@@ -183,7 +183,7 @@ Applies to `(9003-9501) L2#; (9003-9501) L2# 50ファスナ パイル 50 FASTENE
 | 38 | 90044-68139 | Clip | 8 | 06.1990 - 01.1995 |  | L 12,W 18,T 3 |
 | 26 | 58570-87249-010 | Mat, floor, rear | 1 | 03.1990 - 01.1995 |  | BLACK (MN02) |
 | 26 | 58570-87250-010 | Mat, floor, rear | 1 | 08.1992 - 08.1994 |  | BLACK (MN02) |
-|  | 93385-15012 | Bolt | 2 | (9003-9501) L2# |  |  |
+|  | 93385-15012 | Bolt, M5 x 12 | 2 | (9003-9501) L2# |  |  |
 |  | 58558-87206 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
 |  | 58558-87207 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
 |  | 58558-87501 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
@@ -213,7 +213,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 50 | 58558-87502-130 | Fastener, pile | 2 | 08.1992 - 10.1992 |  | gray-(RS20),OD 25,H 6; Superseded by 58558-87502-13 |
 | 50 | 58558-87206-010 | Fastener, pile | 2 | 08.1992 - 01.1995 |  | black(R263),OD 25,H 11 & OD 25,H 4.3 |
 | 26 | 58570-87249-010 | Mat, floor, rear | 1 | 08.1992 - 01.1995 |  | black (MN02) |
-|  | 93385-15012 | Bolt | 2 | (9003-9501) L2# |  |  |
+|  | 93385-15012 | Bolt, M5 x 12 | 2 | (9003-9501) L2# |  |  |
 |  | 58558-87206 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
 |  | 58558-87207 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
 |  | 58558-87501 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
@@ -246,7 +246,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 38 | 90044-68139 | Clip | 8 | 08.1992 - 01.1995 |  | L 12,W 18,T 3 |
 | 26 | 58570-87249-010 | Mat, floor, rear | 1 | 08.1992 - 01.1995 |  | BLACK (MN02) |
 | 26 | 58570-87250-010 | Mat, floor, rear | 1 | 08.1992 - 08.1994 |  | BLACK (MN02) |
-|  | 93385-15012 | Bolt | 2 | (9003-9501) L2# |  |  |
+|  | 93385-15012 | Bolt, M5 x 12 | 2 | (9003-9501) L2# |  |  |
 |  | 58558-87206 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
 |  | 58558-87207 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
 |  | 58558-87501 |  |  | (9003-9501) L2# 50ファスナ パイル 50 FASTENER PILE |  |  |
@@ -353,10 +353,10 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 48 | 58811-87206-010 | Box, console-ru, no.1 | 1 | 08.1993 - 01.1995 |  | black (R263);console-glove box(stereo for) |
 | 74 | 58811-87711 | Box, console-ru, upper | 1 | 08.1992 - 01.1995 |  | console-glove box(stereo for) |
 | 15 | 58991-87202 | Bracket, console-ru box support-to, front | 1 | 08.1992 - 01.1995 |  | console-glove box(stereo for) |
-|  | 93567-55014 | Bolt | 10 |  |  | (9208- )DL; Printed 3 times |
-|  | 93610-15012 | Screw | 8 |  |  | (9208- )DL; Printed 2 times |
-|  | 93560-14010 | Screw | 4 |  |  |  |
-|  | 93385-15012 | Bolt | 2 |  |  |  |
+|  | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 10 |  |  | (9208- )DL; Printed 3 times |
+|  | 93610-15012 | Screw, M5 x 12 | 8 |  |  | (9208- )DL; Printed 2 times |
+|  | 93560-14010 | Screw, 4 x 10 mm, self-tapping | 4 |  |  |  |
+|  | 93385-15012 | Bolt, M5 x 12 | 2 |  |  |  |
 
 ## Sources
 

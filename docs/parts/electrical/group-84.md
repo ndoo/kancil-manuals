@@ -76,21 +76,21 @@ Applies to `(9003-9501) L2#`.
 | 22 | 83361-87201 | Gasket, fuel sender gage | 1 | 03.1990 - 01.1995 |  |  |
 | 193 | 84810-87201-010 | Switch, power window regulator, front | 1 | 08.1993 - 03.1994 |  | BLACK (R263); Superseded by 84810-97502-010 |
 | 194 | 84810-87202-010 | Switch, power window regulator, rear | 2 | 08.1993 - 03.1994 |  |  |
-|  | 93210-16012 |  |  |  |  |  |
+|  | 93210-16012 | Screw, M6 x 12 |  |  |  |  |
 |  | 90041-79232 |  |  |  |  |  |
 |  | 90041-19847 |  |  |  |  |  |
-|  | 91515-C0614 |  |  |  |  |  |
+|  | 91515-C0614 | Bolt, M6 x 14 |  |  |  |  |
 |  | 90041-19212 |  |  |  |  |  |
 |  | 94110-41000 | Nut, M10, 4T |  |  |  |  |
 |  | 90041-79138 |  |  |  |  |  |
 |  | 90041-79059 |  |  |  |  |  |
-|  | 93385-15014 | Screw (for steering tilt lever) |  |  |  | Printed 2 times |
+|  | 93385-15014 | Screw (for steering tilt lever), M5 x 14 |  |  |  | Printed 2 times |
 |  | 91651-60616 | Bolt, M6 x 16, 6T |  |  |  |  |
 |  | 90041-19587 |  |  |  |  |  |
 |  | 90041-19556 |  |  |  |  | Printed 2 times |
 |  | 91652-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
 |  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | Printed 3 times |
-|  | 93315-14008 | Screw |  |  |  |  |
+|  | 93315-14008 | Screw, M4 x 8 |  |  |  |  |
 |  | 94120-41000 | Nut, M10, 4T |  |  |  | Printed 2 times |
 |  | 90041-68064 |  |  |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T |  |  |  |  |
@@ -101,9 +101,9 @@ Applies to `(9003-9501) L2#`.
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
 |  | 90041-19450 |  | 2 |  |  | (5D) |
 |  | 90041-59361 |  | 1 |  |  | (5D) |
-|  | 93510-13510 |  | 2 |  |  |  |
+|  | 93510-13510 | Screw, 3.5 x 10 mm, self-tapping | 2 |  |  |  |
 | *F | 91651-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
-| *G | 93510-13510 |  | 2 |  |  | W/POWER WINDOW |
+| *G | 93510-13510 | Screw, 3.5 x 10 mm, self-tapping | 2 |  |  | W/POWER WINDOW |
 | *J | 90041-19608 | Bolt | 5 |  |  |  |
 
 <a id="fig-84-01-amayama-jdm"></a>
@@ -137,13 +137,13 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 90041-19771 |  |  |  |  |  |
 |  | 90041-79138 |  |  |  |  |  |
 |  | 90041-79059 |  |  |  |  |  |
-|  | 93385-15014 | Screw (for steering tilt lever) |  |  |  | Printed 2 times |
+|  | 93385-15014 | Screw (for steering tilt lever), M5 x 14 |  |  |  | Printed 2 times |
 |  | 91651-60616 | Bolt, M6 x 16, 6T |  |  |  |  |
 |  | 90041-19587 |  |  |  |  |  |
 |  | 90041-19556 |  |  |  |  | Printed 2 times |
 |  | 91652-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
 |  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | Printed 3 times |
-|  | 93315-14008 | Screw |  |  |  |  |
+|  | 93315-14008 | Screw, M4 x 8 |  |  |  |  |
 |  | 94120-41000 | Nut, M10, 4T |  |  |  | Printed 2 times |
 |  | 90041-68064 |  |  |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T |  |  |  |  |
@@ -154,9 +154,9 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
 |  | 90041-19450 |  | 2 |  |  | (5D) |
 |  | 90041-59361 |  | 1 |  |  | (5D) |
-|  | 93510-13510 |  | 2 |  |  |  |
+|  | 93510-13510 | Screw, 3.5 x 10 mm, self-tapping | 2 |  |  |  |
 | *F | 91651-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
-| *G | 93510-13510 |  | 2 |  |  | W/POWER WINDOW |
+| *G | 93510-13510 | Screw, 3.5 x 10 mm, self-tapping | 2 |  |  | W/POWER WINDOW |
 | *J | 90041-19608 | Bolt | 5 |  |  |  |
 
 <a id="fig-84-01-amayama-eur"></a>
@@ -193,13 +193,13 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 90041-19771 |  |  |  |  |  |
 |  | 90041-79138 |  |  |  |  |  |
 |  | 90041-79059 |  |  |  |  |  |
-|  | 93385-15014 | Screw (for steering tilt lever) |  |  |  | Printed 2 times |
+|  | 93385-15014 | Screw (for steering tilt lever), M5 x 14 |  |  |  | Printed 2 times |
 |  | 91651-60616 | Bolt, M6 x 16, 6T |  |  |  |  |
 |  | 90041-19587 |  |  |  |  |  |
 |  | 90041-19556 |  |  |  |  | Printed 2 times |
 |  | 91652-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
 |  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | Printed 3 times |
-|  | 93315-14008 | Screw |  |  |  |  |
+|  | 93315-14008 | Screw, M4 x 8 |  |  |  |  |
 |  | 94120-41000 | Nut, M10, 4T |  |  |  | Printed 2 times |
 |  | 90041-68064 |  |  |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T |  |  |  |  |
@@ -210,9 +210,9 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
 |  | 90041-19450 |  | 2 |  |  | (5D) |
 |  | 90041-59361 |  | 1 |  |  | (5D) |
-|  | 93510-13510 |  | 2 |  |  |  |
+|  | 93510-13510 | Screw, 3.5 x 10 mm, self-tapping | 2 |  |  |  |
 | *F | 91651-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
-| *G | 93510-13510 |  | 2 |  |  | W/POWER WINDOW |
+| *G | 93510-13510 | Screw, 3.5 x 10 mm, self-tapping | 2 |  |  | W/POWER WINDOW |
 | *J | 90041-19608 | Bolt | 5 |  |  |  |
 
 ## Sources

@@ -33,7 +33,7 @@ Applies to `(9003-9501)EF# ED#`.
 | 20 | 13103-87219 | Piston sub-assy, w/pin | 3 | 03.1990 - 01.1995 |  | O/S 0.50 SAKURA; Superseded by 13103-B2030 |
 | 20 | 13104-87211 | Piston sub-assy, w/pin | 3 | 03.1990 - 01.1995 |  | O/S 0.75(SAKURA) |
 | 20 | 13105-87219 | Piston sub-assy, w/pin | 3 | 03.1990 - 01.1995 |  | O/S 1.00 SAKURA |
-| 26 | 13265-87205 | Bolt, connecting rod | 6 | 03.1990 - 01.1995 |  |  |
+| 26 | 13265-87205 | Bolt, connecting rod, 48 mm long | 6 | 03.1990 - 01.1995 |  |  |
 | 22 | 13201-87208 | Rod sub-assy, connecting | 3 | 03.1990 - 01.1995 |  | Superseded by 13201-B2030 |
 | 34 | 13401-87209 | Crankshaft | 1 | 03.1990 - 01.1995 |  |  |
 | 74 | 13041-87204-010 | Bearing, connecting rod | 3 | 03.1990 - 01.1995 |  | STD CLASSIFY 1 DAIDO METAL. YELLOW T 1.486-1.490; Superseded by 13041-97202-01 |
@@ -111,7 +111,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 19 | 13011-87219 | Ring set, piston | 1 | 03.1990 - 01.1995 |  | ($)STD (NPR) ma-section:N |
 | 28 | 13405-87211 | Flywheel sub-assy | 1 | 03.1990 - 08.1993 |  | Superseded by 13405-87227 |
 | 28 | 13405-87220 | Flywheel sub-assy | 1 | 08.1993 - 01.1995 |  | Superseded by 13405-87227 |
-| 26 | 13265-87205 | Bolt, connecting rod | 6 | 03.1990 - 01.1995 |  | below the neck L 48 |
+| 26 | 13265-87205 | Bolt, connecting rod, 48 mm long | 6 | 03.1990 - 01.1995 |  | below the neck L 48 |
 | 54 | 13453-87206 | Gear, flywheel ring | 1 | 03.1990 - 01.1995 |  |  |
 | 22 | 13201-87208 | Rod sub-assy, connecting | 3 | 03.1990 - 01.1995 |  | Superseded by 13201-B2030 |
 | 25 | 13202-87204 | Bearing set, connecting rod | 1 | 03.1990 - 01.1995 |  | ($)repair STD DAIDO METAL; Not in the Asia-market figure |

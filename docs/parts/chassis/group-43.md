@@ -57,7 +57,7 @@ Applies to `(9003-9501) L2#`.
 | 35 | 90045-20232 | Ring, shaft snap | 2 | 03.1990 - 01.1994 |  | TK |
 | 35 | 90045-20260 | Ring, shaft snap | 2 | 04.1994 - 04.1994 |  | NTN |
 | 35 | 90045-20295 | Ring, shaft snap | 2 | 02.1994 - 01.1995 |  | TK |
-| 44 | 90049-12035 | Bolt, hub | 8 | 07.1991 - 01.1995 |  | L 35MM,M12 P 1.5; Superseded by 90049-12030 |
+| 44 | 90049-12035 | Bolt, hub, M12 x 1.5 x 35 | 8 | 07.1991 - 01.1995 |  | L 35MM,M12 P 1.5; Superseded by 90049-12030 |
 | 12 | 47703-87206 | Cover sub-assy, disc brake dust, front rh | 1 | 07.1991 - 02.1992 |  | FOR SUMIDEN; Superseded by 47703-87218 |
 | 12 | 47703-87208 | Cover sub-assy, disc brake dust, front rh | 1 | 07.1991 - 02.1992 |  | FOR AKEBONO; Superseded by 47703-87218 |
 | 12 | 47703-87211 | Cover sub-assy, disc brake dust, front rh | 1 | 02.1992 - 08.1992 |  | FOR SUMIDEN; Superseded by 47703-87218 |
@@ -105,7 +105,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 35 | 90045-20232 | Ring, shaft snap | 2 | 03.1990 - 01.1994 |  | TK |
 | 35 | 90045-20295 | Ring, shaft snap | 2 | 02.1994 - 01.1995 |  | TK |
 | 35 | 90045-20260 | Ring, shaft snap | 2 | 04.1994 - 04.1994 |  | NTN |
-| 44 | 90049-12035 | Bolt, hub | 8 | 07.1991 - 01.1995 |  | L 35MM,M12 P 1.5; Superseded by 90049-12030 |
+| 44 | 90049-12035 | Bolt, hub, M12 x 1.5 x 35 | 8 | 07.1991 - 01.1995 |  | L 35MM,M12 P 1.5; Superseded by 90049-12030 |
 | 11 | 43410-87242 | Shaft assy, front drive, rh | 1 | 03.1992 - 01.1995 |  | TK b-assembly TK ma-section(pin type); Superseded by 43410-87280 |
 | 11 | 43410-87234 | Shaft assy, front drive, rh | 1 | 05.1994 - 08.1994 |  | NTN b-assembly NTN ma-section(pin type) |
 | 11 | 43410-87254 | Shaft assy, front drive, rh | 1 | 05.1994 - 08.1994 |  | TK caulking type(reflection which requirements)ikeda plant with only |
@@ -185,7 +185,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 14 | 43420-87249 | Shaft assy, front drive, lh | 1 | 05.1994 - 08.1994 |  | CAUIKING TYPE(NTN); Superseded by 43420-87250 |
 | 35 | 90045-20232 | Ring, shaft snap | 2 | 03.1990 - 01.1994 |  | TK |
 | 35 | 90045-20295 | Ring, shaft snap | 2 | 02.1994 - 01.1995 |  | TK |
-| 44 | 90049-12035 | Bolt, hub | 8 | 07.1991 - 01.1995 |  | L 35MM,M12 P 1.5; Superseded by 90049-12030 |
+| 44 | 90049-12035 | Bolt, hub, M12 x 1.5 x 35 | 8 | 07.1991 - 01.1995 |  | L 35MM,M12 P 1.5; Superseded by 90049-12030 |
 | *A | 90041-79255 |  | 1 |  |  | CURRENT TYPE(9405-9408) |
 | *B | 90041-71053 | Nut | 1 |  |  | FORMER TYPE |
 | *C | 90042-52016 | Pin | 1 |  |  | FORMER TYPE |

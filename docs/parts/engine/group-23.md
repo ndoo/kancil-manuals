@@ -83,7 +83,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 11 | 23100-87238 | Pump assy, fuel | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
 | 45 | 23249-87501 | Cover, fuel pump | 1 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
 | 73 | 23215-87202 | Valve, relief | 1 | 08.1992 - 01.1995 |  | DENSO; Not in the Asia-market figure |
-|  | 93381-15010 | Bolt | 7 |  |  | Not in the Asia-market figure |
+|  | 93381-15010 | Bolt, M5 x 10 | 7 |  |  | Not in the Asia-market figure |
 |  | 90041-79052 | Nut | 2 |  |  |  |
 
 <a id="fig-23-02-amayama-gen"></a>

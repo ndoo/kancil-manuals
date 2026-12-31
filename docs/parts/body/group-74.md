@@ -53,16 +53,16 @@ Applies to `(9003-9501) L2#`.
 | 17 | 74320-87231-130 | Visor assy, lh | 1 | 08.1992 - 07.1993 |  | GRAY (LS66) |
 | 30 | 90041-89043 | Grommet, screw | 2 | 08.1993 - 03.1994 |  |  |
 |  | 90041-89019 | Grommet | 3 |  |  | (D) LARGE SIZE; Printed 2 times |
-|  | 93540-56020 | Screw | 4 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
+|  | 93540-56020 | Screw, 6 x 20 mm, self-tapping | 4 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
 |  | 90041-89043 | Grommet, screw | 5 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
 |  | 90041-68072 |  | 4 |  |  | (D) W/POWER WINDOW |
-|  | 93566-54512 |  | 2 |  |  | (D) W/POWER WINDOW |
-|  | 93540-56025 | Screw | 3 |  |  | (D) W/POWER WINDOW |
-| *A | 93260-56016 | Bolt | 2 |  |  |  |
+|  | 93566-54512 | Screw, 4.5 x 12 mm, self-tapping | 2 |  |  | (D) W/POWER WINDOW |
+|  | 93540-56025 | Screw, 6 x 25 mm, self-tapping | 3 |  |  | (D) W/POWER WINDOW |
+| *A | 93260-56016 | Bolt, M6 x 16 | 2 |  |  |  |
 | *B | 90041-68071 | Visor | 4 |  |  |  |
-| *C | 93540-56020 | Screw | 4 |  |  |  |
-| *D | 93540-56016 | Screw | 2 |  |  |  |
-| *E | 93560-16016 | Screw | 1 |  |  |  |
+| *C | 93540-56020 | Screw, 6 x 20 mm, self-tapping | 4 |  |  |  |
+| *D | 93540-56016 | Screw, 6 x 16 mm, self-tapping | 2 |  |  |  |
+| *E | 93560-16016 | Screw, 6 x 16 mm, self-tapping | 1 |  |  |  |
 | *F | 90041-68071 | Visor | 1 |  |  | (D) |
 | *F | 90041-68070 |  | 1 |  |  | (E) |
 
@@ -106,16 +106,16 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 25 | 74251-87201-010 | Arm rest, rear door, rh | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX |
 | 39 | 74252-87201-010 | A-general rest, rear door, left | 1 | 10.1993 - 01.1995 |  | black(R263);mirapico(F1),PICO-EX; Not in the Asia-market figure |
 |  | 90041-89019 | Grommet | 3 |  |  | (D) LARGE SIZE; Printed 2 times |
-|  | 93540-56020 | Screw | 4 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
+|  | 93540-56020 | Screw, 6 x 20 mm, self-tapping | 4 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
 |  | 90041-89043 | Grommet, screw | 5 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
 |  | 90041-68072 |  | 4 |  |  | (D) W/POWER WINDOW |
-|  | 93566-54512 |  | 2 |  |  | (D) W/POWER WINDOW |
-|  | 93540-56025 | Screw | 3 |  |  | (D) W/POWER WINDOW |
-| *A | 93260-56016 | Bolt | 2 |  |  |  |
+|  | 93566-54512 | Screw, 4.5 x 12 mm, self-tapping | 2 |  |  | (D) W/POWER WINDOW |
+|  | 93540-56025 | Screw, 6 x 25 mm, self-tapping | 3 |  |  | (D) W/POWER WINDOW |
+| *A | 93260-56016 | Bolt, M6 x 16 | 2 |  |  |  |
 | *B | 90041-68071 | Visor | 4 |  |  |  |
-| *C | 93540-56020 | Screw | 4 |  |  |  |
-| *D | 93540-56016 | Screw | 2 |  |  |  |
-| *E | 93560-16016 | Screw | 1 |  |  |  |
+| *C | 93540-56020 | Screw, 6 x 20 mm, self-tapping | 4 |  |  |  |
+| *D | 93540-56016 | Screw, 6 x 16 mm, self-tapping | 2 |  |  |  |
+| *E | 93560-16016 | Screw, 6 x 16 mm, self-tapping | 1 |  |  |  |
 | *F | 90041-68071 | Visor | 1 |  |  | (D) |
 | *F | 90041-68070 |  | 1 |  |  | (E) |
 
@@ -162,16 +162,16 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 17 | 74320-87231-030 | Visor assy, lh | 1 | 06.1990 - 08.1992 |  | PALE GRAY (LS56) |
 | 17 | 74320-87231-130 | Visor assy, lh | 1 | 08.1992 - 07.1993 |  | GRAY (LS66) |
 |  | 90041-89019 | Grommet | 3 |  |  | (D) LARGE SIZE; Printed 2 times |
-|  | 93540-56020 | Screw | 4 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
+|  | 93540-56020 | Screw, 6 x 20 mm, self-tapping | 4 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
 |  | 90041-89043 | Grommet, screw | 5 |  |  | (D) LARGE SIZE; (D) W/POWER WINDOW; Printed 2 times |
 |  | 90041-68072 |  | 4 |  |  | (D) W/POWER WINDOW |
-|  | 93566-54512 |  | 2 |  |  | (D) W/POWER WINDOW |
-|  | 93540-56025 | Screw | 3 |  |  | (D) W/POWER WINDOW |
-| *A | 93260-56016 | Bolt | 2 |  |  |  |
+|  | 93566-54512 | Screw, 4.5 x 12 mm, self-tapping | 2 |  |  | (D) W/POWER WINDOW |
+|  | 93540-56025 | Screw, 6 x 25 mm, self-tapping | 3 |  |  | (D) W/POWER WINDOW |
+| *A | 93260-56016 | Bolt, M6 x 16 | 2 |  |  |  |
 | *B | 90041-68071 | Visor | 4 |  |  |  |
-| *C | 93540-56020 | Screw | 4 |  |  |  |
-| *D | 93540-56016 | Screw | 2 |  |  |  |
-| *E | 93560-16016 | Screw | 1 |  |  |  |
+| *C | 93540-56020 | Screw, 6 x 20 mm, self-tapping | 4 |  |  |  |
+| *D | 93540-56016 | Screw, 6 x 16 mm, self-tapping | 2 |  |  |  |
+| *E | 93560-16016 | Screw, 6 x 16 mm, self-tapping | 1 |  |  |  |
 | *F | 90041-68071 | Visor | 1 |  |  | (D) |
 | *F | 90041-68070 |  | 1 |  |  | (E) |
 
@@ -330,9 +330,9 @@ Applies to `(9003-9501) L2#`.
 | 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 03.1993 - 01.1995 |  | BLACK (R263); Superseded by 74102-87401 |
 | 37 | 74102-87203-130 | Box, front ash receptacle | 1 | 08.1992 - 03.1993 |  | GRAY (RS20); Superseded by 74102-87401 |
 |  | 81205-87701 |  |  |  |  | DEALER OPTION(LAMP S/A,ASH RECEPTACLE) |
-|  | 93567-15014 | Screw, speaker | 4 |  |  | Printed 3 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 4 |  |  | Printed 3 times |
 |  | 90041-83025 | Nut | 2 |  |  |  |
-|  | 93540-15014 | Screw | 2 |  |  |  |
+|  | 93540-15014 | Screw, 5 x 14 mm, self-tapping | 2 |  |  |  |
 |  | 90041-54021 |  | 3 |  |  |  |
 
 <a id="fig-74-04-amayama-jdm"></a>
@@ -366,9 +366,9 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 03.1993 - 01.1995 |  | black (R263);limited edition car pit limited(D1); Superseded by 74102-87401 |
 | 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 10.1993 - 01.1995 |  | black (R263);mirapico(F1),PICO-EX; Superseded by 74102-87401 |
 |  | 81205-87701 |  |  |  |  | DEALER OPTION(LAMP S/A,ASH RECEPTACLE) |
-|  | 93567-15014 | Screw, speaker | 4 |  |  | Printed 3 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 4 |  |  | Printed 3 times |
 |  | 90041-83025 | Nut | 2 |  |  |  |
-|  | 93540-15014 | Screw | 2 |  |  |  |
+|  | 93540-15014 | Screw, 5 x 14 mm, self-tapping | 2 |  |  |  |
 |  | 90041-54021 |  | 3 |  |  |  |
 
 <a id="fig-74-04-amayama-eur"></a>
@@ -392,9 +392,9 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 37 | 74102-87203-010 | Box, front ash receptacle | 1 | 03.1993 - 01.1995 |  | BLACK (R263); Superseded by 74102-87401 |
 | 37 | 74102-87203-130 | Box, front ash receptacle | 1 | 08.1992 - 03.1993 |  | GRAY (RS20); Superseded by 74102-87401 |
 |  | 81205-87701 |  |  |  |  | DEALER OPTION(LAMP S/A,ASH RECEPTACLE) |
-|  | 93567-15014 | Screw, speaker | 4 |  |  | Printed 3 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 4 |  |  | Printed 3 times |
 |  | 90041-83025 | Nut | 2 |  |  |  |
-|  | 93540-15014 | Screw | 2 |  |  |  |
+|  | 93540-15014 | Screw, 5 x 14 mm, self-tapping | 2 |  |  |  |
 |  | 90041-54021 |  | 3 |  |  |  |
 
 ## Sources

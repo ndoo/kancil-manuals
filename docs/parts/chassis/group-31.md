@@ -93,7 +93,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 27 | 31210-87227 | Cover assy, clutch | 1 | 06.1990 - 07.1992 |  | DAIKIN; Superseded by 31210-87217 |
 | 59 | 31250-87242 | Disc assy, clutch | 1 | 06.1990 - 07.1992 |  | DAIKIN; Superseded by 31250-87231 |
 | 59 | 31250-87250 | Disc assy, clutch | 1 | 07.1992 - 08.1994 |  | Superseded by 31250-87231 |
-| 34 | 90041-01317 | Bolt, hexagon | 1 | 03.1990 - 01.1995 |  | L 32, M8XP1.25 |
+| 34 | 90041-01317 | Bolt, hexagon, M8 x 1.25 x 32 | 1 | 03.1990 - 01.1995 |  | L 32, M8XP1.25 |
 | 36 | 90042-15052 | Washer, lock | 1 | 03.1990 - 01.1995 |  |  |
 |  | 90042-54075 |  | 1 |  |  | (NTBO) |
 |  | 91611-60816 | Bolt, M8 x 16, 6T | 6 |  |  |  |

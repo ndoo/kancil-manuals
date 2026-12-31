@@ -63,7 +63,7 @@ Applies to `(9003-9501) ⒹJ,GRAN,MO EC,GEN,AUS`.
 | 32 | 71520-87B78-130 | Cushion assy, front seat, lh | 1 | 08.1993 - 08.1994 |  | GRAY (GS73,GS73,LN11) |
 | 91 | 71812-87203-010 | Shield, front seat cushion, lh | 1 | 03.1990 - 01.1995 |  | BLACK(R263) |
 | *A | 90041-19591 |  | 4 |  |  |  |
-| *B | 93269-54006 | Screw | 2 |  |  |  |
+| *B | 93269-54006 | Screw, M4 x 6 | 2 |  |  |  |
 | *C | 90041-19729 |  | 2 |  |  |  |
 | *D | 91612-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
 
@@ -135,14 +135,14 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 32 | 71520-87L15-030 | Cushion assy, front seat, lh | 1 | 10.1993 - 01.1995 |  | gray-(GS90,GS90,LN11) (F1);mirapico(F1),PICO-EX; Not in the Asia-market figure |
 | 32 | 71520-87L27-030 | Cushion assy, front seat, lh | 1 | 06.1994 - 01.1995 |  | gray-(GS52,GS52,LN11) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
 |  | 90041-19591 |  | 6 |  |  | Printed 3 times |
-|  | 93269-54006 | Screw | 3 |  |  | Printed 3 times |
+|  | 93269-54006 | Screw, M4 x 6 | 3 |  |  | Printed 3 times |
 |  | 90041-19729 |  | 2 |  |  | Printed 2 times |
 |  | 91612-60616 | Bolt, M6 x 16, 6T | 6 |  |  | Printed 3 times |
 | *A | 90041-19591 |  | 2 |  |  |  |
 | *B | 90041-19729 |  | 1 |  |  |  |
 | *C | 91612-60616 | Bolt, M6 x 16, 6T | 2 |  |  |  |
-| *E | 93269-54006 | Screw | 1 |  |  |  |
-| *B | 93269-54006 | Screw | 2 |  |  |  |
+| *E | 93269-54006 | Screw, M4 x 6 | 1 |  |  |  |
+| *B | 93269-54006 | Screw, M4 x 6 | 2 |  |  |  |
 | *C | 90041-19729 |  | 2 |  |  |  |
 | *D | 91612-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
 
@@ -197,7 +197,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 32 | 71520-87B78-130 | Cushion assy, front seat, lh | 1 | 08.1993 - 08.1994 |  | GRAY (GS73,GS73,LN11) |
 | 91 | 71812-87203-010 | Shield, front seat cushion, lh | 1 | 08.1992 - 01.1995 |  | BLACK(R263) |
 | *A | 90041-19591 |  | 4 |  |  |  |
-| *B | 93269-54006 | Screw | 2 |  |  |  |
+| *B | 93269-54006 | Screw, M4 x 6 | 2 |  |  |  |
 | *C | 90041-19729 |  | 2 |  |  |  |
 | *D | 91612-60616 | Bolt, M6 x 16, 6T | 4 |  |  |  |
 

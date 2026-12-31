@@ -108,7 +108,7 @@ Applies to `(9003-9107)EFCL..VAN (9003-9208)ED..GEN; (9003-9501)EFHL,EFCL..SED(9
 | 129 | 19220-87215 | Controller sub-assy, vacuum | 1 | 07.1991 - 01.1995 |  | DENSO |
 | 97 | 19192-87201 | Washer | 1 | 03.1990 - 01.1995 |  | DENSO |
 | 42 | 19194-87204 | Ring, o | 1 | 03.1990 - 01.1995 |  | DENSO |
-| 40 | 93319-14008 | Screw, w/washer | 3 | 03.1990 - 01.1995 |  | DENSO |
+| 40 | 93319-14008 | Screw, w/washer, M4 x 8 | 3 | 03.1990 - 01.1995 |  | DENSO |
 | 132 | 19121-87202 | Cover, dustproof, a | 1 | 03.1990 - 01.1995 |  | DENSO |
 | 70 | 19191-87204 | Screw, w/washer | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 70 | 19191-87204 | Screw, w/washer | 2 | 07.1991 - 08.1992 |  | DENSO |
@@ -127,8 +127,8 @@ Applies to `(9003-9107)EFCL..VAN (9003-9208)ED..GEN; (9003-9501)EFHL,EFCL..SED(9
 | 67 | 19181-87201 | Rotor sub-assy, signal | 1 | 07.1991 - 01.1995 |  | DENSO |
 | 105 | 19232-87202 | Bolt, w/washer | 2 | 07.1991 - 01.1992 |  | DENSO |
 | 105 | 19232-87204 | Bolt, w/washer | 2 | 01.1992 - 01.1995 |  | DENSO |
-|  | 90041-10020 |  |  | (9003-9107)EFCL..VAN (9003-9208)ED..GEN |  | (M8,L=28) |
-|  | 90041-10020 |  |  | (9003-9501)EFHL,EFCL..SED(9208-9408)ED..GEN EFXL..VAN ED..EUR,AUS (9107-9501)EFCL..VAN |  | (M8,L=28) |
+|  | 90041-10020 | Bolt, M8 x 28 |  | (9003-9107)EFCL..VAN (9003-9208)ED..GEN |  | (M8,L=28) |
+|  | 90041-10020 | Bolt, M8 x 28 |  | (9003-9501)EFHL,EFCL..SED(9208-9408)ED..GEN EFXL..VAN ED..EUR,AUS (9107-9501)EFCL..VAN |  | (M8,L=28) |
 
 <a id="fig-19-02-amayama-jdm"></a>
 
@@ -155,7 +155,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 104 | 19196-87201 | Washer, steel plate | 2 | 03.1990 - 01.1995 |  |  |
 | 128 | 19122-87203 | Plate sub-assy, breaker, a | 1 | 07.1991 - 01.1995 |  |  |
 | 14 | 19102-87207 | Rotor sub-assy, distributor | 1 | 03.1990 - 01.1995 |  | Superseded by 19102-87208 |
-| 40 | 93319-14008 | Screw, w/washer | 3 | 03.1990 - 01.1995 |  | DENSO 91310-04081 |
+| 40 | 93319-14008 | Screw, w/washer, M4 x 8 | 3 | 03.1990 - 01.1995 |  | DENSO 91310-04081 |
 | 30 | 19121-87204 | Cover, dust proof distributor | 1 | 03.1990 - 01.1995 |  | distributor igniter type |
 | 106 | 19121-87207 | Cover, dust proof | 1 | 08.1992 - 01.1995 |  |  |
 | 22 | 19191-87201 | Screw, w/washer | 3 | 03.1990 - 01.1995 |  |  |
@@ -173,7 +173,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 132 | 19121-87202 | Cover, dustproof, a | 1 | 08.1992 - 01.1995 |  |  |
 | 42 | 19194-87204 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
 | 130 | 19235-87223 | Housing kit | 1 | 07.1991 - 01.1995 |  |  |
-|  | 90041-10020 |  |  |  |  | (M8,L=28) |
+|  | 90041-10020 | Bolt, M8 x 28 |  |  |  | (M8,L=28) |
 
 <a id="fig-19-02-amayama-eur"></a>
 
@@ -197,7 +197,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 129 | 19220-87217 | Controller sub-assy, vacuum | 1 | 08.1992 - 08.1994 |  | DENSO |
 | 97 | 19192-87201 | Washer | 1 | 03.1990 - 01.1995 |  | DENSO |
 | 42 | 19194-87204 | Ring, o | 1 | 03.1990 - 01.1995 |  | DENSO |
-| 40 | 93319-14008 | Screw, w/washer | 3 | 03.1990 - 01.1995 |  | DENSO |
+| 40 | 93319-14008 | Screw, w/washer, M4 x 8 | 3 | 03.1990 - 01.1995 |  | DENSO |
 | 70 | 19191-87204 | Screw, w/washer | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 132 | 19121-87202 | Cover, dustproof, a | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 130 | 19235-87226 | Housing kit | 1 | 08.1992 - 08.1994 |  | DENSO |
@@ -217,7 +217,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 13 | 19101-87222 | Cap sub-assy, distributor | 1 | 08.1992 - 08.1994 |  | DENSO |
 | 73 | 19225-87202 | Cap, rubber | 1 | 03.1990 - 01.1995 |  | DENSO |
 | 105 | 19232-87204 | Bolt, w/washer | 2 | 08.1992 - 08.1994 |  | DENSO |
-|  | 90041-10020 |  |  |  |  | (M8,L=28) |
+|  | 90041-10020 | Bolt, M8 x 28 |  |  |  | (M8,L=28) |
 
 <a id="fig-19-03-amayama-gen"></a>
 
@@ -247,7 +247,7 @@ Applies to `(9003-9501) L2#`.
 | 47 | 27357-87206 | Holder, w/rectifier, alternator (for negative and positive) | 1 | 03.1990 - 01.1995 |  | DENSO |
 | 108 | 27700-87209 | Regulator assy, generator | 1 | 08.1990 - 01.1995 |  | DENSO; Superseded by 27700-97502 |
 | 92 | 27794-87501 | Screw | 6 | 03.1990 - 01.1995 |  | DENSO; Superseded by 90099-00197 |
-| 36 | 22383-87703 | Nut | 1 | 03.1990 - 01.1995 |  | M 6(DENSO) |
+| 36 | 22383-87703 | Nut, M6 | 1 | 03.1990 - 01.1995 |  | M 6(DENSO) |
 | 60 | 27387-87204 | Insulator, terminal, no.2 | 1 | 03.1990 - 01.1995 |  | DENSO |
 | 68 | 27794-87502 | Screw, w/washer | 1 | 03.1990 - 01.1995 |  | DENSO |
 | 57 | 27372-87501 | Spring, alternator brush | 2 | 03.1990 - 01.1995 |  | DENSO |
@@ -256,7 +256,7 @@ Applies to `(9003-9501) L2#`.
 | 66 | 27795-87701 | Bolt, w/washer | 2 | 03.1990 - 01.1995 |  | DENSO |
 | 24 | 27795-87501 | Bolt, w/washer | 3 | 03.1990 - 01.1995 |  | DENSO |
 | 35 | 27039-87201 | Cover, rear end | 1 | 03.1990 - 01.1995 |  | DENSO |
-| 107 | 93319-14025 | Screw, w/washer | 2 | 03.1990 - 01.1995 |  | DENSO |
+| 107 | 93319-14025 | Screw, w/washer, M4 x 25 | 2 | 03.1990 - 01.1995 |  | DENSO |
 | 53 | 27371-87501 | Brush, alternator | 2 | 03.1990 - 01.1995 |  | DENSO |
 |  | 90041-79059 |  | 1 |  |  |  |
 |  | 90041-19743 |  | 1 |  |  |  |
@@ -294,11 +294,11 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 66 | 27795-87701 | Bolt, w/washer | 2 | 08.1992 - 01.1995 |  |  |
 | 51 | 27370-87205 | Holder assy, alternator brush | 1 | 08.1992 - 01.1995 |  |  |
 | 24 | 27795-87501 | Bolt, w/washer | 3 | 08.1992 - 01.1995 |  |  |
-| 36 | 22383-87703 | Nut | 1 | 08.1992 - 01.1995 |  | DENSO M 6 |
+| 36 | 22383-87703 | Nut, M6 | 1 | 08.1992 - 01.1995 |  | DENSO M 6 |
 | 57 | 27372-87501 | Spring, alternator brush | 2 | 08.1992 - 01.1995 |  |  |
 | 68 | 27794-87502 | Screw, w/washer | 1 | 08.1992 - 01.1995 |  |  |
 | 60 | 27387-87204 | Insulator, terminal, no.2 | 1 | 08.1992 - 01.1995 |  |  |
-| 107 | 93319-14025 | Screw, w/washer | 2 | 08.1992 - 01.1995 |  | DENSO 91310-04251 |
+| 107 | 93319-14025 | Screw, w/washer, M4 x 25 | 2 | 08.1992 - 01.1995 |  | DENSO 91310-04251 |
 | 37 | 27314-87703 | Nut | 2 | 08.1992 - 01.1995 |  |  |
 | 39 | 27359-87207 | Frame assy, rectifier end | 1 | 08.1992 - 01.1995 |  |  |
 | 35 | 27039-87201 | Cover, rear end | 1 | 08.1992 - 01.1995 |  |  |
@@ -344,7 +344,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 47 | 27357-87206 | Holder, w/rectifier, alternator (for negative and positive) | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 108 | 27700-87209 | Regulator assy, generator | 1 | 08.1992 - 01.1995 |  | DENSO; Superseded by 27700-97502 |
 | 92 | 27794-87501 | Screw | 6 | 08.1992 - 01.1995 |  | DENSO; Superseded by 90099-00197 |
-| 36 | 22383-87703 | Nut | 1 | 08.1992 - 01.1995 |  | M 6(DENSO) |
+| 36 | 22383-87703 | Nut, M6 | 1 | 08.1992 - 01.1995 |  | M 6(DENSO) |
 | 60 | 27387-87204 | Insulator, terminal, no.2 | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 68 | 27794-87502 | Screw, w/washer | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 57 | 27372-87501 | Spring, alternator brush | 2 | 08.1992 - 01.1995 |  | DENSO |
@@ -352,7 +352,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 66 | 27795-87701 | Bolt, w/washer | 2 | 08.1992 - 01.1995 |  | DENSO |
 | 24 | 27795-87501 | Bolt, w/washer | 3 | 08.1992 - 01.1995 |  | DENSO |
 | 35 | 27039-87201 | Cover, rear end | 1 | 08.1992 - 01.1995 |  | DENSO |
-| 107 | 93319-14025 | Screw, w/washer | 2 | 08.1992 - 01.1995 |  | DENSO |
+| 107 | 93319-14025 | Screw, w/washer, M4 x 25 | 2 | 08.1992 - 01.1995 |  | DENSO |
 | 53 | 27371-87501 | Brush, alternator | 2 | 08.1992 - 01.1995 |  | DENSO |
 |  | 90041-79059 |  | 1 |  |  |  |
 |  | 90041-19743 |  | 1 |  |  |  |

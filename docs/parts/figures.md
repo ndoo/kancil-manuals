@@ -1,6 +1,6 @@
 ---
 title: Figure Index
-sidebar_position: 5
+sidebar_position: 6
 description: "Every catalogue figure by group, with its title"
 ---
 

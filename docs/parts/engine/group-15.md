@@ -19,7 +19,7 @@ Applies to `(9003-9501) EF ED`.
 | 15 | 15100-87203 | Pump assy, oil | 1 | 03.1990 - 01.1995 |  |  |
 | 23 | 15115-87201 | Cover, oil pump | 1 | 03.1990 - 01.1995 |  | ID 38 T 8 |
 | 25 | 15102-87201 | Gear, oil pump drive | 1 | 03.1990 - 01.1995 |  |  |
-| 62 | 90043-44012 | Plug, taper screw | 1 | 03.1990 - 01.1995 |  | L 12 |
+| 62 | 90043-44012 | Plug, taper screw, 12 mm long | 1 | 03.1990 - 01.1995 |  | L 12 |
 | 38 | 90043-03072 | Seal, dust | 2 | 03.1990 - 01.1995 |  | L 37 |
 | 77 | 96721-19009 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
 | 33 | 15135-87701 | Retainer, oil pump relief valve | 1 | 03.1990 - 01.1995 |  | ID 5 OD 11 H 3 T 0.5 |
@@ -40,7 +40,7 @@ Applies to `(9003-9501) EF ED`.
 |  | 90041-79059 |  | 2 |  |  |  |
 |  | 91511-60610 | Bolt, M6 x 10, 6T | 1 |  |  |  |
 | *A | 91651-40816 | Bolt, M8 x 16, 4T | 1 |  |  |  |
-| *B | 93220-16014 | Screw | 5 |  |  |  |
+| *B | 93220-16014 | Screw, M6 x 14 | 5 |  |  |  |
 | *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 |  |  |  |
 | *D | 95381-02525 | Pin | 1 |  |  |  |
 
@@ -65,7 +65,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 45 | 15197-87204 | Gasket, oil pump | 1 | 08.1994 - 01.1995 |  | Not in the Asia-market figure; Superseded by 15197-87206 |
 | 38 | 90043-03072 | Seal, dust | 2 | 03.1990 - 01.1995 |  | L 37 |
 | 23 | 15115-87201 | Cover, oil pump | 1 | 03.1990 - 01.1995 |  | PNC15of E/G NO must confirm |
-| 62 | 90043-44012 | Plug, taper screw | 1 | 03.1990 - 01.1995 |  | L 12 |
+| 62 | 90043-44012 | Plug, taper screw, 12 mm long | 1 | 03.1990 - 01.1995 |  | L 12 |
 | 25 | 15102-87201 | Gear, oil pump drive | 1 | 03.1990 - 01.1995 |  |  |
 | 41 | 90048-71128 | Plug, hole | 1 | 03.1990 - 01.1995 |  | OD 9, H 6 |
 | 50 | 90043-01135 | Ring, o (for oil pump outlet pipe) | 1 | 03.1990 - 01.1995 |  | ID 52.3 ,OD 57.7,S 5.8 |
@@ -84,7 +84,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 90041-79059 |  | 2 |  |  |  |
 |  | 91511-60610 | Bolt, M6 x 10, 6T | 1 |  |  |  |
 | *A | 91651-40816 | Bolt, M8 x 16, 4T | 1 |  |  |  |
-| *B | 93220-16014 | Screw | 5 |  |  |  |
+| *B | 93220-16014 | Screw, M6 x 14 | 5 |  |  |  |
 | *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 |  |  |  |
 | *D | 95381-02525 | Pin | 1 |  |  |  |
 
@@ -107,7 +107,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 15 | 15100-87203 | Pump assy, oil | 1 | 03.1990 - 01.1995 |  |  |
 | 23 | 15115-87201 | Cover, oil pump | 1 | 03.1990 - 01.1995 |  | ID 38 T 8 |
 | 25 | 15102-87201 | Gear, oil pump drive | 1 | 03.1990 - 01.1995 |  |  |
-| 62 | 90043-44012 | Plug, taper screw | 1 | 03.1990 - 01.1995 |  | L 12 |
+| 62 | 90043-44012 | Plug, taper screw, 12 mm long | 1 | 03.1990 - 01.1995 |  | L 12 |
 | 38 | 90043-03072 | Seal, dust | 2 | 03.1990 - 01.1995 |  | L 37 |
 | 77 | 96721-19009 | Ring, o | 1 | 03.1990 - 01.1995 |  |  |
 | 33 | 15135-87701 | Retainer, oil pump relief valve | 1 | 03.1990 - 01.1995 |  | ID 5 OD 11 H 3 T 0.5 |
@@ -126,7 +126,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 90041-79059 |  | 2 |  |  |  |
 |  | 91511-60610 | Bolt, M6 x 10, 6T | 1 |  |  |  |
 | *A | 91651-40816 | Bolt, M8 x 16, 4T | 1 |  |  |  |
-| *B | 93220-16014 | Screw | 5 |  |  |  |
+| *B | 93220-16014 | Screw, M6 x 14 | 5 |  |  |  |
 | *C | 92112-60614 | Bolt, stud(for vacuum transmitting pipe), M6 x 14, 6T | 2 |  |  |  |
 | *D | 95381-02525 | Pin | 1 |  |  |  |
 

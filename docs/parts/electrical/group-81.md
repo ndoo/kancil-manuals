@@ -142,10 +142,10 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 23 | 81212-87502 | Gasket, fog lamp lens | 1 | 08.1992 - 08.1994 |  |  |
 | 17 | 99132-11210 | Bulb (for front turn) | 1 | 08.1990 - 08.1994 |  | STANLEY 12V-21W CLEAR; Superseded by 99132-11210-760 |
 | 36 | 81126-87502 | Washer | 6 | 08.1992 - 08.1994 |  | KOITO |
-| 33 | 81677-87503 | Screw | 6 | 08.1992 - 08.1994 |  | KOITO L 16 |
+| 33 | 81677-87503 | Screw, 16 mm long | 6 | 08.1992 - 08.1994 |  | KOITO L 16 |
 |  | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 2 |  |  |  |
 |  | 90041-79112 |  | 1 |  |  |  |
-|  | 93510-14012 | Screw | 2 |  |  |  |
+|  | 93510-14012 | Screw, 4 x 12 mm, self-tapping | 2 |  |  |  |
 
 <a id="fig-81-03-amayama-gen"></a>
 
@@ -162,7 +162,7 @@ Applies to `(9003-9208) L2#; (9208-9501) L2# Ⓓ標準型 ⒼⒺⒶL2#`.
 | 47 | 99132-12050 | Bulb | 2 | 03.1990 - 08.1992 |  | 12V 5W; Superseded by 90981-11013 |
 | 41 | 81559-87204 | Screw | 2 | 03.1990 - 08.1992 |  | KOITO |
 | 41 | 81559-87211 | Screw | 2 | 01.1993 - 01.1995 |  |  |
-| 41 | 93510-25030 | Screw | 2 | 08.1992 - 01.1993 |  |  |
+| 41 | 93510-25030 | Screw, 5 x 30 mm, self-tapping | 2 | 08.1992 - 01.1993 |  |  |
 | 11 | 81510-87221 | Lamp assy, front turn signal, rh | 1 | 08.1990 - 08.1992 |  | AMBER & CLEAR(KOITO) |
 | 11 | 81510-87226 | Lamp assy, front turn signal, rh | 1 | 08.1992 - 08.1994 |  |  |
 | 26 | 81520-87221 | Lamp assy, front turn signal, lh | 1 | 08.1990 - 08.1992 |  | AMBER & CLEAR(KOITO) |
@@ -198,7 +198,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 26 | 81520-87223 | Lamp assy, front turn signal, lh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 81520-87226 |
 | 26 | 81520-87224 | Lamp assy, front turn signal, lh | 1 | 08.1992 - 01.1995 |  | KOITO 210-51530(outer lens:clear,inner lens:orange);TRXX paint & with stripe; Not in the Asia-market figure |
 | 44 | 99132-11210 | Bulb (for front turn) | 2 | 09.1991 - 01.1995 |  | STANLEY 12V-21W clear; Superseded by 99132-11210-760 |
-| 41 | 93510-25030 | Screw | 2 | 08.1992 - 01.1993 |  |  |
+| 41 | 93510-25030 | Screw, 5 x 30 mm, self-tapping | 2 | 08.1992 - 01.1993 |  |  |
 | 41 | 81559-87211 | Screw | 2 | 01.1993 - 01.1995 |  |  |
 | 14 | 81511-87218 | Lens, front turn signal lamp, rh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 81511-87219 |
 | 29 | 81521-87218 | Lens, front turn signal lamp, lh | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 81521-87219 |
@@ -222,7 +222,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
 | 41 | 81559-87211 | Screw | 2 | 01.1993 - 01.1995 |  |  |
-| 41 | 93510-25030 | Screw | 2 | 08.1992 - 01.1993 |  |  |
+| 41 | 93510-25030 | Screw, 5 x 30 mm, self-tapping | 2 | 08.1992 - 01.1993 |  |  |
 | 11 | 81510-87226 | Lamp assy, front turn signal, rh | 1 | 08.1992 - 08.1994 |  |  |
 | 26 | 81520-87226 | Lamp assy, front turn signal, lh | 1 | 08.1992 - 08.1994 |  |  |
 | 14 | 81511-87219 | Lens, front turn signal lamp, rh | 1 | 08.1992 - 08.1994 |  |  |
@@ -317,7 +317,7 @@ Applies to `(9003-9208) L2#; (9208-9501) L2#`.
 | 87 | 90044-80348 | Grommet, screw | 4 | 03.1990 - 01.1995 |  |  |
 | 83 | 81559-87205 | Screw | 4 | 03.1990 - 08.1992 |  | IKI |
 | 83 | 81559-87205 | Screw | 5 | 08.1992 - 01.1995 |  | IKI |
-| 83 | 93510-14014 | Screw | 4 | 03.1990 - 08.1992 |  | KOITO; Superseded by 93540-54014 |
+| 83 | 93510-14014 | Screw, 4 x 14 mm, self-tapping | 4 | 03.1990 - 08.1992 |  | KOITO; Superseded by 93540-54014 |
 | 77 | 99132-11210 | Bulb (for front turn) | 2 | 03.1990 - 01.1995 |  | STANLEY 12V-21W CLEAR; Superseded by 99132-11210-760 |
 | 81 | 99132-11210 | Bulb (for front turn) | 2 | 03.1990 - 01.1995 |  | STANLEY 12V-21W CLEAR; Superseded by 99132-11210-760 |
 | 79 | 99132-21210 | Bulb (for stop & tail lamp) | 2 | 03.1990 - 01.1995 |  | STANLEY 12V-21/5W |
@@ -464,7 +464,7 @@ Applies to `(9003-9501) L2# 標準型`.
 | 13 | 81279-95700 | Screw | 3 | 03.1990 - 01.1995 |  |  |
 | 32 | 81978-87205 | Bracket, center stop lamp | 1 | 03.1990 - 01.1995 |  |  |
 | 29 | 81571-87201 | Lens, stop center lamp | 1 | 03.1990 - 01.1995 |  |  |
-| 12 | 28171-87703 | Screw | 2 | 03.1990 - 01.1995 |  | M4 L 10 |
+| 12 | 28171-87703 | Screw, M4 x 10 | 2 | 03.1990 - 01.1995 |  | M4 L 10 |
 | 25 | 81574-87203-010 | Cover assy, stop center lamp | 1 | 03.1990 - 01.1995 |  | BLACK (R263) |
 |  | 91651-40612 | Bolt, M6 x 12, 4T | 3 |  |  |  |
 

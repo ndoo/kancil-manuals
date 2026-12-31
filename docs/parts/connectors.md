@@ -1,6 +1,6 @@
 ---
 title: Connectors
-sidebar_position: 2
+sidebar_position: 3
 description: "Connector housings and terminals by maker's number"
 ---
 

@@ -62,48 +62,48 @@ Applies to `(9003-9208) L2#··RHD; (9208-9501) L2#··RHD`.
 |  | 90041-59360 |  |  |  |  |  |
 |  | 90041-19736 |  |  |  |  |  |
 |  | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  | Printed 2 times |
-|  | 93567-15014 | Screw, speaker | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
 |  | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
-|  | 93567-55014 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
+|  | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
 |  | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
 |  | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | (9003-9208) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
+|  | 93568-55014 | Direct, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
 | *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9208) L2#··RHD |  |  |
 | *B | 90041-19352 |  | 1 | (9003-9208) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | (9003-9208) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt, M6 x 16 | 4 | (9003-9208) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 | *E | 90041-79138 |  | 4 | (9003-9208) L2#··RHD |  |  |
 | *F | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
 | *G | 90041-89036 |  | 2 | (9003-9208) L2#··RHD |  | (9202- ) |
 | *H | 90041-59276 |  | 3 | (9003-9208) L2#··RHD |  | (9003-9203) |
 | *H | 90041-59386 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9203- ) |
-| *J | 93567-15014 | Screw, speaker | 1 | (9003-9208) L2#··RHD |  |  |
+| *J | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 1 | (9003-9208) L2#··RHD |  |  |
 | *K | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
 | *L | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  |  |
-| *M | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *M | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 | *N | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
-| *O | 93510-54010 |  | 2 | (9003-9208) L2#··RHD |  |  |
+| *O | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 |  | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  | Printed 2 times |
 |  | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
 |  | 90041-09117 |  | 2 | (9208-9501) L2#··RHD |  | Printed 2 times |
 |  | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | (9208-9501) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 93568-55014 | Direct, 5 x 14 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
 | *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9208-9501) L2#··RHD |  |  |
 | *B | 90041-19462 |  | 1 | (9208-9501) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | (9208-9501) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | (9208-9501) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt, M6 x 16 | 4 | (9208-9501) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
 | *E | 90041-79138 |  | 4 | (9208-9501) L2#··RHD |  |  |
 | *F | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
 | *G | 90041-83036 |  | 2 | (9208-9501) L2#··RHD |  |  |
 | *H | 90041-59386 | Bolt | 3 | (9208-9501) L2#··RHD |  |  |
-| *K | 93567-55014 | Bolt |  | (9208-9501) L2#··RHD |  |  |
+| *K | 93567-55014 | Bolt, 5 x 14 mm, self-tapping |  | (9208-9501) L2#··RHD |  |  |
 | *L | 90041-83025 | Nut | 2 | (9208-9501) L2#··RHD |  |  |
-| *M | 93610-15012 | Screw | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
+| *M | 93610-15012 | Screw, M5 x 12 | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
 | *N | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  |  |
 | *O | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
-| *P | 93510-54010 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *P | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
 
 <a id="fig-55-01-amayama-jdm"></a>
 
@@ -152,48 +152,48 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 19 | 55611-87210-130 | Tray sub-assy, instrument panel under | 1 | 08.1992 - 07.1993 |  | gray-(RS20),fog lamp bracket included |
 | 19 | 55611-87210-010 | Tray sub-assy, instrument panel under | 1 | 08.1993 - 01.1995 |  | black (R263),fog lamp bracket included |
 |  | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  | Printed 2 times |
-|  | 93567-15014 | Screw, speaker | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
 |  | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
-|  | 93567-55014 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
+|  | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
 |  | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
 |  | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | (9003-9208) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
+|  | 93568-55014 | Direct, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
 | *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9208) L2#··RHD |  |  |
 | *B | 90041-19352 |  | 1 | (9003-9208) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | (9003-9208) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt, M6 x 16 | 4 | (9003-9208) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 | *E | 90041-79138 |  | 4 | (9003-9208) L2#··RHD |  |  |
 | *F | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
 | *G | 90041-89036 |  | 2 | (9003-9208) L2#··RHD |  | (9202- ) |
 | *H | 90041-59276 |  | 3 | (9003-9208) L2#··RHD |  | (9003-9203) |
 | *H | 90041-59386 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9203- ) |
-| *J | 93567-15014 | Screw, speaker | 1 | (9003-9208) L2#··RHD |  |  |
+| *J | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 1 | (9003-9208) L2#··RHD |  |  |
 | *K | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
 | *L | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  |  |
-| *M | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *M | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 | *N | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
-| *O | 93510-54010 |  | 2 | (9003-9208) L2#··RHD |  |  |
+| *O | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 |  | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  | Printed 2 times |
 |  | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
 |  | 90041-09117 |  | 2 | (9208-9501) L2#··RHD |  | Printed 2 times |
 |  | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | (9208-9501) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 93568-55014 | Direct, 5 x 14 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
 | *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9208-9501) L2#··RHD |  |  |
 | *B | 90041-19462 |  | 1 | (9208-9501) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | (9208-9501) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | (9208-9501) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt, M6 x 16 | 4 | (9208-9501) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
 | *E | 90041-79138 |  | 4 | (9208-9501) L2#··RHD |  |  |
 | *F | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
 | *G | 90041-83036 |  | 2 | (9208-9501) L2#··RHD |  |  |
 | *H | 90041-59386 | Bolt | 3 | (9208-9501) L2#··RHD |  |  |
-| *K | 93567-55014 | Bolt |  | (9208-9501) L2#··RHD |  |  |
+| *K | 93567-55014 | Bolt, 5 x 14 mm, self-tapping |  | (9208-9501) L2#··RHD |  |  |
 | *L | 90041-83025 | Nut | 2 | (9208-9501) L2#··RHD |  |  |
-| *M | 93610-15012 | Screw | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
+| *M | 93610-15012 | Screw, M5 x 12 | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
 | *N | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  |  |
 | *O | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
-| *P | 93510-54010 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *P | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
 
 <a id="fig-55-01-amayama-eur"></a>
 
@@ -240,48 +240,48 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 19 | 55611-87213-010 | Tray sub-assy, instrument panel under | 1 | 08.1993 - 08.1994 |  | BLACK (R263); Not in the Asia-market figure |
 | 19 | 55611-87213-030 | Tray sub-assy, instrument panel under | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Not in the Asia-market figure |
 |  | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  | Printed 2 times |
-|  | 93567-15014 | Screw, speaker | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 7 | (9003-9208) L2#··RHD |  | Printed 3 times |
 |  | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
-|  | 93567-55014 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
+|  | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 3 | (9003-9208) L2#··RHD |  | (9003-9202) |
 |  | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
 |  | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | (9003-9208) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
+|  | 93568-55014 | Direct, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
+|  | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 7 | (9003-9208) L2#··RHD |  | Printed 2 times |
 | *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9003-9208) L2#··RHD |  |  |
 | *B | 90041-19352 |  | 1 | (9003-9208) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | (9003-9208) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt, M6 x 16 | 4 | (9003-9208) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 | *E | 90041-79138 |  | 4 | (9003-9208) L2#··RHD |  |  |
 | *F | 90041-19438 |  | 2 | (9003-9208) L2#··RHD |  |  |
 | *G | 90041-89036 |  | 2 | (9003-9208) L2#··RHD |  | (9202- ) |
 | *H | 90041-59276 |  | 3 | (9003-9208) L2#··RHD |  | (9003-9203) |
 | *H | 90041-59386 | Bolt | 3 | (9003-9208) L2#··RHD |  | (9203- ) |
-| *J | 93567-15014 | Screw, speaker | 1 | (9003-9208) L2#··RHD |  |  |
+| *J | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 1 | (9003-9208) L2#··RHD |  |  |
 | *K | 90041-09117 |  | 1 | (9003-9208) L2#··RHD |  |  |
 | *L | 90041-83025 | Nut | 4 | (9003-9208) L2#··RHD |  |  |
-| *M | 93567-15014 | Screw, speaker | 2 | (9003-9208) L2#··RHD |  |  |
+| *M | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 | *N | 90041-19462 |  | 4 | (9003-9208) L2#··RHD |  |  |
-| *O | 93510-54010 |  | 2 | (9003-9208) L2#··RHD |  |  |
+| *O | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 2 | (9003-9208) L2#··RHD |  |  |
 |  | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  | Printed 2 times |
 |  | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
 |  | 90041-09117 |  | 2 | (9208-9501) L2#··RHD |  | Printed 2 times |
 |  | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
-|  | 93568-55014 | Direct | 2 | (9208-9501) L2#··RHD |  |  |
-|  | 93510-54010 |  | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
+|  | 93568-55014 | Direct, 5 x 14 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
+|  | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 7 | (9208-9501) L2#··RHD |  | Printed 2 times |
 | *A | 91656-40816 | Bolt, M8 x 16, 4T | 1 | (9208-9501) L2#··RHD |  |  |
 | *B | 90041-19462 |  | 1 | (9208-9501) L2#··RHD |  |  |
-| *C | 93382-16016 | Bolt | 4 | (9208-9501) L2#··RHD |  |  |
-| *D | 93567-15014 | Screw, speaker | 2 | (9208-9501) L2#··RHD |  |  |
+| *C | 93382-16016 | Bolt, M6 x 16 | 4 | (9208-9501) L2#··RHD |  |  |
+| *D | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
 | *E | 90041-79138 |  | 4 | (9208-9501) L2#··RHD |  |  |
 | *F | 90041-19438 |  | 2 | (9208-9501) L2#··RHD |  |  |
 | *G | 90041-83036 |  | 2 | (9208-9501) L2#··RHD |  |  |
 | *H | 90041-59386 | Bolt | 3 | (9208-9501) L2#··RHD |  |  |
-| *K | 93567-55014 | Bolt |  | (9208-9501) L2#··RHD |  |  |
+| *K | 93567-55014 | Bolt, 5 x 14 mm, self-tapping |  | (9208-9501) L2#··RHD |  |  |
 | *L | 90041-83025 | Nut | 2 | (9208-9501) L2#··RHD |  |  |
-| *M | 93610-15012 | Screw | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
+| *M | 93610-15012 | Screw, M5 x 12 | 1 | (9208-9501) L2#··RHD |  | (9301- ) ⒹModerno |
 | *N | 90041-83025 | Nut | 4 | (9208-9501) L2#··RHD |  |  |
 | *O | 90041-19462 |  | 4 | (9208-9501) L2#··RHD |  |  |
-| *P | 93510-54010 |  | 2 | (9208-9501) L2#··RHD |  |  |
+| *P | 93510-54010 | Screw, 4 x 10 mm, self-tapping | 2 | (9208-9501) L2#··RHD |  |  |
 
 <a id="fig-55-02-amayama-gen"></a>
 
@@ -297,7 +297,7 @@ Applies to `(9003-9501) L2#`.
 | 11 | 55086-87205 | Duct sub-assy, heater to register, center | 1 | 03.1990 - 01.1995 |  |  |
 | 36 | 90044-68083 | Clip | 2 | 03.1990 - 01.1995 |  |  |
 | 40 | 55843-87203 | Dust, heater to register, no.1 | 1 | 03.1990 - 01.1995 |  |  |
-|  | 93567-15014 | Screw, speaker | 3 |  |  |  |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 3 |  |  |  |
 
 <a id="fig-55-02-amayama-jdm"></a>
 
@@ -319,7 +319,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 42 | 55844-87204 | Duct, heater to register, no.2 | 1 | 03.1990 - 01.1995 |  | ma-section RH-L |
 | 36 | 90044-68083 | Clip | 2 | 03.1990 - 01.1995 |  |  |
 | 11 | 55086-87205 | Duct sub-assy, heater to register, center | 1 | 03.1990 - 01.1995 |  |  |
-|  | 93567-15014 | Screw, speaker | 3 |  |  |  |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 3 |  |  |  |
 
 <a id="fig-55-02-amayama-eur"></a>
 
@@ -341,7 +341,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 11 | 55086-87205 | Duct sub-assy, heater to register, center | 1 | 03.1990 - 01.1995 |  |  |
 | 36 | 90044-68083 | Clip | 2 | 03.1990 - 01.1995 |  |  |
 | 40 | 55843-87203 | Dust, heater to register, no.1 | 1 | 03.1990 - 01.1995 |  |  |
-|  | 93567-15014 | Screw, speaker | 3 |  |  |  |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 3 |  |  |  |
 
 <a id="fig-55-03-amayama-gen"></a>
 
@@ -380,7 +380,7 @@ Applies to `(9003-9501) L2#`.
 |  | 91656-40816 | Bolt, M8 x 16, 4T |  |  |  |  |
 |  | 94180-40800 | Nut, M8, 4T |  |  |  |  |
 |  | 91651-60816 | Bolt, M8 x 16, 6T |  |  |  |  |
-|  | 93567-15014 | Screw, speaker | 8 |  |  | Printed 4 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 8 |  |  | Printed 4 times |
 
 <a id="fig-55-03-amayama-jdm"></a>
 
@@ -418,7 +418,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 56 | 55960-87208 | Nozzle sub-assy, defroster, lh | 1 | 03.1990 - 01.1995 |  |  |
 |  | 91656-40816 | Bolt, M8 x 16, 4T |  |  |  |  |
 |  | 91651-60816 | Bolt, M8 x 16, 6T |  |  |  |  |
-|  | 93567-15014 | Screw, speaker | 8 |  |  | Printed 4 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 8 |  |  | Printed 4 times |
 | *A | 90041-19448 |  | 7 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *B | 94180-40800 | Nut, M8, 4T | 4 |  |  |  |
 | *C | 90041-19462 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
@@ -466,7 +466,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 91656-40816 | Bolt, M8 x 16, 4T |  |  |  |  |
 |  | 94180-40800 | Nut, M8, 4T |  |  |  |  |
 |  | 91651-60816 | Bolt, M8 x 16, 6T |  |  |  |  |
-|  | 93567-15014 | Screw, speaker | 8 |  |  | Printed 4 times |
+|  | 93567-15014 | Screw, speaker, 5 x 14 mm, self-tapping | 8 |  |  | Printed 4 times |
 
 ## Sources
 

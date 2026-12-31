@@ -1,10 +1,12 @@
-Bolts, studs, nuts and washers used across the catalogue, sorted by type, thread and length.
+Bolts, screws, studs, nuts and plugs with a known size, sorted by type, thread and length. To find a fastener from its appearance, use the [Fastener Identifier](identifier.mdx), which also covers those with no size recorded.
 
 ## Reading a Standard Part Number
 
 Standard bolts, studs and nuts carry their size in the part number, as the service manual shows under [Identification Method by Part Numbers](../1990-2001/l200/em.md#em-119). In `91111-40620` the second group reads strength division 4T, nominal diameter 06 mm and nominal length 20 mm. A nut such as `94111-40800` carries the strength division and the diameter only.
 
-The Basis column says where a row's size comes from: `number` when it is decoded from the part number in this way, `catalogue` when the catalogue states it, and `measured` when it was taken from a part.
+The Basis column says where a row's size comes from: `number` when it is decoded from the part number in this way, `series` when it is read from a number the manual does not explain, `catalogue` when the catalogue states it, and `measured` when it was taken from a part.
+
+The screws numbered `93xxx` carry the diameter in tenths of a millimetre and the length, so `93540-14012` is 4.0 mm by 12 mm. That reading was checked against a published table of measured Toyota parts, where 32 of the 34 screws of this series that state a size agree with it. Screws numbered `935xx` are self-tapping. In a number such as `91611-G0816` a letter stands in place of the strength division, and the size follows as usual.
 
 ## Strength Divisions
 
