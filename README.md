@@ -33,6 +33,7 @@ Sections are added as they are transcribed and checked, so the site is incomplet
 | `docs/` | The manual: Markdown sections and `figures/` |
 | `data/` | Redirects and the parts tables |
 | `tools/` | The repository guard (`check.py`) and the parts catalogue generator (`parts.py`) |
+| `cspell.json`, `cspell-words.txt` | The spelling check and its accepted words |
 | `src/`, `docusaurus.config.js`, `sidebars.js` | Docusaurus site |
 
 ## Building the site

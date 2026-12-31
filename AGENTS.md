@@ -69,10 +69,13 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 ```sh
 ruff check tools && ruff format --check tools
 python tools/check.py
+npx cspell@10.7.0 lint --no-progress
 npm run build
 ```
 
-`tools/check.py` verifies that every image has a manifest entry and is referenced exactly once with its id as alt text; a parts catalogue drawing may be referenced once for each model whose figure prints it. It also validates the parts tables against their schema and fails when a generated parts page is out of date. `npm run build` fails on a broken link or anchor. CI runs the same checks plus `actionlint`, and all four jobs are required on `main`.
+`tools/check.py` verifies that every image has a manifest entry and is referenced exactly once with its id as alt text; a parts catalogue drawing may be referenced once for each model whose figure prints it. It also validates the parts tables against their schema and fails when a generated parts page is out of date. `npm run build` fails on a broken link or anchor. CI runs the same checks plus `actionlint`, and every job is required on `main`.
+
+`cspell` checks the spelling of the English manuals, the overview pages, the parts catalogue intros and the Markdown files at the root. It skips the Bahasa Malaysia manual and the generated catalogue pages, which follow their sources, and any word followed by a `sic` comment. A correct word that it does not know goes in `cspell-words.txt`. A misprint in the manual is corrected or marked `sic`, and never added to that list.
 
 ## Repository rules
 
