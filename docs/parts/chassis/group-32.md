@@ -75,7 +75,7 @@ Applies to `(9003-9501) L2#··MTM`.
 | 58 | 90044-62262 | Clamp | 1 | 05.1991 - 01.1995 |  |  |
 | 17 | 33101-87216 | Case sub-assy, transmission | 1 | 03.1990 - 08.1994 |  |  |
 | 29 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
-| 26 | 90043-41052 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
+| 26 | 90043-41052 | Plug, w/head straight screw, M16 x 1.5 x 11 | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
 | 38 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
 | 35 | 33280-87204 | Pin assy, reverse restrict | 1 | 03.1990 - 08.1994 |  | Superseded by 33280-87205 |
 | 33 | 33124-87203 | Pipe sub-assy, oil guide | 1 | 03.1990 - 01.1995 |  | Superseded by 33124-87204 |
@@ -83,8 +83,8 @@ Applies to `(9003-9501) L2#··MTM`.
 | 20 | 90043-11264 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  |  |
 | 14 | 31128-87206 | Cover, clutch housing under (for transaxle) | 1 | 03.1990 - 01.1995 |  |  |
 | 36 | 33155-87201 | Stiffener, power train | 1 | 03.1990 - 01.1995 |  |  |
-|  | 90041-19726 |  | 1 |  |  | (9408- ) L=60 |
-|  | 90041-19467 |  | 2 |  |  | ( -9408) L=45; Printed 2 times |
+|  | 90041-19726 | Bolt, 60 mm long | 1 |  |  | (9408- ) L=60 |
+|  | 90041-19467 | Bolt, 45 mm long | 2 |  |  | ( -9408) L=45; Printed 2 times |
 |  | 90041-81021 |  | 1 |  |  |  |
 |  | 91619-61260 | Bolt, M12 x 60, 6T | 2 |  |  | Printed 2 times |
 |  | 90041-19715 |  | 1 |  |  |  |
@@ -133,15 +133,15 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 33 | 33124-87204 | Pipe sub-assy, oil guide | 1 | 08.1994 - 01.1995 |  | L2#..MTM |
 | 17 | 33101-87216 | Case sub-assy, transmission | 1 | 03.1990 - 08.1994 |  |  |
 | 17 | 33101-87218 | Case sub-assy, transmission | 1 | 08.1994 - 01.1995 |  |  |
-| 26 | 90043-41052 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
+| 26 | 90043-41052 | Plug, w/head straight screw, M16 x 1.5 x 11 | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
 | 38 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
 | 14 | 31128-87206 | Cover, clutch housing under (for transaxle) | 1 | 03.1990 - 01.1995 |  |  |
 | 36 | 33155-87201 | Stiffener, power train | 1 | 03.1990 - 01.1995 |  |  |
 | 29 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
 | 35 | 33280-87204 | Pin assy, reverse restrict | 1 | 03.1990 - 08.1994 |  | Superseded by 33280-87205 |
 | 35 | 33280-87205 | Pin assy, reverse restrict | 1 | 08.1994 - 01.1995 |  |  |
-|  | 90041-19726 |  | 1 |  |  | (9408- ) L=60 |
-|  | 90041-19467 |  | 2 |  |  | ( -9408) L=45; Printed 2 times |
+|  | 90041-19726 | Bolt, 60 mm long | 1 |  |  | (9408- ) L=60 |
+|  | 90041-19467 | Bolt, 45 mm long | 2 |  |  | ( -9408) L=45; Printed 2 times |
 |  | 90041-81021 |  | 1 |  |  |  |
 |  | 91619-61260 | Bolt, M12 x 60, 6T | 2 |  |  | Printed 2 times |
 |  | 90041-19715 |  | 1 |  |  |  |
@@ -187,7 +187,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 58 | 90044-62262 | Clamp | 1 | 05.1991 - 01.1995 |  |  |
 | 17 | 33101-87216 | Case sub-assy, transmission | 1 | 03.1990 - 08.1994 |  |  |
 | 29 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
-| 26 | 90043-41052 | Plug, w/head straight screw | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
+| 26 | 90043-41052 | Plug, w/head straight screw, M16 x 1.5 x 11 | 2 | 03.1990 - 01.1995 |  | M16XP1.5, L 11; Superseded by 90341-16012 |
 | 38 | 90044-30178 | Gasket (for screw plug) | 4 | 03.1990 - 01.1995 |  | OD 26 ID 16.5 T 1.0 |
 | 35 | 33280-87204 | Pin assy, reverse restrict | 1 | 03.1990 - 08.1994 |  | Superseded by 33280-87205 |
 | 33 | 33124-87203 | Pipe sub-assy, oil guide | 1 | 03.1990 - 01.1995 |  | Superseded by 33124-87204 |
@@ -195,8 +195,8 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 20 | 90043-11264 | Seal, type t oil | 1 | 03.1990 - 01.1995 |  |  |
 | 14 | 31128-87206 | Cover, clutch housing under (for transaxle) | 1 | 03.1990 - 01.1995 |  |  |
 | 36 | 33155-87201 | Stiffener, power train | 1 | 03.1990 - 01.1995 |  |  |
-|  | 90041-19726 |  | 1 |  |  | (9408- ) L=60 |
-|  | 90041-19467 |  | 2 |  |  | ( -9408) L=45; Printed 2 times |
+|  | 90041-19726 | Bolt, 60 mm long | 1 |  |  | (9408- ) L=60 |
+|  | 90041-19467 | Bolt, 45 mm long | 2 |  |  | ( -9408) L=45; Printed 2 times |
 |  | 90041-81021 |  | 1 |  |  |  |
 |  | 91619-61260 | Bolt, M12 x 60, 6T | 2 |  |  | Printed 2 times |
 |  | 90041-19715 |  | 1 |  |  |  |

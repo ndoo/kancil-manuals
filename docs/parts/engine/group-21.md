@@ -214,7 +214,7 @@ Applies to `(9003- ) EFCL (2VALVE··NTBO); (9006-9408) ED··GEN`.
 | 289 | 21844-87201 | Screw set | 2 | 03.1990 - 01.1995 |  |  |
 | 26 | 21112-87235 | Horn, air | 1 | 05.1991 - 09.1992 |  | Superseded by 21112-87239 |
 | 26 | 21112-87239 | Horn, air | 1 | 09.1992 - 01.1995 |  |  |
-|  | 93319-15010 | Screw |  |  |  |  |
+|  | 93319-15010 | Screw, M5 x 10 |  |  |  |  |
 |  | 21655-87202 |  |  | (9003- ) EFCL (2VALVE··NTBO) |  |  |
 |  | 94512-00600 | Washer, seal (for head cover set) | 2 | (9003- ) EFCL (2VALVE··NTBO) |  |  |
 
@@ -280,7 +280,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 276 | 90044-67154 | Clip | 1 | 09.1992 - 01.1995 |  | ID 11.0; Superseded by 96135-41100 |
 | 499 | 21548-87201 | From-, throttle lever- | 1 | 03.1990 - 01.1995 |  | Not in the Asia-market figure |
 | 289 | 21844-87201 | Screw set | 2 | 03.1990 - 01.1995 |  |  |
-|  | 93319-15010 | Screw |  |  |  |  |
+|  | 93319-15010 | Screw, M5 x 10 |  |  |  |  |
 |  | 21655-87202 |  |  |  |  |  |
 |  | 94512-00600 | Washer, seal (for head cover set) | 2 |  |  |  |
 

@@ -58,7 +58,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | *A | 90041-89030 |  |  |  |  | (9003-9301); Read from the drawing alone; Not in the Asia-market figure |
 | *A | 90041-89046 |  |  |  |  | (9301- ); Read from the drawing alone; Not in the Asia-market figure |
 | *B | 90041-59300 |  |  |  |  | Read from the drawing alone; Not in the Asia-market figure |
-|  | 93385-55010 |  | 2 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 93385-55010 | Bolt, M5 x 10 | 2 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
 
 <a id="fig-76-01-amayama-eur"></a>
 

@@ -335,7 +335,7 @@ Applies to `(9003-9501) L2#`.
 | 11 | 85710-87205 | Motor assy, power window regulator, front, rh | 1 | 09.1993 - 03.1994 |  | Superseded by 85730-97202 |
 | 12 | 85720-87202 | Motor assy, power window regulator, front, lh | 1 | 08.1993 - 08.1993 |  | Superseded by 85740-97202 |
 | 12 | 85720-87205 | Motor assy, power window regulator, front, lh | 1 | 09.1993 - 03.1994 |  | Superseded by 85740-97202 |
-| *A | 93540-56012 | Screw | 3 |  |  | (9208- ) RR |
+| *A | 93540-56012 | Screw, 6 x 12 mm, self-tapping | 3 |  |  | (9208- ) RR |
 | *B | 90041-89043 | Grommet, screw | 1 |  |  | (9208- ) RR |
 | *C | 90041-89019 | Grommet | 2 |  |  | (9208- ) RR |
 
@@ -359,7 +359,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 13 | 85730-87203 | Motor assy, power window regulator rear, rh | 1 | 10.1993 - 01.1995 |  | mirapico(F1),PICO-EX |
 | 12 | 85720-87205 | Motor assy, power window regulator, front, lh | 1 | 10.1993 - 01.1995 |  | tapping screw de threading specification parts des;mirapico(F1),PICO-EX; Superseded by 85740-97202 |
 | 11 | 85710-87205 | Motor assy, power window regulator, front, rh | 1 | 10.1993 - 01.1995 |  | tapping screw de threading specification parts des;mirapico(F1),PICO-EX; Superseded by 85730-97202 |
-| *A | 93540-56012 | Screw | 3 |  |  | (9208- ) RR |
+| *A | 93540-56012 | Screw, 6 x 12 mm, self-tapping | 3 |  |  | (9208- ) RR |
 | *B | 90041-89043 | Grommet, screw | 1 |  |  | (9208- ) RR |
 | *C | 90041-89019 | Grommet | 2 |  |  | (9208- ) RR |
 

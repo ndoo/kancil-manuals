@@ -23,7 +23,7 @@ Applies to `(9003-9501) 2WD`.
 | 134 | 77141-87201 | Reinforcement, fuel tank flange | 1 | 10.1991 - 01.1995 |  | Superseded by 77141-87701 |
 | 16 | 77001-87236 | Tank assy, fuel | 1 | 09.1991 - 03.1992 |  | Superseded by 77001-87251 |
 | 16 | 77001-87240 | Tank assy, fuel | 1 | 03.1992 - 01.1995 |  | H 229.5; Superseded by 77001-87251 |
-| 17 | 90043-41011 | Plug, drain | 1 | 03.1990 - 01.1995 |  | L 20,M12X1.25 |
+| 17 | 90043-41011 | Plug, drain, M12 x 1.25 x 20 | 1 | 03.1990 - 01.1995 |  | L 20,M12X1.25 |
 | 111 | 90044-48287 | Hose, fuel, no.2 (for vapour valve) | 1 | 03.1990 - 01.1995 |  | FOR IKEDA; Superseded by 90044-45799 |
 | 111 | 90044-48576 | Hose, fuel, no.2 (for vapour valve) | 1 | 08.1992 - 08.1994 |  | FOR SIGA (GRAY) |
 | 113 | 90044-67025 | Clip, no.1 (for vapour valve) | 2 | 03.1990 - 01.1995 |  | ID 7.8,S 6 & 2.5; Superseded by 90044-67229 |
@@ -63,7 +63,7 @@ Applies to `(9003-9501) 2WD`.
 |  | 91621-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
 |  | 90041-19451 |  | 5 |  |  | Printed 2 times |
 |  | 91651-40614 | Bolt, M6 x 14, 4T | 4 |  |  |  |
-|  | 93319-15014 | Screw, cover set, no.1 | 2 |  |  |  |
+|  | 93319-15014 | Screw, cover set, no.1, M5 x 14 | 2 |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T | 1 |  |  |  |
 |  | 90041-68034 |  | 1 |  |  |  |
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
@@ -111,7 +111,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 18 | 90044-30120 | Gasket (for fuel tank drain) | 1 | 03.1990 - 01.1995 |  | OD 20 ID 12.5 T 1.5 |
 | 74 | 96111-30480 | Clamp, inlet hose | 2 | 03.1990 - 01.1995 |  | Superseded by 96111-10490 |
 | 29 | 90044-48346 | Hose, fuel, no.2 | 1 | 01.1991 - 01.1995 |  |  |
-| 17 | 90043-41011 | Plug, drain | 1 | 03.1990 - 01.1995 |  | L 20,M12X1.25 |
+| 17 | 90043-41011 | Plug, drain, M12 x 1.25 x 20 | 1 | 03.1990 - 01.1995 |  | L 20,M12X1.25 |
 | 96 | 77213-87214 | Hose, fuel, no.4 | 1 | 03.1990 - 01.1995 |  |  |
 | 111 | 90044-48287 | Hose, fuel, no.2 (for vapour valve) | 1 | 03.1990 - 01.1995 |  | ikeda type; Superseded by 90044-45799 |
 | 111 | 90044-48576 | Hose, fuel, no.2 (for vapour valve) | 1 | 08.1992 - 08.1994 |  | shiga type (gray-) |
@@ -135,7 +135,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 91621-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
 |  | 90041-19451 |  | 5 |  |  | Printed 2 times |
 |  | 91651-40614 | Bolt, M6 x 14, 4T | 4 |  |  |  |
-|  | 93319-15014 | Screw, cover set, no.1 | 2 |  |  |  |
+|  | 93319-15014 | Screw, cover set, no.1, M5 x 14 | 2 |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T | 1 |  |  |  |
 |  | 90041-68034 |  | 1 |  |  |  |
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |
@@ -162,7 +162,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 70 | 90044-67154 | Clip | 2 | 03.1990 - 01.1995 |  | ID 11; Not in the Asia-market figure; Superseded by 96135-41100 |
 | 134 | 77141-87201 | Reinforcement, fuel tank flange | 1 | 10.1991 - 01.1995 |  | Superseded by 77141-87701 |
 | 16 | 77001-87237 | Tank assy, fuel | 1 | 03.1992 - 08.1994 |  | Not in the Asia-market figure; Superseded by 77001-87258 |
-| 17 | 90043-41011 | Plug, drain | 1 | 03.1990 - 01.1995 |  | L 20,M12X1.25 |
+| 17 | 90043-41011 | Plug, drain, M12 x 1.25 x 20 | 1 | 03.1990 - 01.1995 |  | L 20,M12X1.25 |
 | 111 | 90044-48287 | Hose, fuel, no.2 (for vapour valve) | 1 | 03.1990 - 01.1995 |  | FOR IKEDA; Superseded by 90044-45799 |
 | 111 | 90044-48576 | Hose, fuel, no.2 (for vapour valve) | 1 | 08.1992 - 08.1994 |  | FOR SIGA (GRAY) |
 | 113 | 90044-67025 | Clip, no.1 (for vapour valve) | 2 | 03.1990 - 01.1995 |  | ID 7.8,S 6 & 2.5; Superseded by 90044-67229 |
@@ -202,7 +202,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 91621-40612 | Bolt, M6 x 12, 4T | 2 |  |  |  |
 |  | 90041-19451 |  | 5 |  |  | Printed 2 times |
 |  | 91651-40614 | Bolt, M6 x 14, 4T | 4 |  |  |  |
-|  | 93319-15014 | Screw, cover set, no.1 | 2 |  |  |  |
+|  | 93319-15014 | Screw, cover set, no.1, M5 x 14 | 2 |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T | 1 |  |  |  |
 |  | 90041-68034 |  | 1 |  |  |  |
 |  | 91651-40610 | Bolt, M6 x 10, 4T | 1 |  |  |  |

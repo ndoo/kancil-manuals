@@ -36,16 +36,16 @@ Applies to `(9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER; (9008-
 | 21 | 83101-87203 | Socket sub-assy, combination meter bulb, no.2 | 1 | 08.1992 - 01.1995 |  | FOR 14V-3.4W W/SILICON CAP; Superseded by 83101-87701 |
 | 20 | 83101-87206 | Socket sub-assy, combination meter bulb | 20 | 08.1992 - 01.1995 |  | FOR 14V-1.4W |
 | 24 | 83119-87201 | Bulb | 20 | 08.1992 - 01.1995 |  | 14V-1.4W; Superseded by 99132-11018 |
-| 85 | 83194-87502 | Screw, w/washer | 2 | 08.1992 - 01.1995 |  | DENSO M3X0.5 L 11 W/WASHER |
+| 85 | 83194-87502 | Screw, w/washer, M3 x 0.5 x 11 | 2 | 08.1992 - 01.1995 |  | DENSO M3X0.5 L 11 W/WASHER |
 | 29 | 83130-87230 | Speedometer assy | 1 | 08.1992 - 08.1994 |  | DENSO; Superseded by 83130-87M01 |
 | 56 | 83243-87206 | Gage assy, combination | 1 | 08.1992 - 08.1994 |  |  |
 | 100 | 83133-87241 | Plate, meter | 1 | 08.1992 - 08.1994 |  |  |
 | 17 | 83138-87221 | Glass, combination meter | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 33 | 83193-87501 | Screw, tapping | 2 | 08.1992 - 01.1995 |  | DENSO OD 8.3&4 L 2.5+14 L/WASHER |
 |  | 90041-83025 | Nut | 1 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
-|  | 93560-15020 | Screw | 3 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 3 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
 |  | 90041-83025 | Nut | 1 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
-|  | 93560-15020 | Screw | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
 
 <a id="fig-83-01-amayama-jdm"></a>
 
@@ -85,8 +85,8 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 69 | 94612-10400 | Washer, plate | 5 | 08.1992 - 01.1995 |  | DENSO 90200-04331 |
 | 20 | 83101-87206 | Socket sub-assy, combination meter bulb | 20 | 08.1992 - 01.1995 |  | 14V-1.4W for |
 | 24 | 83119-87201 | Bulb | 20 | 08.1992 - 01.1995 |  | 14V-1.4W; Superseded by 99132-11018 |
-| 85 | 83194-87502 | Screw, w/washer | 2 | 08.1992 - 07.1993 |  | DENSO M3X0.5L 11 W/washer |
-| 85 | 83194-87502 | Screw, w/washer | 2 | 08.1993 - 01.1995 |  | DENSO M3X0.5 L 11 W/washer |
+| 85 | 83194-87502 | Screw, w/washer, M3 x 0.5 x 11 | 2 | 08.1992 - 07.1993 |  | DENSO M3X0.5L 11 W/washer |
+| 85 | 83194-87502 | Screw, w/washer, M3 x 0.5 x 11 | 2 | 08.1993 - 01.1995 |  | DENSO M3X0.5 L 11 W/washer |
 | 23 | 83102-87B59 | Plate sub-assy, meter circuit | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 83102-87L11 |
 | 99 | 83132-87B02 | Case, meter | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure; Superseded by 83132-87B18 |
 | 56 | 83243-87205 | Gage assy, combination | 1 | 08.1992 - 01.1995 |  | Not in the Asia-market figure |
@@ -97,11 +97,11 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 17 | 83138-87221 | Glass, combination meter | 1 | 08.1992 - 07.1993 |  | DENSO |
 | 17 | 83138-87220 | Glass, combination meter | 1 | 08.1993 - 01.1995 |  | DENSO; Not in the Asia-market figure |
 |  | 90041-83025 | Nut | 1 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
-|  | 93560-15020 | Screw | 3 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 3 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
 |  | 90041-83025 | Nut | 1 |  |  |  |
-|  | 93560-15020 | Screw | 3 |  |  |  |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 3 |  |  |  |
 |  | 90041-83025 | Nut | 1 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
-|  | 93560-15020 | Screw | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
 
 <a id="fig-83-01-amayama-eur"></a>
 
@@ -142,7 +142,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 20 | 83101-87504 | Socket sub-assy, combination meter bulb | 2 | 08.1992 - 08.1994 |  | FOR 14V-1.4W W/SILICON CAP; Superseded by 83101-87206 |
 | 24 | 83109-87211 | Bulb | 2 | 08.1992 - 08.1994 |  | 14V-1.4W,W/SILICON CAP |
 | 24 | 83119-87201 | Bulb | 20 | 08.1992 - 01.1995 |  | 14V-1.4W; Superseded by 99132-11018 |
-| 85 | 83194-87502 | Screw, w/washer | 2 | 08.1992 - 01.1995 |  | DENSO M3X0.5 L 11 W/WASHER |
+| 85 | 83194-87502 | Screw, w/washer, M3 x 0.5 x 11 | 2 | 08.1992 - 01.1995 |  | DENSO M3X0.5 L 11 W/WASHER |
 | 29 | 83130-87223 | Speedometer assy | 1 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
 | 29 | 83130-87224 | Speedometer assy | 1 | 08.1992 - 08.1994 |  | DENSO; Not in the Asia-market figure |
 | 56 | 83243-87206 | Gage assy, combination | 1 | 08.1992 - 08.1994 |  |  |
@@ -152,9 +152,9 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 17 | 83138-87221 | Glass, combination meter | 1 | 08.1992 - 01.1995 |  | DENSO |
 | 17 | 83138-87228 | Glass, combination meter | 1 | 08.1992 - 08.1994 |  |  |
 |  | 90041-83025 | Nut | 1 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
-|  | 93560-15020 | Screw | 3 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 3 | (9003-9501) L2# 標準型、L／タコメータ L/TACHOMETER |  |  |
 |  | 90041-83025 | Nut | 1 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
-|  | 93560-15020 | Screw | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 3 | (9008-9501) L2# 標準型、W／タコメータ W/TACHOMETER |  |  |
 
 ## Sources
 

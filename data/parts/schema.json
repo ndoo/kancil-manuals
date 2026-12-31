@@ -60,15 +60,57 @@
     "key": ["part_number"],
     "columns": {
       "part_number": {"required": true, "ref": "parts.part_number"},
-      "type": {"required": true, "enum": ["bolt", "stud", "nut", "washer", "screw", "clip", "pin"]},
+      "type": {"required": true, "enum": ["bolt", "stud", "nut", "washer", "screw", "clip", "pin", "plug"]},
       "thread_mm": {"pattern": "^[0-9]+(\\.[0-9]+)?$"},
       "pitch_mm": {"pattern": "^[0-9]+(\\.[0-9]+)?$"},
       "length_mm": {"pattern": "^[0-9]+(\\.[0-9]+)?$"},
       "strength": {"pattern": "^[0-9]{1,2}T$"},
       "form": {},
-      "basis": {"required": true, "enum": ["number", "catalogue", "measured"]},
+      "basis": {"required": true, "enum": ["number", "series", "catalogue", "measured"]},
       "generic_spec": {},
       "notes": {}
+    }
+  },
+  "fastener_shapes": {
+    "key": ["part_number"],
+    "columns": {
+      "part_number": {"required": true, "ref": "parts.part_number"},
+      "type": {
+        "required": true,
+        "enum": ["bolt", "screw", "stud", "nut", "threaded plug", "hole plug", "screw grommet"]
+      },
+      "head": {
+        "enum": [
+          "hexagon", "hexagon flange", "pan", "countersunk", "oval", "round", "square", "headless",
+          "butterfly", "knob", "cap", "wing", "castle", "clip", "weld", "other"
+        ]
+      },
+      "drive": {"enum": ["none", "cross", "slot", "hexagon socket"]},
+      "washer": {
+        "enum": ["none", "spring", "plate", "spring and plate", "captive", "washer or flange"]
+      },
+      "thread_kind": {"enum": ["machine", "self-tapping"]},
+      "thread_extent": {"enum": ["full", "partial"]},
+      "outside_mm": {"pattern": "^[0-9]+(\\.[0-9]+)?$"},
+      "thread_length_mm": {"pattern": "^[0-9]+(\\.[0-9]+)?$"},
+      "finish": {"enum": ["silver", "yellow", "black", "white"]},
+      "material": {"enum": ["steel", "plastic", "rubber"]},
+      "spring": {"pattern": "^[0-9A-Z]{5,6}-[0-9A-Z-]+( [0-9A-Z]{5,6}-[0-9A-Z-]+)*$"},
+      "seal": {"pattern": "^[0-9A-Z]{5,6}-[0-9A-Z-]+( [0-9A-Z]{5,6}-[0-9A-Z-]+)*$"},
+      "shape_basis": {"enum": ["drawing", "series"]},
+      "detail_basis": {"enum": ["catalogue", "manual", "photo", "measured"]},
+      "material_basis": {"enum": ["catalogue", "manual", "measured"]},
+      "drawing": {"pattern": "^[0-9]{3}-[0-9]{4}-[0-9]{2}[a-z]?$"},
+      "notes": {}
+    }
+  },
+  "manual_refs": {
+    "key": ["fig_no", "model", "target"],
+    "columns": {
+      "fig_no": {"required": true, "ref": "figures.fig_no"},
+      "model": {"enum": ["660", "850"]},
+      "target": {"required": true, "pattern": "^(1990-2001|2002-2009)/[a-z0-9/-]+#[a-z0-9-]+$"},
+      "label": {"required": true}
     }
   },
   "interchange": {

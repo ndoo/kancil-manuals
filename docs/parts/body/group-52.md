@@ -52,7 +52,7 @@ Applies to `(9003-9208) L2#··A,B,J,GRAN,JTBO,PADI,TR4,PADS TR4(9003-9105); (92
 | *A | 90041-79134 | Nut | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 | *B | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 | *C | 90041-89059 |  | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
-| *D | 93560-15020 | Screw | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+| *D | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-83023 |  | 16 | (9208-9501) L2#-(TRXX,RV4) |  | Printed 3 times |
 |  | 90041-89026 | Clamp | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-59306 | Screw | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
@@ -117,17 +117,17 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | *A | 90041-79134 | Nut | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 | *B | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 | *C | 90041-89059 |  | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
-| *D | 93560-15020 | Screw | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+| *D | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-83023 |  | 16 | (9208-9501) L2#-(TRXX,RV4) |  | Printed 3 times |
 |  | 90041-89026 | Clamp | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-59306 | Screw | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 | *C | 90041-89059 |  | 3 |  |  | Read from the drawing alone; Printed 2 times |
-| *D | 93560-15020 | Screw | 1 |  |  | Read from the drawing alone |
+| *D | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 1 |  |  | Read from the drawing alone |
 | *B | 90041-83027 |  | 2 |  |  |  |
 | *D | 91661-40616 | Bolt, M6 x 16, 4T | 7 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *E | 90041-19462 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *F | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 3 |  |  |  |
-| *H | 93560-55020 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *H | 93560-55020 | Screw, 5 x 20 mm, self-tapping | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *J | 90041-83023 |  |  |  |  |  |
 | *K | 90041-79111 | Nut, wing (for battery clamp bolt) | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *L | 90041-19859 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
@@ -172,7 +172,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | *A | 90041-79134 | Nut | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 | *B | 91631-40616 | Bolt, hood lock, M6 x 16, 4T | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 | *C | 90041-89059 |  | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
-| *D | 93560-15020 | Screw | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
+| *D | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 1 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-83023 |  | 16 | (9208-9501) L2#-(TRXX,RV4) |  | Printed 3 times |
 |  | 90041-89026 | Clamp | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |
 |  | 90041-59306 | Screw | 2 | (9208-9501) L2#-(TRXX,RV4) |  |  |

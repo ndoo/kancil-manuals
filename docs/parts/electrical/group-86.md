@@ -26,13 +26,13 @@ Applies to `(9003-9501) L2#`.
 |  | 90042-01588 |  |  |  |  | ROOF ANTENA |
 |  | 90041-79113 |  | 4 |  |  | ROOF ANTENA |
 |  | 90041-59366 |  | 2 |  |  | PILLAR ANTENA |
-| *A | 93567-55014 | Bolt | 2 |  |  | (9003-9301) |
+| *A | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 2 |  |  | (9003-9301) |
 | *A | 90041-68072 |  | 2 |  |  | (9301- ) |
-| *B | 93567-55014 | Bolt | 4 |  |  | (9003-9301) |
+| *B | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 4 |  |  | (9003-9301) |
 | *B | 90041-68072 |  | 4 |  |  | (9301- ) |
-| *C | 93567-55014 | Bolt | 2 |  |  |  |
-|  | 93229-15010 |  | 3 |  |  |  |
-|  | 93385-15010 | Screw (for steering tilt lever) | 1 |  |  |  |
+| *C | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 2 |  |  |  |
+|  | 93229-15010 | Screw, M5 x 10 | 3 |  |  |  |
+|  | 93385-15010 | Screw (for steering tilt lever), M5 x 10 | 1 |  |  |  |
 
 <a id="fig-86-01-amayama-jdm"></a>
 
@@ -96,13 +96,13 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 90042-01588 |  |  |  |  | ROOF ANTENA |
 |  | 90041-79113 |  | 4 |  |  | ROOF ANTENA |
 |  | 90041-59366 |  | 2 |  |  | PILLAR ANTENA |
-| *A | 93567-55014 | Bolt | 2 |  |  | (9003-9301) |
+| *A | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 2 |  |  | (9003-9301) |
 | *A | 90041-68072 |  | 2 |  |  | (9301- ) |
-| *B | 93567-55014 | Bolt | 4 |  |  | (9003-9301) |
+| *B | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 4 |  |  | (9003-9301) |
 | *B | 90041-68072 |  | 4 |  |  | (9301- ) |
-| *C | 93567-55014 | Bolt | 2 |  |  |  |
-|  | 93229-15010 |  | 3 |  |  |  |
-|  | 93385-15010 | Screw (for steering tilt lever) | 1 |  |  |  |
+| *C | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 2 |  |  |  |
+|  | 93229-15010 | Screw, M5 x 10 | 3 |  |  |  |
+|  | 93385-15010 | Screw (for steering tilt lever), M5 x 10 | 1 |  |  |  |
 |  | 90041-79184 |  | 8 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 
 <a id="fig-86-01-amayama-eur"></a>
@@ -129,13 +129,13 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 90042-01588 |  |  |  |  | ROOF ANTENA |
 |  | 90041-79113 |  | 4 |  |  | ROOF ANTENA |
 |  | 90041-59366 |  | 2 |  |  | PILLAR ANTENA |
-| *A | 93567-55014 | Bolt | 2 |  |  | (9003-9301) |
+| *A | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 2 |  |  | (9003-9301) |
 | *A | 90041-68072 |  | 2 |  |  | (9301- ) |
-| *B | 93567-55014 | Bolt | 4 |  |  | (9003-9301) |
+| *B | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 4 |  |  | (9003-9301) |
 | *B | 90041-68072 |  | 4 |  |  | (9301- ) |
-| *C | 93567-55014 | Bolt | 2 |  |  |  |
-|  | 93229-15010 |  | 3 |  |  |  |
-|  | 93385-15010 | Screw (for steering tilt lever) | 1 |  |  |  |
+| *C | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 2 |  |  |  |
+|  | 93229-15010 | Screw, M5 x 10 | 3 |  |  |  |
+|  | 93385-15010 | Screw (for steering tilt lever), M5 x 10 | 1 |  |  |  |
 
 <a id="fig-86-02-amayama-gen"></a>
 
@@ -149,11 +149,11 @@ Applies to `(9003-9501) VAN OPT=ⒹⒺ`.
 |---|---|---|---|---|---|---|
 | 22 | 86150-87205 | Speaker, w/box | 2 | 10.1991 - 09.1992 |  | MATSUSHITA W/GRILL |
 | 22 | 86150-87218 | Speaker, w/box | 2 | 09.1992 - 08.1994 |  | MATSUSHITA W/GRILL |
-|  | 93567-55014 | Bolt | 8 |  |  | Printed 2 times |
-|  | 93560-15020 | Screw | 4 |  |  |  |
+|  | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 8 |  |  | Printed 2 times |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 4 |  |  |  |
 |  | 91651-40620 | Bolt, M6 x 20, 4T | 5 |  |  |  |
 |  | 90041-79143 | Nut | 5 |  |  |  |
-| *A | 93385-15010 | Screw (for steering tilt lever) | 2 |  |  |  |
+| *A | 93385-15010 | Screw (for steering tilt lever), M5 x 10 | 2 |  |  |  |
 
 <a id="fig-86-02-amayama-jdm"></a>
 
@@ -172,8 +172,8 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |---|---|---|---|---|---|---|
 | 54 | 86150-87225 | Speed-fuse assembly, rear right | 1 | 04.1994 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
 | 55 | 86160-87241 | Speed-fuse assembly, rear left | 1 | 04.1994 - 01.1995 |  | mirapico(F1),PICO-EX; Not in the Asia-market figure |
-|  | 93567-55014 | Bolt | 12 |  |  | Printed 3 times |
-|  | 93385-15010 | Screw (for steering tilt lever) | 2 |  |  |  |
+|  | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 12 |  |  | Printed 3 times |
+|  | 93385-15010 | Screw (for steering tilt lever), M5 x 10 | 2 |  |  |  |
 |  | 90041-79111 | Nut, wing (for battery clamp bolt) | 4 |  |  | (9401- ); Not in the Asia-market figure |
 |  | 90041-76019 |  | 4 |  |  | Printed 2 times; Not in the Asia-market figure |
 
@@ -194,11 +194,11 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
 | 22 | 86150-87205 | Speaker, w/box | 2 | 06.1990 - 08.1992 |  | MATSUSHITA W/GRILL |
-|  | 93567-55014 | Bolt | 8 |  |  | Printed 2 times |
-|  | 93560-15020 | Screw | 4 |  |  |  |
+|  | 93567-55014 | Bolt, 5 x 14 mm, self-tapping | 8 |  |  | Printed 2 times |
+|  | 93560-15020 | Screw, 5 x 20 mm, self-tapping | 4 |  |  |  |
 |  | 91651-40620 | Bolt, M6 x 20, 4T | 5 |  |  |  |
 |  | 90041-79143 | Nut | 5 |  |  |  |
-| *A | 93385-15010 | Screw (for steering tilt lever) | 2 |  |  |  |
+| *A | 93385-15010 | Screw (for steering tilt lever), M5 x 10 | 2 |  |  |  |
 
 <a id="fig-86-03-amayama-jdm"></a>
 
@@ -223,7 +223,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 26 | 86293-87201 | Bracket, display, right | 1 | 08.1992 - 01.1995 |  | tv with |
 | 27 | 86294-87201 | Bracket, display, left | 1 | 08.1992 - 01.1995 |  | tv with |
 | 16 | 86119-87203 | Wire, television switch | 1 | 08.1992 - 01.1995 |  | tv with |
-|  | 93315-14010 | Screw | 4 |  |  | Superseded by 90099-04117 |
+|  | 93315-14010 | Screw, M4 x 10 | 4 |  |  | Superseded by 90099-04117 |
 
 <a id="fig-86-11-amayama-gen"></a>
 

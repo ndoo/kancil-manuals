@@ -40,7 +40,7 @@ Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9501) 2WS`.
 | 158 | 45287-87216-010 | Cover, steering column, lower | 1 | 08.1993 - 01.1995 |  | BLACK (R263) |
 | 158 | 45287-87216-130 | Cover, steering column, lower | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 45287-87216-010 |
 | 47 | 45281-87203 | Housing, steering column | 1 | 03.1990 - 01.1995 |  |  |
-| 109 | 45897-87601 | Bolt, steering lock set | 2 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
+| 109 | 45897-87601 | Bolt, steering lock set, M6 x 37 | 2 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
 | 222 | 96150-01700 | Ring, snap | 1 | 08.1991 - 06.1993 |  | OD 19 ID 15.7 T 1 |
 | 79 | 45504-87231 | Gear sub-assy, steering l/tie rod end | 1 | 08.1991 - 08.1994 |  |  |
 | 15 | 45046-87283 | End sub-assy, steering tie rod | 1 | 03.1990 - 08.1994 |  | RH; Superseded by 45046-B9220 |
@@ -67,9 +67,9 @@ Applies to `(9003-9501)SED··RHD··NON.SEPARATED COLUMN; (9003-9501) 2WS`.
 | 334 | 45514-87204 | Bracket, steering rack housing, rh | 1 | 09.1990 - 01.1995 |  |  |
 |  | 90041-19746 |  |  |  |  |  |
 | *1 | 90041-19718 |  | 3 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-14016 | Screw | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-54020 | Screw | 4 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-56012 | Screw | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-14016 | Screw, 4 x 16 mm, self-tapping | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-54020 | Screw, 4 x 20 mm, self-tapping | 4 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-56012 | Screw, 6 x 12 mm, self-tapping | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
 |  | 91656-60828 | Bolt, M8 x 28, 6T | 5 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  | Printed 2 times |
 |  | 91656-40618 | Bolt, M6 x 18, 4T | 4 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
 |  | 90042-01451 | Washer, plate(for steering main shaft) |  | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
@@ -107,7 +107,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 158 | 45287-87216-010 | Cover, steering column, lower | 1 | 08.1993 - 01.1995 |  | black(R263) steering lock with |
 | 14 | 45020-87212 | Bracket assy, steering column upper w/switch | 1 | 08.1992 - 01.1995 |  | key-removal-forgotten prevention switch.steering lock with; Not in the Asia-market figure |
 | 22 | 45205-87235 | Tube sub-assy, steering column | 1 | 08.1992 - 01.1995 |  |  |
-| 109 | 45897-87601 | Bolt, steering lock set | 2 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
+| 109 | 45897-87601 | Bolt, steering lock set, M6 x 37 | 2 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
 | 109 | 45897-87602 | Bolt, steering lock set | 2 | 11.1994 - 01.1995 |  | Not in the Asia-market figure |
 | 47 | 45281-87203 | Housing, steering column | 1 | 03.1990 - 01.1995 |  |  |
 | 51 | 45636-87201 | Protector, flexible joint | 1 | 08.1992 - 01.1995 |  |  |
@@ -126,9 +126,9 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 180 | 45290-87202 | Joint, steering shaft | 1 | 10.1991 - 09.1994 |  | Superseded by 45290-87205 |
 | 180 | 45290-87203 | Joint, steering shaft | 1 | 10.1994 - 01.1995 |  | Not in the Asia-market figure; Superseded by 45290-87205 |
 | *1 | 90041-19718 |  | 3 |  |  |  |
-|  | 93540-14016 | Screw | 2 |  |  |  |
-|  | 93540-54020 | Screw | 4 |  |  |  |
-|  | 93540-56012 | Screw | 2 |  |  |  |
+|  | 93540-14016 | Screw, 4 x 16 mm, self-tapping | 2 |  |  |  |
+|  | 93540-54020 | Screw, 4 x 20 mm, self-tapping | 4 |  |  |  |
+|  | 93540-56012 | Screw, 6 x 12 mm, self-tapping | 2 |  |  |  |
 |  | 91656-60828 | Bolt, M8 x 28, 6T | 5 |  |  | Printed 2 times |
 |  | 91656-40618 | Bolt, M6 x 18, 4T | 4 |  |  |  |
 |  | 90042-01451 | Washer, plate(for steering main shaft) |  |  |  |  |
@@ -137,13 +137,13 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 94512-01000 | Washer, spring |  |  |  | チルト(GRAN); Not in the Asia-market figure |
 |  | 91511-61016 | Bolt, M10 x 16, 6T |  |  |  | チルト(GRAN); Not in the Asia-market figure |
 |  | 91651-40612 | Bolt, M6 x 12, 4T |  |  |  | チルト(GRAN); Not in the Asia-market figure |
-| *1 | 93540-56012 | Screw | 2 |  |  | SEPARATED COLUMN |
+| *1 | 93540-56012 | Screw, 6 x 12 mm, self-tapping | 2 |  |  | SEPARATED COLUMN |
 | *2 | 91656-40618 | Bolt, M6 x 18, 4T | 4 |  |  | SEPARATED COLUMN |
 | *3 | 90041-19718 |  | 3 |  |  | SEPARATED COLUMN |
 | *4 | 90042-01451 | Washer, plate(for steering main shaft) |  |  |  | SEPARATED COLUMN |
 | *5 | 91656-60828 | Bolt, M8 x 28, 6T | 4 |  |  | SEPARATED COLUMN |
-| *6 | 93540-14016 | Screw | 2 |  |  | SEPARATED COLUMN (L/AIR BAG) |
-| *7 | 93540-54020 | Screw | 2 |  |  | SEPARATED COLUMN |
+| *6 | 93540-14016 | Screw, 4 x 16 mm, self-tapping | 2 |  |  | SEPARATED COLUMN (L/AIR BAG) |
+| *7 | 93540-54020 | Screw, 4 x 20 mm, self-tapping | 2 |  |  | SEPARATED COLUMN |
 | *A | 90041-71008 |  | 4 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
 | *B | 95381-02525 | Pin | 4 |  |  | Read from the drawing alone; Printed 2 times |
 |  | 94125-41200 | Nut, M12, 4T |  |  |  | Read from the drawing alone; Printed 2 times |
@@ -193,22 +193,22 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 158 | 45287-87216-010 | Cover, steering column, lower | 1 | 08.1993 - 01.1995 |  | BLACK (R263) |
 | 158 | 45287-87216-130 | Cover, steering column, lower | 1 | 08.1992 - 07.1993 |  | GRAY (RS20); Superseded by 45287-87216-010 |
 | 47 | 45281-87203 | Housing, steering column | 1 | 03.1990 - 01.1995 |  |  |
-| 109 | 45897-87601 | Bolt, steering lock set | 2 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
+| 109 | 45897-87601 | Bolt, steering lock set, M6 x 37 | 2 | 03.1990 - 10.1994 |  | L 37, M6; Superseded by 45897-87602 |
 | 222 | 96150-01700 | Ring, snap | 1 | 08.1991 - 08.1994 |  | OD 19 ID 15.7 T 1 |
 | *1 | 90041-19718 |  | 3 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-14016 | Screw | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-54020 | Screw | 4 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-|  | 93540-56012 | Screw | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-14016 | Screw, 4 x 16 mm, self-tapping | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-54020 | Screw, 4 x 20 mm, self-tapping | 4 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
+|  | 93540-56012 | Screw, 6 x 12 mm, self-tapping | 2 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
 |  | 91656-60828 | Bolt, M8 x 28, 6T | 5 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  | Printed 2 times |
 |  | 91656-40618 | Bolt, M6 x 18, 4T | 4 | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
 |  | 90042-01451 | Washer, plate(for steering main shaft) |  | (9003-9501)SED··RHD··NON.SEPARATED COLUMN |  |  |
-| *1 | 93540-56012 | Screw | 2 | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *1 | 93540-56012 | Screw, 6 x 12 mm, self-tapping | 2 | (9208-9501) L2# |  | SEPARATED COLUMN |
 | *2 | 91656-40618 | Bolt, M6 x 18, 4T | 4 | (9208-9501) L2# |  | SEPARATED COLUMN |
 | *3 | 90041-19718 |  | 3 | (9208-9501) L2# |  | SEPARATED COLUMN |
 | *4 | 90042-01451 | Washer, plate(for steering main shaft) |  | (9208-9501) L2# |  | SEPARATED COLUMN |
 | *5 | 91656-60828 | Bolt, M8 x 28, 6T | 4 | (9208-9501) L2# |  | SEPARATED COLUMN |
-| *6 | 93540-14016 | Screw | 2 | (9208-9501) L2# |  | SEPARATED COLUMN (L/AIR BAG) |
-| *7 | 93540-54020 | Screw | 2 | (9208-9501) L2# |  | SEPARATED COLUMN |
+| *6 | 93540-14016 | Screw, 4 x 16 mm, self-tapping | 2 | (9208-9501) L2# |  | SEPARATED COLUMN (L/AIR BAG) |
+| *7 | 93540-54020 | Screw, 4 x 20 mm, self-tapping | 2 | (9208-9501) L2# |  | SEPARATED COLUMN |
 | *A | 90041-71003 |  | 2 | (9003-9501) 2WS |  |  |
 | *B | 95381-02525 | Pin | 2 | (9003-9501) 2WS |  |  |
 |  | 94125-41200 | Nut, M12, 4T | 2 | (9003-9501) 2WS |  | Printed 2 times |

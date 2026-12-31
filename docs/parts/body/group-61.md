@@ -281,9 +281,9 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
 |  | 90041-89019 | Grommet |  |  |  |  |
-|  | 93510-55014 |  | 1 |  |  |  |
+|  | 93510-55014 | Screw, 5 x 14 mm, self-tapping | 1 |  |  |  |
 |  | 90041-59218 | Bolt | 1 |  |  |  |
-|  | 93239-55012 |  | 2 |  |  |  |
+|  | 93239-55012 | Screw, M5 x 12 | 2 |  |  |  |
 |  | 90041-59376 |  | 2 |  |  |  |
 |  | 90041-59082 |  | 1 |  |  |  |
 
@@ -328,7 +328,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 23 | 63132-87212 | Panel, windshield header, inner | 1 | 08.1992 - 01.1995 |  |  |
 | *A | 90041-59385 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *B | 96160-00300 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-| *C | 93219-14012 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *C | 93219-14012 | Screw, M4 x 12 | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *D | 90041-79104 | Nut, front door handle | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 |  | 90041-59384 |  | 4 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 |  | 94180-40600 | Retainer, roof window hinge, M6, 4T | 32 |  |  | Read from the drawing alone; Not in the Asia-market figure |

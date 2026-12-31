@@ -1,0 +1,5 @@
+- Sizes, strength marks and measuring points: the service manual, pages [EM-118](../1990-2001/l200/em.md#em-118), [EM-119](../1990-2001/l200/em.md#em-119) and [EM-120](../1990-2001/l200/em.md#em-120).
+- Shapes, springs and gaskets: the catalogue drawings, listed in the [Figure Index](figures.md).
+- Washer type and the size reading of the `93xxx` screws: Overland Metric, Toyota Part Number Hardware Database, read 2026-12-31.
+- Colour of eleven standard fasteners, the air cleaner knob and a radiator drain plug: sellers' photographs of parts with the same number, viewed 2026-12-31.
+- Material of the radiator drain plug and the air cleaner knob: parts inspected by the maintainer.

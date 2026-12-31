@@ -1,6 +1,6 @@
 ---
 title: Bulbs
-sidebar_position: 3
+sidebar_position: 4
 description: "Bulb type for each lamp position"
 ---
 

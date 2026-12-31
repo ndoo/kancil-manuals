@@ -59,7 +59,7 @@ Applies to `(9003-9501) L2#`.
 |  | 91621-40610 | Bolt, M6 x 10, 4T | 3 |  |  |  |
 |  | 90041-68072 |  | 4 |  |  |  |
 |  | 90041-68061 |  | 6 |  |  |  |
-|  | 93510-16014 |  | 2 |  |  | FOR FENDER MIRROR |
+|  | 93510-16014 | Screw, 6 x 14 mm, self-tapping | 2 |  |  | FOR FENDER MIRROR |
 
 <a id="fig-67-01-amayama-jdm"></a>
 
@@ -130,7 +130,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 91621-40610 | Bolt, M6 x 10, 4T | 3 |  |  |  |
 |  | 90041-68072 |  | 4 |  |  |  |
 |  | 90041-68061 |  | 6 |  |  |  |
-|  | 93510-16014 |  | 2 |  |  | FOR FENDER MIRROR |
+|  | 93510-16014 | Screw, 6 x 14 mm, self-tapping | 2 |  |  | FOR FENDER MIRROR |
 
 <a id="fig-67-01-amayama-eur"></a>
 
@@ -186,7 +186,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 91621-40610 | Bolt, M6 x 10, 4T | 3 |  |  |  |
 |  | 90041-68072 |  | 4 |  |  |  |
 |  | 90041-68061 |  | 6 |  |  |  |
-|  | 93510-16014 |  | 2 |  |  | FOR FENDER MIRROR |
+|  | 93510-16014 | Screw, 6 x 14 mm, self-tapping | 2 |  |  | FOR FENDER MIRROR |
 
 <a id="fig-67-03-amayama-gen"></a>
 
@@ -509,7 +509,7 @@ Applies to `(9003-9501) L2#`.
 | 35 | 67408-87207 | Bar sub-assy, rear door window division, lh | 1 | 03.1990 - 01.1995 |  |  |
 | 95 | 68190-87203 | Weatherstrip assy, rear door glass, inner | 2 | 03.1990 - 01.1995 |  |  |
 | 73 | 90048-71240 | Plug, hole | 2 | 08.1992 - 01.1995 |  |  |
-|  | 93229-14008 |  | 1 |  |  |  |
+|  | 93229-14008 | Screw, M4 x 8 | 1 |  |  |  |
 |  | 91621-40610 | Bolt, M6 x 10, 4T |  |  |  |  |
 
 <a id="fig-67-05-amayama-jdm"></a>
@@ -567,7 +567,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 41 | 67640-87265-030 | Board sub-assy, rear door trim, lh | 1 | 06.1994 - 01.1995 |  | gray-(GS52) PICO-EX;mirapico(F1),PICO-EX; Not in the Asia-market figure |
 | 47 | 67771-87202 | Retainer, front door trim | 20 | 03.1990 - 03.1993 |  |  |
 | 47 | 67771-87601 | Retainer, front door trim | 20 | 03.1993 - 01.1995 |  |  |
-|  | 93229-14008 |  | 1 |  |  |  |
+|  | 93229-14008 | Screw, M4 x 8 | 1 |  |  |  |
 |  | 91621-40610 | Bolt, M6 x 10, 4T |  |  |  |  |
 
 <a id="fig-67-05-amayama-eur"></a>
@@ -619,7 +619,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 35 | 67408-87207 | Bar sub-assy, rear door window division, lh | 1 | 03.1990 - 01.1995 |  |  |
 | 95 | 68190-87203 | Weatherstrip assy, rear door glass, inner | 2 | 10.1991 - 01.1995 |  |  |
 | 73 | 90048-71240 | Plug, hole | 2 | 08.1992 - 01.1995 |  |  |
-|  | 93229-14008 |  | 1 |  |  |  |
+|  | 93229-14008 | Screw, M4 x 8 | 1 |  |  |  |
 |  | 91621-40610 | Bolt, M6 x 10, 4T |  |  |  |  |
 
 <a id="fig-67-06-amayama-gen"></a>
@@ -677,7 +677,7 @@ Applies to `(9003-9501) L2#`.
 | 11 | 68630-87202 | Check assy, front door | 2 | 03.1990 - 01.1995 |  |  |
 | *A | 90041-89019 | Grommet | 2 |  |  |  |
 | *B | 90041-59407 |  | 3 |  |  |  |
-|  | 93590-16014 | Screw | 1 |  |  |  |
+|  | 93590-16014 | Screw, 6 x 14 mm, self-tapping | 1 |  |  |  |
 |  | 90041-89019 | Grommet | 1 |  |  |  |
 |  | 90041-79104 | Nut, front door handle | 2 |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T | 2 |  |  |  |
@@ -725,7 +725,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 17 | 69280-87201-010 | Handle sub-assy, front door inside, lh | 1 | 08.1993 - 01.1995 |  | black(R263) |
 | *A | 90041-89019 | Grommet | 2 |  |  |  |
 | *B | 90041-59407 |  | 3 |  |  |  |
-|  | 93590-16014 | Screw | 1 |  |  |  |
+|  | 93590-16014 | Screw, 6 x 14 mm, self-tapping | 1 |  |  |  |
 |  | 90041-89019 | Grommet | 1 |  |  |  |
 |  | 90041-79104 | Nut, front door handle | 2 |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T | 2 |  |  |  |
@@ -785,7 +785,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 11 | 68630-87202 | Check assy, front door | 2 | 03.1990 - 01.1995 |  |  |
 | *A | 90041-89019 | Grommet | 2 |  |  |  |
 | *B | 90041-59407 |  | 3 |  |  |  |
-|  | 93590-16014 | Screw | 1 |  |  |  |
+|  | 93590-16014 | Screw, 6 x 14 mm, self-tapping | 1 |  |  |  |
 |  | 90041-89019 | Grommet | 1 |  |  |  |
 |  | 90041-79104 | Nut, front door handle | 2 |  |  |  |
 |  | 91651-40616 | Bolt, M6 x 16, 4T | 2 |  |  |  |

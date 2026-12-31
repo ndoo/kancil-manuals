@@ -557,7 +557,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 94 | 90045-06181 | Spring, tension, no.4 | 2 | 08.1992 - 01.1995 |  | NBK |
 | 94 | 90045-06185 | Spring, tension, no.4 | 2 | 08.1992 - 08.1994 |  | HOUSEI ; 7with; Superseded by 90045-06198 |
 |  | 94512-01000 | Washer, spring |  |  |  | Not in the Asia-market figure |
-|  | 94130-01002 | Nut |  |  |  | Not in the Asia-market figure |
+|  | 94130-01002 | Nut, M10 |  |  |  | Not in the Asia-market figure |
 |  | 90041-05159 |  | 2 |  |  |  |
 |  | 90041-70243 |  | 8 |  |  | (2WD); Printed 2 times |
 |  | 90041-19519 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
@@ -643,7 +643,7 @@ Applies to `(9003-9501) 2WD-(A,EFI··LMT).-4WS GEN··RHD`.
 | 159 | 96160-01200 | Ring, e | 4 | 03.1990 - 01.1995 |  | OD 23 ID 12 T 1; Superseded by 90045-23007 |
 | 181 | 77266-87204 | Protector, fuel tube, no.3 | 1 | 03.1990 - 01.1995 |  |  |
 | 11 | 47150-87212 | Valve assy, proportioning | 1 | 07.1991 - 01.1995 |  |  |
-|  | 91611-G0816 | Bolt |  |  |  |  |
+|  | 91611-G0816 | Bolt, M8 x 16 |  |  |  |  |
 |  | 91616-60616 | Bolt, M6 x 16, 6T | 4 |  |  | Printed 2 times |
 | *A | 91651-40614 | Bolt, M6 x 14, 4T | 1 |  |  |  |
 | *B | 91651-40620 | Bolt, M6 x 20, 4T | 1 |  |  |  |
@@ -715,7 +715,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | *B | 91611-60614 | Bolt, M6 x 14, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *C | 90041-79059 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 | *D | 91611-60614 | Bolt, M6 x 14, 6T | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-| *E | 93610-14014 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+| *E | 93610-14014 | Screw, M4 x 14 | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 
 <a id="fig-47-08-amayama-eur"></a>
 
@@ -767,7 +767,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | *A | 91651-40614 | Bolt, M6 x 14, 4T | 2 |  |  |  |
 | *B | 91651-40620 | Bolt, M6 x 20, 4T | 1 |  |  |  |
 | *C | 91651-40618 | Bolt, M6 x 18, 4T | 2 |  |  |  |
-| *D | 91611-G0816 | Bolt | 1 |  |  |  |
+| *D | 91611-G0816 | Bolt, M8 x 16 | 1 |  |  |  |
 | *E | 91611-60835 | Bolt, M8 x 35, 6T | 1 |  |  |  |
 
 ## Sources

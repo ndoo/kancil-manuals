@@ -23,7 +23,7 @@ Applies to `(9003-9501) RHD`.
 | 57 | 96160-00800 | Ring, e | 1 | 03.1990 - 01.1995 |  | OD 16 ID 8 T 0.8 |
 | 26 | 90045-08291 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
 |  | 91651-40625 | Bolt, M6 x 25, 4T |  |  |  |  |
-|  | 93219-13005 | Screw | 1 |  |  |  |
+|  | 93219-13005 | Screw, M3 x 5 | 1 |  |  |  |
 |  | 90042-41069 |  | 1 |  |  |  |
 |  | 91616-40630 | Bolt, M6 x 30, 4T | 2 |  |  |  |
 
@@ -49,7 +49,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 26 | 90045-08291 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
 | 25 | 78124-87212 | Bracket, accelerator pedal support | 1 | 11.1990 - 01.1995 |  |  |
 | 57 | 96160-00800 | Ring, e | 1 | 03.1990 - 01.1995 |  | OD 16 ID 8 T 0.8 |
-|  | 93219-13005 | Screw | 1 |  |  |  |
+|  | 93219-13005 | Screw, M3 x 5 | 1 |  |  |  |
 |  | 90042-41069 |  | 1 |  |  |  |
 |  | 91616-40630 | Bolt, M6 x 30, 4T | 2 |  |  |  |
 
@@ -75,7 +75,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 25 | 78124-87212 | Bracket, accelerator pedal support | 1 | 11.1990 - 01.1995 |  |  |
 | 57 | 96160-00800 | Ring, e | 1 | 03.1990 - 01.1995 |  | OD 16 ID 8 T 0.8 |
 | 26 | 90045-08291 | Spring, torsion | 1 | 03.1990 - 01.1995 |  |  |
-|  | 93219-13005 | Screw | 1 |  |  |  |
+|  | 93219-13005 | Screw, M3 x 5 | 1 |  |  |  |
 |  | 90042-41069 |  | 1 |  |  |  |
 |  | 91616-40630 | Bolt, M6 x 30, 4T | 2 |  |  |  |
 

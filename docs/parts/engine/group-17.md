@@ -45,9 +45,9 @@ Applies to `(9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN; (9107-
 |  | 90041-79052 | Nut | 6 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
 |  | 90041-19429 | Bolt | 2 | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  | ( -9007) |
 |  | 91515-40816 | Bolt, M8 x 16, 4T |  | (9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN |  |  |
-| *1 | 94130-00802 | Nut | 5 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-| *2 | 90041-01405 |  | 2 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501)(M8,L=22) |
-| *2 | 90041-01306 |  | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  | (9501- )(M8,L=20) |
+| *1 | 94130-00802 | Nut, M8 | 5 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+| *2 | 90041-01405 | Bolt, M8 x 22 | 2 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501)(M8,L=22) |
+| *2 | 90041-01306 | Bolt, M8 x 20 | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  | (9501- )(M8,L=20) |
 | *3 | 90041-70226 | Nut | 2 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501) |
 | *4 | 90041-16271 | Bolt, stud | 2 | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9501) |
 | *5 | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  | (9107-9501)EFCL(2VALVE··NTBO) |  | ( -9407) |
@@ -56,8 +56,8 @@ Applies to `(9003-9107)EFCL··VAN(2VALVE··NTBO) (9003-9408)ED#··GEN; (9107-
 |  | 92112-40820 | Bolt, stud, M8 x 20, 4T | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  | Printed 2 times |
 |  | 90041-79052 | Nut | 6 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
 |  | 92122-40814 | Bolt, stud (for oil pan), M8 x 14, 4T |  | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-|  | 91621-G0612 | Bolt | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
-|  | 90041-05064 |  |  | (9107-9501)EFCL(2VALVE··NTBO) |  | (M8,L=12) |
+|  | 91621-G0612 | Bolt, M6 x 12 | 4 | (9107-9501)EFCL(2VALVE··NTBO) |  |  |
+|  | 90041-05064 | Bolt, M8 x 12 |  | (9107-9501)EFCL(2VALVE··NTBO) |  | (M8,L=12) |
 
 <a id="fig-17-01-amayama-jdm"></a>
 
@@ -91,9 +91,9 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 64 | 17897-87207 | Cover, exhaust manifold | 1 | 07.1991 - 08.1992 |  | Superseded by 17897-87214 |
 | 64 | 17897-87214 | Cover, exhaust manifold | 1 | 08.1992 - 01.1995 |  |  |
 | 27 | 17118-87202 | Stay, manifold | 1 | 07.1991 - 01.1995 |  |  |
-| *1 | 94130-00802 | Nut | 5 |  |  |  |
-| *2 | 90041-01405 |  | 2 |  |  | ( -9501)(M8,L=22) |
-| *2 | 90041-01306 |  | 4 |  |  | (9501- )(M8,L=20) |
+| *1 | 94130-00802 | Nut, M8 | 5 |  |  |  |
+| *2 | 90041-01405 | Bolt, M8 x 22 | 2 |  |  | ( -9501)(M8,L=22) |
+| *2 | 90041-01306 | Bolt, M8 x 20 | 4 |  |  | (9501- )(M8,L=20) |
 | *3 | 90041-70226 | Nut | 2 |  |  | ( -9501) |
 | *4 | 90041-16271 | Bolt, stud | 2 |  |  | ( -9501) |
 | *5 | 92112-60818 | Bolt, stud(for water pump coupling), M8 x 18, 6T |  |  |  | ( -9407) |
@@ -102,8 +102,8 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 92112-40820 | Bolt, stud, M8 x 20, 4T | 4 |  |  | Printed 2 times |
 |  | 90041-79052 | Nut | 6 |  |  |  |
 |  | 92122-40814 | Bolt, stud (for oil pan), M8 x 14, 4T |  |  |  |  |
-|  | 91621-G0612 | Bolt | 4 |  |  |  |
-|  | 90041-05064 |  |  |  |  | (M8,L=12) |
+|  | 91621-G0612 | Bolt, M6 x 12 | 4 |  |  |  |
+|  | 90041-05064 | Bolt, M8 x 12 |  |  |  | (M8,L=12) |
 
 <a id="fig-17-01-amayama-eur"></a>
 
@@ -126,7 +126,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 292 | 17138-87204 | Stay, intake manifold | 1 | 06.1990 - 08.1994 |  |  |
 | 284 | 90044-62265 | Clamp | 1 | 03.1990 - 01.1995 |  |  |
 | 30 | 17141-87221 | Case, exhaust manifold, no.1 | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure |
-| 25 | 90043-41053 | Plug, w/head straight screw | 1 | 08.1990 - 08.1994 |  | M12S X 1.25, L 19.5; Not in the Asia-market figure |
+| 25 | 90043-41053 | Plug, w/head straight screw, M12 x 1.25 x 19.5 | 1 | 08.1990 - 08.1994 |  | M12S X 1.25, L 19.5; Not in the Asia-market figure |
 | 64 | 17897-87210 | Cover, exhaust manifold | 1 | 08.1990 - 08.1994 |  | Not in the Asia-market figure; Superseded by 17897-87217 |
 | 64 | 17897-87217 | Cover, exhaust manifold | 1 | 08.1992 - 08.1994 |  | Not in the Asia-market figure |
 | 104 | 12281-87206 | Hanger, engine | 1 | 03.1990 - 01.1995 |  |  |
@@ -147,14 +147,14 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 91513-60820 | Bolt, M8 x 20, 6T | 2 |  |  | (EUR); Not in the Asia-market figure |
 |  | 91622-60612 | Bolt, M6 x 12, 6T | 2 |  |  |  |
 |  | 90041-16271 | Bolt, stud | 2 |  |  |  |
-|  | 90041-05064 |  |  |  |  | (M8,L=12) |
+|  | 90041-05064 | Bolt, M8 x 12 |  |  |  | (M8,L=12) |
 | *1 | 94110-40800 | Nut, M8, 4T | 3 |  |  | ( -9007) |
 | *1 | 94110-70800 | Nut, M8, 7T | 5 |  |  | (9007- ) |
-| *2 | 90041-01405 |  | 2 |  |  |  |
+| *2 | 90041-01405 | Bolt, M8 x 22 | 2 |  |  |  |
 | *3 | 90041-70226 | Nut | 2 |  |  |  |
 | *4 | 90041-19429 | Bolt | 2 |  |  | ( -9007) |
-| *5 | 90041-19598 |  |  |  |  | (L=111)( -9007); Not in the Asia-market figure |
-| *6 | 90041-16393 |  |  |  |  | (L=126)(9007- ); Not in the Asia-market figure |
+| *5 | 90041-19598 | Bolt, 111 mm long |  |  |  | (L=111)( -9007); Not in the Asia-market figure |
+| *6 | 90041-16393 | Stud, 126 mm long |  |  |  | (L=126)(9007- ); Not in the Asia-market figure |
 
 <a id="fig-17-02-amayama-gen"></a>
 

@@ -1,6 +1,6 @@
 ---
 title: Other Parts
-sidebar_position: 4
+sidebar_position: 5
 description: "Part numbers with no catalogue figure"
 ---
 

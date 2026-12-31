@@ -24,8 +24,8 @@ Applies to `(9003-9501) 2WD··2WS`.
 | 23 | 52212-87204 | Cushion, front frame, lower | 4 | 03.1990 - 01.1995 |  | ID 15,OD 45,H 26 |
 | 28 | 51204-87201 | Member sub-assy, engine mounting center | 1 | 03.1990 - 08.1992 |  | Superseded by 51204-87203 |
 | 28 | 51204-87203 | Member sub-assy, engine mounting center | 1 | 08.1992 - 01.1995 |  |  |
-| *A | 90041-05136 |  | 6 |  |  | (9003-9106) |
-| *A | 90041-05154 |  | 6 |  |  | (9106- ) |
+| *A | 90041-05136 | Bolt, M12 x 90 | 6 |  |  | (9003-9106) |
+| *A | 90041-05154 | Bolt, M12 x 87 | 6 |  |  | (9106- ) |
 | *B | 90042-01631 |  | 8 |  |  |  |
 |  | 90041-16303 |  | 2 |  |  |  |
 |  | 91651-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
@@ -61,8 +61,8 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 90041-70293 |  | 2 |  |  |  |
 |  | 90041-19719 |  | 2 |  |  |  |
 |  | 91651-61025 | Bolt, M10 x 25, 6T |  |  |  |  |
-| *1 | 90041-05136 |  | 6 |  |  | (9003-9106) (M12,L=90) |
-| *1 | 90041-05154 |  | 6 |  |  | (9106- ) (M12,L=87) |
+| *1 | 90041-05136 | Bolt, M12 x 90 | 6 |  |  | (9003-9106) (M12,L=90) |
+| *1 | 90041-05154 | Bolt, M12 x 87 | 6 |  |  | (9106- ) (M12,L=87) |
 | *2 | 90042-01631 |  | 8 |  |  |  |
 
 <a id="fig-51-01-amayama-eur"></a>
@@ -88,8 +88,8 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 20 | 52211-87208 | Cushion, front frame, upper | 4 | 03.1990 - 08.1994 |  | REAR |
 | 23 | 52212-87204 | Cushion, front frame, lower | 4 | 03.1990 - 01.1995 |  | ID 15,OD 45,H 26 |
 | 28 | 51204-87203 | Member sub-assy, engine mounting center | 1 | 08.1992 - 01.1995 |  |  |
-| *A | 90041-05136 |  | 6 |  |  | (9003-9106) |
-| *A | 90041-05154 |  | 6 |  |  | (9106- ) |
+| *A | 90041-05136 | Bolt, M12 x 90 | 6 |  |  | (9003-9106) |
+| *A | 90041-05154 | Bolt, M12 x 87 | 6 |  |  | (9106- ) |
 | *B | 90042-01631 |  | 8 |  |  |  |
 |  | 90041-16303 |  | 2 |  |  |  |
 |  | 91651-60820 | Bolt, M8 x 20, 6T | 2 |  |  |  |
@@ -107,7 +107,7 @@ Applies to `(9003-9501) L2#··(-RV4)`.
 
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
-| 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 51920-87203 | Screw assy, spare wheel clamp, M8 x 1.25 x 60 | 1 | 03.1990 - 01.1995 |  |  |
 
 <a id="fig-51-04-amayama-jdm"></a>
 
@@ -125,7 +125,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
-| 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 03.1990 - 01.1995 |  | length under head:L 60 thread length:L 40 M8X1.25 |
+| 14 | 51920-87203 | Screw assy, spare wheel clamp, M8 x 1.25 x 60 | 1 | 03.1990 - 01.1995 |  | length under head:L 60 thread length:L 40 M8X1.25 |
 
 <a id="fig-51-04-amayama-eur"></a>
 
@@ -143,7 +143,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 
 | Ref | Part number | Name | Qty | Period | Confirmed by | Notes |
 |---|---|---|---|---|---|---|
-| 14 | 51920-87203 | Screw assy, spare wheel clamp | 1 | 03.1990 - 01.1995 |  |  |
+| 14 | 51920-87203 | Screw assy, spare wheel clamp, M8 x 1.25 x 60 | 1 | 03.1990 - 01.1995 |  |  |
 
 ## Sources
 

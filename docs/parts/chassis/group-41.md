@@ -33,8 +33,8 @@ Applies to `(9003-9501) L2#`.
 | 13 | 42611-87256 | Wheel, disc (for spare tire) | 1 | 01.1992 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
 | 13 | 42611-87257 | Wheel, disc (for spare tire) | 1 | 01.1992 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
 | 13 | 42611-87B08 | Wheel, disc (for spare tire) | 1 | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
-| 26 | 90049-11033 | Nut, hub | 16 | 08.1992 - 01.1995 |  | M12CAP NUT (WHITE); Superseded by 90049-11070 |
-| 26 | 90049-11036 | Nut, hub | 16 | 08.1991 - 01.1995 |  | M12(YELLOW) |
+| 26 | 90049-11033 | Nut, hub, M12 | 16 | 08.1992 - 01.1995 |  | M12CAP NUT (WHITE); Superseded by 90049-11070 |
+| 26 | 90049-11036 | Nut, hub, M12 | 16 | 08.1991 - 01.1995 |  | M12(YELLOW) |
 | 14 | 42611-87256 | Wheel, disc (for spare tire) | 4 | 07.1991 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
 | 14 | 42611-87257 | Wheel, disc (for spare tire) | 4 | 07.1991 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
 | 14 | 42611-87B08 | Wheel, disc (for spare tire) | 4 | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
@@ -79,10 +79,10 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 14 | 42611-87B18 | Wheel, disc | 4 | 08.1993 - 01.1995 |  | black 12X4.00B switch-ru(YUNO);limited edition car pit limited(D1) |
 | 14 | 42611-87B17 | Wheel, disc | 4 | 10.1993 - 01.1995 |  | black 12X4.00B switch-ru(CYUO);mirapico(F1),PICO-EX; Superseded by 42611-87B18 |
 | 14 | 42611-87B18 | Wheel, disc | 4 | 10.1993 - 01.1995 |  | black 12X4.00B switch-ru(YUNO);mirapico(F1),PICO-EX |
-| 26 | 90049-11045 | Nut, hub | 16 | 07.1991 - 07.1993 |  | M12cap nut(black-unplated);aluminum 12inch(18sport-section); M12cap nut(black-unplated);aluminum 12inch(new- mesh); M12cap nut(black-unplated);aluminum 12inch(11sport-section); Not in the Asia-market figure |
-| 26 | 90049-11033 | Nut, hub | 16 | 08.1992 - 01.1995 |  | M12cap nut(white plated); Superseded by 90049-11070 |
-| 26 | 90049-11036 | Nut, hub | 16 | 08.1992 - 01.1995 |  | M12(yellow-);cap fully equipped(GRAN for) |
-| 26 | 90049-11036 | Nut, hub | 16 | 11.1992 - 01.1995 |  | M12(yellow-);limited edition car pit limited(D1) |
+| 26 | 90049-11045 | Nut, hub, M12 | 16 | 07.1991 - 07.1993 |  | M12cap nut(black-unplated);aluminum 12inch(18sport-section); M12cap nut(black-unplated);aluminum 12inch(new- mesh); M12cap nut(black-unplated);aluminum 12inch(11sport-section); Not in the Asia-market figure |
+| 26 | 90049-11033 | Nut, hub, M12 | 16 | 08.1992 - 01.1995 |  | M12cap nut(white plated); Superseded by 90049-11070 |
+| 26 | 90049-11036 | Nut, hub, M12 | 16 | 08.1992 - 01.1995 |  | M12(yellow-);cap fully equipped(GRAN for) |
+| 26 | 90049-11036 | Nut, hub, M12 | 16 | 11.1992 - 01.1995 |  | M12(yellow-);limited edition car pit limited(D1) |
 | 35 | 90049-02019 | Valve | 4 | 08.1992 - 01.1995 |  | L 50 OD 19 |
 | 11 | 42638-87211 | Ornament sub-assy, wheel hub | 4 | 08.1992 - 01.1995 |  | OD 78 |
 | 11 | 42638-87215 | Ornament sub-assy, wheel hub | 4 | 08.1992 - 01.1995 |  | plating;aluminum 12inch(new- mesh); plating;aluminum 12inch(11sport-section); plating;aluminum 12inch(18sport-section); Not in the Asia-market figure; Superseded by 42638-87222 |
@@ -114,7 +114,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 13 | 42611-87256 | Wheel, disc (for spare tire) | 1 | 01.1992 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
 | 13 | 42611-87257 | Wheel, disc (for spare tire) | 1 | 01.1992 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
 | 13 | 42611-87B08 | Wheel, disc (for spare tire) | 1 | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
-| 26 | 90049-11033 | Nut, hub | 16 | 08.1992 - 01.1995 |  | M12CAP NUT (WHITE); Superseded by 90049-11070 |
+| 26 | 90049-11033 | Nut, hub, M12 | 16 | 08.1992 - 01.1995 |  | M12CAP NUT (WHITE); Superseded by 90049-11070 |
 | 14 | 42611-87256 | Wheel, disc (for spare tire) | 4 | 07.1991 - 10.1992 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |
 | 14 | 42611-87257 | Wheel, disc (for spare tire) | 4 | 07.1991 - 01.1995 |  | ($)4.00X12 STEEL(YUNO) |
 | 14 | 42611-87B08 | Wheel, disc (for spare tire) | 4 | 10.1992 - 01.1995 |  | ($)4.00X12STEEL(CHUO); Superseded by 42611-87257 |

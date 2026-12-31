@@ -127,7 +127,7 @@ Applies to `(9003-9501) L2#`.
 | 74 | 63393-87208-010 | Trim, roof headlining | 2 | 03.1990 - 08.1992 |  | BLACK (R263) |
 | 74 | 63393-87208-010 | Trim, roof headlining | 2 | 08.1993 - 01.1995 |  | BLACK (R263) |
 | 74 | 63393-87208-130 | Trim, roof headlining | 2 | 08.1992 - 07.1993 |  | GRAY (RS19); Superseded by 63393-87208-010 |
-|  | 93540-14012 | Screw | 4 |  |  | SUSPENDED |
+|  | 93540-14012 | Screw, 4 x 12 mm, self-tapping | 4 |  |  | SUSPENDED |
 
 <a id="fig-64-02-amayama-jdm"></a>
 
@@ -154,14 +154,14 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 37 | 63351-87203 | Pad, roof headlining | 1 | 07.1990 - 01.1995 |  |  |
 | 74 | 63393-87208-130 | Trim, roof headlining | 2 | 08.1992 - 07.1993 |  | gray-(RS19); Superseded by 63393-87208-010 |
 | 74 | 63393-87208-010 | Trim, roof headlining | 2 | 08.1993 - 01.1995 |  | black (R263) |
-|  | 93540-14012 | Screw | 4 |  |  | SUSPENDED |
-|  | 93219-15008 |  | 2 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
+|  | 93540-14012 | Screw, 4 x 12 mm, self-tapping | 4 |  |  | SUSPENDED |
+|  | 93219-15008 | Screw, M5 x 8 | 2 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
 |  | 91651-40612 | Bolt, M6 x 12, 4T | 6 |  |  | Read from the drawing alone; Printed 2 times; Not in the Asia-market figure |
 |  | 94243-10500 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-|  | 93385-16014 |  | 8 |  |  | Read from the drawing alone; Printed 4 times; Not in the Asia-market figure |
+|  | 93385-16014 | Bolt, M6 x 14 | 8 |  |  | Read from the drawing alone; Printed 4 times; Not in the Asia-market figure |
 |  | 90041-59339 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-|  | 93219-14010 |  | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-|  | 93566-54514 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93219-14010 | Screw, M4 x 10 | 1 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93566-54514 | Screw, 4.5 x 14 mm, self-tapping | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
 
 <a id="fig-64-02-amayama-eur"></a>
 
@@ -184,7 +184,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 14 | 63311-87222-130 | Headlining assy, roof | 1 | 08.1992 - 07.1993 |  | GRAY(LS66),AFFIXABLE TYPE; Superseded by 63311-87222-010 |
 | 74 | 63393-87208-010 | Trim, roof headlining | 2 | 08.1993 - 01.1995 |  | BLACK (R263) |
 | 74 | 63393-87208-130 | Trim, roof headlining | 2 | 08.1992 - 07.1993 |  | GRAY (RS19); Superseded by 63393-87208-010 |
-|  | 93540-14012 | Screw | 4 |  |  | SUSPENDED |
+|  | 93540-14012 | Screw, 4 x 12 mm, self-tapping | 4 |  |  | SUSPENDED |
 
 <a id="fig-64-03-amayama-gen"></a>
 

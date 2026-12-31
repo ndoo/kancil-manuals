@@ -145,7 +145,7 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | 620 | 88311-87701 | Oil, compressor | 1 | 08.1993 - 08.1994 |  | Superseded by 99906-850Q9-003 |
 | 48 | 88410-87205 | Clutch assy, magnet | 1 | 03.1990 - 07.1993 |  | DENSO; Superseded by 88410-87216 |
 | 48 | 88410-87208 | Clutch assy, magnet | 1 | 08.1993 - 08.1994 |  |  |
-| 337 | 88446-87701 | Bolt, washer head | 1 | 03.1990 - 08.1994 |  | DENSO M6 L 16; Superseded by 90099-04349 |
+| 337 | 88446-87701 | Bolt, washer head, M6 x 16 | 1 | 03.1990 - 08.1994 |  | DENSO M6 L 16; Superseded by 90099-04349 |
 | 254 | 88403-87202 | Hub sub-assy, magnet clutch | 1 | 03.1990 - 07.1993 |  | DENSO; Superseded by 88403-87203 |
 | 254 | 88403-87203 | Hub sub-assy, magnet clutch | 1 | 08.1993 - 08.1994 |  |  |
 | 251 | 88403-87204 | Rotor, magnet clutch | 1 | 03.1990 - 07.1993 |  | DENSO; Superseded by 88412-87210 |
@@ -176,29 +176,29 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | 258 | 88372-87202 | Valve assy, discharge service | 1 | 03.1990 - 07.1993 |  | DENSO; Superseded by 88372-87709 |
 | 47 | 88320-87210 | Compressor assy | 1 | 03.1990 - 07.1993 |  | DENSO |
 | 47 | 88320-87212 | Compressor assy | 1 | 08.1993 - 08.1994 |  |  |
-| 284 | 88466-87701 | Screw, w/washer | 1 | 03.1990 - 08.1994 |  | M5 L 8 |
+| 284 | 88466-87701 | Screw, w/washer, M5 x 8 | 1 | 03.1990 - 08.1994 |  | M5 L 8 |
 | 139 | 88715-87212 | Tube, discharge | 1 | 03.1990 - 08.1992 |  |  |
 | 305 | 88578-87244 | Packing | 1 | 09.1991 - 08.1992 |  | ON CONDENSER |
-|  | 93385-16010 | Bolt |  |  |  |  |
+|  | 93385-16010 | Bolt, M6 x 10 |  |  |  |  |
 | *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-| *B | 93319-14006 | Screw | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *B | 93319-14006 | Screw, M4 x 6 | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 | *C | 91651-60820 | Bolt, M8 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 | *D | 94612-10701 | Washer | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 | *E | 90041-19750 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9003-9308) |
-| *E | 91652-G0635 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9308-9501) |
+| *E | 91652-G0635 | Bolt, M6 x 35 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9308-9501) |
 | *F | 91651-40614 | Bolt, M6 x 14, 4T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-| *G | 93385-16016 | Bolt | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *G | 93385-16016 | Bolt, M6 x 16 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 90041-79111 | Nut, wing (for battery clamp bolt) | 4 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | ( -9208); Printed 4 times |
-|  | 93385-16020 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-|  | 93385-16016 | Bolt | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
+|  | 93385-16020 | Bolt, M6 x 20 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 93385-16016 | Bolt, M6 x 16 | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
 |  | 90041-79142 | Nut | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9208- ) |
-|  | 93385-16012 | Bolt | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 93385-16012 | Bolt, M6 x 12 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91651-40625 | Bolt, M6 x 25, 4T | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
 |  | 90041-19510 | Bolt, compressor | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91611-60820 | Bolt, M8 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91651-60835 | Bolt, M8 x 35, 6T | 3 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91651-61020 | Bolt, M10 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-|  | 93381-15010 | Bolt | 7 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 3 times |
+|  | 93381-15010 | Bolt, M5 x 10 | 7 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 3 times |
 |  | 90041-79192 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 90041-19184 |  | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 85322-87201 |  | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
@@ -210,18 +210,18 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | *F | 91611-60820 | Bolt, M8 x 20, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *G | 91651-61020 | Bolt, M10 x 20, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *H | 90041-59182 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
-| *J | 93385-16016 | Bolt |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *J | 93385-16016 | Bolt, M6 x 16 |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *K | 90041-19184 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *L | 90041-79154 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
-| *M | 93385-16012 | Bolt |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *M | 93385-16012 | Bolt, M6 x 12 |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *N | 90041-19750 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *P | 91651-40625 | Bolt, M6 x 25, 4T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *Q | 90041-79192 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *R | 90042-01646 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *S | 90041-79114 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *T | 90041-59268 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
-|  | 93385-16012 | Bolt | 1 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  |  |
-|  | 93381-15010 | Bolt | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
+|  | 93385-16012 | Bolt, M6 x 12 | 1 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  |  |
+|  | 93381-15010 | Bolt, M5 x 10 | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
 |  | 90041-19750 |  | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
 | *A | 88895-87215 | Washer |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *B | 90044-70247 | Nut |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
@@ -234,12 +234,12 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | *J | 91611-60820 | Bolt, M8 x 20, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *K | 91651-61020 | Bolt, M10 x 20, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *L | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
-| *M | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *M | 93385-16012 | Bolt, M6 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *N | 90041-59182 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
-| *P | 93385-16016 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *P | 93385-16016 | Bolt, M6 x 16 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *Q | 90041-19184 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *R | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
-| *S | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *S | 93385-16012 | Bolt, M6 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *T | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *U | 90041-19750 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *V | 91651-40625 | Bolt, M6 x 25, 4T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
@@ -248,9 +248,9 @@ Applies to `(9003-9501) L2# マニュアルエアコン 標準装着もしくは
 | *Y | 90041-79114 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *Z | 90041-59268 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *AA | 91611-60812 | Bolt, M8 x 12, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
-| *AA | 93385-16012 | Bolt | 1 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹPIT) |
-| *AB | 93381-15012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
-| *AC | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *AA | 93385-16012 | Bolt, M6 x 12 | 1 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹPIT) |
+| *AB | 93381-15012 | Bolt, M5 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
+| *AC | 93385-16012 | Bolt, M6 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 
 <a id="fig-88-02-amayama-jdm"></a>
 
@@ -342,24 +342,24 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 40 | 88539-87206 | Hose, drain | 1 | 08.1992 - 01.1995 |  | Superseded by 88539-87401 |
 | 28 | 88897-87210 | Grommet | 1 | 08.1992 - 01.1995 |  | OD 38,ID 13 |
 | *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-| *B | 93319-14006 | Screw | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *B | 93319-14006 | Screw, M4 x 6 | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 | *C | 91651-60820 | Bolt, M8 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 | *D | 94612-10701 | Washer | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 | *E | 90041-19750 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9003-9308) |
-| *E | 91652-G0635 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9308-9501) |
+| *E | 91652-G0635 | Bolt, M6 x 35 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9308-9501) |
 | *F | 91651-40614 | Bolt, M6 x 14, 4T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-| *G | 93385-16016 | Bolt | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+| *G | 93385-16016 | Bolt, M6 x 16 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 90041-79111 | Nut, wing (for battery clamp bolt) | 4 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | ( -9208); Printed 4 times |
-|  | 93385-16020 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-|  | 93385-16016 | Bolt | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
+|  | 93385-16020 | Bolt, M6 x 20 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 93385-16016 | Bolt, M6 x 16 | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
 |  | 90041-79142 | Nut | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | (9208- ) |
-|  | 93385-16012 | Bolt | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
+|  | 93385-16012 | Bolt, M6 x 12 | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91651-40625 | Bolt, M6 x 25, 4T | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 2 times |
 |  | 90041-19510 | Bolt, compressor | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91611-60820 | Bolt, M8 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91651-60835 | Bolt, M8 x 35, 6T | 3 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 91651-61020 | Bolt, M10 x 20, 6T | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
-|  | 93381-15010 | Bolt | 7 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 3 times |
+|  | 93381-15010 | Bolt, M5 x 10 | 7 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  | Printed 3 times |
 |  | 90041-79192 |  | 1 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 90041-19184 |  | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
 |  | 85322-87201 |  | 2 | (9003-9501) L2# マニュアルエアコン 標準装着もしくは工場OPT PLANT OPTION |  |  |
@@ -371,24 +371,24 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | *F | 91611-60820 | Bolt, M8 x 20, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *G | 91651-61020 | Bolt, M10 x 20, 6T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *H | 90041-59182 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
-| *J | 93385-16016 | Bolt |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *J | 93385-16016 | Bolt, M6 x 16 |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *K | 90041-19184 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *L | 90041-79154 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
-| *M | 93385-16012 | Bolt |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
+| *M | 93385-16012 | Bolt, M6 x 12 |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *N | 90041-19750 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *P | 91651-40625 | Bolt, M6 x 25, 4T |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *Q | 90041-79192 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *R | 90042-01646 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *S | 90041-79114 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
 | *T | 90041-59268 |  |  | (9003-9208) L2# ディーラーOPT、エアコンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIRCONDITIONER & ACCESSORY ASSY |  |  |
-|  | 93385-16012 | Bolt | 1 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  |  |
-|  | 93381-15010 | Bolt | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
+|  | 93385-16012 | Bolt, M6 x 12 | 1 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  |  |
+|  | 93381-15010 | Bolt, M5 x 10 | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
 |  | 90041-19750 |  | 2 | (9903-9208) L2# ディーラー OPT,アディショナル キット DEALER OPT, ADDITIONAL KIT |  | Printed 2 times |
-|  | 93540-54010 |  | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-|  | 93580-14012 |  | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-|  | 93315-15016 |  | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
-|  | 93385-16012 | Bolt | 1 |  |  |  |
-|  | 93381-15010 | Bolt | 1 |  |  |  |
+|  | 93540-54010 | Screw, 4 x 10 mm, self-tapping | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93580-14012 | Screw, 4 x 12 mm, self-tapping | 3 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93315-15016 | Screw, M5 x 16 | 2 |  |  | Read from the drawing alone; Not in the Asia-market figure |
+|  | 93385-16012 | Bolt, M6 x 12 | 1 |  |  |  |
+|  | 93381-15010 | Bolt, M5 x 10 | 1 |  |  |  |
 |  | 90041-19750 |  | 1 |  |  |  |
 | *A | 88895-87215 | Washer |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *B | 90044-70247 | Nut |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
@@ -401,12 +401,12 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | *J | 91611-60820 | Bolt, M8 x 20, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *K | 91651-61020 | Bolt, M10 x 20, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *L | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
-| *M | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *M | 93385-16012 | Bolt, M6 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *N | 90041-59182 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
-| *P | 93385-16016 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *P | 93385-16016 | Bolt, M6 x 16 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *Q | 90041-19184 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *R | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
-| *S | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *S | 93385-16012 | Bolt, M6 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *T | 90041-79154 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *U | 90041-19750 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *V | 91651-40625 | Bolt, M6 x 25, 4T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
@@ -415,9 +415,9 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | *Y | 90041-79114 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *Z | 90041-59268 |  |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 | *AA | 91611-60812 | Bolt, M8 x 12, 6T |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
-| *AA | 93385-16012 | Bolt | 1 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹPIT) |
-| *AB | 93381-15012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
-| *AC | 93385-16012 | Bolt |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
+| *AA | 93385-16012 | Bolt, M6 x 12 | 1 | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (ⒹPIT) |
+| *AB | 93381-15012 | Bolt, M5 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  | (Ⓖ) |
+| *AC | 93385-16012 | Bolt, M6 x 12 |  | (9208- ) L2# ディーラOPT、エア コンディショナ＆アクセサリ アッセンブリ DEALER OPT,AIR CONDITIONER & ACCESORY ASSEMBLY |  |  |
 
 ## Sources
 

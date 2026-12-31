@@ -163,7 +163,7 @@ Applies to `(9003-9501) L2#`.
 | 23 | 87110-87230 | Heater assy, front | 1 | 08.1992 - 01.1995 |  |  |
 |  | 90041-19184 |  | 2 |  |  |  |
 |  | 90041-79138 |  | 1 |  |  |  |
-|  | 93315-36020 |  | 1 |  |  |  |
+|  | 93315-36020 | Screw, M6 x 20 | 1 |  |  |  |
 |  | 90041-59296 |  | 3 |  |  |  |
 |  | 90041-79141 | Nut | 1 |  |  |  |
 | *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 2 |  |  |  |
@@ -197,7 +197,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 20 | 87107-87208 | Unit sub-assy, radiator heater | 1 | 08.1992 - 01.1995 |  | DENSO |
 |  | 90041-19184 |  | 2 |  |  |  |
 |  | 90041-79138 |  | 1 |  |  |  |
-|  | 93315-36020 |  | 1 |  |  |  |
+|  | 93315-36020 | Screw, M6 x 20 | 1 |  |  |  |
 |  | 90041-59296 |  | 3 |  |  |  |
 |  | 90041-79141 | Nut | 1 |  |  |  |
 | *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 2 |  |  |  |
@@ -231,7 +231,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 | 23 | 87110-87230 | Heater assy, front | 1 | 08.1992 - 01.1995 |  |  |
 |  | 90041-19184 |  | 2 |  |  |  |
 |  | 90041-79138 |  | 1 |  |  |  |
-|  | 93315-36020 |  | 1 |  |  |  |
+|  | 93315-36020 | Screw, M6 x 20 | 1 |  |  |  |
 |  | 90041-59296 |  | 3 |  |  |  |
 |  | 90041-79141 | Nut | 1 |  |  |  |
 | *A | 90041-79111 | Nut, wing (for battery clamp bolt) | 2 |  |  |  |
@@ -263,7 +263,7 @@ Applies to `(9003-9501) L2#`.
 |  | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 |  |  |  |
 |  | 90041-79059 |  | 1 |  |  | (AUS=W/EPS) |
 |  | 91666-40620 | Bolt, M6 x 20, 4T | 2 |  |  | RHD |
-| *A | 93567-15016 | Bolt | 3 |  |  |  |
+| *A | 93567-15016 | Bolt, 5 x 16 mm, self-tapping | 3 |  |  |  |
 
 <a id="fig-87-15-amayama-jdm"></a>
 
@@ -293,7 +293,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 |  | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 |  |  |  |
 |  | 90041-79059 |  | 1 |  |  | (AUS=W/EPS) |
 |  | 91666-40620 | Bolt, M6 x 20, 4T | 2 |  |  | RHD |
-| *A | 93567-15016 | Bolt | 3 |  |  |  |
+| *A | 93567-15016 | Bolt, 5 x 16 mm, self-tapping | 3 |  |  |  |
 
 <a id="fig-87-15-amayama-eur"></a>
 
@@ -324,7 +324,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |  | 90041-79111 | Nut, wing (for battery clamp bolt) | 1 |  |  |  |
 |  | 90041-79059 |  | 1 |  |  | (AUS=W/EPS) |
 |  | 91666-40620 | Bolt, M6 x 20, 4T | 2 |  |  | RHD |
-| *A | 93567-15016 | Bolt | 3 |  |  |  |
+| *A | 93567-15016 | Bolt, 5 x 16 mm, self-tapping | 3 |  |  |  |
 
 <a id="fig-87-16-amayama-gen"></a>
 
