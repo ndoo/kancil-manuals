@@ -132,3 +132,10 @@
   display: block;
   margin-top: 0.5rem;
 }
+
+.crop {
+  float: right;
+  margin: 0 0 0.5rem 0.75rem;
+  overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-300);
+}

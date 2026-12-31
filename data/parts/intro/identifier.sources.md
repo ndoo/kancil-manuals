@@ -1,5 +1,6 @@
 - Sizes, strength marks and measuring points: the service manual, pages [EM-118](../1990-2001/l200/em.md#em-118), [EM-119](../1990-2001/l200/em.md#em-119) and [EM-120](../1990-2001/l200/em.md#em-120).
 - Shapes, springs and gaskets: the catalogue drawings, listed in the [Figure Index](figures.md).
+- Shapes marked as coming from a seller's listing: the photograph or part name on listings for `90041-05146`, `90041-19520`, `90041-19587`, `90041-59271`, `90041-59306`, `90041-59365`, `90041-59366` and `90099-04117`, and a photograph of `90105-12236`, which replaces `90041-01471`. Viewed 2026-12-31.
 - Washer type, plain washer diameter and the size reading of the `93xxx` screws: Overland Metric, Toyota Part Number Hardware Database, read 2026-12-31.
 - Shape and tip by number series: the Standard Hardware Index of an older Toyota parts catalogue, photographed in the IH8MUD thread "Understanding Toyota Hardware Part Numbers", which also gives the meaning of `936xx`. Read 2026-12-31.
 - Head shape of the `93269`, `93560`, `93566`, `93567` and `93568` screws: sellers' photographs of screws in those series, viewed 2026-12-31. The `93540` head was measured on photographs of `93540-54010` and `93540-56020` and matched to the JIS binding head in URK's tables.

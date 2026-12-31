@@ -5,6 +5,7 @@ import csv
 import json
 import re
 import sqlite3
+import struct
 import sys
 from pathlib import Path
 
@@ -55,6 +56,11 @@ EM119 = {
     "92132-40620": ("stud", "4T", 6, 20),
     "94111-40800": ("nut", "4T", 8, None),
 }
+
+
+def _drawings(tables: dict) -> dict[str, str]:
+    """Path of each drawing under docs/, by drawing number."""
+    return {Path(i).stem: i for f in tables["figures"] for i in f["images"].split()}
 
 
 def decode(part_number: str) -> tuple[str, str, int, int | None] | None:
@@ -145,7 +151,7 @@ def validate(schema: dict, tables: dict[str, list[dict]]) -> list[str]:
     for n, row in enumerate(tables["figures"], start=2):
         if row["figure_id"] != f"{row['source_id']}:{row['fig_no']}":
             errors.append(f"data/parts/figures.csv:{n}: figure_id is not <source_id>:<fig_no>")
-    drawings = {Path(i).stem for f in tables["figures"] for i in f["images"].split()}
+    drawings = _drawings(tables)
     for n, row in enumerate(tables["fastener_shapes"], start=2):
         where = f"data/parts/fastener_shapes.csv:{n}"
         shaped = [row[k] for k in ("head", "drive", "washer", "thread_kind", "thread_extent") if row[k]]
@@ -153,6 +159,16 @@ def validate(schema: dict, tables: dict[str, list[dict]]) -> list[str]:
             errors.append(f"{where}: a shape is given without shape_basis")
         if row["shape_basis"] == "drawing" and row["drawing"] not in drawings:
             errors.append(f"{where}: drawing '{row['drawing']}' is not in figures.csv")
+        if row["crop"]:
+            name, *box = row["crop"].split()
+            x0, y0, x1, y1 = map(int, box)
+            if name not in drawings:
+                errors.append(f"{where}: crop drawing '{name}' is not in figures.csv")
+            else:
+                header = (ROOT / "docs" / drawings[name]).read_bytes()[16:24]
+                width, height = struct.unpack(">II", header)
+                if not (x0 < x1 <= width and y0 < y1 <= height):
+                    errors.append(f"{where}: crop is outside {name}")
         for number in f"{row['spring']} {row['seal']}".split():
             if number not in values["parts.part_number"]:
                 errors.append(f"{where}: {number} is not in parts.csv")
@@ -364,9 +380,16 @@ def identifier_data(tables: dict[str, list[dict]]) -> str:
         kept = [t for t in text.split("; ") if not re.match(r"Printed \d+ times|Read from the drawing", t)]
         return "; ".join(kept)
 
+    def crop(text: str) -> dict | None:
+        if not text:
+            return None
+        name, *box = text.split()
+        return {"image": drawings[name].removeprefix("figures/parts/"), "box": list(map(int, box))}
+
     def paired(numbers: str) -> list[dict]:
         return [compact({"pn": n, "name": parts[n]["name"]}) for n in numbers.split()]
 
+    drawings = _drawings(tables)
     rows = []
     for s in tables["fastener_shapes"]:
         pn = s["part_number"]
@@ -429,6 +452,7 @@ def identifier_data(tables: dict[str, list[dict]]) -> str:
                     "detailBasis": s["detail_basis"],
                     "materialBasis": s["material_basis"],
                     "notes": s["notes"] and s["notes"] + ".",
+                    "crop": crop(s["crop"]),
                     "uses": uses,
                 }
             )

@@ -3,7 +3,7 @@ const YES = 'yes';
 const NO = 'no';
 const UNKNOWN = 'unknown';
 
-const UNCLEAR = 'washer or flange';
+export const UNCLEAR = 'washer or flange';
 const NO_THREAD = ['hole plug', 'screw grommet'];
 const NO_HEAD = ['stud', ...NO_THREAD];
 export const NO_LENGTH = ['nut', ...NO_THREAD];
@@ -76,8 +76,9 @@ export function search(data, filters) {
   const active = FILTERS.filter((k) => filters[k]);
   const matches = [];
   const possible = [];
+  const unread = [];
   let unrecorded = 0;
-  if (!active.length && !filters.model && !filters.area) return {matches, possible, unrecorded};
+  if (!active.length && !filters.model && !filters.area) return {matches, possible, unread, unrecorded};
   for (const f of data.fasteners) {
     const uses = f.uses.filter((u) => {
       const figure = data.figures[u.fig];
@@ -104,7 +105,8 @@ export function search(data, filters) {
       continue;
     }
     const off = filters.l && f.l ? Math.abs(f.l - filters.l) : 0;
-    (unknown.length ? possible : matches).push({f, uses, unknown, off, close});
+    const shapeless = !f.head && !f.crop && unknown.includes('head');
+    (shapeless ? unread : unknown.length ? possible : matches).push({f, uses, unknown, off, close});
   }
   const order = (a, b) =>
     b.close - a.close ||
@@ -113,5 +115,5 @@ export function search(data, filters) {
     (a.f.d || 99) - (b.f.d || 99) ||
     (a.f.l || 999) - (b.f.l || 999) ||
     a.f.pn.localeCompare(b.f.pn);
-  return {matches: matches.sort(order), possible: possible.sort(order), unrecorded};
+  return {matches: matches.sort(order), possible: possible.sort(order), unread: unread.sort(order), unrecorded};
 }

@@ -66,10 +66,18 @@ The ISO size is the next one that is no thinner than the original, so it re-cuts
 
 ## How Sure Each Detail Is
 
-Every card says where its details come from.
+Every card says where its details come from. A possible match also says why it is not a full match:
+
+- **Not confirmed:** the detail cannot be read clearly, usually because the disc under the head could be either a flange or a loose washer.
+- **Not recorded:** no source gives the detail.
+- **May differ:** the recorded detail is close to the one you entered but is not the same.
+
+Where the drawing shows a bolt or screw whose shape was hard to settle, the card carries a small picture of it, so you can compare it with the one in your hand.
+
+The sources are:
 
 - A **size** is decoded from the part number, or printed in the catalogue. Many special parts numbered `90041` have no size recorded, so they appear under Possible matches once you enter a size.
-- A **shape** is read from the catalogue drawing or follows from the number series. The drawings are small and schematic. Where a disc under the head could be either a flange or a loose washer, the card says so, and a shank drawn with a different thread extent does not rule a fastener out.
+- A **shape** is read from the catalogue drawing, follows from the number series, or comes from a seller's listing or from someone who knows the part. The drawings are small and schematic, so a shank drawn with a different thread extent does not rule a fastener out.
 - A **pitch** is the standard one for the diameter unless the catalogue prints it. That of a tapping screw was counted on photographs, so it is approximate.
 - A **colour** is recorded for few fasteners. It comes from the catalogue, from photographs of parts sold under the same number, or from the [finish digit](fasteners.md#reading-a-standard-part-number) of a black screw's number. Toyota has supplied some numbers in both silver and yellow, and those are left blank. A replacement bought today may be plated differently from the original.
 - A **spring** or **gasket** is listed when the drawing shows it in line with the fastener. It is a separate part with its own number.
