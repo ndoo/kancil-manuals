@@ -26,7 +26,7 @@ When you conduct continuity checks or voltage checks using a circuit tester, if 
 
 #### Removal
 
-1. From the aperture, insert a miniature type common screwdriver into between the locking lug and the terminal.
+1. From the aperture, insert a miniature type common screwdriver between the locking lug and the terminal.
 
    ![HW00004-99999](../../figures/l200-l201-supplement/hw/hw00004-99999.png)
 
@@ -61,7 +61,7 @@ When you conduct continuity checks or voltage checks using a circuit tester, if 
 
    - Ensure that the clamp will not be detached when it is pulled lightly in the arrow-headed direction.<br />
      (Prevention of interference due to the detachment of the clamp)
-   - In the case of metal sheet welded clamps, be sure to assemble to harness in such a way that the harness will not come in contact with the welded surface.<br />
+   - In the case of metal sheet welded clamps, be sure to assemble the harness in such a way that the harness will not come in contact with the welded surface.<br />
      (Prevention of wire harness damage due to welding burrs)
 
      ![HW00009-99999](../../figures/l200-l201-supplement/hw/hw00009-99999.png)
@@ -88,7 +88,7 @@ When you conduct continuity checks or voltage checks using a circuit tester, if 
   ![HW00013-99999](../../figures/l200-l201-supplement/hw/hw00013-99999.png)
 
   - When the tightening torque is specified, be sure to observe the specification strictly.<br />
-    (The tightening toque<!-- sic --> is posted in the table separately.)
+    (The tightening torque is posted in the table separately.)
   - Ensure that the staked section may not come on the assembling surface.
   - After completion of the tightening operation, lightly pull out the terminal. Ensure that there is no slackness.
 - When performing other operations, care must be exercised to ensure that no connected connector is detached by pulling out the wire harness forcibly.
@@ -137,7 +137,7 @@ Prevention of clamps being cut or scratched
 
 - The wire color comes in two kinds: single color and composite color. In the case of single color, the whole outer coat of the harness is of a single color.<br />
   In the case of composite color, a fine line of the second color is drawn on the harness basic color.<br />
-  In this cse<!-- sic -->, the code is composed of the basic color code which comes first and the second color code which comes after a hyphen.
+  In this case, the code is composed of the basic color code which comes first and the second color code which comes after a hyphen.
 
   ![HW00018-99999-B](../../figures/l200-l201-supplement/hw/hw00018-99999-b.png)
 
@@ -267,7 +267,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>W</td>
       <td>COWL (FUSE ENGINE (15A))</td>
-      <td>ALTERNATOR (G)</td>
+      <td>ALTERNATOR (G)<!-- sic --></td>
     </tr>
     <tr>
       <td>6</td>
@@ -339,7 +339,7 @@ Prevention of clamps being cut or scratched
       <td>0.85</td>
       <td>B-R</td>
       <td>DISTRIBUTOR (-)</td>
-      <td>COWL (1G COL<!-- sic -->(-) )</td>
+      <td>COWL (1G COIL<!-- sic -->(-) )</td>
     </tr>
     <tr>
       <td>12</td>
@@ -399,7 +399,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>W-R</td>
       <td>ALTERNATOR (L)</td>
-      <td>COWL (METERCHARGE)</td>
+      <td>COWL (METER CHARGE)</td>
     </tr>
     <tr>
       <td>17</td>
@@ -803,7 +803,7 @@ Prevention of clamps being cut or scratched
     <tr>
       <th>NO</th>
       <th>E. C</th>
-      <th>mar<!-- sic --></th>
+      <th>mark</th>
       <th colspan="2">CIRCUIT</th>
       <th>Kind</th>
       <th>size</th>
@@ -1570,7 +1570,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>Y-B</td>
-      <td>CLEARANSE<!-- sic --> LAMP RH</td>
+      <td>CLEARANCE LAMP RH</td>
       <td>J/B (SIDE LAMP SW (T))</td>
     </tr>
     <tr>
@@ -1582,7 +1582,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>R-L</td>
-      <td>CLEARANSE<!-- sic --> LAMP LH</td>
+      <td>CLEARANCE LAMP LH</td>
       <td>J/B (SIDE LAMP SW (T))</td>
     </tr>
     <tr>
@@ -2183,7 +2183,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>L-Y</td>
       <td>HEATER SW (Me)</td>
-      <td>HEATER RESISITOR<!-- sic --> (Me)</td>
+      <td>HEATER RESISTOR (Me)</td>
     </tr>
     <tr>
       <td>63</td>
@@ -2590,7 +2590,7 @@ Prevention of clamps being cut or scratched
       <td>2A</td>
       <td>3</td>
       <td>B-Y</td>
-      <td>IG SW (IGI)</td>
+      <td>IG SW (IGI)<!-- sic --></td>
       <td>J/B (FUSE IG)</td>
     </tr>
     <tr>
@@ -2963,7 +2963,7 @@ Prevention of clamps being cut or scratched
       <td>0.85</td>
       <td>L</td>
       <td>J/B (FUSE ACC 15A)</td>
-      <td>CIGGARETTE<!-- sic --> LIGHTER</td>
+      <td>CIGARETTE LIGHTER</td>
     </tr>
     <tr>
       <td></td>
@@ -3311,7 +3311,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>W-B</td>
       <td>ZA4 - ZB4</td>
-      <td>CIGGARETTE<!-- sic --> LIGHTER (-)</td>
+      <td>CIGARETTE LIGHTER (-)</td>
     </tr>
     <tr>
       <td></td>
@@ -3591,7 +3591,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>Y-B</td>
-      <td>CLEARANSE<!-- sic --> LAMP RH</td>
+      <td>CLEARANCE LAMP RH</td>
       <td>J/B (SIDE LAMP SW (T))</td>
     </tr>
     <tr>
@@ -3603,7 +3603,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>R-L</td>
-      <td>CLEARANSE<!-- sic --> LAMP LH</td>
+      <td>CLEARANCE LAMP LH</td>
       <td>J/B (SIDE LAMP SW (T))</td>
     </tr>
     <tr>
@@ -4083,7 +4083,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>L-R</td>
-      <td>J/B (FUSE SW (+1))</td>
+      <td>J/B (FUSE SW (+1))<!-- sic --></td>
       <td>WIPER MOTOR (+1)</td>
     </tr>
     <tr>
@@ -4095,7 +4095,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>L</td>
-      <td>J/B (FUSE SW (+2))</td>
+      <td>J/B (FUSE SW (+2))<!-- sic --></td>
       <td>WIPER MOTOR (+2)</td>
     </tr>
     <tr>
@@ -4204,7 +4204,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>L-Y</td>
       <td>HEATER SW (Me)</td>
-      <td>HEATER RESISITOR<!-- sic --> (Me)</td>
+      <td>HEATER RESISTOR (Me)</td>
     </tr>
     <tr>
       <td>63</td>
@@ -4623,7 +4623,7 @@ Prevention of clamps being cut or scratched
       <td>2A</td>
       <td>[?]</td>
       <td>B-Y</td>
-      <td>IG SW (IGI)</td>
+      <td>IG SW (IGI)<!-- sic --></td>
       <td>J/B (FUSE IG)</td>
     </tr>
     <tr>
@@ -5128,7 +5128,7 @@ Prevention of clamps being cut or scratched
       <td>[?]5</td>
       <td>L</td>
       <td>J/B (FUSE ACC 15A)</td>
-      <td>CIGGARETTE<!-- sic --> LIGHTER</td>
+      <td>CIGARETTE LIGHTER</td>
     </tr>
     <tr>
       <td>140</td>
@@ -5860,7 +5860,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>W-B</td>
       <td>ZA4 - ZB4</td>
-      <td>CIGGARETTE<!-- sic --> LIGHTER (-)</td>
+      <td>CIGARETTE LIGHTER (-)</td>
     </tr>
     <tr>
       <td></td>

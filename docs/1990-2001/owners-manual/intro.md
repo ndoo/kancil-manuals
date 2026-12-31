@@ -24,7 +24,7 @@ description: "Your Owner's Manual, Your Responsibility for Maintenance, Vehicle 
 
 - If you sell your Perodua, leave this manual in the vehicle. The future owner will also need it.
 
-- The model and the engine types described in this vehicle.
+- The model and the engine types described in this vehicle<!-- sic -->.
 
   | Model | Description |
   | :---: | :---: |
@@ -103,6 +103,6 @@ The engine identifications are given on the places as shown in the illustration.
 
 ![INTRO-P0782-M1](../../figures/owner-mk1/intro/intro-p0782-m1.png)
 
-### Leftt-Hand <!-- sic --> Drive Vehicle
+### Left-Hand Drive Vehicle
 
 ![INTRO-P0782-M2](../../figures/owner-mk1/intro/intro-p0782-m2.png)

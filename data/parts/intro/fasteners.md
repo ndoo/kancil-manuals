@@ -22,7 +22,7 @@ Bolts numbered `91616`, `91656` and `91666` are the `91611`, `91651` and `91661`
 
 ## Strength Divisions
 
-The strength division is the minimum tensile strength in units of 10 kgf/mm², so a 6T bolt holds at least 60 kgf/mm². A hexagon bolt usually carries the figure embossed or stamped on the face of its head, and the manual's [identification table](../1990-2001/l200/em.md#method-identify-strength-division-of-bolts) draws each mark, including those for studs and nuts.
+The strength division is the minimum tensile strength in units of 10 kgf/mm², so a 6T bolt holds at least 60 kgf/mm². A hexagon bolt usually carries the figure embossed or stamped on the face of its head, and the manual's [identification table](../1990-2001/l200/em.md#method-to-identify-strength-division-of-bolts) draws each mark, including those for studs and nuts.
 
 | Division | Mark on the bolt head | Minimum tensile strength | ISO 898-1 class that covers it | Typical material |
 |---|---|---|---|---|

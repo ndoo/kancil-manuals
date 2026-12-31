@@ -16,7 +16,7 @@ description: "Timing Belt, Cylinder Head, Assembly, Cylinder Block, Inspection o
 
 ### Removal
 
-1. Loosen the all attaching bolts of the water pump pulley, utilizing the tension of the drive belt.
+1. Loosen all the attaching bolts of the water pump pulley, utilizing the tension of the drive belt.
 2. Remove the V belt. (Refer to the CH section.)
 3. Remove the water pump pulley.
 4. Remove the crankshaft pulley from the crankshaft, while preventing the crankshaft pulley from being turned, using the following SST given below.
@@ -106,7 +106,7 @@ If there are defects, as shown in the figures, check the following points and re
 
 Visually inspect the timing belt pulleys for excessive wear. Replace them if they exhibit any excessive wear.
 
-(For the replacement procedure for the camshaft timing belt pulley, refer to page “CYLINDER HEAD” section.)
+(For the replacement procedure for the camshaft timing belt pulley, refer to the “CYLINDER HEAD” section.)
 
 ![DEM00215-00203](../../figures/ed-de-a/em/dem00215-00203.png)
 
@@ -114,7 +114,7 @@ Visually inspect the timing belt pulleys for excessive wear. Replace them if the
 
 Turn the timing belt tensioner. Check to see if the bearing exhibits locking or emits abnormal noise. Also, check the contact surface with the belt for damage.
 
-If any abnormality described above is present, replace the relative parts.
+If any abnormality described above is present, replace the relative<!-- sic --> parts.
 
 ![DEM00011-00011](../../figures/ed-de-a/em/dem00011-00011.png)
 
@@ -149,7 +149,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
 ![DEM00014-00014](../../figures/ed-de-a/em/dem00014-00014.png)
 
 1. Install the crankshaft timing belt pulley with its flange attaching side facing toward the cylinder block.
-2. Install the crankshaft timing belt pulley.
+2. Install the crankshaft timing belt pulley<!-- sic -->.
 3. Installation of timing belt
 
    :::caution[CAUTION]
@@ -211,7 +211,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
 
       (When belt is deflected 5 mm)
 
-      If the amount of deflection of the timing belt is deviated, loosen the retaining bolt above of the timing belt tensioner. Readjust the gap.
+      If the amount of deflection of the timing belt is deviated, loosen the retaining bolt of the timing belt tensioner. Readjust the gap.
 
       ![EM-P0037-D18](../../figures/ed-de-a/em/em-p0037-d18.png)
 
@@ -451,7 +451,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
 
 #### Camshaft No. 2
 
-1. Secure the camshaft clamping it in a vise.
+1. Secure the camshaft by clamping it in a vise.
 
    ![DEM00228-00226](../../figures/ed-de-a/em/dem00228-00226.png)
 
@@ -484,7 +484,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
 :::note[NOTE]
 
 - Clean the cylinder head by removing the remaining gasket materials, carbon deposits, and so forth.
-- Check the cylinder block for cracks, using a dye penetration or like.
+- Check the cylinder block for cracks, using a dye penetration or the like.
 
 :::
 
@@ -527,8 +527,8 @@ If necessary, replace the crankshaft timing belt pulley flange.
 
       Oil Clearance: 0.037 - 0.073 mm
 
-   If the oil clearance does not conform to the specification, measure the camshaft journals, camshaft bearing cap bore diameter.<br />
-   Replace the any<!-- sic --> part which will not conform to the specifications.
+   If the oil clearance does not conform to the specification, measure the camshaft journals and camshaft bearing cap bore diameter.<br />
+   Replace any part which will not conform to the specifications.
 
    (Reference)<br />
    &emsp;Camshaft Journal Outer Diameter<br />
@@ -681,7 +681,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
 
    ![DEM00064-00062](../../figures/ed-de-a/em/dem00064-00062.png)
 
-   Measure the distance between the cylinder block attaching surface of the cylinder head (attaching surface of the cylinder head gasket) and the upper most section of the valve.
+   Measure the distance between the cylinder block attaching surface of the cylinder head (attaching surface of the cylinder head gasket) and the uppermost section of the valve.
 
    Ensure that the distance does not exceed the following specified value.
 
@@ -743,7 +743,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
          Valve Guide Bush Inner Diameter:\
          IN, EX 9.727 - 9.738 mm\
          Valve Guide Bush Outer Diameter:\
-         N, <!-- sic --> EX 5.000 - 5.012 mm
+         IN, EX 5.000 - 5.012 mm
 
     2. Drive a new valve guide bush into position, shown in the right figure, using a suitable tool.
 
@@ -837,7 +837,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
 
    1. Checking camshaft for runout
 
-      Support the camshaft at its both ends with V-shaped blocks. Set a dial gauge to the mid-point of the center journal section of the camshaft. Turn the camshaft one turn, making sure that the camshaft will not move in the axial direction. Take a reading on the dial gauge during the turning. Calculate the maximum runout, i.e. the difference between the maximum and minimum readings.
+      Support the camshaft at both its ends with V-shaped blocks. Set a dial gauge to the mid-point of the center journal section of the camshaft. Turn the camshaft one turn, making sure that the camshaft will not move in the axial direction. Take a reading on the dial gauge during the turning. Calculate the maximum runout, i.e. the difference between the maximum and minimum readings.
 
       ![DEM00075-00075](../../figures/ed-de-a/em/dem00075-00075.png)
 
@@ -962,7 +962,7 @@ For checking and replacement procedures, refer to the IG section.
    SST: 09504-87501-000
 
 2. Turn the sub gear clockwise until the assembling auxiliary hole of the camshaft driven gear and also the teeth of the sub-gear and driven gear are aligned with each other. Install the sub gear retaining bolt (size: M5, pitch: 0.8 mm).
-3. Install the camshaft rear springs, camshaft sub-gear and wave washer. Secure the components, using a shaft snap ring.
+3. Install the camshaft rear<!-- sic --> springs, camshaft sub-gear and wave washer. Secure the components, using a shaft snap ring.
 
    ![DEM00085-00084](../../figures/ed-de-a/em/dem00085-00084.png)
 
@@ -1072,12 +1072,12 @@ For checking and replacement procedures, refer to the IG section.
 
     1. Apply engine oil to the cam section and gear section of the camshaft No. 1 and the journal section of the cylinder head.
     2. Place the camshaft assembly No. 1 on the cylinder head in such a way that the sub-gear retaining bolt may face nearly upward.
-    3. Turn the camshaft No. 1 so that the lower mating mark of the mating marks at the back sides of the gears may come within a range of about 10 degree to 20 degree from the line connecting the centers of the camshafts, as indicated in the right figure.
+    3. Turn the camshaft No. 1 so that the lower mating mark of the mating marks at the back sides of the gears may come within a range of about 10 degrees to 20 degrees from the line connecting the centers of the camshafts, as indicated in the right figure.
 
        ![DEM00096-00093](../../figures/ed-de-a/em/dem00096-00093.png)
 
     4. Apply engine oil to the cam section and gear section of the camshaft No. 2 and the journal section of the cylinder head.
-    5. Of the two mating marks at the back sides of the camshaft driven gear and the camshaft drive gear, first align the upper marks each other. While the camshaft drive gear is being turned on the camshaft driven gear, install the camshaft No. 2.
+    5. Of the two mating marks at the back sides of the camshaft driven gear and the camshaft drive gear, first align the upper marks with each other. While the camshaft drive gear is being turned on the camshaft driven gear, install the camshaft No. 2.
 
        ![DEM00097-00094](../../figures/ed-de-a/em/dem00097-00094.png)
 
@@ -1111,7 +1111,7 @@ For checking and replacement procedures, refer to the IG section.
 
     ![DEM00102-00099](../../figures/ed-de-a/em/dem00102-00099.png)
 
-22. Apply engine oil to the lip surface of the type T oil seal. Press the oil seal into the cylinder head, until you can get a feeling of bottoming. For this installation, use the following SST in combination with a M12 bolt (whose nominal length is 80 to 90 mm).\
+22. Apply engine oil to the lip surface of the type T oil seal. Press the oil seal into the cylinder head, until you can get a feeling of bottoming. For this installation, use the following SST in combination with an M12 bolt (whose nominal length is 80 to 90 mm).\
     SST: 09707-87302-000
 
     ![DEM00238-00237](../../figures/ed-de-a/em/dem00238-00237.png)
@@ -1151,7 +1151,7 @@ For checking and replacement procedures, refer to the IG section.
 
        :::note[NOTE]
 
-       - Record the position of the valve where the clearance deviates from the specification, as well as the their <!-- sic --> measurement results.\
+       - Record the position of the valve where the clearance deviates from the specification, as well as their measurement results.\
          Specified Value: IN: 0.18 ± 0.05 mm (Cold)\
          EX: 0.25 ± 0.05 mm (Cold)
 
@@ -1363,7 +1363,7 @@ For checking and replacement procedures, refer to the IG section.
 
 <a id="em-36"></a>
 
-17. Loosen the connecting rod bearing cap nuts evenly over two or three stages. Then, remove the nut.
+17. Loosen the connecting rod bearing cap nuts evenly over two or three stages. Then, remove the nuts.
 
     ![DEM00129-00124](../../figures/ed-de-a/em/dem00129-00124.png)
 
@@ -1491,7 +1491,7 @@ Specified crankpin diameter
 
     :::
 
-    If the thrust clearance exceeds the specified value, measure the width of the crankshaft thrust washer contact surface. If the measure<!-- sic --> value is less than 22.63 mm, replace the thrust washer with a standard thrust washer or a suitable oversize thrust washer. If the measured value exceeds 22.63 mm, replace the crankshaft and thrust washer.
+    If the thrust clearance exceeds the specified value, measure the width of the crankshaft thrust washer contact surface. If the measured value is less than 22.63 mm, replace the thrust washer with a standard thrust washer or a suitable oversize thrust washer. If the measured value exceeds 22.63 mm, replace the crankshaft and thrust washer.
 
     [Reference]
 
@@ -1533,7 +1533,7 @@ Specified crankpin diameter
 
     :::note[NOTE]
 
-    - For the tightening method of the crankshaft bearing cap, refer to page [EM-52](#em-52).)<br />
+    - For the tightening method of the crankshaft bearing cap, refer to page [EM-52](#em-52).<br />
       Oil Clearance:<br />
       STD: 0.004 - 0.028 mm<br />
       Maximum Limit: 0.06 mm
@@ -1576,7 +1576,7 @@ Specified crankpin diameter
 
    - If the classification that has been determined by the measured value differs from the code attached to the part, be sure to carefully select the bearing.
    - Since undersized bearings are available, the crank journals of a crankshaft which will not meet the specification can be machined according to the undersized journals, referring to the table below.
-   - When some parts only are replaced, the replacement should be done only when the classification matches witch<!-- sic --> each other.
+   - When some parts only are replaced, the replacement should be done only when the classification matches with each other.
 
    :::
 
@@ -1636,16 +1636,16 @@ Specified crank journal diameter
 
 ### Inspection
 
-#### Crank Shaft
+#### Crankshaft
 
 1. Check the main journals and bearings for pitting or scratches.
 
    ![DEM00150-00142](../../figures/ed-de-a/em/dem00150-00142.png)
 
-   If the main journals exhibits damage, repair or replace the crankshaft.<br />
+   If the main journals exhibit damage, repair or replace the crankshaft.<br />
    If the main journal bearings are damaged, replace the main journal bearings.
 
-2. Support the both ends of the crankshaft with a V-block. Measure the crankshaft runout with a dial gauge at No. 3 journal.
+2. Support both ends of the crankshaft with a V-block. Measure the crankshaft runout with a dial gauge at No. 3 journal.
 
    ![DEM00151-00143](../../figures/ed-de-a/em/dem00151-00143.png)
 
@@ -1662,7 +1662,7 @@ Specified crank journal diameter
 #### Crankshaft Bearing & Connecting Rod Bearing
 
 Check the bearings for pitting or scratches.<br />
-If the bearings exhibits damage, replace the bearing.
+If the bearings exhibit damage, replace the bearing.
 
 ![DEM00152-00144](../../figures/ed-de-a/em/dem00152-00144.png)
 
@@ -1764,12 +1764,12 @@ If the bearings exhibits damage, replace the bearing.
 
       :::note[NOTE]
 
-      - This measurement should be conducted at point 45 mm measured from the upper surface of the cylinder block. Also, the measurement should be performed in a direction perpendicular to the crankshaft.
+      - This measurement should be conducted at a point 45 mm measured from the upper surface of the cylinder block. Also, the measurement should be performed in a direction perpendicular to the crankshaft.
 
       :::
 
 5. Removal of cylinder ridges<br />
-   If ridges are formed at the upper parts of the cylinder bores, use a ridges reamer to remove the ridges.
+   If ridges are formed at the upper parts of the cylinder bores, use a ridge reamer to remove the ridges.
 
    ![DEM00159-00151](../../figures/ed-de-a/em/dem00159-00151.png)
 
@@ -1818,7 +1818,7 @@ If the bearings exhibits damage, replace the bearing.
 
       :::note[NOTE]
 
-      - Be very careful no <!-- sic --> to scratch the piston.
+      - Be very careful not to scratch the piston.
 
       :::
 
@@ -1830,7 +1830,7 @@ If the bearings exhibits damage, replace the bearing.
 
       ![EM-P0075-D170](../../figures/ed-de-a/em/em-p0075-d170.png)
 
-   2. Calculation of piston-to-cylinder bore clearance Subtract the measured piston outer diameter from the measured cylinder bore diameter. Ensure that this piston-to-cylinder bore clearance is less than 0.11 mm.<br />
+   2. Calculation of piston-to-cylinder bore clearance. Subtract the measured piston outer diameter from the measured cylinder bore diameter. Ensure that this piston-to-cylinder bore clearance is less than 0.11 mm.<br />
       Piston-to-Cylinder Bore Clearance<br />
       Specified Value: 0.035 - 0.055 mm<br />
       Allowable Limit: 0.11 mm<br />
@@ -1872,7 +1872,7 @@ If the piston side clearance exceeds the allowable limit, measure the piston rin
 7. Inspection of piston ring end gap
    1. Apply engine oil to the cylinder walls.
    2. Insert the piston rings into the cylinder bore.
-   3. Using a piston, push down the piston ring to a point 45 mm measured from the cylinder block upped <!-- sic --> surface.
+   3. Using a piston, push down the piston ring to a point 45 mm measured from the cylinder block upper surface.
 
       ![EM-P0076-D173](../../figures/ed-de-a/em/em-p0076-d173.png)
 
@@ -1958,7 +1958,7 @@ If the piston ring end gap exceeds the allowable limit, a set of piston rings fo
        If the bend and/or twist is greater than the maximum limit, replace the connecting rod assembly.
 
 11. Inspection of piston pin-to-connecting rod interference fit
-    1. Measure the outer diameter of the piston pin contacting with the connecting rod, using a micrometer.<br />
+    1. Measure the outer diameter of the piston pin contacting the connecting rod, using a micrometer.<br />
        Specified Piston Pin Diameter: 17.994 - 17.997 mm
 
        ![DEM00169-00160](../../figures/ed-de-a/em/dem00169-00160.png)
@@ -2093,7 +2093,7 @@ Unit: mm
 
 3. Assembling Parts at Upper Surface of Cylinder Block
    1. Oil orifice<br />
-      Press the oil orifice into the section A as indicated in Fig. 1, unit <!-- sic --> it is recessed 1.2 to 2.0 mm from the upper surface of the cylinder block.
+      Press the oil orifice into the section A as indicated in Fig. 1, until it is recessed 1.2 to 2.0 mm from the upper surface of the cylinder block.
 
       :::note[NOTE]
 
@@ -2117,7 +2117,7 @@ Unit: mm
       :::
 
    3. Plug tight<br />
-      Press the plug tight into the Section C as indicated in fig. 1 until is recessed 1.0 to 2.0 mm from the upper surface of the sylinder<!-- sic --> block.
+      Press the plug tight into the Section C as indicated in fig. 1 until it is recessed 1.0 to 2.0 mm from the upper surface of the cylinder block.
 
       ![EM-P0082-D194](../../figures/ed-de-a/em/em-p0082-d194.png)
 
@@ -2128,7 +2128,7 @@ Unit: mm
 
       :::
 
-4. Assembly Parts at Front and Rear Sides
+4. Assembling Parts at Front and Rear Sides
 
    ![EM-P0082-F2](../../figures/ed-de-a/em/em-p0082-f2.png)
 
@@ -2284,7 +2284,7 @@ Unit: mm
 
       ![DEM00193-00181](../../figures/ed-de-a/em/dem00193-00181.png)
 
-   8. Cut an appropriate vinyl hose to a suitable length. Fit the vinyl hose to each connecting rod bolt sections.
+   8. Cut an appropriate vinyl hose to a suitable length. Fit the vinyl hose to each connecting rod bolt section.
 
       ![DEM00194-00182](../../figures/ed-de-a/em/dem00194-00182.png)
 
@@ -2469,7 +2469,7 @@ Refer to the IG section.
 
 ### Valve Clearance
 
-Refer to the [EM-29](#em-29).
+Refer to [EM-29](#em-29).
 
 ### Ignition Timing
 
@@ -2527,7 +2527,7 @@ Refer to the EC section.
       &emsp;1590 - 1650 kPa<br />
       Difference Between Cylinders:<br />
       &emsp;147 kPa at 400 rpm
-   4. Repeat the step (1) through (3) for each cylinder.
+   4. Repeat the steps (1) through (3) for each cylinder.
 
       ![DEM00214-00201](../../figures/ed-de-a/em/dem00214-00201.png)
 
@@ -2535,7 +2535,7 @@ Refer to the EC section.
       - If adding oil helps the compression to improve, chances are that the piston rings and/or cylinder bores are worn or damaged.
       - If the pressure remains low after the operation described in the step (5) has been performed, the valve may be sticking or seated improperly, or there may be leakage past the gasket.
 
-6. Install the spark plug to the cylinder head, (Refer to the IG section.)
+6. Install the spark plug to the cylinder head. (Refer to the IG section.)
 7. Install the fuel pump relay to the relay box.
 
 <a id="em-62"></a>
@@ -2550,7 +2550,7 @@ Preparation to be made prior to check of CO/HC concentrations.
 - Warm up the engine thoroughly. (continue engine warm-up for another 10 minutes after the fan motor has started its operation.)
 - All accessory switches are turned OFF.
 - The air cleaner element is installed.
-- All pipes and vacuum hose are connected.
+- All pipes and vacuum hoses are connected.
 - Ensure that the intake system exhibits no air leakage.
 - Ensure that the exhaust system exhibits no gas leakage.
 - On the automatic transmission vehicle, the shift lever is placed in the [N] or [P] range.
@@ -2569,7 +2569,7 @@ Preparation to be made prior to check of CO/HC concentrations.
 
 If the CO/HC concentrations will not conform to the specified values, check the A/F control system and/or replace the exhaust manifold.
 
-### Checking of A/F (Air/fuel) Control System
+### Checking of A/F (Air/Fuel) Control System
 
 :::note[NOTE]
 
@@ -2600,15 +2600,15 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 <tr><td colspan="3">Compression pressure</td><td>1363 - 1538 kPa (13.9 - 15.7 kg/cm<sup>2</sup>) at 400 rpm</td></tr>
 <tr><td colspan="3">Maximum output</td><td>36.7 kW (50 ps) / 5200 rpm</td></tr>
 <tr><td colspan="3">Maximum torque</td><td>74.4 Nm (7.6 kg.m) / 4000 rpm</td></tr>
-<tr><td rowspan="2">Number of piston ring</td><td colspan="2">Compression ring</td><td>2</td></tr>
+<tr><td rowspan="2">Number of piston rings</td><td colspan="2">Compression ring</td><td>2</td></tr>
 <tr><td colspan="2">Oil ring</td><td>1</td></tr>
 <tr><td rowspan="4">Valve timing</td><td rowspan="2">Intake</td><td>Open</td><td>BTDC 3.5°</td></tr>
 <tr><td>Close</td><td>A.B.D.C 42.5°</td></tr>
 <tr><td rowspan="2">Exhaust</td><td>Open</td><td>B.B.D.C 36.5°</td></tr>
 <tr><td>Close</td><td>ATDC 5.5°</td></tr>
-<tr><td rowspan="2">Vale clearance<!-- sic --></td><td colspan="2">Intake (Cold)</td><td>0.18 ± 0.05 mm</td></tr>
+<tr><td rowspan="2">Valve clearance</td><td colspan="2">Intake (Cold)</td><td>0.18 ± 0.05 mm</td></tr>
 <tr><td colspan="2">Exhaust (Cold)</td><td>0.25 ± 0.05 mm</td></tr>
-<tr><td>Idring<!-- sic --> speed</td><td colspan="2">STD</td><td>850</td></tr>
+<tr><td>Idling speed</td><td colspan="2">STD</td><td>850</td></tr>
 <tr><td colspan="3">Blow-by gas recirculating system</td><td>Closed type</td></tr>
 </tbody>
 </table>
@@ -2656,7 +2656,7 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 <tr><td>EX</td><td>11.2 ± 0.8 mm</td></tr>
 <tr><td rowspan="3">Valve spring</td><td colspan="3">Free length</td><td>37.1 mm</td></tr>
 <tr><td colspan="3">Valve spring for squareness</td><td>1.3 mm</td></tr>
-<tr><td colspan="3">Minimum fension<!-- sic -->/installation height</td><td>123.17 ± 8.63 N/32.0 mm</td></tr>
+<tr><td colspan="3">Minimum tension/installation height</td><td>123.17 ± 8.63 N/32.0 mm</td></tr>
 </tbody>
 </table>
 
@@ -2735,7 +2735,7 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 <tr><td>Connecting rod cap nut</td><td>36.0 ± 6.0</td><td>3.7 ± 0.6</td><td></td></tr>
 <tr><td>Crankshaft bearing cap bolt</td><td>59.0 ± 6.0</td><td>6.0 ± 0.6</td><td></td></tr>
 <tr><td>Crankshaft pulley set bolt</td><td>98.0 ± 10.0</td><td>10.0 ± 1.0</td><td></td></tr>
-<tr><td rowspan="2">Crankshaft × Flywheel</td><td>25 - 34</td><td>2.5 - 3.5</td><td>Temporarily tightening</td></tr>
+<tr><td rowspan="2">Crankshaft × Flywheel</td><td>25 - 34</td><td>2.5 - 3.5</td><td>Temporary tightening</td></tr>
 <tr><td>44.0 ± 5.0</td><td>4.5 ± 0.5</td><td></td></tr>
 <tr><td>Oil filter bracket × Cylinder block</td><td>19.0 ± 3.8</td><td>1.95 ± 0.39</td><td></td></tr>
 <tr><td>Oil filter bracket × Oil pipe</td><td>39.0 ± 5.0</td><td>3.82 ± 0.49</td><td></td></tr>
@@ -2752,12 +2752,12 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 
 | Shape | Part number | Part name | Remarks |
 | --- | --- | --- | --- |
-| ![DEM00222-00000-R2C1](../../figures/ed-de-a/em/dem00222-00000-r2c1.png) | 09210-87701-000 | Fly wheel holder | |
+| ![DEM00222-00000-R2C1](../../figures/ed-de-a/em/dem00222-00000-r2c1.png) | 09210-87701-000 | Flywheel holder | |
 | ![DEM00222-00000-R3C1](../../figures/ed-de-a/em/dem00222-00000-r3c1.png) | 09504-87501-000 | Differential side bearing adjusting nut wrench | |
 | ![DEM00222-00000-R4C1](../../figures/ed-de-a/em/dem00222-00000-r4c1.png) | 09202-87002-000 | Valve cotter remover & replacer | |
 | ![DEM00222-00000-R5C1](../../figures/ed-de-a/em/dem00222-00000-r5c1.png) | 09202-87002-0A0 | Valve cotter attachment | |
 | ![DEM00222-00000-R6C1](../../figures/ed-de-a/em/dem00222-00000-r6c1.png) | 09202-87702-000 | Valve spring replacer | |
-| ![DEM00222-00000-R7C1](../../figures/ed-de-a/em/dem00222-00000-r7c1.png) | 09202-87202-000 | Valve sprig<!-- sic --> replacer body | |
+| ![DEM00222-00000-R7C1](../../figures/ed-de-a/em/dem00222-00000-r7c1.png) | 09202-87202-000 | Valve spring replacer body | |
 | ![DEM00222-00000-R8C1](../../figures/ed-de-a/em/dem00222-00000-r8c1.png) | 09202-87201-000 | Valve spring replacer pivot | |
 | ![DEM00222-00000-R9C1](../../figures/ed-de-a/em/dem00222-00000-r9c1.png) | 09237-87201-000 | Replacer | |
 | ![DEM00222-00000-R10C1](../../figures/ed-de-a/em/dem00222-00000-r10c1.png) | 09707-87302-000 | Spring bush remover & replacer | |

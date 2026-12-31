@@ -10,9 +10,9 @@ description: "General Description & Components, Starting System Circuit, Trouble
 
 The starter is of a conventional design and can be disassembled. The starter consists of a solenoid switch and a motor. The solenoid has electric contact points which supply electric power to the motor. The solenoid also has a shift fork (drive lever) which moves the motor pinion gear into mesh with the ring gear mounted on the engine flywheel.
 
-The stater<!-- sic --> is connected to the battery and ignition switch without passing through the starter relay.
+The starter is connected to the battery and ignition switch without passing through the starter relay.
 
-The starter motor is a four-pole, four brush unit. A roller clutch drive is provided to make the pinion gear mesh with the ring gear. Its another purpose is the protection of the gears.
+The starter motor is a four-pole, four brush unit. A roller clutch drive is provided to make the pinion gear mesh with the ring gear. Its other purpose is the protection of the gears.
 
 ![ST00002-99999](../../figures/l200/st/st00002-99999.png)
 
@@ -104,13 +104,13 @@ The starter operations can be divided into two stages.
 
 When the ignition switch is set to the start (ST) position, current from the battery flows to the motor through the solenoid. Then, the motor begins to rotate. Simultaneously, the solenoid pushes the shift fork forward, thereby moving the motor pinion gear forward into mesh with the ring gear.
 
-When the pinion gear has shifted into a complete mesh with the ring gear, the solenoid contact points are closed. The current from the battery now directly goes to the motor, thus supplying high power enough for cranking the engine. In this way, the starter motor begins cranking the engine.
+When the pinion gear has shifted into a complete mesh with the ring gear, the solenoid contact points are closed. The current from the battery now directly goes to the motor, thus supplying high enough power for cranking the engine. In this way, the starter motor begins cranking the engine.
 
 The solenoid is composed of two coils. One is a low-resistance coil which moves the shift fork. The other is a high-resistance coil which retains the solenoid at the “start” position.
 
 The low-resistance coil is connected to the battery ground through the motor brush (and armature coil) and field coil. The high-resistance coil is directly grounded to the solenoid case.
 
-During the engine cranking, the solenoid is energized at the high resistance coil alone. Since the low-resistance coil has the same potential at its both ends, no current flows. Consequently, the solenoid is retained at the “start” position by means of the high-resistance coil only. The right figure shows an equivalent circuit of the system.
+During the engine cranking, the solenoid is energized at the high resistance coil alone. Since the low-resistance coil has the same potential at both its ends, no current flows. Consequently, the solenoid is retained at the “start” position by means of the high-resistance coil only. The right figure shows an equivalent circuit of the system.
 
 ![ST00005-00000](../../figures/l200/st/st00005-00000.png)
 
@@ -118,15 +118,15 @@ During the starting period, the low-resistance coil provides the solenoid with a
 
 The plunger of the solenoid has two functions; One is to move the shift fork and the other is to close the electric contact points, which is simultaneous with the first function. For positive contact, the contact points are connected to the plunger through a spring.
 
-When the ignition switch is set to the start (ST) position, current from the battery goes to the low-resistance coil and the field and armature coils. As a result, the motor start rotating. Simultaneously, the high-resistance coil is also energized. These two coils exert drawing force on the plunger, thus making the plunger overcome the force of a spring (a spring which is provided to return the plunger and differs from the aforesaid spring provided at the contact points). The plunger then moves the shift fork strongly and brings the pinion gear into mesh with the ring gear. Simultaneously, the starter contact points are closed and current is directly drawn from the battery. At this stage, the low-resistance coil has an equal potential at its both ends, as previously described. Hence, no current flows to the motor through the low-resistance coil.
+When the ignition switch is set to the start (ST) position, current from the battery goes to the low-resistance coil and the field and armature coils. As a result, the motor starts rotating. Simultaneously, the high-resistance coil is also energized. These two coils exert drawing force on the plunger, thus making the plunger overcome the force of a spring (a spring which is provided to return the plunger and differs from the aforesaid spring provided at the contact points). The plunger then moves the shift fork strongly and brings the pinion gear into mesh with the ring gear. Simultaneously, the starter contact points are closed and current is directly drawn from the battery. At this stage, the low-resistance coil has an equal potential at both its ends, as previously described. Hence, no current flows to the motor through the low-resistance coil.
 
-After the engine has starter<!-- sic -->, when the ignition switch is returned to the IG position, current to the solenoid is cut off (NOTE). The spring built in the solenoid returns the plunger, thereby opening the contact points and cutting the current to the motor. At the same time, the shift fork which has been pushing the pinion gear is returned to the original position by means of the aforesaid spring force. Consequently, the pinion gear is disengaged and separated from the ring gear.
+After the engine has started, when the ignition switch is returned to the IG position, current to the solenoid is cut off (NOTE). The spring built in the solenoid returns the plunger, thereby opening the contact points and cutting the current to the motor. At the same time, the shift fork which has been pushing the pinion gear is returned to the original position by means of the aforesaid spring force. Consequently, the pinion gear is disengaged and separated from the ring gear.
 
 This pinion gear’s separation from the ring gear can not be performed positively and assuredly by the spring at the shift fork alone. To achieve positive separation, screw-shaped spline is provided between the motor shaft and the pinion gear. After start of the engine, the rotation speed of the ring gear continues to increase, until the peripheral velocity of the ring gear becomes greater than that of the pinion gear.
 
 <a id="st-5"></a>
 
-At this point, owing to the screw-shaped spline, the pinion gear is moved in such a direction that it tends to disengaged<!-- sic --> from the ring gear.
+At this point, owing to the screw-shaped spline, the pinion gear is moved in such a direction that it tends to disengage from the ring gear.
 
 On the other hand, this screw-shaped spline helps the pinion gear to be pushed and moved into mesh with the ring gear during the starting period.
 
@@ -134,7 +134,7 @@ On the other hand, this screw-shaped spline helps the pinion gear to be pushed a
 
 In fact, at this moment the current to the solenoid goes to the starter contact points and passes in series through the low-resistance coil and the high-resistance coil. Consequently, electromagnet function continues and drawing forces are generated. However, the electromagnetic forces generated at the low-resistance and high-resistance coils counteract, for the winding direction of the coil is opposite to each other. As a result, no drawing force is produced.
 
-On the other hand, when the igntion<!-- sic --> switch is set to the ON (ST/ON) position, a parallel circuit is formed. The electromagnetic forces generated at the both coils are in the same direction, resulting in an increased drawing force.
+On the other hand, when the ignition switch is set to the ON (ST/ON) position, a parallel circuit is formed. The electromagnetic forces generated at both coils are in the same direction, resulting in an increased drawing force.
 
 Namely, the direction of the current at the low-resistance coil changes reversely when the ignition switch is switched between the ON and OFF states. (This explanation applies only to the instance when the ignition switch is changed from the ST position to the IG position).
 
@@ -144,7 +144,7 @@ Namely, the direction of the current at the low-resistance coil changes reversel
 
 1. When connecting the starter terminal or battery terminal, perform positive tightening so as to avoid poor connection.
 
-   If poor connection should exist, is present the hazard of serious danger that a large amount of current flowing during starter operation can overheat the poor connection.
+   If poor connection should exist, there is present the hazard of serious danger that a large amount of current flowing during starter operation can overheat the poor connection.
 
 2. When removing the starter, first disconnect the negative (-) terminal of the battery. Then disconnect the terminal (+B, ST) at the starter side. Since the battery voltage is <u>always</u> applied to the starter +B terminal, failure to observe this removing sequence may lead to battery short, which is extremely dangerous.
 
@@ -165,7 +165,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
       <td>12 mm</td>
     </tr>
     <tr>
-      <td>Ratched<!-- sic --> wrench</td>
+      <td>Ratchet wrench</td>
       <td>12 mm</td>
     </tr>
     <tr>
@@ -173,7 +173,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
       <td>12 mm</td>
     </tr>
     <tr>
-      <td>Philips<!-- sic --> screwdriver</td>
+      <td>Phillips screwdriver</td>
       <td>300 mm</td>
     </tr>
     <tr>
@@ -210,11 +210,11 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
     </tr>
     <tr>
       <td>Battery cable & lead wire</td>
-      <td>(1 m long, wire diameter of at lease<!-- sic --> 0.5 mm)</td>
+      <td>(1 m long, wire diameter of at least 0.5 mm)</td>
     </tr>
     <tr>
       <td>Battery</td>
-      <td>(Then onboard battery can be used)</td>
+      <td>(The onboard battery can be used)</td>
     </tr>
     <tr>
       <td>Vice</td>
@@ -286,7 +286,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
 
       ![ST00011-99999](../../figures/l200/st/st00011-99999.png)
 
-   3. Connect th<!-- sic --> positive (+) terminal to the terminal ST.
+   3. Connect the positive (+) terminal to the terminal ST.
 
       Ensure that the pinion is pushed outward.
 
@@ -296,7 +296,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
 
 2. Hold-in test
 
-   After the check has been performed following the same procedure as with the pull-in test, disconnect the negative terminal of the magnetic switch terminal.
+   After the check has been performed following the same procedure as with the pull-in test, disconnect the negative terminal of<!-- sic --> the magnetic switch terminal.
 
    Ensure that the drive pinion is held in a pushed-out state.
 
@@ -428,7 +428,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
    ![ST00032-99999](../../figures/l200/st/st00032-99999.png)
 
 2. Check of commutator for circle runout<br />
-   Support the armature at its both ends on a Vee block.<br />
+   Support the armature at both its ends on a Vee block.<br />
    Check the commutator for circle runout, using a dial gauge.<br />
    Circle Runout Limit: 0.4 mm (0.0157 inch)
 
@@ -462,7 +462,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
    ![ST00036-99999](../../figures/l200/st/st00036-99999.png)
 
 2. Field coil short test<br />
-   Perform field coil short test at a point between the brushes same polarity, using an ohmmeter.<br />
+   Perform field coil short test at a point between the brushes of the same polarity, using an ohmmeter.<br />
    If continuity exists, replace the yoke.
 
    ![ST00037-99999](../../figures/l200/st/st00037-99999.png)
@@ -477,7 +477,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
    ![ST00038-99999](../../figures/l200/st/st00038-99999.png)
 
 2. Replacement of brush<br />
-   If the ;ength<!-- sic --> is less than the minimum requirement, replace the brush holder or the yoke, as required.
+   If the length is less than the minimum requirement, replace the brush holder or the yoke, as required.
 
 ### Check of Brush Holder
 
@@ -508,7 +508,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
 
       :::note[NOTE]
 
-      - Replacement can be made only for the two brushes at the yoke side [positve<!-- sic --> (+) side]. The brush at the negative (-) side should be replaced together with the brush holder.
+      - Replacement can be made only for the two brushes at the yoke side [positive (+) side]. The brush at the negative (-) side should be replaced together with the brush holder.
 
       :::
 
@@ -567,7 +567,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
    ![ST00046-99999](../../figures/l200/st/st00046-99999.png)
 
 2. Pull-in coil open circuit test<br />
-   Using an ohmmeter, enure<!-- sic --> that continuity exists between the terminal ST and terminal C.<br />
+   Using an ohmmeter, ensure that continuity exists between the terminal ST and terminal C.<br />
    If no continuity exists, replace the magnetic switch.
 
    ![ST00047-99999](../../figures/l200/st/st00047-99999.png)
@@ -590,7 +590,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
 
 <a id="st-15"></a>
 
-3. Determine the clearance by subtracting the outer diameter of the armature bearing section from the inner diameter of the drive shaft.<br />
+3. Determine the clearance by subtracting the outer diameter of the armature bearing section from the inner diameter of the drive shaft<!-- sic -->.<br />
    Clearance Limit: 0.2 mm (0.0078 inch)
 
    ![ST00051-99999](../../figures/l200/st/st00051-99999.png)
@@ -615,7 +615,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
 
    ![ST00053-99999](../../figures/l200/st/st00053-99999.png)
 
-3. Tap the pinion so that the collar maybe come<!-- sic --> onto the snap ring, using a screwdriver.
+3. Tap the pinion so that the collar may come onto the snap ring, using a screwdriver.
 
    ![ST00054-99999](../../figures/l200/st/st00054-99999.png)
 

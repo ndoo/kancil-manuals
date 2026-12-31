@@ -1,7 +1,7 @@
 ---
 title: "Body"
 sidebar_position: 17
-description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Handle, Door Glass and Regulator, Rear Door, Door Trim and Service Hole, Back Door, Back Door Lock & Back Door Stay, Front Bumper, Rear Bumper, Front Fender, Windows (Front), Rear Door Glass, Roof Drip Molding, Accelerator Control Cable, Back Door Opener, Exhaust Pipe, Fuel Tank, Body Dimensions, Body Sectional Construction, Body Sealer, Whether Strips, Instrument Panel, Trim & Opening, Roof Headlining, Floor Carpet, Front Seat, Rear Seat, Seat Belts, Front Frame, Body Alignment Adjustment, Appendix"
+description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Handle, Door Glass and Regulator, Rear Door, Door Trim and Service Hole, Back Door, Back Door Lock & Back Door Stay, Front Bumper, Rear Bumper, Front Fender, Windows (Front), Rear Door Glass, Roof Drip Molding, Accelerator Control Cable, Back Door Opener, Exhaust Pipe, Fuel Tank, Body Dimensions, Body Sectional Construction, Body Sealer, Weather Strips, Instrument Panel, Trim & Opening, Roof Headlining, Floor Carpet, Front Seat, Rear Seat, Seat Belts, Front Frame, Body Alignment Adjustment, Appendix"
 ---
 
 <a id="bo-2"></a>
@@ -29,7 +29,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 
 ### Installation
 
-1. Install the hood lock control cable assembly from the vehicle interior side as illustration in the right figure.
+1. Install the hood lock control cable assembly from the vehicle interior side as illustrated in the right figure.
 
    ![BO00005-99999](../../figures/l200/bo/bo00005-99999.png)
 
@@ -77,7 +77,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 
 ### Installation
 
-1. Installation of front door servie<!-- sic --> hole cover subassembly
+1. Installation of front door service hole cover subassembly
    1. Affix butyl tape to the points indicated in the right figure.
    2. Affix adhesive tape to the points indicated in the right figure.
 
@@ -122,7 +122,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 
 ### Removal
 
-1. Remove the door trim-related parts (see page, [BO-4](#bo-4)).
+1. Remove the door trim-related parts (see page [BO-4](#bo-4)).
 
    ![BO00017-99999](../../figures/l200/bo/bo00017-99999.png)
 
@@ -210,7 +210,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 
    :::note[NOTE]
 
-   - Apply Lithium base multi purpose grease to the sliding section of the front door window regulator assembly, prior to install them.
+   - Apply Lithium base multi purpose grease to the sliding section of the front door window regulator assembly, prior to installing them.
 
    :::
 
@@ -244,7 +244,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
    :::note[NOTE]
 
    - Be sure to operate the front door glass smoothly.
-   - If the front door glass is unsmoothly, adjust the front door front lower frame subassembly by loosing<!-- sic --> the bolts (see page [BO-10](#bo-10), step 4).
+   - If the front door glass is unsmooth, adjust the front door front lower frame subassembly by loosening the bolts (see page [BO-10](#bo-10), step 4).
 
    :::
 
@@ -315,7 +315,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
    1. Affix butyl tape to the points indicated in the right figure.
    2. Affix adhesive tape to the points indicated in the right figure.
 
-      (As for the lower section, first insert the lower part of the cover into the panel hole. Then, affix adhesive tape on the lower part of the cover
+      (As for the lower section, first insert the lower part of the cover into the panel hole. Then, affix adhesive tape on the lower part of the cover.)
 
    :::note[NOTE]
 
@@ -327,8 +327,8 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 
    ![BO00043-99999](../../figures/l200/bo/bo00043-99999.png)
 
-   1. Install the front door trim board from its upper section.
-   2. After confirming the clip holes, lightly push the clip attaching portion of the front door trim board.
+   1. Install the front<!-- sic --> door trim board from its upper section.
+   2. After confirming the clip holes, lightly push the clip attaching portion of the front<!-- sic --> door trim board.
 
 3. Install the rear door inside handle with a screw.
 
@@ -357,7 +357,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 </thead>
 <tbody>
 <tr><td>Tools</td><td>![BO00045-99999-R2C2](../../figures/l200/bo/bo00045-99999-r2c2.png)</td><td>Screwdriver type clip clamping tool by Banzai, Ltd.</td><td>For use in removing door trim</td></tr>
-<tr><td>Lubricants and others</td><td colspan="3">MP grease, butyl tape adhesive tape and alcohol or white gasoline</td></tr>
+<tr><td>Lubricants and others</td><td colspan="3">MP grease, butyl tape, adhesive tape and alcohol or white gasoline</td></tr>
 </tbody>
 </table>
 
@@ -441,7 +441,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
    :::note[NOTE]
 
    - Be sure to operate the rear door glass smoothly.
-   - Adjust the lower part of the rear division bar subassembly by loosen the bolt in an art<!-- sic --> and force, if the rear door glass hardly operate.
+   - Adjust the lower part of the rear division bar subassembly by loosening the bolt in an art<!-- sic --> and force, if the rear door glass hardly operates.
 
    :::
 
@@ -508,7 +508,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 
    :::note[NOTE]
 
-   - Be sure to protect the back door surface by means of productive<!-- sic --> tape (A) or the like, as indicated in the right figure.
+   - Be sure to protect the back door surface by means of protective tape (A) or the like, as indicated in the right figure.
 
    :::
 
@@ -738,7 +738,7 @@ description: "Hood Lock Control Cable, Front Door, Door Lock and Outside Door Ha
 
    :::note[NOTE]
 
-   - Be very careful not to scratch the body paint finish surface. Remove the front door glass weatherstrip from the front door glass.
+   - Be very careful not to scratch the body paint finish surface. Remove the front door<!-- sic --> glass weatherstrip from the front door glass.
 
    :::
 
@@ -748,8 +748,8 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
 
 ### Installation
 
-1. Install the front door glass weatherstrip to the front door glass.
-2. Install the front door glass, as follows:
+1. Install the front door<!-- sic --> glass weatherstrip to the front door glass.
+2. Install the front door<!-- sic --> glass, as follows:
    1. Set an operation rope to the weatherstrip.
 
       ![BO00098-99999](../../figures/l200/bo/bo00098-99999.png)
@@ -773,8 +773,8 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
       ![BO00100-99999](../../figures/l200/bo/bo00100-99999.png)
 
    4. Hold the one end of the rope that is suspending in the vehicle interior. Pull the rope in such an angle that allows the weatherstrip to cross over the flange. While so doing, pound the surface of the glass at points adjacent to the weatherstrip using one's palm from the outside of the vehicle in order that the windshield may be installed into position.
-   5. Furthermore, pound the surface of the glass using one's palm from the outside of the vehicle so that the windshield may be settle<!-- sic --> in place.
-   6. Apply non-drying window sealer to those contact surface between the weatherstrip and the body.
+   5. Furthermore, pound the surface of the glass using one's palm from the outside of the vehicle so that the windshield may be settled in place.
+   6. Apply non-drying window sealer to those contact surfaces between the weatherstrip and the body.
 
       Glass x Weatherstrip:<br />
       &emsp;&emsp;Periphery (dotted line section)<br />
@@ -880,7 +880,7 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
 
 ## Roof Drip Molding
 
-### Tolls<!-- Sic -->, Grease and Others
+### Tools, Grease and Others
 
 <a id="bo000110-99999"></a>
 
@@ -960,9 +960,9 @@ Length: The bar must be long enough for it to be held by one hand. About 20 cm
 
    ![BO00113-99999](../../figures/l200/bo/bo00113-99999.png)
 
-4. After the adhesive agent has been applied, within three minutes affix the molding. This attachment must be performed by aligning the molding with the affixing reference lines at the front and rear ends. Then, press the molding, using fingers or tolls<!-- sic -->.
+4. After the adhesive agent has been applied, within three minutes affix the molding. This attachment must be performed by aligning the molding with the affixing reference lines at the front and rear ends. Then, press the molding, using fingers or tools.
 5. Push the center molding into the rear end of the front molding. (Overlapping length: about 10 mm)
-6. Push the entire parts of the molding into the roof groove so as to secure the, molding.
+6. Push the entire parts of the molding into the roof groove so as to secure the molding.
 
 #### Handling Instructions on Beta Seal 552
 
@@ -981,7 +981,7 @@ Length: The bar must be long enough for it to be held by one hand. About 20 cm
 
 1. Remove the accelerator control cable from the accelerator pedal.
 2. Detach the two bolts from the accelerator pedal support bracket.
-3. Remove the E-ring by using with the common minus screwdriver.
+3. Remove the E-ring by using the common minus screwdriver.
 4. Remove the accelerator pedal support bracket.
 5. Remove the torsion spring.
 
@@ -1016,7 +1016,7 @@ Length: The bar must be long enough for it to be held by one hand. About 20 cm
 
 ## Back Door Opener
 
-For easy open of the back door, the back door opener and fuel opener have been employed on L200RS-GMDSM.
+For easy opening of the back door, the back door opener and fuel opener have been employed on L200RS-GMDSM.
 
 ![BO00120-99999](../../figures/l200/bo/bo00120-99999.png)
 
@@ -1080,7 +1080,7 @@ For easy open of the back door, the back door opener and fuel opener have been e
 
    :::note[NOTE]
 
-   - Never reuse the removed all gaskets.
+   - Never reuse all the removed gaskets.
 
    :::
 
@@ -1185,7 +1185,7 @@ For easy open of the back door, the back door opener and fuel opener have been e
    4. Disconnect the connector. Take out the connector together with the grommet to the vehicle exterior.
 
 5. Detach clip from the fuel inlet pipe subassembly.<br />
-   Remove the fuel inlet pipe subassembly with installed the fuel shutter valve assembly where inserted at the inside of the fuel inlet pipe.
+   Remove the fuel inlet pipe subassembly with the installed fuel shutter valve assembly where inserted at the inside of the fuel inlet pipe.
 
    ![BO00138-99999](../../figures/l200/bo/bo00138-99999.png)
 
@@ -1218,7 +1218,7 @@ For easy open of the back door, the back door opener and fuel opener have been e
 ![BO00142-99999](../../figures/l200/bo/bo00142-99999.png)
 
 1. Install the fuel sender gauge assembly, using a new gasket.
-2. Install the fuel hose and, pipes with clips.
+2. Install the fuel hose and pipes with clips.
 3. Tighten the sender gauge assembly to the fuel tank.
 
    Tightening Torque: (1.5 - 2.5 N.m)<br />
@@ -1241,9 +1241,9 @@ For easy open of the back door, the back door opener and fuel opener have been e
 
    ![BO00144-99999](../../figures/l200/bo/bo00144-99999.png)
 
-   1. Disconnect the main fuel hose ........................ (A)
-   2. Disconnect the return fuel hose ...................... (B)
-   3. Disconnect the fuel inlet hose ......................... (D)
+   1. Disconnect<!-- sic --> the main fuel hose ........................ (A)
+   2. Disconnect<!-- sic --> the return fuel hose ...................... (B)
+   3. Disconnect<!-- sic --> the fuel inlet hose ......................... (D)
 
 6. Place the fuel shutter valve assembly to the fuel inlet upper pipe subassembly.
 
@@ -1309,7 +1309,7 @@ Unit: mm (inch)
 
 <table>
 <tbody>
-<tr><th>Point code</th><th>Measuring position</th><th>Hold<!-- sic --> diameter</th></tr>
+<tr><th>Point code</th><th>Measuring position</th><th>Hole diameter</th></tr>
 <tr><td>A, a</td><td>Fender installation hole, front (nut)</td><td>7 (0.28)</td></tr>
 <tr><td>B, b</td><td>Front spring support hole, front</td><td>11 × 8.5 (0.43 × 0.33)</td></tr>
 <tr><td>C, c</td><td>Fender installation hole rear (nut)</td><td>7 (0.28)</td></tr>
@@ -1328,7 +1328,7 @@ Unit: mm (inch)
 
 <table>
 <tbody>
-<tr><th>Point code</th><th>Measuring position</th><th>Hold<!-- sic --> diameter</th></tr>
+<tr><th>Point code</th><th>Measuring position</th><th>Hole diameter</th></tr>
 <tr><td>G, g</td><td>Front frame installation hole front</td><td>15 (0.59)</td></tr>
 <tr><td>H, h</td><td>Front frame installation hole rear</td><td>15 (0.59)</td></tr>
 <tr><td>I, i</td><td>Front floor reinforcement based hole</td><td>15 (0.59)</td></tr>
@@ -1382,7 +1382,7 @@ The following is the main section at various sections of the body. This construc
 
 ## Body Sealer
 
-Body sealer is applied to the body panel mating surface and door to hemming sections so that rust preventive and water-proof characteristic may be strengthened.
+Body sealer is applied to the body panel mating surface and door to<!-- sic --> hemming sections so that rust preventive and water-proof characteristic may be strengthened.
 
 ![BO00154-99999](../../figures/l200/bo/bo00154-99999.png)
 
@@ -1409,9 +1409,9 @@ Body sealer is applied to the body panel mating surface and door to hemming sect
 
 <a id="bo-53"></a>
 
-## Whether Strips<!-- Sic -->
+## Weather Strips
 
-The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type so that the water-proof and the reducing of wind noise have been improved as indicated.
+The front weather strip employs the hollowed type so that the water-proof and the reducing of wind noise have been improved as indicated.
 
 <a id="bo00157-99999"></a>
 
@@ -1464,9 +1464,9 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
 
     ![BO00163-99999](../../figures/l200/bo/bo00163-99999.png)
 
-11. Remove the radio turner <!-- sic --> opening cover by removing the six screws.
+11. Remove the radio tuner opening cover by removing the six screws.
 12. Remove the knobs (four points).
-13. Insert the bamboo spatula or common (-) driver wrapped with cloth then, pull out the instrument cluster finish center panel subassembly toward you to disengage fitting.
+13. Insert the bamboo spatula or common (-) driver wrapped with cloth, then pull out the instrument cluster finish center panel subassembly toward you to disengage fitting.
 
 <a id="bo-56"></a>
 
@@ -1553,7 +1553,7 @@ The front whether<!-- sic --> strip employees<!-- sic --> with the hollowed type
     ![BO00177-99999](../../figures/l200/bo/bo00177-99999.png)
 
 11. Install the heater control with the three screws.
-12. Install the radio turner <!-- sic --> opening cover with the six screws.
+12. Install the radio tuner opening cover with the six screws.
 
     ![BO00178-99999](../../figures/l200/bo/bo00178-99999.png)
 
@@ -1617,14 +1617,14 @@ The clip position of each trim and board, refer to the following figure.
 
 Main point of installation
 
-The clip position of each trim and bard<!-- sic -->, refer to the following figure.
+The clip position of each trim and board, refer to the following figure.
 
 ![BO00188-99999](../../figures/l200/bo/bo00188-99999.png)
 
 ![BO00189-99999](../../figures/l200/bo/bo00189-99999.png)
 
 1. Install the deck side trim with clips & screws.
-2. Install the package tray side trim with tow<!-- sic --> bolts.
+2. Install the package tray side trim with two bolts.
 3. Install the package tray.
 4. Install the center pillar lower garnish RH/LH.
 5. Install the cowl side trim with clips.
@@ -1648,7 +1648,7 @@ The clip position of each trim and bard<!-- sic -->, refer to the following figu
 
 #### Main Point of Removal for Roof Headlining
 
-Make sure the piece(s) of roof headlining must be wiped off completely using by solvent or the like, for the preparation of installation.
+Make sure the piece(s) of roof headlining must be wiped off completely using solvent or the like, for the preparation of installation.
 
 ### Installation
 
@@ -1662,7 +1662,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
 
 2. Align the reference points (cut-out-portions) of the roof headlining and roof panel. Then, press and affix the roof headlining, starting from its center section in radial directions.
 3. Install the assist grip.
-4. Install the inner rear view morror<!-- sic -->.
+4. Install the inner rear view mirror.
 5. Install the room lamp.
 6. Install the sun visor.
 
@@ -1759,7 +1759,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
 
 ### Inspection
 
-#### Elr Locking Check
+#### ELR Locking Check
 
 1. Slowly tilt the retractor from the installation angle. Ensure that no belt locking takes place within 15 degrees in all directions. Also, ensure that the locked state is retained when the retractor is tilted 45 degrees or more.
 
@@ -1826,7 +1826,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
 
 ![BO00212-99999](../../figures/l200/bo/bo00212-99999.png)
 
-1. Adjustment of engine food<!-- sic -->-to-front fender gap<br />
+1. Adjustment of engine hood-to-front fender gap<br />
    Loosen the bolts. Perform the adjustment by moving the hood.
 
    Specified Gap: 2.5 - 5.5 mm (0.10 - 0.22 inch)<br />
@@ -1850,7 +1850,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
 
 | Figure | Parts number | Parts name | |
 | --- | --- | --- | --- |
-| ![BO00215-99999-R2C1](../../figures/l200/bo/bo00215-99999-r2c1.png) | 09812-00010-000 | Door hinge set bolt wrench | Adjustment of frond<!-- sic --> door panel |
+| ![BO00215-99999-R2C1](../../figures/l200/bo/bo00215-99999-r2c1.png) | 09812-00010-000 | Door hinge set bolt wrench | Adjustment of front door panel |
 
 <a id="bo-73"></a>
 
@@ -1866,7 +1866,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
    A Front door-to-front fender specified gap:<br />
    3.7 - 5.7 mm (0.15 - 0.22 inch)<br />
    Differences in various points:<br />
-   Not exceed 1.0 mm (0.04 inch)<br />
+   Not to exceed 1.0 mm (0.04 inch)<br />
    Differences in height:<br />
    0 - 1.5 mm (0 - 0.06 inch)
 
@@ -1877,7 +1877,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
    Differences in height:<br />
    0 - 1.5 mm (0 - 0.06 inch)
 
-2. Adjustment of the front door-to rocker panel gap and the front door-to-roof panel gap.<br />
+2. Adjustment of the front door-to-rocker panel gap and the front door-to-roof panel gap.<br />
    Loosen the bolts (b). Perform the adjustment by moving the door panel in an up-and-down direction.
 
    ![BO00218-99999](../../figures/l200/bo/bo00218-99999.png)
@@ -1965,9 +1965,9 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
    2. If the adjustment cannot be performed properly, loosen the nut (b) at the vehicle interior and perform the adjustment.
 
    Back door-to-roof panel specified gap:<br />
-   At both side of hinge section:<br />
+   At both sides of hinge section:<br />
    6.1 - 9.1 mm (0.24 - 0.36 inch)<br />
-   Diferences<!-- sic --> in various points:<br />
+   Differences in various points:<br />
    Not to exceed 1.5 mm (0.06 inch)
 
    Back door-to-quarter panel gap:<br />
@@ -1979,7 +1979,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
    Back door-to-rear bumper specified gap:<br />
    At center section:<br />
    12.5 - 15.5 mm (0.49 - 0.61 inch)<br />
-   At both sides sections:<br />
+   At both side sections:<br />
    5.8 - 8.8 mm (0.23 - 0.35 inch)<br />
    Differences in various points:<br />
    Not to exceed 1.5 mm (0.06 inch)
@@ -2007,7 +2007,7 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
 <tr><td>Exhaust front pipe x Tail pipe</td><td>39.2 - 58.8</td><td>4.0 - 6.0</td><td>28.9 - 43.4</td></tr>
 <tr><td>Fuel tank x Drain plug</td><td>34.3 - 39.2</td><td>3.5 - 4.0</td><td>25.3 - 28.9</td></tr>
 <tr><td>Fuel tank x Body</td><td>16.7 - 21.6</td><td>1.7 - 2.2</td><td>12.3 - 15.9</td></tr>
-<tr><td>Fuel tank x Heat protector</td><td>3.9 x 6.9</td><td>0.4 - 0.7</td><td>2.9 - 5.1</td></tr>
+<tr><td>Fuel tank x Heat protector</td><td>3.9 x 6.9<!-- sic --></td><td>0.4 - 0.7</td><td>2.9 - 5.1</td></tr>
 <tr><td>Fuel tank x Fuel pump</td><td>24.5 - 49.0</td><td>2.5 - 5.0</td><td>18.1 - 36.2</td></tr>
 <tr><td>Bracket instrument panel side x Body</td><td>17.6 - 27.4</td><td>1.8 - 2.8</td><td>13.0 - 20.2</td></tr>
 <tr><td>Reinforcement subassembly instrument panel x Body</td><td>17.6 - 27.4</td><td>1.8 - 2.8</td><td>13.0 - 20.2</td></tr>
@@ -2019,6 +2019,6 @@ Make sure the piece(s) of roof headlining must be wiped off completely using by 
 <tr><td>Rear seat belt x Body</td><td>28.4 - 52.9</td><td>2.9 - 5.4</td><td>21.0 - 39.0</td></tr>
 <tr><td>Front frame x Insulator subassembly engine mount front</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
 <tr><td>Front frame x Member subassembly engine mounting</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
-<tr><td>Front frame x Stay engine mouting<!-- sic --> rear</td><td>17.6 - 25.5</td><td>1.8 - 2.6</td><td>13.0 - 18.8</td></tr>
+<tr><td>Front frame x Stay engine mounting rear</td><td>17.6 - 25.5</td><td>1.8 - 2.6</td><td>13.0 - 18.8</td></tr>
 </tbody>
 </table>

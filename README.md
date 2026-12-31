@@ -19,7 +19,7 @@ The catalogue's data is the set of CSV tables in `data/parts/`, and `python tool
 
 The source manuals are page scans. Each page is cleaned, its diagrams are cut out, and its text is transcribed into Markdown, section by section. The scans and the scripts that process them are kept by the maintainer outside this repository.
 
-- Text, values, units and part numbers follow the printed manual, including its mistakes.
+- Values, units and part numbers follow the printed manual, including its mistakes. Clear spelling and grammar errors in the English manuals are corrected, and a hidden `<!-- sic -->` comment in the source marks printed text that looks wrong but was left as it is.
 - Page layout and pagination are dropped. Each printed page start keeps a hidden anchor named after its page code (for example `em-55`), so page references inside the manual still link to the right place.
 - Each diagram is cropped to its frame and saved as a greyscale PNG. Its printed figure number (for example `EM00218-99999`) is the file name and the image's alternative text, and is listed in the section's `figures.yml`.
 - A diagram is placed directly after the step it sat beside on the printed page.

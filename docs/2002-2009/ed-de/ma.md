@@ -18,7 +18,7 @@ Therefore, all of the persons who are concerned with servicing the Perodua vehic
 
 To prevent malfunctions in advance, however, conducting the periodical maintenance service only is insufficient. It is essential that owners themselves perform maintenance, such as the pre-starting check described in the owner’s manual, so that the vehicle exhibits no abnormal change or phenomenon. Hence, please explain to owners about the necessity of maintenance performed by them. However, malfunction may occur on those vehicles which are always checked by their owners. For instance, if a part instructed to be replaced periodically should be used beyond the replacement intervals and the life of the part has expired, there are cases where malfunction occurs suddenly despite the fact that no malfunction has taken place until yesterday. To prevent such malfunction in advance, be sure to replace the parts recommended to be replaced periodically at the specified replacement intervals.
 
-This section describes those items of the scheduled maintenance service recommended by the Perodua and their intervals. Be sure to observe the maintenance schedule.
+This section describes those items of the scheduled maintenance service recommended by Perodua and their intervals. Be sure to observe the maintenance schedule.
 
 <a id="ma-3"></a>
 
@@ -195,7 +195,7 @@ This section describes those items of the scheduled maintenance service recommen
 
    :::
 
-4. Remove the oil filer<!-- sic --> cap so that the engine oil may be drained easily. Then, remove the drain plug and drain the engine oil.
+4. Remove the oil filler cap so that the engine oil may be drained easily. Then, remove the drain plug and drain the engine oil.
 
    ![DMA00011-00005](../../figures/ed-de-a/ma/dma00011-00005.png)
 
@@ -280,7 +280,7 @@ This section describes those items of the scheduled maintenance service recommen
 
    :::warning[WARNING]
 
-   - The high temperature coolant may burn yourself during this operation when the engine is hot.
+   - The high temperature coolant may burn you during this operation when the engine is hot.
 
    :::
 
@@ -343,7 +343,7 @@ This section describes those items of the scheduled maintenance service recommen
      Specified Value:\
      Between alternator and crankshaft pulley:\
      6 - 7 mm\
-     (When a force of 98 N is applied at midpoint of pulleys:)
+     (When a force of 98 N is applied at midpoint of pulleys)
 
    :::
 
@@ -456,7 +456,7 @@ This section describes those items of the scheduled maintenance service recommen
 
 1. Perform checking every 40,000 kilometer running.
 2. Check each piping for loose connection.
-3. Check each pipng<!-- sic --> for damage and cracks.
+3. Check each piping for damage and cracks.
 4. Replace the hose, as required.
 
    :::caution[CAUTION]

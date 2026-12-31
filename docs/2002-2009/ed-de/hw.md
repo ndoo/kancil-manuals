@@ -299,7 +299,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <th>PART NAME</th>
       <th>CONN. COLOR</th>
       <th>LOCATION</th>
-      <th>APPI-CATION <!-- sic --></th>
+      <th>APPLICATION</th>
     </tr>
   </thead>
   <tbody>
@@ -686,7 +686,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <td>0.50</td>
       <td>L-R</td>
       <td>E/G J/C3 (08)</td>
-      <td>THROTLE <!-- sic --> SSR (VC)</td>
+      <td>THROTTLE SSR (VC)</td>
     </tr>
     <tr>
       <td>○</td>
@@ -1511,7 +1511,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <td>0.5</td>
       <td>R-L</td>
       <td>C3 - C4</td>
-      <td>FLOOR ILLUMNATION <!-- sic --></td>
+      <td>FLOOR ILLUMINATION</td>
     </tr>
     <tr>
       <td>24</td>

@@ -47,24 +47,24 @@ description: "Components of Alternator, Charging System Circuit, Trouble Shootin
 
 The charging device consists of an alternator and a regulator.
 
-The alternator produces alternating current (AC), which is converted to direct currrent<!-- sic --> (DC) by a rectifier.
+The alternator produces alternating current (AC), which is converted to direct current (DC) by a rectifier.
 
 The battery supplies power for operating the starter as well as power required while the engine is stopped.
 
-The alternator recharges the battery so as to maintaint<!-- sic --> it in an operational state at all times. The alternator also furnishes power for the electric equipment.
+The alternator recharges the battery so as to maintain it in an operational state at all times. The alternator also furnishes power for the electric equipment.
 
 Electricity is produced when a magnet is moved in the vicinity of a coil. When the magnet is getting close to the coil, voltage is produced in one direction. However, when the magnet is leaving the coil, the direction of the voltage changes. This type of current is generally called alternating current, for the direction of the current is alternating.
 
 ![CH00006-99999](../../figures/l200/ch/ch00006-99999.png)
 
-The main purpose of a generator for motor vehicles is to charge the battery. Hence, a generator which produces alternating current is not suited for this purpose. It is, therefore, necesssary<!-- sic --> to convert alternating current to direct current. As semiconductor technology has advanced, today it has become possible to convert alternating current to direct current at a low cost. Consequently, alternators (AC generators) have been commonly used. The following are advantages of alternators compared with DC generators.
+The main purpose of a generator for motor vehicles is to charge the battery. Hence, a generator which produces alternating current is not suited for this purpose. It is, therefore, necessary to convert alternating current to direct current. As semiconductor technology has advanced, today it has become possible to convert alternating current to direct current at a low cost. Consequently, alternators (AC generators) have been commonly used. The following are advantages of alternators compared with DC generators.
 
 1. Compact design, light weight and remarkable vibration resistance characteristics.
 2. Capable of withstanding high-speed rotation, quick acceleration and deceleration.
 3. Being endurable under severe environment prevailing with dirt, dust and moisture, etc.
 4. Having a fewer number of consuming parts and being easy to repair.
 
-The alternator has three pairs of stator coils and rotor (coil) and produces three-phase current. The alternator employs six rectifiers, which performs three-phase full-wave rectification. The generated voltage (electromotive force) is in proportion to the strength of the magnetic field (magnet). This means that the voltage is proportional to the current of the rotor coil and to the rotation speed, i.e. the moving speed of the magnet.
+The alternator has three pairs of stator coils and rotor (coil) and produces three-phase current. The alternator employs six rectifiers, which perform three-phase full-wave rectification. The generated voltage (electromotive force) is in proportion to the strength of the magnetic field (magnet). This means that the voltage is proportional to the current of the rotor coil and to the rotation speed, i.e. the moving speed of the magnet.
 
 The generated voltage varies as the engine revolution speed of the vehicles changes. It is, therefore, necessary to regulate the voltage so that the battery can be charged. For this purpose, the current of the rotor coil is regulated, thereby producing a regulated generator voltage. To achieve this operation, a regulator has been employed.
 
@@ -84,7 +84,7 @@ e : Induced electromotive force in coil (V)<br />
 N : Number of turns of wire in coil<br />
 ΔΦ : Rate of change in magnetic flux (Φ) per unit time<br />
 \- : This means voltage is generated in such a direction<br />
-: That the change is<!-- sic --> magnetic flux is prevented
+: That the change in magnetic flux is prevented
 
 The magnetic flux increases in proportion to the current of the rotor coil. However, as the magnetic flux is reaching a saturation point, the increase of the magnetic flux is no longer proportional to the current.
 
@@ -92,19 +92,19 @@ The output of the alternator increases as the rotation (ΔΦ) increases, eventua
 
 This saturation is believed to be caused by the decline of the rate of change (ΔΦ) i.e. the rate of change in magnetic flux (Φ) per unit time when the magnetic flux of the rotor is applied to the stator coil.
 
-Besides the controlling by the magnetic flux and rotation speed described above, the output is restricted by the electric resistanceof<!-- sic --> the stator coil. This resistance, mainly attributable to the induction reactance of AC current, increases as the frequency (rotation speed) rises.
+Besides the controlling by the magnetic flux and rotation speed described above, the output is restricted by the electric resistance of the stator coil. This resistance, mainly attributable to the inductive reactance of AC current, increases as the frequency (rotation speed) rises.
 
 ![CH00008-99999](../../figures/l200/ch/ch00008-99999.png)
 
-The alternator is so designed that its electromotive force is generated at the startor<!-- sic --> coil. Therefore, the alternator features aesy<!-- sic --> cooling and virtually trouble-free operation.
+The alternator is so designed that its electromotive force is generated at the stator coil. Therefore, the alternator features easy cooling and virtually trouble-free operation.
 
-To connect the three pairs of stator coils, a “Y” connecting method is employed. Although this Y connecting method is inferior to a Delta-type connecting method has a greater electromotive forve<!-- sic --> at lower speeds. moreover<!-- sic -->, the Y connecting method has an advantage of use of the neutral point. For these reasons, the Y connecting method has been widely used on small capacities less than 1 kW.
+To connect the three pairs of stator coils, a “Y” connecting method is employed. Although this Y connecting method is inferior to a Delta-type connecting method, it has a greater electromotive force at lower speeds. Moreover, the Y connecting method has an advantage of use of the neutral point. For these reasons, the Y connecting method has been widely used on small capacities less than 1 kW.
 
 ![CH00009-99999](../../figures/l200/ch/ch00009-99999.png)
 
-The stator assembly is made up of a laminated iron frame. This construction has been adopted so as to hold the stator coil and allow the magnetic flux from the rotor to pass through the coil easily (improvement of permeatibility<!-- sic -->).
+The stator assembly is made up of a laminated iron frame. This construction has been adopted so as to hold the stator coil and allow the magnetic flux from the rotor to pass through the coil easily (improvement of permeability).
 
-The installation of an iron core in the coil increases the self inductance. This causes an increases<!-- sic --> of the inductive reactance in the case of AC current, resulting in reduce<!-- sic --> electromotive force, However, in the case of comparatively-low frequencies, the installation of iron core has more favorable effects in increasing the electromotive force which is attained by improved permeability, even counteracting the aforesaid disadvantage. For this reason, the iron core is generally employed. The purpose of slots provided at the core is to retain the wound stator coil. These slots also serve as magnetic flux passages which have been so designed that the rotor magnetic flux intersects the startor<!-- sic --> coil effectively.
+The installation of an iron core in the coil increases the self inductance. This causes an increase of the inductive reactance in the case of AC current, resulting in reduced electromotive force. However, in the case of comparatively-low frequencies, the installation of iron core has more favorable effects in increasing the electromotive force which is attained by improved permeability, even counteracting the aforesaid disadvantage. For this reason, the iron core is generally employed. The purpose of slots provided at the core is to retain the wound stator coil. These slots also serve as magnetic flux passages which have been so designed that the rotor magnetic flux intersects the stator coil effectively.
 
 ![CH00010-99999](../../figures/l200/ch/ch00010-99999.png)
 
@@ -132,7 +132,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
     <tr><td>Box wrench</td><td>8 x 10 mm</td></tr>
     <tr><td>Box wrench</td><td>10 x 12 mm</td></tr>
     <tr><td>Box wrench</td><td>12 x 14 mm</td></tr>
-    <tr><td>Philips<!-- sic --> screwdriver</td><td>200 mm</td></tr>
+    <tr><td>Phillips screwdriver</td><td>200 mm</td></tr>
     <tr><td>Nose pliers</td><td></td></tr>
     <tr><td>Socket wrench</td><td>22 mm</td></tr>
     <tr><td>Air impact wrench</td><td></td></tr>
@@ -199,7 +199,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
       ![CH00019-99999](../../figures/l200/ch/ch00019-99999.png)
 
-   2. Measure tha<!-- sic --> output current of the alternator at the engine speed of 2500 rpm.<br />
+   2. Measure the output current of the alternator at the engine speed of 2500 rpm.<br />
       Specified Value: 20 A or more
 
       :::note[NOTE]
@@ -215,7 +215,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 ![CH00020-99999](../../figures/l200/ch/ch00020-99999.png)
 
 1. Disconnect the negative (-) terminal of the battery.
-2. Remove the couplers for the : B, IG an<!-- sic --> L terminals of the alternator.
+2. Remove the couplers for the : B, IG and L terminals of the alternator.
 3. Remove the alternator attaching bolts.
 4. Remove the V-belt.
 
@@ -223,7 +223,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
 ![CH00021-99999](../../figures/l200/ch/ch00021-99999.png)
 
-1. Remove the alternator pulley lock nut by menas<!-- sic --> of an impact wrench.
+1. Remove the alternator pulley lock nut by means of an impact wrench.
 
    :::note[NOTE]
 
@@ -294,17 +294,17 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
    Ensure that no continuity exists between the rotor slip rings and the rotor core.
 
-   If no continuity exists, replace the rotor.
+   If no<!-- sic --> continuity exists, replace the rotor.
 
 3. Inspection of slip rings
 
    ![CH00031-99999](../../figures/l200/ch/ch00031-99999.png)
 
-   a. Check to see if the slip ring surface exhibits roughnes<!-- sic -->, abnormal wear and/or burning.
+   a. Check to see if the slip ring surface exhibits roughness, abnormal wear and/or burning.
 
       Replace the rotor, if necessary.
 
-   b. Measure tha<!-- sic --> outer diameter of the slip ring, using vernier calipers.
+   b. Measure the outer diameter of the slip ring, using vernier calipers.
 
       ![CH00032-99999](../../figures/l200/ch/ch00032-99999.png)
 
@@ -367,7 +367,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
       :::note[NOTE]
 
-      - Using a knife, etc., remove the soldered section of the brush holder to form a flate<!-- sic --> surface until the bare metal is exposed.
+      - Using a knife, etc., remove the soldered section of the brush holder to form a flat surface until the bare metal is exposed.
 
       :::
 
@@ -453,7 +453,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
    a. Remove the four screws and retainer plate.
 
-   b. Remove the front bearing from the drive end frame, using a socket wrech<!-- sic --> in conjuction<!-- sic --> with a press.
+   b. Remove the front bearing from the drive end frame, using a socket wrench in conjunction with a press.
 
       ![CH00047-99999](../../figures/l200/ch/ch00047-99999.png)
 
@@ -530,7 +530,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
    ![CH00058-99999](../../figures/l200/ch/ch00058-99999.png)
 
-5. Install the brush holder in such way that a gap of at least 1 mm (0.04 inch.) is provided between the brush holder and the regulator assembly. Secure the brush holder with the two screws.
+5. Install the brush holder in such a way that a gap of at least 1 mm (0.04 inch.) is provided between the brush holder and the regulator assembly. Secure the brush holder with the two screws.
 
    ![CH00059-99999](../../figures/l200/ch/ch00059-99999.png)
 

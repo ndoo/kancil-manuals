@@ -75,9 +75,9 @@ The oil is fed from the main journals through the passages inside the cylinder b
 
 ![LU00006-99999](../../figures/l200/lu/lu00006-99999.png)
 
-#### Crankpin Journals Sections
+#### Crankpin Journal Sections
 
-The oil that has been fed to the crankshaft main journal sections for their lubrication purpose is also sent under a pressurized condition to each crankpin journal section through the passages inside the crankshaft. In this way, the oil lubricates the crankpin journal sections. The main journals N.<!-- sic --> 1, 2 and 3 are connected to the crankpin journals No. 1, 2 and 3, respectively, through the passage inside the crankshaft.
+The oil that has been fed to the crankshaft main journal sections for their lubrication purpose is also sent under a pressurized condition to each crankpin journal section through the passages inside the crankshaft. In this way, the oil lubricates the crankpin journal sections. The main journals No. 1, 2 and 3 are connected to the crankpin journals No. 1, 2 and 3, respectively, through the passage inside the crankshaft.
 
 ![LU00007-99999](../../figures/l200/lu/lu00007-99999.png)
 
@@ -134,7 +134,7 @@ For easier use, the oil level gauge guide has employed a three-dimensional bendi
 
 The oil level gauge has employed a rod type which can easily follow the oil level gauge guide of the three-dimensional bending shape. For improved conspicuousness, the knob section of the oil level gauge has been painted yellow.
 
-For enhanced resistance againts<!-- sic --> oil leakage and gas leakage, the oil sealing has employed the O-ring.
+For enhanced resistance against oil leakage and gas leakage, the oil sealing has employed the O-ring.
 
 ![LU00013-99999](../../figures/l200/lu/lu00013-99999.png)
 
@@ -201,13 +201,13 @@ Unit: dm³
 
       :::note[NOTE]
 
-      - The amount of oil between the (L) level and the (F) level equals to one dm³.
+      - The amount of oil between the (L) level and the (F) level equals one dm³.
       - Use CASTROL M TEC or higher multigrade viscosity, fuel-efficient oil.
-      - In case where the engine is stopped for a prolonged period of time, the oil level may rise above the (F) level, however, this is not abnormality.
+      - In case where the engine is stopped for a prolonged period of time, the oil level may rise above the (F) level, however, this is not an abnormality.
 
       :::
 
-   2. Start the engine and warm up it thoroughly.
+   2. Start the engine and warm it up thoroughly.
    3. Stop the engine. Two or three minutes later, check the oil level, using an oil level gauge. If the level is low, add oil to the F level.
 
       :::note[NOTE]
@@ -311,7 +311,7 @@ Unit: dm³
 
       :::caution[CAUTION]
 
-      - When the oil is hot, care must be exercosed<!-- sic --> to avoid getting scalded.
+      - When the oil is hot, care must be exercised to avoid getting scalded.
 
       :::
 
@@ -366,7 +366,7 @@ Unit: dm³
 
    <a id="lu-13"></a>
 
-   3. Pour the engine oil to the engine.
+   3. Pour the engine oil into the engine.
 
       ![LU00038-99999](../../figures/l200/lu/lu00038-99999.png)
 

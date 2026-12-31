@@ -18,11 +18,11 @@ description: "Fuel System Outline, Precautions, In-Vehicle Inspection, Carbureto
 
 A mechanical fuel pump is employed.
 
-The fuel pump installed to the cylinder head with a heat insulator interposed and is driven via a push rod by the fuel pump cam of the camshaft.
+The fuel pump is installed to the cylinder head with a heat insulator interposed and is driven via a push rod by the fuel pump cam of the camshaft.
 
 Moreover, the delivery output of the fuel pump has been increased by increasing the stroke of the fuel pump cam.
 
-The return pipe is provided at the outlet chamber of the fuel pump so that vapor emitted in the fuel pump may be separated and discharged eficiently.<!-- sic -->
+The return pipe is provided at the outlet chamber of the fuel pump so that vapor emitted in the fuel pump may be separated and discharged efficiently.
 
 Fuel Pump Specification
 
@@ -36,7 +36,7 @@ Fuel Pump Specification
 
 ![FU00005-99999](../../figures/l200/fu/fu00005-99999.png)
 
-A catridge<!-- sic --> type fuel filter is employed.
+A cartridge type fuel filter is employed.
 
 The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to prevent fuel to be delivered from being heated by the radiant heat of the engine.
 
@@ -44,13 +44,13 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
 1. Before working on the fuel system, be sure to disconnect the ground cable from the negative (-) terminal of the battery.
 2. When working on the fuel system, never allow any naked fire to be brought near the working site.
-   Also, never smoke cigarette or the like.
+   Also, never smoke cigarettes or the like.
 3. Do not allow the fuel to get to any parts made of rubber or resin.
 4. Do not work on the fuel system of more than one vehicle at the same time.
 5. Be certain to keep each part of the fuel system from contamination.
-6. Be very careful not to allow any dirt or the like be mixed into the fuel system during the servicing operation.
-7. Make sure to keep the working site clean. Also, be sure not to lose any part, specially small parts.
-8. Never allow nor mix up those pins, clips and springs with each other.
+6. Be very careful not to allow any dirt or the like to be mixed into the fuel system during the servicing operation.
+7. Make sure to keep the working site clean. Also, be sure not to lose any part, especially small parts.
+8. Never allow nor mix up<!-- sic --> those pins, clips and springs with each other.
 
 <a id="fu-4"></a>
 
@@ -88,7 +88,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    ![FU00011-99999](../../figures/l200/fu/fu00011-99999.png)
 
-   Ensure that fuel is injected from the acceleration nozzle when the throttle valve is open rapidly.
+   Ensure that fuel is injected from the acceleration nozzle when the throttle valve is opened rapidly.
 
    <a id="fu-5"></a>
 
@@ -112,7 +112,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    ![FU00014-99999](../../figures/l200/fu/fu00014-99999.png)
 
-   1. Disconnect the connector from the carburetor. Check to see if the resistance between the outer vent valve terminal and the carburetor proper conform to the specification.
+   1. Disconnect the connector from the carburetor. Check to see if the resistance between the outer vent valve terminal and the carburetor proper conforms to the specification.
 
       Specified Resistance: 70 - 100Ω
 
@@ -132,7 +132,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    5. Turn OFF the ignition key switch.
    6. Blow air from the outer vent hose. Ensure that air continuity exists.
-      If no, air continuity exists, replace the outer vent valve.
+      If no air continuity exists, replace the outer vent valve.
 
       :::warning[WARNING]
 
@@ -142,7 +142,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
       <a id="fu-6"></a>
 
-   7. Disconnect the outer vent hose to the body panel.
+   7. Disconnect<!-- sic --> the outer vent hose to the body panel.
 
 7. Install the air cleaner assembly and connect the disconnected hoses.
 8. Inspection of choke breaker.
@@ -179,7 +179,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
     <tr><td colspan="2">Needle seat diameter (mm)</td><td>1.6</td></tr>
     <tr><td rowspan="2">Float adjustment</td><td>Lip clearance (mm)</td><td>1.2</td></tr>
     <tr><td>Ascent position distance (mm)</td><td>6.5</td></tr>
-    <tr><td colspan="2">Idle adjusting screw set position<br />(Specified turns from fully-closed stale)<!-- sic --></td><td>2 1/2</td></tr>
+    <tr><td colspan="2">Idle adjusting screw set position<br />(Specified turns from fully-closed state)</td><td>2 1/2</td></tr>
     <tr><td rowspan="2">Throttle valve</td><td>Fully closed angle (°)</td><td>7</td></tr>
     <tr><td>Fully opened angle (°)</td><td>90</td></tr>
     <tr><td colspan="2">Unloader opening angle (°)<br />(from choke valve fully closed state)</td><td>20</td></tr>
@@ -192,7 +192,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
 :::note[NOTE]
 
-- Never disassemble the following parts and those parts whole<!-- sic --> disassembling and assembling procedures are not described in this manual because no replacement part is available for the purpose of keeping the assembling accuracy and reliability.
+- Never disassemble the following parts and those parts whose disassembling and assembling procedures are not described in this manual because no replacement part is available for the purpose of keeping the assembling accuracy and reliability.
 
 :::
 
@@ -218,7 +218,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    :::note[NOTE]
 
-   - Remove the terminal from the connector by releasing the lock from the back side of the connector by means of a small screw driver or the like.
+   - Remove the terminal from the connector by releasing the lock from the back side of the connector by means of a small screwdriver or the like.
 
    :::
 
@@ -238,7 +238,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    :::note[NOTE]
 
-   - Be careful not to fall the needle valve.
+   - Be careful not to drop the needle valve.
 
    :::
 
@@ -267,7 +267,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    :::note[NOTE]
 
-   - Be careful not to jump out the spring while disassembling.
+   - Be careful not to let the spring jump out while disassembling.
 
    :::
 
@@ -285,8 +285,8 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 2. Check the air horn hole for restriction or damage.
 3. Choke valve and choke shaft operation check.
 
-   1. Ensure that the choke valve is fully closed when the disassemble the air horn from the body.
-   2. Ensure that the choke valve is opened smoothly when the push the valve by your finger.
+   1. Ensure that the choke valve is fully closed when you disassemble the air horn from the body.
+   2. Ensure that the choke valve is opened smoothly when you push the valve by your finger.
 
 4. Operation check for needle valve
 
@@ -294,7 +294,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
    2. Check the needle valve for sliding condition.
    3. Assemble the float into position and invert the air horn.
 
-      Ensure that the air is not leak when apply the positive pressure of the 27.0 kPa (0.275 kgf/cm²) from the fuel inlet side.
+      Ensure that the air does not leak when you apply the positive pressure of the 27.0 kPa (0.275 kgf/cm²) from the fuel inlet side.
 
    ![FU00032-99999](../../figures/l200/fu/fu00032-99999.png)
 
@@ -304,7 +304,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
 6. Operation check for outer vent control valve
 
-   When the battery voltage is applied to the solenoid valve, be sure that the valve contacts to the seat portion of the outer vent control valve body.
+   When the battery voltage is applied to the solenoid valve, be sure that the valve contacts the seat portion of the outer vent control valve body.
 
    ![FU00034-99999](../../figures/l200/fu/fu00034-99999.png)
 
@@ -340,7 +340,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    :::note[NOTE]
 
-   - Be careful not to jump out the spring while assembling.
+   - Be careful not to let the spring jump out while assembling.
 
    :::
 
@@ -361,7 +361,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    ![FU00041-99999](../../figures/l200/fu/fu00041-99999.png)
 
-5. Install the float subassembly to the air horn by using the float level pin.
+5. Install the float subassembly to the air horn by using the float lever pin.
 
    ![FU00042-99999](../../figures/l200/fu/fu00042-99999.png)
 
@@ -453,7 +453,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
 11. Removal of acceleration pump
     1. Pump cover subassembly
-    2. Dumping<!-- sic --> pump spring
+    2. Damping pump spring
     3. Diaphragm subassembly
 
     ![FU00057-99999](../../figures/l200/fu/fu00057-99999.png)
@@ -480,7 +480,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
    ![FU00061-99999](../../figures/l200/fu/fu00061-99999.png)
 
-8. Check that the HIC valve operates when apply the force lightly to the valve by fingers.
+8. Check that the HIC valve operates when you apply the force lightly to the valve by fingers.
 
 <a id="fu-20"></a>
 
@@ -501,7 +501,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
 10. Inspection of idle-up actuator
     1. Apply the 53.3 kPa (400 mmHg) vacuum to the actuator, be sure that the rod is pulled smoothly.
-    2. When the release the vacuum in the actuator, the rod returns to the original position smoothly.
+    2. When you release the vacuum in the actuator, the rod returns to the original position smoothly.
 
     ![FU00064-99999](../../figures/l200/fu/fu00064-99999.png)
 
@@ -663,7 +663,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
       ![FU00088-99999](../../figures/l200/fu/fu00088-99999.png)
 
       1. Set the spring, collar and lever as indicated in the right figure.
-      2. Assemble the these <!-- sic --> parts to the throttle shaft.
+      2. Assemble these parts to the throttle shaft.
       3. Assemble the three levers to the throttle shaft and tighten the throttle lever set nut while the throttle valve is opened about 20 degrees in order to prevent the damage of throttle valve.
 
          ![FU00089-99999](../../figures/l200/fu/fu00089-99999.png)
@@ -694,8 +694,8 @@ SST: 09240-00014-000
 
 :::note[NOTE]
 
-1. Release the fast idle cam to clockwise forcibly, using the screw driver or the like.
-2. Perform the above adjustment under the rods of the throttle positioner and the idle-up actuator are contracted.
+1. Release the fast idle cam clockwise forcibly, using the screwdriver or the like.
+2. Perform the above adjustment while the rods of the throttle positioner and the idle-up actuator are contracted.
 
 :::
 
@@ -703,7 +703,7 @@ SST: 09240-00014-000
 
 ### Adjustment of Choke Breaker
 
-1. Be sure that the choke valve is fully closed position.
+1. Be sure that the choke valve is in the fully closed position.
 
    ![FU00094-99999](../../figures/l200/fu/fu00094-99999.png)
 
@@ -735,7 +735,7 @@ Throttle Positioner Touch Revolution Speed:<br />
 
 ### Adjustment of Unloader Mechanism
 
-1. Be sure that the choke valve is fully closed position.
+1. Be sure that the choke valve is in the fully closed position.
 
    ![FU00098-99999](../../figures/l200/fu/fu00098-99999.png)
 
@@ -811,7 +811,7 @@ Throttle Positioner Touch Revolution Speed:<br />
 
       :::note[NOTE]
 
-      - Since the engine will flow out, be sure to put a suitable cloth so that no engine oil may splash on the starter and so forth.
+      - Since the engine oil will flow out, be sure to put a suitable cloth so that no engine oil may splash on the starter and so forth.
 
       :::
 
@@ -833,7 +833,7 @@ Throttle Positioner Touch Revolution Speed:<br />
 
    :::warning[WARNING]
 
-   - Never work on the fuel system in proximitly <!-- sic --> of a fire.
+   - Never work on the fuel system in proximity of a fire.
    - Never allow any fire to be brought near the working site.
 
    :::
@@ -906,7 +906,7 @@ Throttle Positioner Touch Revolution Speed:<br />
 
    :::
 
-2. Wipe off any oil from the oil pump installation surface of the cylinder head.
+2. Wipe off any oil from the oil pump<!-- sic --> installation surface of the cylinder head.
 3. Install the insulator to the cylinder head with a new gasket interposed.
 
    ![FU00115-99999](../../figures/l200/fu/fu00115-99999.png)
@@ -951,6 +951,6 @@ Throttle Positioner Touch Revolution Speed:<br />
 <tr><td>Depression chamber</td><td>3.4 ± 1.0</td><td>0.35 ± 0.10</td><td>2.5 ± 0.7</td><td></td></tr>
 <tr><td>Carburetor x Manifold</td><td>12.7 ± 2.5</td><td>1.30 ± 0.26</td><td>9.4 ± 1.9</td><td></td></tr>
 <tr><td>Fuel pump x Cylinder head</td><td>19.1 ± 3.8</td><td>1.95 ± 0.39</td><td>14.1 ± 2.8</td><td></td></tr>
-<tr><td>Outervent solenoid</td><td>2.0 ± 0.5</td><td>0.20 ± 0.05</td><td>1.4 ± 0.4</td><td></td></tr>
+<tr><td>Outer vent solenoid</td><td>2.0 ± 0.5</td><td>0.20 ± 0.05</td><td>1.4 ± 0.4</td><td></td></tr>
 </tbody>
 </table>

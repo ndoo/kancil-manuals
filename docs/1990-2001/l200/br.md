@@ -119,10 +119,10 @@ Unit: mm (inch)
   <tr><td>Part of wheel brake faulty.<br />• Oil or grease getting on lining<br />• Brake pads or shoes worn or damaged<br />• Disc or drum damaged<br />• Faulty wheel cylinder<br />• Piston seizure</td><td>Repair wheel brake.</td><td><a href="#br-27">BR-27</a>, <a href="#br-36">BR-36</a></td></tr>
   <tr><td>Restricted brake line.</td><td>Repair brake line.</td><td></td></tr>
   <tr><td>Leaky brake fluid.</td><td>Repair brake fluid leakage.</td><td></td></tr>
-  <tr><td>Faulty brake pedal mechanism.</td><td>Repair or adjust braek<!-- sic --> pedal.</td><td><a href="#br-11">BR-11</a></td></tr>
+  <tr><td>Faulty brake pedal mechanism.</td><td>Repair or adjust brake pedal.</td><td><a href="#br-11">BR-11</a></td></tr>
   <tr><td>Worn tires.</td><td>Replace tires.</td><td>See FS, RS sect.</td></tr>
   <tr><td>Worn brake lining.</td><td>Replace brake pads or shoes.</td><td><a href="#br-27">BR-27</a>, <a href="#br-36">BR-36</a></td></tr>
-  <tr><td rowspan="5">Uneven braking<br />• Vehicle pulls to one side when brakes are applied.<br />• Parts of wheels is locked when brakes are applied.</td><td>Part of wheel brake faulty.<br />• Oil or grease getting on lining<br />• Brake pads or shoes worn or damaged<br />• Disc or drum damaged<br />• Faulty wheel cylinder<br />• Piston seizure</td><td>Repair wheel brake.</td><td><a href="#br-27">BR-27</a>, <a href="#br-36">BR-36</a></td></tr>
+  <tr><td rowspan="5">Uneven braking<br />• Vehicle pulls to one side when brakes are applied.<br />• Parts of wheels are locked when brakes are applied.</td><td>Part of wheel brake faulty.<br />• Oil or grease getting on lining<br />• Brake pads or shoes worn or damaged<br />• Disc or drum damaged<br />• Faulty wheel cylinder<br />• Piston seizure</td><td>Repair wheel brake.</td><td><a href="#br-27">BR-27</a>, <a href="#br-36">BR-36</a></td></tr>
   <tr><td>Some tires worn.</td><td>Replace tires.</td><td>See FS, RS sect.</td></tr>
   <tr><td>Restricted brake line.</td><td>Repair brake line.</td><td></td></tr>
   <tr><td>Leaky brake fluid.</td><td>Repair brake fluid leakage.</td><td></td></tr>
@@ -205,7 +205,7 @@ Unit: mm (inch)
 
 <a id="br-7"></a>
 
-### Operational Test of Of<!-- Sic --> Brake Booster
+### Operational Test of Brake Booster
 
 1. **SIMPLE CHECK**
    1. Booster air-tight performance check
@@ -228,7 +228,7 @@ Unit: mm (inch)
 
    3. Booster air-tight performance check under loaded condition
 
-      With the engine running, depress the brake pedal. While maintaining this condition, stop the engine. If the brake pedal height remains at the same level at least 30 seconds, it indicates the brake booster is functioning properly.
+      With the engine running, depress the brake pedal. While maintaining this condition, stop the engine. If the brake pedal height remains at the same level for at least 30 seconds, it indicates the brake booster is functioning properly.
 
       ![BR00016-99999](../../figures/l200/br/br00016-99999.png)
 
@@ -249,7 +249,7 @@ Unit: mm (inch)
 
    3. Booster air-tight performance check under loaded condition
 
-      With the engine running, depress the brake pedal with a brake pedal applying force of 20 kg. When the negative pressure meter registers 500 mmHg, stop the engine. Ensure that the drop in negative pressure is within 25 mmHg during the 15 seconds period following after stopping the engine.
+      With the engine running, depress the brake pedal with a brake pedal applying force of 20 kg. When the negative pressure meter registers 500 mmHg, stop the engine. Ensure that the drop in negative pressure is within 25 mmHg during the 15 second period following after stopping the engine.
 
       ![BR00019-99999](../../figures/l200/br/br00019-99999.png)
 
@@ -287,11 +287,11 @@ Unit: mm (inch)
 
 1. **Filling brake fluid**
 
-   Fill the brake master cylinder reservior<!-- sic --> with the brake fluid.
+   Fill the brake master cylinder reservoir with the brake fluid.
 
    :::note[NOTE]
 
-   - If the brake fluid is spilled inadvertently over the paintfinis<!-- sic --> surface of the vehicle, quickly wipe off the brake fluid.
+   - If the brake fluid is spilled inadvertently over the paint finish surface of the vehicle, quickly wipe off the brake fluid.
 
      Specified Brake Fluid: DOT3 or SAE J1703
 
@@ -310,7 +310,7 @@ Unit: mm (inch)
 
    ![BR00024-99999](../../figures/l200/br/br00024-99999.png)
 
-   1. Perform the operation by two persons. One person should depres<!-- sic --> the brake pedal slowly and hold it in a depressed state.
+   1. Perform the operation by two persons. One person should depress the brake pedal slowly and hold it in a depressed state.
    2. The other person slackens the bleeder plug 1/3 through 1/2 turn at a time. Be sure to tighten the bleeder plug before the hydraulic pressure ceases to exist in the cylinder.
    3. Repeat the steps (1) and (2) above, until you no longer observe bubbles in the fluid.
    4. Tighten the bleeder plug.
@@ -372,7 +372,7 @@ Unit: mm (inch)
 
 ### Inspection
 
-Inspect the folowing<!-- sic --> parts to see if they exhibit any defect.
+Inspect the following parts to see if they exhibit any defect.
 
 ![BR00029-99999](../../figures/l200/br/br00029-99999.png)
 
@@ -471,11 +471,11 @@ Inspect the folowing<!-- sic --> parts to see if they exhibit any defect.
 
       Tightening Torque: 11.8 - 17.6 N.m (1.2 - 1.8 kgf-m, 8.7 - 13.0 ft-lb)
 
-2. (Only case where brake booster haas<!-- sic --> been removed from vehicle)
+2. (Only case where brake booster has been removed from vehicle)
 
    ![BR00038-99999](../../figures/l200/br/br00038-99999.png)
 
-   1. temporarily attach the brake booster assembly to the dash panel, working from the engine compartment side.
+   1. Temporarily attach the brake booster assembly to the dash panel, working from the engine compartment side.
 
       :::note[NOTE]
 
@@ -524,7 +524,7 @@ Inspect the folowing<!-- sic --> parts to see if they exhibit any defect.
 
 ### Disassembly
 
-1. Remove the clevis and lock nut form <!-- sic --> the booster push rod.
+1. Remove the clevis and lock nut from the booster push rod.
 
    ![BR00042-99999](../../figures/l200/br/br00042-99999.png)
 
@@ -640,7 +640,7 @@ Inspect the following parts. Replace any parts which exhibit defects.
 
    ![BR00056-99999](../../figures/l200/br/br00056-99999.png)
 
-5. Install the piston seal, bush and a new bust <!-- sic --> stopper in the booster housing.
+5. Install the piston seal, bush and a new bush stopper in the booster housing.
 
    ![BR00057-99999](../../figures/l200/br/br00057-99999.png)
 
@@ -745,7 +745,7 @@ Inspect the following parts. Replace any parts which exhibit defects.
 
 ### Inspection
 
-Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
+Inspect the following parts. Replace any parts which exhibit defects.
 
 ![BR00070-99999](../../figures/l200/br/br00070-99999.png)
 
@@ -938,7 +938,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
 
    <a id="br-31"></a>
 
-2. Remove the main and sub sleeves from the dis<!-- sic --> brake caliper.
+2. Remove the main and sub sleeves from the disc brake caliper.
 
    ![BR00088-99999](../../figures/l200/br/br00088-99999.png)
 
@@ -996,7 +996,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
 
 :::note[NOTE]
 
-- Prior to the assembly, apply lithium soap base glycol grease [rubber grease:999-2504-8483-00) to those points indicated in the figure below.
+- Prior to the assembly, apply lithium soap base glycol grease [rubber grease:999-2504-8483-00] to those points indicated in the figure below.
 
 :::
 
@@ -1004,7 +1004,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
 
 1. Install the bleeder plug and bleeder plug cap to the disc brake caliper.
 
-   Tightenig<!-- sic --> Torque: 6.9 - 9.8 N.m<br />
+   Tightening Torque: 6.9 - 9.8 N.m<br />
    (0.7 - 1.0 kgf-m, 5.1 - 7.2 ft-lb)
 
    ![BR00098-99999](../../figures/l200/br/br00098-99999.png)
@@ -1307,7 +1307,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
 
 ### Removal
 
-1. Remove the front seat. Turn over the floor carpet at those section related to the operation.<br />
+1. Remove the front seat. Turn over the floor carpet at those sections related to the operation.<br />
    (Refer to the BO section).
 2. Remove the parking brake tube protector from the floor.
 3. Release the parking brake lever. Disconnect the parking brake cable from the equalizer section of the parking brake lever.
@@ -1319,7 +1319,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
 
    :::
 
-5. Remove the brake warning switch from the parkign<!-- sic --> brake lever.
+5. Remove the brake warning switch from the parking brake lever.
 6. Remove the rear brake drum. Disconnect the parking brake cable from the rear brake.<br />
    (See page [BR-38](#br-38)).
 7. Remove the heat protector of the exhaust pipe provided at the underside of the floor.
@@ -1388,7 +1388,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
     <tr>
       <th colSpan="3">Item</th>
       <th>Specified Value</th>
-      <th>Alowable<!-- sic --> Limit</th>
+      <th>Allowable Limit</th>
       <th>Remarks</th>
     </tr>
   </thead>
@@ -1427,7 +1427,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
       <td>Pedal applying force 294N (30 kgf, 66lb)</td>
     </tr>
     <tr>
-      <td rowSpan="6">Hydraulic: pressure<br />Pedal applying force unit: N (kgf, lb)<br />Hydraulic pressure unit: MPa (kgf/cm², psi)</td>
+      <td rowSpan="6">Hydraulic pressure<br />Pedal applying force unit: N (kgf, lb)<br />Hydraulic pressure unit: MPa (kgf/cm², psi)</td>
       <td rowSpan="2">During no-boosting operation</td>
       <td>Pedal applying force: 98 (10, 22)</td>
       <td>0.49 (5, 71)</td>
@@ -1468,7 +1468,7 @@ Inspect the folowing<!-- sic --> parts. Replace any parts which exhibit defects.
       <td>Lever pulling force: 196N (20 kgf, 44 lb)</td>
     </tr>
     <tr>
-      <td colSpan="3">Clearance between brake booster push rod and master cylinder piston (Booster inner negative pressure 500 mmHg (66.6 kPa)</td>
+      <td colSpan="3">Clearance between brake booster push rod and master cylinder piston (Booster inner negative pressure 500 mmHg (66.6 kPa))</td>
       <td>0.1 - 0.5 mm<br />(0.0039 - 0.00197)</td>
       <td>—</td>
       <td>Clearance should be zero when SST for clearance adjustment use is employed.</td>

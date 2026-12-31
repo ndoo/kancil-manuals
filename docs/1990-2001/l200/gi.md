@@ -6,9 +6,9 @@ description: "Foreword, Important Safety Notice, Warnings, Cautions and Notes, V
 
 ## Foreword
 
-This service is a service manual for model L200.
+This is a service manual for model L200.
 
-In this service manual, the entire protion<!-- sic --> is divided into 19 sections. Each section has an index along with a table of contents at the beginning. For easier reference, the upper part of each page bears the section title concerned.
+In this service manual, the entire portion is divided into 19 sections. Each section has an index along with a table of contents at the beginning. For easier reference, the upper part of each page bears the section title concerned.
 
 All information used in this service manual was in effect at the time when the manual was printed. However, the specifications and procedures may be revised owing to continuing improvements in the design without advance notice and without incurring any obligation to us.
 
@@ -25,13 +25,13 @@ All rights reserved. This material may not be reproduced or copied, in whole or 
 
 ## Important Safety Notice
 
-The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazard<!-- sic -->. However, one can handle it safely if he has the required knowledge.
+The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazardous. However, one can handle it safely if he has the required knowledge.
 
 Correct service methods and repair procedures are very vital for assuring not only the safety and reliability of a vehicle, but also the safety of service personnel concerned.
 
-The methods and procedures contained in this manual describe in a general way the techniques which the manufacturer has recommended. Thus, they will contribute to ensuring the reliability of the products. The contents of the servicing operations come in a wide variety of ways. Moreover, techniques, tools and parts necessary for each operation are different widely from each other.
+The methods and procedures contained in this manual describe in a general way the techniques which the manufacturer has recommended. Thus, they will contribute to ensuring the reliability of the products. The contents of the servicing operations come in a wide variety of ways. Moreover, techniques, tools and parts necessary for each operation differ widely from each other.
 
-This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, any one who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
+This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, anyone who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
 
 Therefore, one should not perform any service if he is not capable of making responsible selection and/or if he can not understand the contents herein described, for this manual has been prepared for experienced service personnel.
 
@@ -70,7 +70,7 @@ The following list describes general WARNINGS:
 - To avoid injury, always remove rings, watches, loose hanging jewelry, and loose clothing before beginning to work on a vehicle.
 - Keep hands and other objects clear of the radiator fan blades! The electric cooling fan is <a id="gi-3"></a><a id="git00003-00000"></a>or turning ON of the air conditioner switch in the case of vehicles equipped with an air conditioner. The electric cooling fan is also mounted on the condenser for air conditioner and starts to operate anytime when the air conditioner switch is turned “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
 
-The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (International System of Unit), and alternatively showed<!-- sic --> in the metric system and pound system.
+The UNITS used in this manual are shown as the SI UNIT (International System of Units), and alternatively shown in the metric system and pound system.
 
 “Example”<br />
 24.5 - 34.3 N·m (2.5 - 3.5 kgf-m, 18.1 - 25.3 ft-lb)
@@ -111,7 +111,7 @@ The chassis number is stamped on the cowl panel in the engine compartment, where
 
 ## Engine Type and Engine Number
 
-The engine type is embossed on the front side of the vehicle.
+The engine type is embossed on the front side of the vehicle <!-- sic -->.
 
 ![GI00008-99999](../../figures/l200/gi/gi00008-99999.png)
 
@@ -223,19 +223,19 @@ The engine number is stamped on the side of the cylinder block as shown in the i
   <tr>
     <td>Brake fluid</td>
     <td>Grade</td>
-    <td>DOT 3 or SEA<!-- sic --> J1703</td>
+    <td>DOT 3 or SAE J1703</td>
   </tr>
   <tr>
     <td colspan="2">Brake pedal free play mm (inch)</td>
     <td>7 - 12 (0.27 - 0.47) while engine is stopped</td>
   </tr>
   <tr>
-    <td colspan="2">Cluch<!-- sic --> pedal free play mm (inch)</td>
+    <td colspan="2">Clutch pedal free play mm (inch)</td>
     <td>10 - 30 (0.40 - 1.18)</td>
   </tr>
   <tr>
     <td colspan="2">Parking brake lever</td>
-    <td>Should "set" within 2 - 6 notches when apply 20 kgf by hand</td>
+    <td>Should "set" within 2 - 6 notches when applying 20 kgf by hand</td>
   </tr>
   <tr>
     <td colspan="2">Exhaust emission concentration</td>
@@ -334,7 +334,7 @@ The engine number is stamped on the side of the cylinder block as shown in the i
     <td>49/3200</td>
   </tr>
   <tr>
-    <td colspan="2">Recommendation fuel</td>
+    <td colspan="2">Recommended fuel</td>
     <td>Octane No.90 (RON) or higher</td>
   </tr>
   <tr>
@@ -344,7 +344,7 @@ The engine number is stamped on the side of the cylinder block as shown in the i
   <tr>
     <td rowspan="2">CLUTCH</td>
     <td colspan="2">Type</td>
-    <td>Dry single plate, diaphgram<!-- sic --></td>
+    <td>Dry single plate, diaphragm</td>
   </tr>
   <tr>
     <td colspan="2">Operation</td>
@@ -392,7 +392,7 @@ The engine number is stamped on the side of the cylinder block as shown in the i
     <td>3.538</td>
   </tr>
   <tr>
-    <td colspan="2">Fine<!-- sic --> drive ratio</td>
+    <td colspan="2">Final drive ratio</td>
     <td>4.722</td>
   </tr>
   <tr>
@@ -416,7 +416,7 @@ The engine number is stamped on the side of the cylinder block as shown in the i
   <tr>
     <td rowspan="2">BRAKES</td>
     <td colspan="2">System</td>
-    <td>Power-assisted, front/rear sprit<!-- sic --> hydraulic circuits</td>
+    <td>Power-assisted, front/rear split hydraulic circuits</td>
   </tr>
   <tr>
     <td colspan="2">Type</td>
@@ -432,12 +432,12 @@ The engine number is stamped on the side of the cylinder block as shown in the i
     <td>4.00 B x 12</td>
   </tr>
   <tr>
-    <td colspan="2">Wheel off set</td>
+    <td colspan="2">Wheel offset</td>
     <td>+ 50</td>
   </tr>
   <tr>
     <td rowspan="11">BULB</td>
-    <td colspan="2">Headlights mm</td>
+    <td colspan="2">Headlights mm <!-- sic --></td>
     <td>60/55</td>
   </tr>
   <tr>
@@ -496,7 +496,7 @@ Type EF-CL engine is a 4-cycle, water cooled, in-line 3 cylinder, SOHC, carburet
 
 ### Cylinder Head
 
-The cylinder head is made of aluminium alloy. The combustion chamber is aadopted<!-- sic --> a polyspherical
+The cylinder head is made of aluminium alloy. The combustion chamber has adopted a polyspherical
 
 ![GI00020-99999](../../figures/l200/gi/gi00020-99999.png)
 
@@ -567,7 +567,7 @@ The oil passes through each passage inside the cylinder block. In this way, the 
 
 #### Carburetor
 
-The carburetor is a single-barred<!-- sic --> type equipped with wax type automatic choke mechanism.
+The carburetor is a single-barrel type equipped with wax type automatic choke mechanism.
 
 ![GI00028-99999](../../figures/l200/gi/gi00028-99999.png)
 
@@ -594,7 +594,7 @@ The front and rear stylings have been redesigned to give the car a naturally gro
 
 <a id="gi-24"></a>
 
-### Interior Designed
+### Interior Design
 
 1. The seat design has been renewed for both front and rear.
 
@@ -627,10 +627,10 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
   <tr><td colspan="3">Reduction ratio from engine to transmission</td><td>1.000</td></tr>
   <tr><td colspan="3">Manufacturer</td><td>DAIKIN</td></tr>
   <tr><td colspan="3">Type</td><td>Dry, single-disc, diaphragm</td></tr>
-  <tr><td colspan="3">Operaion<!-- sic --> method</td><td>Mechanically operated type</td></tr>
+  <tr><td colspan="3">Operation method</td><td>Mechanically operated type</td></tr>
   <tr><td rowspan="4">Facing</td><td colspan="2">Manufacturer</td><td>DAIKIN</td></tr>
   <tr><td colspan="2">Dimensions mm (inch)<br />[Outer dia. x inner dia. x thickness]</td><td>160 x 110 x 3.0 (6.30 x 4.33 x 0.12)</td></tr>
-  <tr><td colspan="2">Facing area and No. of piece<br />cm<sup>2</sup>(inch<sup>2</sup>)</td><td>106 (16.43)</td></tr>
+  <tr><td colspan="2">Facing area and No. of pieces<br />cm<sup>2</sup>(inch<sup>2</sup>)</td><td>106 (16.43)</td></tr>
   <tr><td colspan="2">Material</td><td>Molding</td></tr>
   <tr><td rowspan="3">Clutch pedal</td><td colspan="2">Installation height of clutch pedal<br />(0 to 5 mm lower than height of brake pedal) mm (inch)</td><td>RHD</td><td>157 ± 5.0</td></tr>
   <tr><td colspan="2">Clearance between upper surface of pedal pad and floor sheet with clutch disengaged</td><td>RHD</td><td>68 mm (2.7 inches) or more</td></tr>
@@ -673,7 +673,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 
 ### Brake Line
 
-Brake line adopt a front/rear type dual brake piping.
+Brake line adopts a front/rear type dual brake piping.
 
 ![GI00036-99999](../../figures/l200/gi/gi00036-99999.png)
 
@@ -694,7 +694,7 @@ Brake line adopt a front/rear type dual brake piping.
   <tbody>
   <tr><td>Size inch</td><td>6</td></tr>
   <tr><td>Effective stroke mm (inch)</td><td>32.5 (1.28)</td></tr>
-  <tr><td>Diaphgram<!-- sic --> diameter mm (inch)</td><td>153 (6.02)</td></tr>
+  <tr><td>Diaphragm diameter mm (inch)</td><td>153 (6.02)</td></tr>
   <tr><td>Servo ratio</td><td>2.8</td></tr>
   <tr><td>Jumping force N (kgf,lb)</td><td>196 (20, 44)</td></tr>
   </tbody>
@@ -742,7 +742,7 @@ Brake line adopt a front/rear type dual brake piping.
 
 ### Steering
 
-The steering mechenism<!-- sic --> employs a rack and pinion type.
+The steering mechanism employs a rack and pinion type.
 
 ![GI00043-99999](../../figures/l200/gi/gi00043-99999.png)
 
@@ -756,7 +756,7 @@ The steering mechenism<!-- sic --> employs a rack and pinion type.
 | Maximum turns lock to lock Turns | 3.9 |
 | Rack stroke mm (inch) | 119 (4.69) |
 | Steering pinion tooth number | 5 |
-| Number of rack tooth | 25 |
+| Number of rack teeth | 25 |
 | Turning angle | Outer: 33° 00', Inner: 37° 50' |
 | Minimum turning radius m (ft) | 4.4 |
 

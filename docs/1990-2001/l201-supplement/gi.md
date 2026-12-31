@@ -8,13 +8,13 @@ description: "Important Safety Notice, Warnings, Cautions and Notes, Vehicle Mod
 
 ## Important Safety Notice
 
-The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazard. However, one can handle it safely if he has the required knowledge.
+The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazardous. However, one can handle it safely if he has the required knowledge.
 
 Correct service methods and repair procedures are very vital for assuring not only the safety and reliability of a vehicle, but also the safety of service personnel concerned.
 
-The methods and procedures contained in this manual describe in a general way the techniques which the manufacturer has recommended. Thus, they will contribute to ensuring the reliability of the products. The contents of the servicing operations come in a wide variety of ways. Moreover, techniques, tools and parts necessary for each operation are different widely from each other.
+The methods and procedures contained in this manual describe in a general way the techniques which the manufacturer has recommended. Thus, they will contribute to ensuring the reliability of the products. The contents of the servicing operations come in a wide variety of ways. Moreover, techniques, tools and parts necessary for each operation differ widely from each other.
 
-This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, any one who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
+This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, anyone who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
 
 Therefore, one should not perform any service if he is not capable of making responsible selection and/or if he can not understand the contents herein described, for this manual has been prepared for experienced service personnel.
 
@@ -49,13 +49,13 @@ The following list describes general WARNINGS:
 - Be sure that the ignition switch is always in the OFF position, unless otherwise required by the procedure.
 - Set the parking brake when working on the vehicle.
 - Operate the engine only in a well-ventilated area to avoid the danger of carbon monoxide.
-- Keep yourself and your clothing away moving parts, when the engine is running, especially from the fan and belts.
+- Keep yourself and your clothing away from moving parts, when the engine is running, especially from the fan and belts.
 - To prevent serious burns, avoid contact with hot metal parts such as the radiator, exhaust manifold, tail pipe, catalytic converter and muffler.
 - Do not smoke while working on a vehicle.
 - To avoid injury, always remove rings, watches, loose hanging jewelry, and loose clothing before beginning to work on a vehicle.
-- Keep hands and other objects clear of radiator fan blades! The electric cooling fan is mounted on the radiator and can start to operate at any time by an increase in underhood temperature. The electric cooling fan is also mounted on the condenser for air conditioner and start to operate in anytime during air conditioner switch “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
+- Keep hands and other objects clear of radiator fan blades! The electric cooling fan is mounted on the radiator and can start to operate at any time by an increase in underhood temperature. The electric cooling fan is also mounted on the condenser for air conditioner and starts to operate at any time during air conditioner switch “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
 
-The UNITS used in this manual are showed as the SI UNIT (International System of Unit), and alternatively showed in the metric system and pound system.
+The UNITS used in this manual are shown as the SI UNIT (International System of Units), and alternatively shown in the metric system and pound system.
 
 “Example”
 
@@ -82,7 +82,7 @@ The UNITS used in this manual are showed as the SI UNIT (International System of
 | --- | --- |
 | W14 | White |
 | P06 | Silver. M |
-| G33 | Elegan<!-- sic --> Green |
+| G33 | Elegant Green |
 | T07 | Gold |
 | F01 | Silver |
 | Y03 | Yellow |
@@ -121,7 +121,7 @@ The UNITS used in this manual are showed as the SI UNIT (International System of
 <tr><td>Brake fluid</td><td>Grade</td><td>DOT 3 or SAE J1703</td></tr>
 <tr><td>Brake pedal free play</td><td>mm (inch)</td><td>7 - 12 (0.27 - 0.47) while engine is stopped</td></tr>
 <tr><td colspan="2">Clutch pedal free play mm (inch)</td><td>10 - 30 (0.40 - 1.18)</td></tr>
-<tr><td colspan="2">Parking brake lever</td><td>Should “set” within 2 - 6 notches when apply 20 kgf by hand</td></tr>
+<tr><td colspan="2">Parking brake lever</td><td>Should “set” within 2 - 6 notches when applying 20 kgf by hand</td></tr>
 <tr><td rowspan="2">Exhaust emission<br />concentration<br />(At tail pipe)</td><td>Idle CO Vol. %</td><td>1.5 <sup>+1.0</sup><sub>-0.5</sub></td></tr>
 <tr><td>Idle HC Max. ppm</td><td>800 and under</td></tr>
 </tbody>
@@ -150,11 +150,11 @@ The UNITS used in this manual are showed as the SI UNIT (International System of
 <tr><td>NGK</td><td>BP-5ES, BPR-5ES</td></tr>
 <tr><td rowspan="2">Spark plug gap<br />mm (inch)</td><td>NIPPONDENSO</td><td>0.7 - 0.8 (0.027 - 0.031)</td></tr>
 <tr><td>NGK</td><td>0.8 - 0.9 (0.031 - 0.035)</td></tr>
-<tr><td colspan="2">Coolant capacity<br />(including reserver<!-- sic --> tank) ℓ</td><td>3.1</td></tr>
+<tr><td colspan="2">Coolant capacity<br />(including reserve tank) ℓ</td><td>3.1</td></tr>
 <tr><td colspan="2">Coolant reserve tank<br />(Low, Full) ℓ</td><td>0.15, 0.35</td></tr>
 <tr><td colspan="2">Max. output power kW/rpm</td><td>27.5 kW/5500 rpm (DIN)</td></tr>
 <tr><td colspan="2">Max. output torque Nm/rpm</td><td>62.7 kW/3200 rpm (DIN)</td></tr>
-<tr><td colspan="2">Recommendation fuel</td><td>Unleaded. Octane No. 90 (RON) or higher</td></tr>
+<tr><td colspan="2">Recommended fuel</td><td>Unleaded. Octane No. 90 (RON) or higher</td></tr>
 <tr><td colspan="2">Fuel tank capacity ℓ</td><td>32</td></tr>
 <tr><td rowspan="2">CLUTCH</td><td colspan="2">Type</td><td>Dry single plate, diaphragm</td></tr>
 <tr><td colspan="2">Operation</td><td>Mechanical</td></tr>
@@ -180,11 +180,11 @@ The UNITS used in this manual are showed as the SI UNIT (International System of
 <tr><td colspan="2">Rear suspension</td><td>Independent, Semi-trailing</td></tr>
 <tr><td rowspan="2">STEERING</td><td colspan="2">Type</td><td>Rack &amp; Pinion (Constant gear)</td></tr>
 <tr><td colspan="2">Gear ratio</td><td>17.8 (Over all)</td></tr>
-<tr><td rowspan="2">BRAKES</td><td colspan="2">System</td><td>Power-assisted, front/rear sprit<!-- sic --> hydraulic circuits</td></tr>
+<tr><td rowspan="2">BRAKES</td><td colspan="2">System</td><td>Power-assisted, front/rear split hydraulic circuits</td></tr>
 <tr><td colspan="2">Type</td><td>Front disc, Rear drum</td></tr>
 <tr><td rowspan="3">WHEEL &amp; TIRE</td><td colspan="2">Tire size</td><td>155/70R12</td></tr>
 <tr><td colspan="2">Wheel size</td><td>4.00 B × 12</td></tr>
-<tr><td colspan="2">Wheel off set (mm)</td><td>+ 50</td></tr>
+<tr><td colspan="2">Wheel offset (mm)</td><td>+ 50</td></tr>
 <tr><td rowspan="11">BULB</td><td colspan="2">Headlights (W)</td><td>65/55</td></tr>
 <tr><td colspan="2">Clearance lights (W)</td><td>5</td></tr>
 <tr><td colspan="2">Front turn signal lights (W)</td><td>21</td></tr>
@@ -229,7 +229,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 <tr><td colspan="3">Operation method</td><td>Mechanically operated type</td></tr>
 <tr><td rowspan="4">Facing</td><td colspan="2">Manufacturer</td><td>DAIKIN</td></tr>
 <tr><td colspan="2">Dimensions mm (inch)<br />[Outer dia. × inner dia. × thickness]</td><td>170 × 110 × 3.0 (6.70 × 4.33 × 0.12)</td></tr>
-<tr><td colspan="2">Facing area and No. of piece<br />cm<sup>2</sup> (inch)<sup>2</sup></td><td>131 (20.31)</td></tr>
+<tr><td colspan="2">Facing area and No. of pieces<br />cm<sup>2</sup> (inch)<sup>2</sup></td><td>131 (20.31)</td></tr>
 <tr><td colspan="2">Material</td><td>Molding</td></tr>
 <tr><td rowspan="3">Clutch pedal</td><td colspan="2">Installation height of clutch pedal<br />mm (inch)<br />(0 to 5 mm lower than height of brake pedal)</td><td>RHD</td><td>154.5 ± 2.5 (6.08 ± 0.1)</td></tr>
 <tr><td colspan="2">Clearance between upper surface of pedal pad and floor sheet with clutch disengaged</td><td>RHD</td><td>68 mm (2.7 inches) or more</td></tr>
@@ -285,7 +285,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 <tr><td colspan="2">Stall torque ratio</td><td>(2.8 ~ 3.0)</td></tr>
 <tr><td colspan="2">Standard stall rpm</td><td>(3400)</td></tr>
 <tr><td rowspan="7">Transmission type</td><td colspan="2">Automatic gear shift</td><td>Three forward speeds, One reverse speed</td></tr>
-<tr><td colspan="2">Control element</td><td>Wet type multiple clutch : 2 set<br />Band type brake : 1 set<br />Wet type multiple brake : 1 set<br />One way clutch : 1 piece</td></tr>
+<tr><td colspan="2">Control element</td><td>Wet type multiple clutch : 2 sets<br />Band type brake : 1 set<br />Wet type multiple brake : 1 set<br />One way clutch : 1 piece</td></tr>
 <tr><td colspan="2">Gear ratio</td><td>1st gear: 2.800, 2nd gear: 1.540, 3rd gear: 1.000<br />Reverse gear: 2.333</td></tr>
 <tr><td colspan="2">Reduction gear ratio</td><td>3.966</td></tr>
 <tr><td colspan="2">Speedometer gear ratio</td><td>19/19</td></tr>
@@ -314,7 +314,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 | Maximum turns lock to lock | 3.5 |
 | Rack stroke mm (inch) | 119 (4.69) |
 | Steering pinion tooth number | 5 |
-| Number of rack tooth | 24 |
+| Number of rack teeth | 24 |
 | Turning angle | Outer: 33°00', Inner: 37°50' |
 | Minimum turning radius (Tire) m (ft) | 4.5 (14.8) |
 
@@ -333,8 +333,8 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 - A solid disc rotor is installed at the front brake.
 - On all models, the rear brake is provided with a leading and trailing type drum brake having a function of automatic clearance adjustment.
 - All vehicles are provided with a proportioning valve which optimizes the rear brake fluid pressure in accordance with the front brake fluid pressure. However, the type of the proportioning valve varies, depending upon the brake piping methods and destinations.
-- The general specification adopt<!-- sic --> a front/rear type dual brake piping.
-- The parking brake employs a center level<!-- sic --> type. The working travel of the parking brake can be adjusted at the vehicle interior.
+- The general specification adopts a front/rear type dual brake piping.
+- The parking brake employs a center lever type. The working travel of the parking brake can be adjusted at the vehicle interior.
 - A suspension type brake pedal is employed.
 
 ### Brake Booster and Master Cylinder
@@ -353,7 +353,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 </tbody>
 </table>
 
-#### Brake Booster Specfications <!-- Sic -->
+#### Brake Booster Specifications
 
 <table>
 <tbody>

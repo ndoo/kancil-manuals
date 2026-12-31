@@ -10,13 +10,13 @@ description: "Important Safety Notice, Warnings, Cautions and Notes, How to Use 
 
 ## Important Safety Notice
 
-The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazard<!-- sic -->. However, one can handle it safely if he has the required knowledge.
+The vehicle is a machine comprising a great number of parts. Basically speaking, the vehicle is potentially hazardous. However, one can handle it safely if he has the required knowledge.
 
 Correct service methods and repair procedures are very vital for assuring not only the safety and reliability of a vehicle, but also the safety of service personnel concerned.
 
-The methods and procedures contained in this manual describe in a general way the techniques which the manufacturer has recommended. Thus, they will contribute to ensuring the reliability of the products. The contents of the servicing operations come in a wide variety of ways. Moreover, techniques, tools and parts necessary for each operation are different widely from each other.
+The methods and procedures contained in this manual describe in a general way the techniques which the manufacturer has recommended. Thus, they will contribute to ensuring the reliability of the products. The contents of the servicing operations come in a wide variety of ways. Moreover, techniques, tools and parts necessary for each operation differ widely from each other.
 
-This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, any one who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
+This manual does not cover all details of techniques, procedures, parts, tools and handling instructions which are necessary for these operations, for such coverage is impossible. Hence, anyone who obtains this manual is expected first to make his responsible selection as to techniques, tools and parts which are necessary for servicing the vehicle concerned properly. Furthermore, he must assume responsibility for his actions in connection with his own safety.
 
 Therefore, one should not perform any service if he is not capable of making responsible selection and/or if he can not understand the contents herein described, for this manual has been prepared for experienced service personnel.
 
@@ -55,7 +55,7 @@ The following list describes general WARNINGS:
 - To avoid injury, always remove rings, watches, loose hanging jewelry, and loose clothing before beginning to work on a vehicle.
 - Keep hands and other objects clear of the radiator fan blades! The electric cooling fan is <a id="gi-3"></a><a id="git00003-00000"></a>or turning ON of the air conditioner switch in the case of vehicles equipped with an air conditioner. The electric cooling fan is also mounted on the condenser for air conditioner and starts to operate anytime when the air conditioner switch is turned “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
 
-The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (International System of Unit), and alternatively showed<!-- sic --> in the metric system and pound system.
+The UNITS used in this manual are shown as the SI UNIT (International System of Units), and alternatively shown in the metric system and pound system.
 
 “Example”<br />
 24.5 - 34.3 N·m (2.5 - 3.5 kgf-m, 18.1 - 25.3 ft-lb)
@@ -70,7 +70,7 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 
 1. The schematic diagram of components that appears at the beginning of each section describes the nomenclature and installed conditions of each component. Furthermore the tightening torque is posted in the figure.
 2. Those parts whose reuse is not permitted bear a “★” mark for an identification purpose. Be certain to replace these parts with new ones during the assembly.
-3. During the assembly, be sure to apply grease to those parts indicated by the mark in the figure.
+3. During the assembly, be sure to apply grease to those parts indicated by the mark <!-- sic --> in the figure.
 
 (Example)
 
@@ -79,7 +79,7 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 #### Servicing Procedure
 
 1. In principle, the servicing procedure is described in the following sequence given below:<br />
-   Removal, Inspection Installation, and Disassembly Inspection Assembly.
+   Removal, Inspection, Installation, and Disassembly, Inspection, Assembly.
 2. The explanation covers detailed servicing methods, specifications and notes.
 3. The main point of each item explains the servicing section and servicing procedure, using illustrations.
 
@@ -159,7 +159,7 @@ The UNITS used in this manual are showed<!-- sic --> as the SI UNIT (Internation
 | S01 | Metallic Smoke Silver |
 | B27 | Metallic Dark Blue |
 | T06 | Metallic Milenia Gold |
-| Y12 | Metallic Cooper<!-- sic --> Tone |
+| Y12 | Metallic Copper Tone |
 
 <a id="gi-7"></a>
 
@@ -239,7 +239,7 @@ The oil passes through each passage inside the cylinder block. In this way, the 
 
 #### Carburetor
 
-The carburetor is a single-barred<!-- sic --> type equipped with wax type automatic choke mechanism.
+The carburetor is a single-barrel type equipped with wax type automatic choke mechanism.
 
 ![GI00028-99999](../../figures/l200-l201-supplement/gi/gi00028-99999.png)
 
@@ -299,10 +299,10 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 <tr><td colspan="3">Reduction ratio from engine to transmission</td><td>1.000</td></tr>
 <tr><td colspan="3">Manufacturer</td><td>Exedy</td></tr>
 <tr><td colspan="3">Type</td><td>Dry, single-disc, diaphragm</td></tr>
-<tr><td colspan="3">Operaion<!-- sic --> method</td><td>Mechanically operated type</td></tr>
+<tr><td colspan="3">Operation method</td><td>Mechanically operated type</td></tr>
 <tr><td rowspan="4">Facing</td><td colspan="2">Manufacturer</td><td>Exedy</td></tr>
 <tr><td colspan="2">Dimensions mm (inch)<br />[Outer dia. x inner dia. x thickness]</td><td>160 x 110 x 3.0 (6.30 x 4.33 x 0.12)</td></tr>
-<tr><td colspan="2">Facing area and No. of piece<br />cm<sup>2</sup>(inch<sup>2</sup>)</td><td>106 (16.43)</td></tr>
+<tr><td colspan="2">Facing area and No. of pieces<br />cm<sup>2</sup>(inch<sup>2</sup>)</td><td>106 (16.43)</td></tr>
 <tr><td colspan="2">Material</td><td>Molding</td></tr>
 <tr><td rowspan="3">Clutch pedal</td><td colspan="2">Installation height of clutch pedal<br />(0 to 5 mm lower than height of brake pedal) mm (inch)</td><td>RHD</td><td>157 ± 5.0</td></tr>
 <tr><td colspan="2">Clearance between upper surface of pedal pad and floor sheet with clutch disengaged</td><td>RHD</td><td>68 mm (2.7 inches) or more</td></tr>
@@ -345,7 +345,7 @@ The installation height and reserve travel of the clutch pedal are adjusted at t
 
 ### Brake Line
 
-Brake line adopt a front/rear type dual brake piping.
+Brake line adopts a front/rear type dual brake piping.
 
 ![GI00036-99999](../../figures/l200-l201-supplement/gi/gi00036-99999.png)
 
@@ -366,7 +366,7 @@ Brake line adopt a front/rear type dual brake piping.
 <tbody>
 <tr><td>Size inch</td><td>6</td></tr>
 <tr><td>Effective stroke mm (inch)</td><td>32.5 (1.28)</td></tr>
-<tr><td>Diaphgram<!-- sic --> diameter mm (inch)</td><td>153 (6.02)</td></tr>
+<tr><td>Diaphragm diameter mm (inch)</td><td>153 (6.02)</td></tr>
 <tr><td>Servo ratio</td><td>2.8</td></tr>
 <tr><td>Jumping force N (kgf,lb)</td><td>196 (20, 44)</td></tr>
 </tbody>
@@ -428,7 +428,7 @@ The steering mechanism employs a rack and pinion type.
 | Maximum turns lock to lock Turns | 3.9 |
 | Rack stroke mm (inch) | 119 (4.69) |
 | Steering pinion tooth number | 5 |
-| Number of rack tooth | 25 |
+| Number of rack teeth | 25 |
 | Turning angle | Outer: 33° 00', Inner: 37° 50' |
 | Minimum turning radius m (ft) | 4.4 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Emission Control Systems"
 sidebar_position: 4
-description: "Emission Control System Outline, Blow by Gas Recirculating System, Choke Breaker System, Throttle Positioner System, Appendix"
+description: "Emission Control System Outline, Blow-by Gas Recirculating System, Choke Breaker System, Throttle Positioner System, Appendix"
 ---
 
 <a id="ec-2"></a>
@@ -24,9 +24,9 @@ description: "Emission Control System Outline, Blow by Gas Recirculating System,
 
 <a id="ec-3"></a>
 
-## Blow by Gas Recirculating System
+## Blow-by Gas Recirculating System
 
-To combat with air-pollution problems, the engine is equipped with a sealed type positive crankcase ventilation system in order to prevent blow-by gas generated inside the crankcase from being released into the atmosphere.
+To combat air-pollution problems, the engine is equipped with a sealed type positive crankcase ventilation system in order to prevent blow-by gas generated inside the crankcase from being released into the atmosphere.
 
 When the amount of the generated blow-by gas is small, the blow-by gas generated inside the crankcase will be introduced to the cylinder head side through the oil return hole. Then, the gas passes through the oil separator and is sucked into the intake manifold from the heat insulator section. At this time, fresh air is introduced into the crankcase from the air cleaner through the ventilation hose.
 
@@ -48,7 +48,7 @@ Replace or repair any part which exhibits defects.
 
 ## Choke Breaker System
 
-On those vehicles equipped with an automatic choke system, the opening of the choke valve is automatically regulated acording<!-- sic --> to the warm-up condition of the engine. However, the choke breaker (automatic thinner mechanism) is provided in order to prevent the mixture gas from becoming too rich by forcibly opening the choke valve to a certain degree immediately after the engine has started.
+On those vehicles equipped with an automatic choke system, the opening of the choke valve is automatically regulated according to the warm-up condition of the engine. However, the choke breaker (automatic thinner mechanism) is provided in order to prevent the mixture gas from becoming too rich by forcibly opening the choke valve to a certain degree immediately after the engine has started.
 
 When the engine starts, the negative pressure of the intake manifold is applied to the choke breaker through the jet. Consequently, the choke breaker opens the choke valve.
 
@@ -75,7 +75,7 @@ The jet has a flow of 100 cm³/min (100 cc/min). The jet prevents the choke valv
    ![EC00011-99999](../../figures/l200/ec/ec00011-99999.png)
 
    1. Remove the jet.
-   2. Apply negative pressure to the jet from the intake manifold side, using a MityVac. At this time, ensure that the apply<!-- sic --> negative pressure changes to positive pressure gradually.
+   2. Apply negative pressure to the jet from the intake manifold side, using a MityVac. At this time, ensure that the applied negative pressure changes to positive pressure gradually.
    3. Apply negative pressure to the jet from the choke breaker side, using a MityVac. At this time, ensure that the applied negative pressure changes to positive pressure faster than the check carried out on step (2).
 
       If not, replace the jet.
@@ -176,7 +176,7 @@ In this way, the throttle valve closes gradually and the engine revolution speed
 
    1. Remove the VTV.
    2. Apply negative pressure to the VTV from the intake manifold side, using a MityVac. At this time, ensure that the applied negative pressure changes to atmospheric pressure gradually.
-   3. Apply negative pressure to the VTV from the throttle positioner side, using a MityVac. At this time, ensure that the applied negative pressure changes to positive pressure faster than the check carried on the step (2). If not, replace the VTV.
+   3. Apply negative pressure to the VTV from the throttle positioner side, using a MityVac. At this time, ensure that the applied negative pressure changes to positive pressure faster than the check carried out on the step (2). If not, replace the VTV.
 
 ## Appendix
 

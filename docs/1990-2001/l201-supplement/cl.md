@@ -24,7 +24,7 @@ description: "Appendix, Specifications, Troubleshooting, Tightening Torques"
 <tr><td colspan="3">Operation method</td><td>Mechanically operated type</td></tr>
 <tr><td rowspan="4">Facing</td><td colspan="2">Manufacturer</td><td>DAIKIN</td></tr>
 <tr><td colspan="2">Dimensions mm (inch)<br />[Outer dia. × inner dia. × thickness]</td><td>170 × 110 × 3.0 (6.70 × 4.33 × 0.12)</td></tr>
-<tr><td colspan="2">Facing area and No. of piece<br />cm² (inch²)</td><td>131 (20.305)</td></tr>
+<tr><td colspan="2">Facing area and No. of pieces<br />cm² (inch²)</td><td>131 (20.305)</td></tr>
 <tr><td colspan="2">Material</td><td>Molding</td></tr>
 <tr><td rowspan="3">Clutch<br />pedal</td><td colspan="2">Installation height of clutch pedal<br />mm (inch)<br />(0 to 5 mm lower than height of brake pedal)</td><td>RHD</td><td>157 - 162 (6.18 - 6.37)</td></tr>
 <tr><td colspan="2">Clearance between upper surface of pedal pad and floor sheet with clutch disengaged</td><td>RHD</td><td>68 mm (2.7 inches) or more</td></tr>
