@@ -3,7 +3,7 @@ const YES = 'yes';
 const NO = 'no';
 const UNKNOWN = 'unknown';
 
-const UNCLEAR = 'washer or flange';
+export const UNCLEAR = 'washer or flange';
 const NO_THREAD = ['hole plug', 'screw grommet'];
 const NO_HEAD = ['stud', ...NO_THREAD];
 export const NO_LENGTH = ['nut', ...NO_THREAD];
@@ -19,9 +19,13 @@ export const MARKS = {
   'three lines': ['7T'],
 };
 
-// Hand-turned heads that one person calls a butterfly and another a knob.
-const HAND_TURNED = ['butterfly', 'knob'];
-const alike = (have, want) => HAND_TURNED.includes(have) && HAND_TURNED.includes(want);
+// Heads that are easily taken for each other.
+const ALIKE = [
+  ['butterfly', 'knob'],
+  ['pan', 'pan washer'],
+  ['pan', 'binding'],
+];
+const alike = (have, want) => have !== want && ALIKE.some((pair) => pair.includes(have) && pair.includes(want));
 
 const same = (have, want) => (have ? (have === want ? YES : NO) : UNKNOWN);
 const near = (have, want, within) =>
@@ -33,9 +37,10 @@ const TESTS = {
   head: (f, v) =>
     NO_HEAD.includes(f.type)
       ? NO
-      : f.washer === UNCLEAR && f.head === 'hexagon' && v === 'hexagon flange'
+      : f.washer === UNCLEAR &&
+          ((f.head === 'hexagon' && v === 'hexagon flange') || (f.head === 'pan' && v === 'pan'))
         ? UNKNOWN
-        : f.head !== v && alike(f.head, v)
+        : alike(f.head, v)
           ? UNKNOWN
           : same(f.head, v),
   drive: (f, v) => (f.type === 'nut' || NO_HEAD.includes(f.type) ? NO : same(f.drive, v)),
@@ -71,8 +76,9 @@ export function search(data, filters) {
   const active = FILTERS.filter((k) => filters[k]);
   const matches = [];
   const possible = [];
+  const unread = [];
   let unrecorded = 0;
-  if (!active.length && !filters.model && !filters.area) return {matches, possible, unrecorded};
+  if (!active.length && !filters.model && !filters.area) return {matches, possible, unread, unrecorded};
   for (const f of data.fasteners) {
     const uses = f.uses.filter((u) => {
       const figure = data.figures[u.fig];
@@ -99,7 +105,8 @@ export function search(data, filters) {
       continue;
     }
     const off = filters.l && f.l ? Math.abs(f.l - filters.l) : 0;
-    (unknown.length ? possible : matches).push({f, uses, unknown, off, close});
+    const shapeless = !f.head && !f.crop && unknown.includes('head');
+    (shapeless ? unread : unknown.length ? possible : matches).push({f, uses, unknown, off, close});
   }
   const order = (a, b) =>
     b.close - a.close ||
@@ -108,5 +115,5 @@ export function search(data, filters) {
     (a.f.d || 99) - (b.f.d || 99) ||
     (a.f.l || 999) - (b.f.l || 999) ||
     a.f.pn.localeCompare(b.f.pn);
-  return {matches: matches.sort(order), possible: possible.sort(order), unrecorded};
+  return {matches: matches.sort(order), possible: possible.sort(order), unread: unread.sort(order), unrecorded};
 }

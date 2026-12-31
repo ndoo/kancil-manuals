@@ -242,7 +242,7 @@ Applies to `(9003-9501) EFCL,EFXL,EFKL(2 VALVE) ED`.
 |---|---|---|---|---|---|---|
 | 39 | 13801-87201 | Arm sub-assy, valve rocker, no.1 | 3 | 08.1994 - 01.1995 |  | Superseded by 13801-87202 |
 | 39 | 13811-87202 | Arm sub-assy, valve rocker, no.1 | 3 | 03.1990 - 08.1994 |  | W/HOLE ID 2.5; Superseded by 13801-87202 |
-| 42 | 90048-15006 | Screw, valve adjusting | 12 | 03.1990 - 01.1995 |  |  |
+| 42 | 90048-15006 | Screw, valve adjusting, 23.5 mm long | 12 | 03.1990 - 01.1995 |  |  |
 | 32 | 13741-87201 | Retainer, valve spring | 6 | 03.1990 - 01.1995 |  | OD 27 ID 12.5 |
 | 21 | 13523-87202 | Pulley, camshaft timing belt | 1 | 03.1990 - 08.1992 |  |  |
 | 21 | 13523-87203 | Pulley, camshaft timing belt | 1 | 08.1992 - 01.1995 |  | Superseded by 13523-87205 |
@@ -295,7 +295,7 @@ Read from the catalogue's Japan edition, the closest variant to the Malaysian 66
 | 15 | 13501-87211 | Camshaft | 1 | 03.1990 - 01.1995 |  |  |
 | 39 | 13811-87202 | Arm sub-assy, valve rocker, no.1 | 3 | 03.1990 - 08.1994 |  | ID 2.5 hole included; Superseded by 13801-87202 |
 | 39 | 13801-87201 | Arm sub-assy, valve rocker, no.1 | 3 | 08.1994 - 01.1995 |  | Superseded by 13801-87202 |
-| 42 | 90048-15006 | Screw, valve adjusting | 12 | 03.1990 - 01.1995 |  |  |
+| 42 | 90048-15006 | Screw, valve adjusting, 23.5 mm long | 12 | 03.1990 - 01.1995 |  |  |
 | 64 | 90043-11277 | Seal, type t oil | 1 | 01.1991 - 01.1995 |  | T 9.2 |
 | 34 | 90045-01462 | Spring, compression (for valve) | 6 | 03.1990 - 01.1995 |  | SANKO orange |
 | 33 | 90048-13005 | Lock, valve spring retainer | 12 | 03.1990 - 01.1995 |  |  |
@@ -342,7 +342,7 @@ Read from the catalogue's Europe edition, the closest variant to the Malaysian 8
 |---|---|---|---|---|---|---|
 | 39 | 13801-87201 | Arm sub-assy, valve rocker, no.1 | 3 | 08.1994 - 01.1995 |  | Superseded by 13801-87202 |
 | 39 | 13811-87202 | Arm sub-assy, valve rocker, no.1 | 3 | 03.1990 - 08.1994 |  | W/HOLE ID 2.5; Superseded by 13801-87202 |
-| 42 | 90048-15006 | Screw, valve adjusting | 12 | 03.1990 - 01.1995 |  |  |
+| 42 | 90048-15006 | Screw, valve adjusting, 23.5 mm long | 12 | 03.1990 - 01.1995 |  |  |
 | 32 | 13741-87201 | Retainer, valve spring | 6 | 03.1990 - 01.1995 |  | OD 27 ID 12.5 |
 | 21 | 13523-87202 | Pulley, camshaft timing belt | 1 | 03.1990 - 08.1994 |  |  |
 | 23 | 13711-87202 | Valve, intake | 3 | 06.1990 - 08.1994 |  |  |

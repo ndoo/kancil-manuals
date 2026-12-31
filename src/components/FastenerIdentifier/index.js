@@ -3,14 +3,17 @@ import Link from '@docusaurus/Link';
 import {useHistory, useLocation} from '@docusaurus/router';
 import data from '@site/src/data/fasteners.json';
 import Icon from './icons';
-import {FILTERS, MARKS, NO_LENGTH, search} from './match';
+import {FILTERS, MARKS, NO_LENGTH, search, UNCLEAR} from './match';
 import styles from './styles.module.css';
 
+const DRAWINGS = require.context('@site/docs/figures/parts', true, /\.png$/);
+const CROP_SIZE = 110;
+const CROP_MARGIN = 8;
 const PAGE = 20;
 const ENOUGH = 20;
 const TYPES = ['bolt', 'screw', 'stud', 'nut', 'threaded plug', 'hole plug', 'screw grommet'];
 const NUT_HEADS = ['cap', 'wing', 'castle', 'clip', 'weld'];
-const HEADS = ['hexagon', 'hexagon flange', 'pan', 'countersunk', 'oval', 'round', 'square', 'headless', 'butterfly', 'knob'];
+const HEADS = ['hexagon', 'hexagon flange', 'pan', 'binding', 'pan washer', 'countersunk', 'oval', 'round', 'square', 'headless', 'butterfly', 'knob'];
 const WASHERS = ['none', 'spring', 'plate', 'spring and plate'];
 const KEYS = [...FILTERS, 'tol', 'model', 'area'];
 const NAMES = {
@@ -35,12 +38,18 @@ const BASIS = {
   catalogue: 'size printed in the catalogue',
   measured: 'size measured',
 };
-const SHAPE_BASIS = {drawing: 'shape read from the drawing', series: 'shape from the number series'};
+const SHAPE_BASIS = {
+  drawing: 'shape read from the drawing',
+  listing: "shape from a seller's listing of this number",
+  observation: 'shape reported by someone who knows the part',
+  series: 'shape from the number series',
+};
 const DETAIL_BASIS = {
   catalogue: 'from the catalogue',
   manual: 'from the manual',
   measured: 'from a part in hand',
   photo: 'from photographs of parts with this number',
+  series: 'from the number series',
 };
 
 const WASHER_TEXT = {
@@ -119,8 +128,10 @@ function describe(f) {
     f.head && f.head !== 'other' && `${f.head}${f.type === 'nut' ? '' : ' head'}`,
     f.drive && f.drive !== 'none' && `${f.drive} drive`,
     f.washer && f.washer !== 'none' && WASHER_TEXT[f.washer],
+    f.wd && `plain washer about ${f.wd} mm across`,
     f.kind === 'self-tapping' && 'self-tapping',
     f.extent && `${f.extent} thread`,
+    f.tip && `${f.tip} tip`,
     f.tl && `${f.tl} mm of thread`,
     f.od && `${f.od} mm across`,
     f.finish,
@@ -128,6 +139,40 @@ function describe(f) {
   ]
     .filter(Boolean)
     .join(', ');
+}
+
+function Crop({pn, image, box}) {
+  const [x0, y0, x1, y1] = box;
+  const width = x1 - x0 + 2 * CROP_MARGIN;
+  const height = y1 - y0 + 2 * CROP_MARGIN;
+  const scale = CROP_SIZE / Math.max(width, height);
+  const asset = DRAWINGS(`./${image}`);
+  return (
+    <div className={styles.crop} style={{width: width * scale, height: height * scale}}>
+      <div
+        role="img"
+        aria-label={`${pn} in the parts drawing`}
+        style={{
+          width,
+          height,
+          transform: `scale(${scale})`,
+          transformOrigin: '0 0',
+          background: `#fff url("${asset.default ?? asset}") ${CROP_MARGIN - x0}px ${CROP_MARGIN - y0}px no-repeat`,
+        }}
+      />
+    </div>
+  );
+}
+
+function doubts(f, unknown) {
+  const groups = {'Not confirmed': [], 'Not recorded': [], 'May differ': []};
+  for (const k of unknown) {
+    const have = k === 'mark' ? f.strength : f[k];
+    const unclear = ['head', 'washer'].includes(k) && (f.washer === UNCLEAR || (!have && f.crop));
+    const title = unclear ? 'Not confirmed' : have && have !== 'captive' ? 'May differ' : 'Not recorded';
+    if (!groups[title].includes(NAMES[k])) groups[title].push(NAMES[k]);
+  }
+  return Object.entries(groups).filter(([, names]) => names.length);
 }
 
 function Card({f, uses, unknown}) {
@@ -144,13 +189,16 @@ function Card({f, uses, unknown}) {
   const paired = [f.spring && ['Spring', f.spring], f.seal && ['Seal or gasket', f.seal]].filter(Boolean);
   return (
     <li className={styles.card}>
+      {f.crop && <Crop pn={f.pn} {...f.crop} />}
       <div className={styles.title}>
         <code>{f.pn}</code> <strong>{f.name || label(f.type)}</strong>
       </div>
       <div>{describe(f) || 'No size or shape recorded'}</div>
       {unknown.length > 0 && (
         <div className={styles.unknown}>
-          Not confirmed: {[...new Set(unknown.map((k) => NAMES[k]))].join(', ')}
+          {doubts(f, unknown)
+            .map(([title, names]) => `${title}: ${names.join(', ')}`)
+            .join('. ')}
         </div>
       )}
       {paired.map(([title, list]) => (
@@ -164,7 +212,16 @@ function Card({f, uses, unknown}) {
           ))}
         </div>
       ))}
-      {f.generic && <div>Generic replacement: {f.generic}</div>}
+      {f.direct && (
+        <div>
+          Direct substitute: <strong>{f.direct}</strong>
+        </div>
+      )}
+      {f.alternative && (
+        <div>
+          {f.kind === 'self-tapping' ? 'Alternative that re-cuts the thread' : 'ISO alternative'}: {f.alternative}
+        </div>
+      )}
       {f.notes && <div>{f.notes}</div>}
       <details open={figures.length <= 3}>
         <summary>
@@ -260,7 +317,7 @@ export default function FastenerIdentifier() {
     write(value === 'hole plug' || value === 'screw grommet' ? next : {...next, od: ''});
   };
 
-  const {matches, possible, unrecorded} = useMemo(() => search(data, filters), [filters]);
+  const {matches, possible, unread, unrecorded} = useMemo(() => search(data, filters), [filters]);
   const threaded = type !== 'hole plug' && type !== 'screw grommet';
   const long = !NO_LENGTH.includes(type);
   const headed = !type || type === 'bolt' || type === 'screw' || type === 'threaded plug';
@@ -346,16 +403,21 @@ export default function FastenerIdentifier() {
       </div>
       <div aria-live="polite">
         {!any && <p>Enter anything you know. {data.fasteners.length} fasteners are listed.</p>}
-        {any && !matches.length && !possible.length && (
+        {any && !matches.length && !possible.length && !unread.length && (
           <p>No fastener fits all of these. Remove the detail you are least sure of, or widen the length tolerance.</p>
         )}
-        {any && !matches.length && possible.length > 0 && <p>No fastener is confirmed on every detail.</p>}
+        {any && !matches.length && possible.length + unread.length > 0 && <p>No fastener has every detail recorded as you entered it.</p>}
       </div>
       <Results title="Matches" rows={matches} />
       <Results
         title="Possible matches"
-        note="Nothing recorded rules these out, but at least one detail you entered is not confirmed for them."
+        note="Nothing recorded rules these out, but at least one detail you entered is not recorded, cannot be read clearly, or may differ."
         rows={possible}
+      />
+      <Results
+        title="No head shape recorded"
+        note="Nothing shows the head of these, so the other details and the drawings they are used in are the only guide."
+        rows={unread}
       />
       {unrecorded > 0 && (
         <p>
