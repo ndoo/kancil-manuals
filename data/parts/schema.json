@@ -37,7 +37,7 @@
   "parts": {
     "key": ["part_number"],
     "columns": {
-      "part_number": {"required": true, "pattern": "^[0-9]{5}[A-Z]?-[0-9A-Z]{5}(-(?!000$)[0-9A-Z]{3})?$"},
+      "part_number": {"required": true, "pattern": "^[0-9]{4}[0-9A-Z]-[0-9A-Z]{5}(-(?!000$)[0-9A-Z]{3})?$"},
       "name": {},
       "kind": {"required": true, "enum": ["specific", "standard"]},
       "notes": {}
