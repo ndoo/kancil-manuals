@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+  "version": "0.2",
+  "language": "en,en-GB",
+  "files": ["*.md", "docs/**/*.md", "data/parts/intro/*.md"],
+  "ignorePaths": [
+    "node_modules/**",
+    "docs/2002-2009/buku-panduan-pemilik/**",
+    "docs/figures/**",
+    "docs/parts/**"
+  ],
+  "dictionaryDefinitions": [{"name": "exceptions", "path": "./cspell-words.txt"}],
+  "dictionaries": ["exceptions"],
+  "patterns": [
+    {"name": "printed-as-is", "pattern": "/\\S+\\s*<!-- sic\\b.*?-->/gi"},
+    {"name": "malay-manual-link", "pattern": "/\\[[^\\]]*\\]\\(buku-panduan-pemilik\\/[^)]*\\)/g"}
+  ],
+  "ignoreRegExpList": ["printed-as-is", "malay-manual-link"]
+}
