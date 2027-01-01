@@ -294,7 +294,7 @@ Theoretically speaking, six pieces of diodes are sufficient for full-wave rectif
 
    Ensure that no continuity exists between the rotor slip rings and the rotor core.
 
-   If no<!-- sic --> continuity exists, replace the rotor.
+   If continuity exists, replace the rotor.
 
 3. Inspection of slip rings
 

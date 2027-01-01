@@ -4,9 +4,9 @@ This repository turns page scans of the Perodua Kancil service manuals into a Do
 
 ## Content
 
-- Values, units, part numbers and codes follow the printed manual, including its mistakes.
+- Values, units, part numbers and codes follow the printed manual. In the English manuals, a misprint is corrected when the maintainer has approved the change and the manual itself, a unit conversion or arithmetic shows the right reading.
 - In the English manuals, clear language errors in the print are corrected: misspellings, wrong or missing words and broken grammar. An awkward but understandable sentence keeps the manual's wording. Dated spellings the manual uses on purpose, such as "Trouble Shooting", stay as printed.
-- A hidden `<!-- sic -->` comment after a word means the print looks wrong there and was left on purpose: it is a value or code, it has more than one plausible correction, or correcting it could change a procedure.
+- A hidden `<!-- sic -->` comment after a word means the print looks wrong there and was left on purpose: the right reading is not certain, or the maintainer has not approved a correction.
 - The Bahasa Malaysia manual follows the print, including its mistakes, and a misspelling keeps the `sic` comment.
 - Part numbers are the exception to exact punctuation: they are written with plain hyphens and no spaces (`82141-87206-000`), so they can be searched and copied.
 - When a reading looks wrong, check it against the original page scan before changing anything. The scan decides.

@@ -759,7 +759,7 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
 27. Install the shift shaft support (B) to the transmission case.
 
     Tightening Torque:<br />
-    14.7 21.6 N.m (1.5 - 2.2 kgf-m, 10.8 - 15.9 ft-lb)
+    14.7 - 21.6 N.m (1.5 - 2.2 kgf-m, 10.8 - 15.9 ft-lb)
 
     ![MT00072-99999](../../figures/l200/mt/mt00072-99999.png)
 
@@ -1028,9 +1028,9 @@ description: "Sectional View, Specifications, Service Instructions, Trouble Shoo
     :::
 
 11. Install the following parts to the output shaft; 1st gear bearing inner race, 1st needle roller bearing and 1st gear.
-    (See the page<!-- sic --> 5 in DISASSEMBLY procedure)
+    (See step 5 in DISASSEMBLY procedure)
 12. Install the 1st gear thrust washer to the output shaft.
-    (See the page<!-- sic --> 4 in DISASSEMBLY procedure)
+    (See step 4 in DISASSEMBLY procedure)
 
 <a id="mt-29"></a>
 
@@ -1158,8 +1158,8 @@ Assemble the side gear thrust washers, side gears, pinion in the case. Insert th
   <tr><td>5th gear</td><td>0.06 - 0.20<br />(0.0024 - 0.0079)</td><td>0.25<br />(0.0098)</td></tr>
   <tr><td>Final gear</td><td>0.06 - 0.20<br />(0.0024 - 0.0079)</td><td>0.25<br />(0.0098)</td></tr>
   <tr><td>Differential side gear</td><td>0.02 - 0.20<br />(0.0008 - 0.0079)</td><td>0.25<br />(0.0098)</td></tr>
-  <tr><td rowspan="2">End play</td><td>1st 1, 2nd 2, 3rd 3 &amp; 5th 5 gear</td><td>0.1 - 0.23<br />(0.0039 - 0.0091)</td><td>0.4<br />(0.0157)</td></tr>
-  <tr><td>4th 4 gear</td><td>0.1 - 0.46<br />(0.0039 - 0.0181)</td><td>0.6<br />(0.0236)</td></tr>
+  <tr><td rowspan="2">End play</td><td>1st ①, 2nd ②, 3rd ③ &amp; 5th ⑤ gear</td><td>0.1 - 0.23<br />(0.0039 - 0.0091)</td><td>0.4<br />(0.0157)</td></tr>
+  <tr><td>4th ④ gear</td><td>0.1 - 0.46<br />(0.0039 - 0.0181)</td><td>0.6<br />(0.0236)</td></tr>
 </table>
 
 ### Measuring Points for End Play
@@ -1178,7 +1178,7 @@ Unit: mm (inch)
   <tr><th colspan="2">Part</th><th>Specified value</th><th>Allowable limit</th></tr>
   <tr><td rowspan="3">Outer diameter of output shaft section contacting needle roller bearing</td><td>1</td><td>32.5 <sup>-0.009</sup><sub>-0.025</sub><br />(1.280 <sup>-0.0004</sup><sub>-0.0010</sub>)</td><td>32.46<br />(1.278)</td></tr>
   <tr><td>2</td><td>30.0 <sup>-0.009</sup><sub>-0.025</sub><br />(1.181 <sup>-0.0004</sup><sub>-0.0010</sub>)</td><td>29.96<br />(1.180)</td></tr>
-  <tr><td>3</td><td>25.0 <sup>-0.017</sup><sub>-0.002</sub><br />(0.984 <sup>-0.0007</sup><sub>-0.0001</sub>)</td><td>24.98<br />(0.983)</td></tr>
+  <tr><td>3</td><td>25.0 <sup>+0.017</sup><sub>+0.002</sub><br />(0.984 <sup>+0.0007</sup><sub>+0.0001</sub>)</td><td>24.98<br />(0.983)</td></tr>
   <tr><td colspan="2">Tooth surface of gear and spline</td><td colspan="2">Visually check to see if any excessive damage or wear is present.</td></tr>
 </table>
 
@@ -1205,8 +1205,8 @@ Unit: mm (inch)
   <tr><th>Part</th><th>Specified value</th><th>Allowable limit</th></tr>
   <tr><td>1st gear bearing inner race outer dia. ④</td><td>32.0 <sup>-0.009</sup><sub>-0.025</sub><br />(1.260 <sup>-0.0004</sup><sub>-0.0010</sub>)</td><td>31.96<br />(1.258)</td></tr>
   <tr><td>2nd gear bush outer dia. ⑤</td><td>40.0 <sup>-0.040</sup><sub>-0.080</sub><br />(1.575 <sup>-0.0016</sup><sub>-0.0031</sub>)</td><td>39.89<br />(1.571)</td></tr>
-  <tr><td>3rd gear bush outer dia. ⑥</td><td>35.0 <sup>-0.040</sup><sub>-0.080</sub><br />(0.378 <sup>-0.0016</sup><sub>-0.0031</sub>)</td><td>34.89<br />(1.374)</td></tr>
-  <tr><td>5th gear bearing inner race outer dia. ⑦</td><td>25.0 <sup>-0</sup><sub>-0.013</sub><br />(0.984 <sup>-0.</sup><sub>-0.0005</sub>)</td><td>24.98<br />(0.984)</td></tr>
+  <tr><td>3rd gear bush outer dia. ⑥</td><td>35.0 <sup>-0.040</sup><sub>-0.080</sub><br />(1.378 <sup>-0.0016</sup><sub>-0.0031</sub>)</td><td>34.89<br />(1.374)</td></tr>
+  <tr><td>5th gear bearing inner race outer dia. ⑦</td><td>25.0 <sup>-0</sup><sub>-0.013</sub><br />(0.984 <sup>-0</sup><sub>-0.0005</sub>)</td><td>24.98<br />(0.984)</td></tr>
   <tr><td>Splined section</td><td colspan="2">Visually check to see if any excessive damage or wear is present.</td></tr>
 </table>
 
@@ -1266,9 +1266,9 @@ Unit: mm (inch)
 <table>
   <tr><th colspan="2">Part</th><th>Specified value</th><th>Allowable limit</th></tr>
   <tr><td rowspan="2">Key<br />(Dimension H)</td><td>1st, 2nd</td><td>5.1 ± 0.1<br />(0.201 ± 0.0039)</td><td>4.7<br />(0.185)</td></tr>
-  <tr><td>3rd, 4th, 5th</td><td>50 <sup>-0.2</sup><sub>-0.4</sub><br />(0.197 <sup>-0.0079</sup><sub>-0.0158</sub>)</td><td>4.3<br />(0.168)</td></tr>
+  <tr><td>3rd, 4th, 5th</td><td>5.0 <sup>-0.2</sup><sub>-0.4</sub><br />(0.197 <sup>-0.0079</sup><sub>-0.0158</sub>)</td><td>4.3<br />(0.168)</td></tr>
   <tr><td rowspan="3">Spring outer dia.</td><td>1st, 2nd</td><td>69.0 ± 1<br />(2.717 ± 0.039)</td><td>67<br />(2.638)</td></tr>
-  <tr><td>3rd, 4th</td><td>59.0 ± 1<br />(0.323 ± 0.039)</td><td>57<br />(2.244)</td></tr>
+  <tr><td>3rd, 4th</td><td>59.0 ± 1<br />(2.323 ± 0.039)</td><td>57<br />(2.244)</td></tr>
   <tr><td>5th</td><td>51.0 ± 1<br />(2.0079 ± 0.039)</td><td>49<br />(1.929)</td></tr>
 </table>
 
@@ -1316,7 +1316,7 @@ Unit: mm (inch)
 
 <a id="mt-36"></a>
 
-### Damage or Wear of Output Shaft
+### Damage or Wear of Fork Shaft
 
 <a id="mt00120-00000"></a>
 
@@ -1686,7 +1686,7 @@ Check each component for wear, damage, deformation or flattened condition.
 
    :::
 
-2. Be careful not to avoid<!-- sic --> getting grease on the outer periphery of the bush.
+2. Be careful to avoid getting grease on the outer periphery of the bush.
 
 <a id="mt-47"></a>
 
@@ -1785,8 +1785,8 @@ Unit: mm (inch)
 <tr><td>Reverse gear</td><td>0.06 - 0.20<br />(0.0024 - 0.0079)</td><td>0.25<br />(0.0098)</td><td></td></tr>
 <tr><td>5th gear</td><td>0.06 - 0.20<br />(0.0024 - 0.0079)</td><td>0.25<br />(0.0098)</td><td></td></tr>
 <tr><td>Final gear</td><td>0.06 - 0.20<br />(0.0024 - 0.0079)</td><td>0.25<br />(0.0098)</td><td></td></tr>
-<tr><td>Differential side gear</td><td>0.06 - 0.20<br />(0.0008 - 0.0079)</td><td>0.25<br />(0.0098)</td><td></td></tr>
-<tr><td rowspan="2">End play</td><td>1st, 2nd, 3rd &amp; 5th gear</td><td>0.01 - 0.23<br />(0.0039 - 0.0091)</td><td>0.4<br />(0.0157)</td><td></td></tr>
+<tr><td>Differential side gear</td><td>0.02 - 0.20<br />(0.0008 - 0.0079)</td><td>0.25<br />(0.0098)</td><td></td></tr>
+<tr><td rowspan="2">End play</td><td>1st, 2nd, 3rd &amp; 5th gear</td><td>0.1 - 0.23<br />(0.0039 - 0.0091)</td><td>0.4<br />(0.0157)</td><td></td></tr>
 <tr><td>4th gear</td><td>0.01 - 0.46<br />(0.0039 - 0.0181)</td><td>0.6<br />(0.0236)</td><td></td></tr>
 <tr><td rowspan="3">Outer diameter of output shaft section contacting needle roller bearing</td><td>Transmission case bearing section</td><td>32.5 <sup>-0.009</sup><sub>-0.025</sub><br />(1.280 <sup>-0.0004</sup><sub>-0.0010</sub>)</td><td>32.46<br />(1.278)</td><td></td></tr>
 <tr><td>4th gear bearing section</td><td>30.0 <sup>-0.009</sup><sub>-0.025</sub><br />(1.181 <sup>-0.0004</sup><sub>-0.0010</sub>)</td><td>29.96<br />(1.180)</td><td></td></tr>
@@ -1836,7 +1836,7 @@ Unit: mm (inch)
 <tr><td rowspan="2">Reverse shift arm head &amp; reverse shift arm pin</td><td colspan="2">Groove width of reverse shift arm pin contact section</td><td>9.0 <sup>+0.1</sup><sub>-0</sub><br />(0.354 <sup>+0.0039</sup><sub>-0</sub>)</td><td>9.1<br />(0.358)</td><td></td></tr>
 <tr><td colspan="2">Pin diameter of reverse shift arm head contact section</td><td>6.5 ± 0.1<br />(0.256 ± 0.0039)</td><td>6.7<br />(0.264)</td><td></td></tr>
 <tr><td>Shift inner lever</td><td colspan="2">Contact section width with shift fork</td><td>12.0 <sup>+0</sup><sub>-0.1</sub><br />(0.472 <sup>+0</sup><sub>-0.0039</sub>)</td><td>11.8<br />(0.465)</td><td></td></tr>
-<tr><td colspan="3">Shift &amp; select lever shaft support inner diameter</td><td>15.0 <sup>+0.093</sup><sub>+0.66</sub><br />(0.591 <sup>+0.0037</sup><sub>+0.0026</sub>)</td><td>15.2<br />(0.598)</td><td></td></tr>
+<tr><td colspan="3">Shift &amp; select lever shaft support inner diameter</td><td>15.0 <sup>+0.093</sup><sub>+0.066</sub><br />(0.591 <sup>+0.0037</sup><sub>+0.0026</sub>)</td><td>15.2<br />(0.598)</td><td></td></tr>
 </tbody>
 </table>
 
@@ -1853,9 +1853,9 @@ Unit: mm (inch)
 <tbody>
 <tr><td rowspan="5">Differential gear unit</td><td>Outer diameter of side gear boss section</td><td>32.0 <sup>-0.02</sup><sub>-0.05</sub><br />(1.260 <sup>-0.0008</sup><sub>-0.0020</sub>)</td><td>31.90<br />(1.256)</td><td></td></tr>
 <tr><td>Hole diameter of pinion</td><td>15.0 <sup>+0.008</sup><sub>+0.003</sub><br />(0.591 <sup>+0.0003</sup><sub>+0.0001</sub>)</td><td>15.03<br />(0.591)</td><td></td></tr>
-<tr><td>Outer diameter of pinion shaft</td><td>15.0 <sup>+0.032</sup><sub>+0.050</sub><br />(0.591 <sup>+0.0013</sup><sub>+0.0020</sub>)</td><td>14.90<br />(0.587)</td><td></td></tr>
+<tr><td>Outer diameter of pinion shaft</td><td>15.0 <sup>-0.032</sup><sub>-0.050</sub><br />(0.591 <sup>-0.0013</sup><sub>-0.0020</sub>)</td><td>14.90<br />(0.587)</td><td></td></tr>
 <tr><td>Thickness of side gear thrust washer</td><td>0.8 ± 0.05<br />(0.0315 ± 0.0002)</td><td>0.7<br />(0.0276)</td><td></td></tr>
-<tr><td>Inner diameter of side gear boss inserting hole of differential case</td><td>32.0 <sup>-0.034</sup><sub>-0.009</sub><br />(1.260 <sup>-0.0013</sup><sub>-0.0003</sub>)</td><td>32.08<br />(1.263)</td><td></td></tr>
+<tr><td>Inner diameter of side gear boss inserting hole of differential case</td><td>32.0 <sup>+0.034</sup><sub>+0.009</sub><br />(1.260 <sup>+0.0013</sup><sub>+0.0003</sub>)</td><td>32.08<br />(1.263)</td><td></td></tr>
 </tbody>
 </table>
 
@@ -1874,12 +1874,12 @@ Unit: mm (inch)
 <tr><td>Control shaft cover x Shift &amp; select lever shaft support</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
 <tr><td>Shift &amp; select lever shaft support x Transmission case</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
 <tr><td>Shift inner lever x Shift &amp; select lever shaft (Bolt)</td><td>39.2 - 49.0</td><td>4.0 - 5.0</td><td>28.9 - 36.2</td></tr>
-<tr><td>Shift inner lever x Shift &amp; select lever shaft (Nut)</td><td>19.6 - 29.4</td><td>2.0 - 3.0</td><td>15.4 - 21.7</td></tr>
+<tr><td>Shift inner lever x Shift &amp; select lever shaft (Nut)</td><td>19.6 - 29.4</td><td>2.0 - 3.0</td><td>14.5 - 21.7</td></tr>
 <tr><td>Reverse restrict pin x Transmission case</td><td>29.4 - 49.0</td><td>3.0 - 5.0</td><td>21.7 - 36.2</td></tr>
 <tr><td>Oil guide pipe x Transmission case</td><td>3.9 - 6.9</td><td>0.4 - 0.7</td><td>2.9 - 5.1</td></tr>
 <tr><td>Transmission upper case x Transmission lower case (M8 bolt)</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
 <tr><td>Transmission upper case x Transmission lower case (M10 bolt)</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
-<tr><td>Input &amp; output shaft x Lock nut</td><td>58.5 - 68.6</td><td>6.0 - 7.0</td><td>43.4 - 50.6</td></tr>
+<tr><td>Input &amp; output shaft x Lock nut</td><td>58.8 - 68.6</td><td>6.0 - 7.0</td><td>43.4 - 50.6</td></tr>
 <tr><td>Backup lamp switch x Transmission case cover</td><td>29.4 - 49.0</td><td>3.0 - 5.0</td><td>21.7 - 36.2</td></tr>
 <tr><td>Transmission case cover x Transmission case</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
 <tr><td>Speedometer shaft sleeve lock nut x Transmission case</td><td>6.9 - 9.8</td><td>0.7 - 1.0</td><td>5.1 - 7.2</td></tr>

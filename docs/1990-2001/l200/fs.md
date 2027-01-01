@@ -211,7 +211,7 @@ Inspect the following parts.
 
    :::note[NOTE]
 
-   - First, tighten the castle nut to the tightening torque range of 176 - 21.6 N.m (18.0 - 22.0 kgf-m, 130 - 159 ft-lb). Be sure to continue tightening the nut to align the next castellation with the cotter pin hole in the stud.
+   - First, tighten the castle nut to the tightening torque range of 176 - 216 N.m (18.0 - 22.0 kgf-m, 130 - 159 ft-lb). Be sure to continue tightening the nut to align the next castellation with the cotter pin hole in the stud.
 
    :::
 
@@ -235,7 +235,7 @@ Inspect the following parts.
 
    With the vehicle in an unloaded state (lower arm is horizontal), tighten the bolt and nut.
 
-   Tightening torque: 83.3 - 1.8 N<br />8.5 - 11.0 kgf-m, 79.5ft-lb)
+   Tightening torque: 83.3 - 108 N.m<br />(8.5 - 11.0 kgf-m, 61.5 - 79.5 ft-lb)
 
 8. Perform the front wheel alignment inspection and adjustment.
 

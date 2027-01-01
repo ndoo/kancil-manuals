@@ -87,7 +87,7 @@ The UNITS used in this manual are shown as the SI UNIT (International System of 
 | F01 | Silver |
 | Y03 | Yellow |
 | B01 | Blue |
-| B27 | Siber<!-- sic --> Blue |
+| B27 | Cyber Blue |
 
 <a id="gi-6"></a>
 
@@ -153,7 +153,7 @@ The UNITS used in this manual are shown as the SI UNIT (International System of 
 <tr><td colspan="2">Coolant capacity<br />(including reserve tank) ℓ</td><td>3.1</td></tr>
 <tr><td colspan="2">Coolant reserve tank<br />(Low, Full) ℓ</td><td>0.15, 0.35</td></tr>
 <tr><td colspan="2">Max. output power kW/rpm</td><td>27.5 kW/5500 rpm (DIN)</td></tr>
-<tr><td colspan="2">Max. output torque Nm/rpm</td><td>62.7 kW/3200 rpm (DIN)</td></tr>
+<tr><td colspan="2">Max. output torque Nm/rpm</td><td>62.7 Nm/3200 rpm (DIN)</td></tr>
 <tr><td colspan="2">Recommended fuel</td><td>Unleaded. Octane No. 90 (RON) or higher</td></tr>
 <tr><td colspan="2">Fuel tank capacity ℓ</td><td>32</td></tr>
 <tr><td rowspan="2">CLUTCH</td><td colspan="2">Type</td><td>Dry single plate, diaphragm</td></tr>

@@ -1797,7 +1797,7 @@ O... Check or inspect &emsp; ●... Change or replace
       - Crank the engine for the same duration for each cylinder.
 
         Compression Pressure:<br />
-        1078 kPa (11 kgf/cm², 135 psi) at 300 rpm.<br />
+        1078 kPa (11 kgf/cm², 156 psi) at 300 rpm.<br />
         Minimum Pressure:<br />
         931 kPa (9.5 kgf/cm², 135 psi) at 300 rpm.<br />
         Difference Between Cylinders:<br />
@@ -2052,7 +2052,7 @@ Check the wheel lug nuts for looseness, using a wheel nut wrench.
 
 ![MA00070-99999](../../figures/l200/ma/ma00070-99999.png)
 
-Tightening Torque: 88.2 - 118 N.,<!-- sic -->\
+Tightening Torque: 88.2 - 118 N.m\
 (9.0 - 12.0 kgf-m, 65.1 - 86.8 ft-lb)
 
 #### Damage of Rim and Disc
@@ -2205,7 +2205,7 @@ Inspection of brake booster function
    Specified Thickness: 4.0 mm (0.16 inch)<br />
    Allowable Limit: 1.0 mm (0.04 inch)
 
-3. Inspection of disc-to-pad clearance <!-- sic -->
+3. Inspection of drum-to-lining clearance
    Depress the brake pedal several times. Turn the wheel and check to see if it turns smoothly.
 
    ![MA00083-99999](../../figures/l200/ma/ma00083-99999.png)
@@ -2335,7 +2335,7 @@ Check to see if the battery terminals exhibit corrosion and/or loose condition.
 ![MA00096-99999](../../figures/l200/ma/ma00096-99999.png)
 
 1. Ensure that each lamp goes on when the lever is operated.
-2. Check lightness<!-- sic --> of the headlamps and the headlamp aiming.
+2. Check brightness of the headlamps and the headlamp aiming.
 
 #### Dimmer Switch and Passing Light
 
@@ -2414,7 +2414,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 ![MA00107-99999](../../figures/l200/ma/ma00107-99999.png)
 
-1. When the blower fan switch is ON and the air outlet control lever is moved to the position <!-- sic --> with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
+1. When the blower fan switch is ON and the air outlet control lever is moved to the defroster position with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
 2. Check that the air amount is changed in accordance with the operation of the blower fan switch.
 
 ### Meter & Gauge

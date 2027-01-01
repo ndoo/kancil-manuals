@@ -41,7 +41,9 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    :::note[NOTE]
 
-   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil.<!-- sic -->
+   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil, connect the following SST to the ignition coil connector. Then, connect the measuring terminal of the tachometer to the SST.
+
+     SST: 09991-87604-000
 
    :::
 
@@ -80,7 +82,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    ![IG00010-99999](../../figures/l200/ig/ig00010-99999.png)
 
-   Ignition Timing: B.T.D.C. 7° — 2°/900 rpm
+   Ignition Timing: B.T.D.C. 7° ± 2°/900 rpm
 
 9. Adjustment of ignition timing<br />(As required)
 
@@ -305,7 +307,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 
    Measure the resistance of the primary coil across the terminals of the ignition coil connector.
 
-   Primary Coil Resistance (at 20°C): 1.08 - 1.32 kΩ
+   Primary Coil Resistance (at 20°C): 1.08 - 1.32 Ω
 
    If the measured resistance fails to conform to the specification, replace the ignition coil.
 
@@ -897,7 +899,7 @@ This direct driven method has made it possible to reduce the quantity of parts r
 | --- | --- | --- |
 | Ignition coil | Resistance (at 20 °C)<br />Primary coil (Ω)<br />Secondary coil (kΩ) | <br />1.08 - 1.32<br />22 - 30 |
 | Resistive cord | Resistance (kΩ) | 10 - 22 |
-| Spark plug | Recommended spark plug gap (mm)<br />NIPPONDENSO W16EX-U, W16EXR-U<br />NGK BP5ES, BPR5ES | <br />1.7 - 0.8<br />0.7 - 0.8 |
+| Spark plug | Recommended spark plug gap (mm)<br />NIPPONDENSO W16EX-U, W16EXR-U<br />NGK BP5ES, BPR5ES | <br />0.7 - 0.8<br />0.7 - 0.8 |
 | Distributor | Ignition timing EF-CL (B.T.D.C. °/rpm) | 7.0 ± 2.0 / 900 |
 
 ## Tightening Torque

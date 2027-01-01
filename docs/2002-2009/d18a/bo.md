@@ -1265,7 +1265,7 @@ Reverse the removal procedure to perform the installation.
 
    :::note[NOTE]
 
-   - Be very careful not to scratch the body paint finish surface. Remove the front door<!-- sic --> glass weatherstrip from the front door glass.
+   - Be very careful not to scratch the body paint finish surface. Remove the windshield glass weatherstrip from the windshield glass.
 
    :::
 
@@ -1279,8 +1279,8 @@ Clean the adhesion sections of the glass and body, using a solvent such as alcoh
 
 ### Installation
 
-1. Install the front door<!-- sic --> glass weatherstrip to the front door glass.
-2. Install the front door<!-- sic --> glass, as follows:
+1. Install the windshield glass weatherstrip to the windshield glass.
+2. Install the windshield glass, as follows:
 
    1. Set an operation rope to the weatherstrip.
 
@@ -1773,9 +1773,9 @@ For easy opening of the back door, the back door opener and fuel opener have bee
 
    ![BO00144-99999](../../figures/l200-l201-supplement/bo/bo00144-99999.png)
 
-   1. Disconnect<!-- sic --> the main fuel hose ........................ (A)
-   2. Disconnect<!-- sic --> the return fuel hose ...................... (B)
-   3. Disconnect<!-- sic --> the fuel inlet hose ......................... (D)
+   1. Connect the main fuel hose ........................ (A)
+   2. Connect the return fuel hose ...................... (B)
+   3. Connect the fuel inlet hose ......................... (D)
 
 6. Place the fuel shutter valve assembly to the fuel inlet upper pipe subassembly.
 
@@ -2200,11 +2200,11 @@ The front weather strip employs the hollowed type so that the water-proof and th
 <tbody>
 <tr><td>Back door stay x Body</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
 <tr><td>Back door stay x Back door</td><td>5.9 - 8.8</td><td>0.6 - 0.9</td><td>4.3 - 6.5</td></tr>
-<tr><td>Exhaust front pipe x Exhaust manifold</td><td>39.2 - 53. 9<!-- sic --></td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
+<tr><td>Exhaust front pipe x Exhaust manifold</td><td>39.2 - 53.9</td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
 <tr><td>Exhaust front pipe x Tail pipe</td><td>39.2 - 58.8</td><td>4.0 - 6.0</td><td>28.9 - 43.4</td></tr>
 <tr><td>Fuel tank x Drain plug</td><td>34.3 - 39.2</td><td>3.5 - 4.0</td><td>25.3 - 28.9</td></tr>
 <tr><td>Fuel tank x Body</td><td>16.7 - 21.6</td><td>1.7 - 2.2</td><td>12.3 - 15.9</td></tr>
-<tr><td>Fuel tank x Heat protector</td><td>3.9 x 6.9<!-- sic --></td><td>0.4 - 0.7</td><td>2.9 - 5.1</td></tr>
+<tr><td>Fuel tank x Heat protector</td><td>3.9 - 6.9</td><td>0.4 - 0.7</td><td>2.9 - 5.1</td></tr>
 <tr><td>Fuel tank x Fuel pump</td><td>24.5 - 49.0</td><td>2.5 - 5.0</td><td>18.1 - 36.2</td></tr>
 <tr><td>Bracket instrument panel side x Body</td><td>17.6 - 27.4</td><td>1.8 - 2.8</td><td>13.0 - 20.2</td></tr>
 <tr><td>Reinforcement subassembly instrument panel x Body</td><td>17.6 - 27.4</td><td>1.8 - 2.8</td><td>13.0 - 20.2</td></tr>

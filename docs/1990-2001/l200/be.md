@@ -49,7 +49,7 @@ After the connection has been made, ensure that the lock is engaged positively.
 
 ##### Tester (Volt/Ohmmeter)
 
-For the inspection, use a tester having an internal resistance of more than 10 kW/V<!-- sic -->.
+For the inspection, use a tester having an internal resistance of more than 10 kΩ/V.
 
 Use of a tester with a low internal resistance may cause wrong measurement or secondary troubles.
 
@@ -320,7 +320,7 @@ Prevention of clamps being cut or scratched
 
 Measurement of resistance between terminals (B) and (C).
 
-Specified Resistance: About 55 W<!-- sic -->
+Specified Resistance: About 55 Ω
 
 ![BE00035-99999](../../figures/l200/be/be00035-99999.png)
 
@@ -360,7 +360,7 @@ Measure the resistance between the terminal and the earth at each float position
 
 Measurement of resistance between terminals (B) and (D)
 
-Specified Resistance: About 55 W<!-- sic -->
+Specified Resistance: About 55 Ω
 
 ![BE00038-99999](../../figures/l200/be/be00038-99999.png)
 
@@ -839,7 +839,7 @@ The bulb can be replaced from the engine compartment without a need of removing 
    ![BE00095-99999](../../figures/l200/be/be00095-99999.png)
 
 4. Operate the wiper motor and set it to the automatic stop position.
-5. The wiper arm differs in length between the right and the careful<!-- sic --> as to the dimensions, etc.
+5. The wiper arm differs in length between the right and the left sides. Be careful as to the dimensions, etc.
 
    (The wiper arm differs in shape and length between the right and the left sides.)
 
@@ -1072,9 +1072,9 @@ Measure the resistance between the terminals.
 ![BE00112-99999](../../figures/l200/be/be00112-99999.png)
 
 Specified Value<br />
-L ´<!-- sic --> M1: 2.01 W<!-- sic --><br />
-M1 ´<!-- sic --> M2: 0.83 W<!-- sic --><br />
-M2 ´<!-- sic --> Hi: 0.66 W<!-- sic -->
+L ↔ M1: 2.01 Ω<br />
+M1 ↔ M2: 0.83 Ω<br />
+M2 ↔ Hi: 0.66 Ω
 
 #### Blower Motor
 

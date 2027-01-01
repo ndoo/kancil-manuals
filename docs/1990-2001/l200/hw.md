@@ -325,7 +325,7 @@ Prevention of clamps being cut or scratched
       <td>O1</td>
       <td>3.0</td>
       <td>B-R</td>
-      <td>03 <!-- sic --></td>
+      <td>O3</td>
       <td>Alternator (B)</td>
     </tr>
     <tr>
@@ -334,7 +334,7 @@ Prevention of clamps being cut or scratched
       <td>O14</td>
       <td>0.5</td>
       <td>W-R</td>
-      <td>015 <!-- sic --></td>
+      <td>O15</td>
       <td>Cowl (Meter charge)</td>
     </tr>
   </tbody>
@@ -643,7 +643,7 @@ Prevention of clamps being cut or scratched
       <td>Heater SW (Me. 2)</td>
       <td>K5</td>
       <td>K6</td>
-      <td>Heater motor (Me. 2)<!-- sic --></td>
+      <td>Heater resistor (Me. 2)</td>
     </tr>
     <tr>
       <td>Heater SW (Hi)</td>
@@ -682,7 +682,7 @@ Prevention of clamps being cut or scratched
       <td>A/C Amplifier (8)</td>
     </tr>
     <tr>
-      <td>Dual SW (-)K49 <!-- sic --></td>
+      <td>Dual SW (-)</td>
       <td>K49</td>
       <td>K57</td>
       <td>A/C Amplifier (6)</td>
@@ -846,7 +846,7 @@ Prevention of clamps being cut or scratched
     <tr>
       <td>Connect to O5~11</td>
       <td>O1</td>
-      <td>06 <!-- sic --></td>
+      <td>O6</td>
       <td>J/B (Fuse horn hazard (15A)</td>
     </tr>
     <tr>

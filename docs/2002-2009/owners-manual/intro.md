@@ -46,7 +46,7 @@ All rights reserved. This material may not be reproduced or copied, in whole or 
 
 - If you sell your Perodua, leave this manual in the vehicle. The future owner will also need it.
 
-- The model and the engine types described in this vehicle<!-- sic -->.
+- The model and the engine types described in this manual.
 
   <a id="ole-00002"></a>
 
@@ -88,7 +88,7 @@ We, the undersigned:
 <table>
 <tbody>
 <tr><td>Company</td><td>TRB Limited</td></tr>
-<tr><td>Address, City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbighshire, LL17 OJB</td></tr>
+<tr><td>Address, City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbighshire, LL17 0JB</td></tr>
 <tr><td>Country</td><td>United Kingdom</td></tr>
 </tbody>
 </table>
@@ -102,7 +102,7 @@ Certify and declare under our sole responsibility that the following equipment:
 <tr><td>Restrictive use</td><td>None</td></tr>
 <tr><td>Manufacturer</td><td>Tokai Rika Co., Ltd.</td></tr>
 <tr><td>Brand</td><td>Tokai Rika</td></tr>
-<tr><td>Type</td><td>R1-11GDH</td></tr>
+<tr><td>Type</td><td>RI-11GDH</td></tr>
 </tbody>
 </table>
 
@@ -131,7 +131,7 @@ The technical documentation as required by the Conformity Assessment procedure i
 <table>
 <tbody>
 <tr><td>Company</td><td>TRB Limited</td></tr>
-<tr><td>Address, City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbighshire, LL17 OJB</td></tr>
+<tr><td>Address, City</td><td>1 TRB Drive, St. Asaph Business Park, St. Asaph, Denbighshire, LL17 0JB</td></tr>
 <tr><td>Country</td><td>United Kingdom</td></tr>
 </tbody>
 </table>
@@ -144,7 +144,7 @@ The technical documentation as required by the Conformity Assessment procedure i
 ![INTRO-P0009-M1](../../figures/owner/intro/intro-p0009-m1.png)
 
 </td>
-<td><strong>Important Notice:</strong><br />This equipment is a 0. 1342<!-- sic --> MHz low power RF device intended for normal use in all EU member states, however operating on a non harmonized frequency band.</td>
+<td><strong>Important Notice:</strong><br />This equipment is a 0.1342 MHz low power RF device intended for normal use in all EU member states, however operating on a non harmonized frequency band.</td>
 </tr>
 </tbody>
 </table>

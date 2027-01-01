@@ -538,7 +538,7 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
 ## Precautions
 
-1. When resistance or voltage measurement is conducted at the connector section, insert a measuring probe from the back of the connector, being very careful not to damage the harness of<!-- sic --> terminal connections.
+1. When resistance or voltage measurement is conducted at the connector section, insert a measuring probe from the back of the connector, being very careful not to damage the harness or terminal connections.
 
    ![DEF00053-00047](../../figures/ed-de-a/ef/def00053-00047.png)
 
@@ -860,7 +860,7 @@ When the diagnosis system detects malfunctions, the check engine lamp will go on
 
    4. Measure the resistance between the SST terminals 36 and 60.
 
-      Specified Value: 950 - 1250 W<!-- sic --> at 20°C
+      Specified Value: 950 - 1250 Ω at 20°C
 
       :::note[NOTE]
 
@@ -1195,7 +1195,7 @@ However, this code is emitted on the assumption that the pressure sensor system 
    ![DEF00112-00099](../../figures/ed-de-a/ef/def00112-00099.png)
 
    1. Turn off the ignition switch.
-   2. Disconnect the connector of the water temperature sensor<!-- sic -->.
+   2. Disconnect the connector of the intake air temperature sensor.
    3. Check that the resistance between the terminals X33 and X34 of the intake air temperature sensor is within the specified value.
 
    <a id="def00113-00000"></a>
@@ -1385,7 +1385,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
       - SST connector ㉚ - Harness side connector H80 of speed sensor
       - Harness side connector H81 wire of combination meter - harness side connector H80 of speed sensor
 
-      Are the check results for open wire and<!-- sic -->
+      Are the check results for open wire and short satisfactory?
 
    ![EF-P0138-F2](../../figures/ed-de-a/ef/ef-p0138-f2.png)
 
@@ -1430,7 +1430,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 :::
 
 1. Install the SST.
-   See page [EF-52](#ef-52), “Preparation of trouble shooting with SST”.
+   See page [EF-19](#ef-19), “Preparation of trouble shooting with SST”.
 
    SST: 09842-97201-000
 
@@ -1624,7 +1624,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
       <td rowspan="2">56 – 18</td>
       <td>Engine is running and A/T shift lever is in N or P range.</td>
       <td>1 V or less</td>
-      <td>Check wire harness or.<!-- sic --></td>
+      <td>Check wire harness or connector.</td>
     </tr>
     <tr>
       <td>Engine is running and A/T shift lever is in D range.</td>
@@ -1852,7 +1852,7 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 
    ![DEF00147-00130](../../figures/ed-de-a/ef/def00147-00130.png)
 
-8. Measure the voltage between the SST terminals 28 and 18 when the radiator fan motor is following<!-- sic -->.
+8. Measure the voltage between the SST terminals 28 and 18 when the radiator fan motor is in the following condition.
 
    Specified Value:<br />
    Radiator fan OFF&emsp;Battery voltage<br />
@@ -1864,13 +1864,13 @@ The EFI ECU determines the vehicle speed based on the frequency of these pulse s
 
    ![DEF00149-00132](../../figures/ed-de-a/ef/def00149-00132.png)
 
-10. Measure the voltage between the SST terminals 57 and 18 when the defogger switch is following<!-- sic -->.
+10. Measure the voltage between the SST terminals 57 and 18 when the defogger switch is in the following condition.
 
     Specified Value:<br />
     Defogger switch OFF&emsp;0.5 V or less<br />
     Defogger switch ON&emsp;Battery voltage
 
-11. Measure the voltage between the SST terminals 32 and 18 when the tail lamp switch is following<!-- sic -->.
+11. Measure the voltage between the SST terminals 32 and 18 when the tail lamp switch is in the following condition.
 
     Specified Value:<br />
     Tail lamp switch OFF&emsp;0.5 V or less<br />

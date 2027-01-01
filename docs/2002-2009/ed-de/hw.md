@@ -111,7 +111,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <td rowspan="2">87Z59</td>
     </tr>
     <tr>
-      <td colspan="3">![HW-P0181-M8](../../figures/ed-de-a/hw/hw-p0181-m8.png)<br />DH980-09037<br />*1 1.25BR - &amp<br />0.50 BR-W</td>
+      <td colspan="3">![HW-P0181-M8](../../figures/ed-de-a/hw/hw-p0181-m8.png)<br />DH980-09037<br />*1 1.25BR - &amp;<br />0.50 BR-W</td>
     </tr>
     <tr>
       <td rowspan="2">9</td>
@@ -135,7 +135,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
     </tr>
     <tr>
       <td rowspan="2">11</td>
-      <td>02 SSR <!-- sic --></td>
+      <td>O2 SSR</td>
       <td>GR</td>
       <td>D - 1</td>
       <td rowspan="2">87Z59</td>
@@ -214,7 +214,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <td colspan="3">![HW-P0181-M18](../../figures/ed-de-a/hw/hw-p0181-m18.png)<br />DH980-11166</td>
     </tr>
     <tr>
-      <td rowspan="2">20 <!-- sic --></td>
+      <td rowspan="2">21</td>
       <td>CAM POSI SSR</td>
       <td>GR</td>
       <td>B-7</td>
@@ -391,7 +391,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
     </tr>
     <tr>
       <td>○</td>
-      <td>019 <!-- sic --></td>
+      <td>O19</td>
       <td>18</td>
       <td>#8B</td>
       <td>24</td>
@@ -404,9 +404,9 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
     </tr>
     <tr>
       <td>○</td>
-      <td>020 <!-- sic --></td>
+      <td>O20</td>
       <td>1</td>
-      <td>021 <!-- sic --></td>
+      <td>O21</td>
       <td>18</td>
       <td></td>
       <td>2G</td>
@@ -1253,8 +1253,8 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <td>2</td>
       <td></td>
       <td></td>
-      <td>118 <!-- sic --></td>
-      <td>119 <!-- sic --></td>
+      <td>I18</td>
+      <td>I19</td>
       <td></td>
       <td>0.5</td>
       <td>L-O</td>
@@ -1265,8 +1265,8 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <td>3</td>
       <td></td>
       <td></td>
-      <td>120 <!-- sic --></td>
-      <td>121 <!-- sic --></td>
+      <td>I20</td>
+      <td>I21</td>
       <td>2A</td>
       <td>0.5</td>
       <td>W-R</td>
@@ -1278,7 +1278,7 @@ description: "Circuit Layout, Wire Engine for 82121-87Z59, Wire Engine Table - 8
       <td></td>
       <td></td>
       <td>N13</td>
-      <td>117 <!-- sic --></td>
+      <td>I17</td>
       <td></td>
       <td>0.5</td>
       <td>L-B</td>

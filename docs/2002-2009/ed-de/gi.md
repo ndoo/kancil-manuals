@@ -70,15 +70,15 @@ All these symbols have their specific purposes, respectively.
     <tr><th colspan="2"></th><th>DE</th></tr>
   </thead>
   <tbody>
-    <tr><td colspan="2">Tire inflation pressure front/rear 145/70R12 kpa (kg/cm²)</td><td>220 (2.2)</td></tr>
-    <tr><td colspan="2">Wheel nut tightening torque N.m (kgf-m, ft-lb)</td><td>88 - 11.7 (9 - 12, 65 - 87)</td></tr>
+    <tr><td colspan="2">Tire inflation pressure front/rear 145/70R12 kPa (kg/cm²)</td><td>220 (2.2)</td></tr>
+    <tr><td colspan="2">Wheel nut tightening torque N.m (kgf-m, ft-lb)</td><td>88 - 117 (9 - 12, 65 - 87)</td></tr>
     <tr><td colspan="2">Accelerator cable free play mm (inch)</td><td>0.5 - 1.0 (0.020 - 0.039)</td></tr>
-    <tr><td>Idle speed rpm</td><td>EF-DE</td><td>850 No adjust</td></tr>
+    <tr><td>Idle speed rpm</td><td>ED-DE</td><td>850 No adjust</td></tr>
     <tr><td rowspan="2">Engine oil</td><td>Capacity</td><td>2.6 (whole)</td></tr>
     <tr><td>Grade</td><td>M-TEC 10W-30 API SH or higher</td></tr>
     <tr><td rowspan="2">Automatic transmission oil</td><td>Grade</td><td>M-Tec TQDIII</td></tr>
     <tr><td>Capacity</td><td>4.0</td></tr>
-    <tr><td colspan="2">Brake fluid Grade</td><td>DOT 3 or SEA J1703</td></tr>
+    <tr><td colspan="2">Brake fluid Grade</td><td>DOT 3 or SAE J1703</td></tr>
     <tr><td colspan="2">Brake pedal free play mm (inch)</td><td>7 - 12 (0.27 - 0.47) while engine is stopped</td></tr>
     <tr><td colspan="2">Parking brake lever</td><td>Should "set" within 2 - 6 notches when applying 20 kgf by hand</td></tr>
     <tr><td rowspan="2">Exhaust emission concentration<br />(At tail pipe)</td><td>Idle CO Vol. %</td><td>0.2 No adjust</td></tr>
@@ -100,10 +100,10 @@ All these symbols have their specific purposes, respectively.
   <tbody>
     <tr><td rowspan="17">ENGINE</td><td colspan="2">Type</td><td>EFI, 4-cycle</td></tr>
     <tr><td colspan="2">Displacement cc</td><td>847</td></tr>
-    <tr><td colspan="2">Bore x Stroke mm (inch)</td><td>68.0 x 81.0 (2.68 x 3.19)</td></tr>
+    <tr><td colspan="2">Bore x Stroke mm (inch)</td><td>66.6 x 81.0 (2.62 x 3.19)</td></tr>
     <tr><td colspan="2">Compression ratio</td><td>10.0</td></tr>
     <tr><td colspan="2">Firing order</td><td>1-2-3</td></tr>
-    <tr><td colspan="2">Ignition timing</td><td>5<sup>0</sup>± 2 (T-ON)</td></tr>
+    <tr><td colspan="2">Ignition timing</td><td>5° ± 2 (T-ON)</td></tr>
     <tr><td colspan="2">Valve mechanism</td><td>D.O.H.C</td></tr>
     <tr><td rowspan="2">Valve clearance<br />Hot mm (inch)</td><td>Intake</td><td>0.25 ± 0.05 (0.0098 ± 0.0020)</td></tr>
     <tr><td>Exhaust</td><td>0.30 ± 0.05 (0.0118 ± 0.0020)</td></tr>
@@ -111,8 +111,8 @@ All these symbols have their specific purposes, respectively.
     <tr><td>Spark plug gap<br />mm (inch)</td><td>NGK</td><td>1.0 - 1.1</td></tr>
     <tr><td colspan="2">Coolant capacity (including reserve tank)</td><td>3.1</td></tr>
     <tr><td colspan="2">Coolant reserve tank (Low, full)</td><td>0.15, 0.35</td></tr>
-    <tr><td colspan="2">Max. output power kW/rpm</td><td>31.5 kw/5200 rpm</td></tr>
-    <tr><td colspan="2">Max. output torque N.m/rpm</td><td>36.7 kw (50 ps/5200 rpm)</td></tr>
+    <tr><td colspan="2">Max. output power kW/rpm</td><td>36.7 kW/5200 rpm</td></tr>
+    <tr><td colspan="2">Max. output torque N.m/rpm</td><td>74.4 N.m/4000 rpm</td></tr>
     <tr><td colspan="2">Recommended fuel</td><td>Octane No.90 (RON) or higher</td></tr>
     <tr><td colspan="2">Fuel tank capacity</td><td>32</td></tr>
     <tr><td rowspan="2"></td><td rowspan="2" colspan="2"></td><td>Three forward speeds, one reverse gear, planetary gear type.</td></tr>

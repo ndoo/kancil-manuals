@@ -352,7 +352,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
 
 5. Using a thickness gauge, measure the thrust clearance of the armature shaft at a point between the lock plate and the end frame.
 
-   Thrust Clearance: 0.05 - 0.060 mm<br />(0.002 - 0.023 inch)
+   Thrust Clearance: 0.05 - 0.60 mm<br />(0.002 - 0.023 inch)
 
    ![ST00020-99999](../../figures/l200/st/st00020-99999.png)
 

@@ -461,7 +461,7 @@ Inspect the parts for wear or damage, and replace any malfunctioning parts.
 </tr>
 <tr>
 <td rowspan="3">Clutch pedal</td>
-<td colspan="2">Installation height of clutch pedal mm (inc)<!-- sic --><br />(0 to 5 mm lower than height of brake pedal)</td>
+<td colspan="2">Installation height of clutch pedal mm (inch)<br />(0 to 5 mm lower than height of brake pedal)</td>
 <td>RHD</td>
 <td>157 - 162 (6.18 - 6.37)</td>
 </tr>

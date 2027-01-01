@@ -50,7 +50,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 5. Be certain to keep each part of the fuel system from contamination.
 6. Be very careful not to allow any dirt or the like to be mixed into the fuel system during the servicing operation.
 7. Make sure to keep the working site clean. Also, be sure not to lose any part, especially small parts.
-8. Never allow nor mix up<!-- sic --> those pins, clips and springs with each other.
+8. Never mix up those pins, clips and springs with each other.
 
 <a id="fu-4"></a>
 
@@ -142,7 +142,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
       <a id="fu-6"></a>
 
-   7. Disconnect<!-- sic --> the outer vent hose to the body panel.
+   7. Connect the outer vent hose to the body panel.
 
 7. Install the air cleaner assembly and connect the disconnected hoses.
 8. Inspection of choke breaker.
@@ -273,7 +273,7 @@ The fuel filter is mounted on the body at the fuel tank inlet pipe side so as to
 
 <a id="fu-12"></a>
 
-12. Remove the throttle positioner with bracket by removing two attaching screws.
+10. Remove the throttle positioner with bracket by removing two attaching screws.
 
     ![FU00030-99999](../../figures/l200/fu/fu00030-99999.png)
 
@@ -906,7 +906,7 @@ Throttle Positioner Touch Revolution Speed:<br />
 
    :::
 
-2. Wipe off any oil from the oil pump<!-- sic --> installation surface of the cylinder head.
+2. Wipe off any oil from the fuel pump installation surface of the cylinder head.
 3. Install the insulator to the cylinder head with a new gasket interposed.
 
    ![FU00115-99999](../../figures/l200/fu/fu00115-99999.png)
@@ -946,7 +946,7 @@ Throttle Positioner Touch Revolution Speed:<br />
 <tbody>
 <tr><td>Main jet</td><td>1.8 ± 0.5</td><td>0.18 ± 0.05</td><td>1.3 ± 0.4</td><td></td></tr>
 <tr><td>Choke breaker cover</td><td>2.5 ± 0.5</td><td>0.25 ± 0.05</td><td>1.8 ± 0.4</td><td></td></tr>
-<tr><td>Valve seat retaining plate</td><td>2.0 ± 0.5</td><td>0.20 ± 0.5</td><td>1.4 ± 0.4</td><td></td></tr>
+<tr><td>Valve seat retaining plate</td><td>2.0 ± 0.5</td><td>0.20 ± 0.05</td><td>1.4 ± 0.4</td><td></td></tr>
 <tr><td>Solenoid valve</td><td>2.9 ± 0.5</td><td>0.30 ± 0.05</td><td>2.2 ± 0.4</td><td></td></tr>
 <tr><td>Depression chamber</td><td>3.4 ± 1.0</td><td>0.35 ± 0.10</td><td>2.5 ± 0.7</td><td></td></tr>
 <tr><td>Carburetor x Manifold</td><td>12.7 ± 2.5</td><td>1.30 ± 0.26</td><td>9.4 ± 1.9</td><td></td></tr>

@@ -53,7 +53,7 @@ The following list describes general WARNINGS:
 - To prevent serious burns, avoid contact with hot metal parts such as the radiator, exhaust manifold, tail pipe, catalytic converter and muffler.
 - Do not smoke while working on a vehicle.
 - To avoid injury, always remove rings, watches, loose hanging jewelry, and loose clothing before beginning to work on a vehicle.
-- Keep hands and other objects clear of the radiator fan blades! The electric cooling fan is <a id="gi-3"></a><a id="git00003-00000"></a>or turning ON of the air conditioner switch in the case of vehicles equipped with an air conditioner. The electric cooling fan is also mounted on the condenser for air conditioner and starts to operate anytime when the air conditioner switch is turned “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
+- Keep hands and other objects clear of the radiator fan blades! The electric cooling fan is mounted on the radiator and can start to operate at any time by an increase in underhood temperature <a id="gi-3"></a><a id="git00003-00000"></a>or turning ON of the air conditioner switch in the case of vehicles equipped with an air conditioner. The electric cooling fan is also mounted on the condenser for air conditioner and starts to operate anytime when the air conditioner switch is turned “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
 
 The UNITS used in this manual are shown as the SI UNIT (International System of Units), and alternatively shown in the metric system and pound system.
 

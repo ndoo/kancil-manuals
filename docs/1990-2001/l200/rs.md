@@ -119,7 +119,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 
       | | |
       | --- | :---: |
-      | Ⓐ Maximum length with tension load of 1960 N.m (200 kgf) | 458 (17.87) |
+      | Ⓐ Maximum length with tension load of 1960 N (200 kgf) | 458 (17.87) |
       | Ⓑ Minimum length | 279 (11.06) |
       | Ⓒ Inner diameter | 12 (0.47) |
       | Ⓓ Outer diameter | 36.5 (1.45) |
@@ -258,7 +258,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
 
    <a id="rs-9"></a>
 
-   5. Install the rear wheel retainer grease<!-- sic --> with the 15 gram MP grease applied.
+   5. Install the rear wheel grease retainer with the 15 gram MP grease applied.
 
       ![RS00031-99999](../../figures/l200/rs/rs00031-99999.png)
 
@@ -315,7 +315,7 @@ description: "Rear Shock Absorber and Coil Spring, SST, Tightening Torque"
        44.1 - 53.9 N.m<br />
        (4.5 - 5.5 kgf-m, 32.5 - 39.8 ft-lb)
 
-       C Bolt: 9.8 - 15. 7 N.m<br />
+       C Bolt: 9.8 - 15.7 N.m<br />
        (1.0 - 1.6 kgf-m, 7.2 - 11.6 ft-lb)
 
 17. Rear wheel alignment inspection (refer to the FS section).
