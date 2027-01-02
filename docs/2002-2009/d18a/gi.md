@@ -100,7 +100,7 @@ The UNITS used in this manual are shown as the SI UNIT (International System of 
       <th>Engine</th>
       <th>Catalyzer</th>
       <th>Fuel system</th>
-      <th>Fuel evap.<br />CANISTER</th>
+      <th>Fuel evap.<br />canister</th>
       <th>Destination</th>
     </tr>
   </thead>
@@ -114,7 +114,7 @@ The UNITS used in this manual are shown as the SI UNIT (International System of 
       <td rowspan="2">Malaysia</td>
     </tr>
     <tr>
-      <td>L200RS - GMDSM2<br />- GMDSM2</td>
+      <td>L201RS - GMDSM2</td>
       <td>ED - 10</td>
     </tr>
   </tbody>

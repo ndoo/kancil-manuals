@@ -219,12 +219,6 @@ Moreover, if you presume sections (parts) which may have caused the malfunction,
 
    (c) Check that there is continuity between the terminals 3 and 4 when a voltage of 12 V is applied across the terminals 1 and 2.
 
-   :::note[NOTE]
-
-   - Even when the trouble has not been solved by repair-<!-- sic -->
-
-   :::
-
 <a id="ef-9"></a>
 
 3. Check the fuel pump relay.

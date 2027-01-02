@@ -590,7 +590,7 @@ Prepare the following tools, SSTs, lubricants and so forth which are necessary f
 
 <a id="st-15"></a>
 
-3. Determine the clearance by subtracting the outer diameter of the armature bearing section from the inner diameter of the drive shaft<!-- sic -->.<br />
+3. Determine the clearance by subtracting the outer diameter of the armature bearing section from the inner diameter of the drive housing bush.<br />
    Clearance Limit: 0.2 mm (0.0078 inch)
 
    ![ST00051-99999](../../figures/l200/st/st00051-99999.png)

@@ -2117,7 +2117,7 @@ Specified Value\
 
 ![MA00076-99999](../../figures/l200/ma/ma00076-99999.png)
 
-]: <!-- sic --> With the engine stopped, first reduce the vacuum in the booster by depressing the brake pedal more than ten times.\
+With the engine stopped, first reduce the vacuum in the booster by depressing the brake pedal more than ten times.\
 Then lightly and slowly depress the pedal by hand until you feel resistance and measure the free play.
 
 #### Reserve Travel
@@ -2126,7 +2126,7 @@ Place chocks at the wheels. Place the transmission in the neutral state. With th
 
 ![MA00077-99999](../../figures/l200/ma/ma00077-99999.png)
 
-Specified Value: Not less than 85 mm (3.3 inches)
+Specified Value: Not less than 85 mm (3.3 inches)<!-- sic -->
 
 #### Effectiveness
 

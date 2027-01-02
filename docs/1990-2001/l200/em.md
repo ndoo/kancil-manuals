@@ -521,7 +521,7 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
       <tr><th colspan="2">Cylinder<br />Crank angle</th><th>1</th><th>2</th><th>3</th></tr>
       </thead>
       <tbody>
-      <tr><td rowspan="2">When No. 1 piston is set at<br />end of compression stroke.</td><td>IN</td><td></td><td>O</td><td></td></tr>
+      <tr><td rowspan="2">When No. 1 piston is set at<br />end of compression stroke. <!-- sic --></td><td>IN</td><td></td><td>O</td><td></td></tr>
       <tr><td>EX</td><td></td><td></td><td>O</td></tr>
       </tbody>
       </table>
