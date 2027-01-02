@@ -150,7 +150,7 @@ Improper servicing on the steering section affects the steering function and may
 
    ![SR-P0043-F4](../../figures/l200-l201-supplement/sr/sr-p0043-f4.png)
 
-3. Remove the Dust Cover (No. 18) from Steering Shaft Joint No. 1)<!-- sic -->
+3. Remove the Dust Cover (No. 18) from Steering Shaft Joint Assembly No. 1.
 
    ![SR-P0043-F5](../../figures/l200-l201-supplement/sr/sr-p0043-f5.png)
 
@@ -172,7 +172,7 @@ Improper servicing on the steering section affects the steering function and may
 
    ![SR00016-99999](../../figures/l200-l201-supplement/sr/sr00016-99999.png)
 
-3. Install the Steering Shaft Joint (No. 22) on the upper hole of the Steering Shaft Joint (No. 22).<!-- sic --> The bolt is slightly tightened by hand to prevent drop-off. Make sure after the Bolt (No. 23) is installed, the Steering Shaft Joint (No. 22) easily slides on the shaft.
+3. Install the Bolt (No. 23) on the upper hole of the Steering Shaft Joint (No. 22). The bolt is slightly tightened by hand to prevent drop-off. Make sure after the Bolt (No. 23) is installed, the Steering Shaft Joint (No. 22) easily slides on the shaft.
 
    ![SR-P0044-F2](../../figures/l200-l201-supplement/sr/sr-p0044-f2.png)
 
@@ -248,7 +248,7 @@ Check each component for wear, damage, deformation or flattened condition.
 
    ![SR00024-99999](../../figures/l200-l201-supplement/sr/sr00024-99999.png)
 
-   Tightening Torque: 3.9 - 6.96 N.m<br />(0.4 - 0.7 kgf-m, 2.9 - 5.1 ft-lb)
+   Tightening Torque: 3.9 - 6.9 N.m<br />(0.4 - 0.7 kgf-m, 2.9 - 5.1 ft-lb)
 
    :::note[NOTE]
 
@@ -344,7 +344,7 @@ Check the steering gear assembly for the following items.
 
 1. Measure the rack starting force in the rack axial direction.
 
-   Specified Value: 127 - 206 N<br />(13 - 21 kgf-m<!-- sic -->, 28.6 - 46.3 lb)
+   Specified Value: 127 - 206 N<br />(13 - 21 kgf, 28.6 - 46.3 lb)
 
 2. Measure the pinion turning torque (preload) at the rack full-stroke.
 
@@ -545,7 +545,7 @@ Check the following sections and replace any defective part.
 
    - Be sure to insert the rack from the pinion installing side so that no damage is made to the rack bush by the rack teeth.
    - Insert the rack straight without turning it.
-   - Be careful not to avoid<!-- sic --> getting grease on both ends of the rack.
+   - Be careful to avoid getting grease on both ends of the rack.
 
    :::
 
@@ -616,7 +616,7 @@ Check the following sections and replace any defective part.
    3. Loosen the rack guide spring cap once. Tighten the cap again to the following torque.
 
       Tightening Torque: 10.8 - 13.7 N.m\
-      (1.1 - 1.4 kgf-m, 8.0 - 1.0 ft-lb<!-- sic -->)
+      (1.1 - 1.4 kgf-m, 8.0 - 10 ft-lb)
 
       :::note[NOTE]
 
@@ -629,7 +629,7 @@ Check the following sections and replace any defective part.
    5. Measure the pinion preload, using the following SST.
 
       SST: 09616-87701-000\
-      Specified Value: 63.7 - 12.7 N.cm<!-- sic -->\
+      Specified Value: 63.7 - 127 N.cm\
       (6.5 - 13 kgf-cm, 0.47 - 0.94 ft-lb)
 
       :::note[NOTE]
@@ -731,7 +731,7 @@ Check the following sections and replace any defective part.
 | --- | --- | --- |
 | Steering wheel play | Within 10 mm (0.39 inch) | |
 | Steering column play in bearing stopper axial direction | Less than 0.1 mm (0.0039 inch) | |
-| Steering rack starting force | 127 - 206 N.cm<!-- sic --> (13 - 21 kgf) | with rack boots |
+| Steering rack starting force | 127 - 206 N (13 - 21 kgf) | with rack boots |
 | Steering pinion preload | 63.7 - 127 N.cm (6.5 - 13 kgf-cm) | |
 
 ## Tightening Torques
@@ -752,7 +752,7 @@ Check the following sections and replace any defective part.
     <tr><td>Steering wheel x Steering main shaft</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
     <tr><td>Steering gear assembly x Frame</td><td>39.2 - 53.9</td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
     <tr><td>Tie rod end x Steering knuckle</td><td>39.2 - 53.9</td><td>4.0 - 5.5</td><td>28.9 - 39.8</td></tr>
-    <tr><td>Tie rod end lock nut x<!-- sic --> (temporary tightening)</td><td>9.8 - 19.6</td><td>1.0 - 2.0</td><td>7.2 - 14.5</td></tr>
+    <tr><td>Tie rod end lock nut (temporary tightening)</td><td>9.8 - 19.6</td><td>1.0 - 2.0</td><td>7.2 - 14.5</td></tr>
     <tr><td>Tie rod end lock nut</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
     <tr><td>Rack guide spring cap lock nut</td><td>34.3 - 44.1</td><td>3.5 - 4.5</td><td>25.3 - 32.5</td></tr>
     <tr><td>Rack end nut x Steering rack</td><td>49.0 - 63.7</td><td>5.0 - 6.5</td><td>36.2 - 47.0</td></tr>

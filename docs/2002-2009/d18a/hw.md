@@ -267,7 +267,7 @@ Prevention of clamps being cut or scratched
       <td>0.5</td>
       <td>W</td>
       <td>COWL (FUSE ENGINE (15A))</td>
-      <td>ALTERNATOR (G)<!-- sic --></td>
+      <td>ALTERNATOR (IG)</td>
     </tr>
     <tr>
       <td>6</td>
@@ -339,7 +339,7 @@ Prevention of clamps being cut or scratched
       <td>0.85</td>
       <td>B-R</td>
       <td>DISTRIBUTOR (-)</td>
-      <td>COWL (1G COIL<!-- sic -->(-) )</td>
+      <td>COWL (IG COIL(-) )</td>
     </tr>
     <tr>
       <td>12</td>
@@ -742,7 +742,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td></td>
       <td></td>
-      <td>021<!-- sic --></td>
+      <td>O21</td>
       <td></td>
       <td>0.5</td>
       <td>G - R</td>
@@ -2590,7 +2590,7 @@ Prevention of clamps being cut or scratched
       <td>2A</td>
       <td>3</td>
       <td>B-Y</td>
-      <td>IG SW (IGI)<!-- sic --></td>
+      <td>IG SW (IG1)</td>
       <td>J/B (FUSE IG)</td>
     </tr>
     <tr>
@@ -3058,7 +3058,7 @@ Prevention of clamps being cut or scratched
       <td>2G</td>
       <td>2.0</td>
       <td>B</td>
-      <td>05 - 011<!-- sic --></td>
+      <td>O5 - O11</td>
       <td>METER (BATT (+))</td>
     </tr>
     <tr>
@@ -3070,7 +3070,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>B</td>
-      <td>05 - 011<!-- sic --></td>
+      <td>O5 - O11</td>
       <td>SPEED SENSOR (+)</td>
     </tr>
     <tr>
@@ -4083,7 +4083,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>L-R</td>
-      <td>J/B (FUSE SW (+1))<!-- sic --></td>
+      <td>J/B (WIPER SW (+1))</td>
       <td>WIPER MOTOR (+1)</td>
     </tr>
     <tr>
@@ -4095,7 +4095,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>0.5</td>
       <td>L</td>
-      <td>J/B (FUSE SW (+2))<!-- sic --></td>
+      <td>J/B (WIPER SW (+2))</td>
       <td>WIPER MOTOR (+2)</td>
     </tr>
     <tr>
@@ -4623,7 +4623,7 @@ Prevention of clamps being cut or scratched
       <td>2A</td>
       <td>[?]</td>
       <td>B-Y</td>
-      <td>IG SW (IGI)<!-- sic --></td>
+      <td>IG SW (IG1)</td>
       <td>J/B (FUSE IG)</td>
     </tr>
     <tr>
@@ -5307,7 +5307,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>[?]5</td>
       <td>W-R</td>
-      <td>VSY<!-- sic --> (-) (A/C)</td>
+      <td>VSV (-) (A/C)</td>
       <td>A/C AMPLIFIER (4)</td>
     </tr>
     <tr>
@@ -5343,7 +5343,7 @@ Prevention of clamps being cut or scratched
       <td>2G</td>
       <td>[?]0</td>
       <td>B</td>
-      <td>05 - 011<!-- sic --></td>
+      <td>O5 - O11</td>
       <td>METER (BATT (+))</td>
     </tr>
     <tr>
@@ -5355,7 +5355,7 @@ Prevention of clamps being cut or scratched
       <td></td>
       <td>[?]5</td>
       <td>B</td>
-      <td>05 - 011<!-- sic --></td>
+      <td>O5 - O11</td>
       <td>SPEED SENSOR (+)</td>
     </tr>
     <tr>
@@ -6100,7 +6100,7 @@ Prevention of clamps being cut or scratched
       <td>1.25</td>
       <td>G-Y</td>
       <td>SW LH (U)</td>
-      <td>PWK MTR (U)</td>
+      <td>PW MTR (U)</td>
     </tr>
     <tr>
       <td></td>
@@ -6112,7 +6112,7 @@ Prevention of clamps being cut or scratched
       <td>1.25</td>
       <td>R-Y</td>
       <td>SW LH (D)</td>
-      <td>PWK MTR (D)</td>
+      <td>PW MTR (D)</td>
     </tr>
     <tr>
       <td></td>

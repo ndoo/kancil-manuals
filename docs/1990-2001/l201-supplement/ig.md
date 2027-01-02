@@ -52,7 +52,9 @@ ED-10 Engine
 
    :::note[NOTE]
 
-   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil. <!-- sic -->
+   - If your tachometer is of such a type that it is to be connected to the negative terminal of the ignition coil, connect the following SST to the ignition coil connector. Then, connect the measuring terminal of the tachometer to the SST.
+
+     SST: 09991-87604-000
 
    :::
 
@@ -245,7 +247,7 @@ ED-10 Engine
      <tbody>
        <tr><td colSpan="2"></td><td>ED-10</td></tr>
        <tr><td rowSpan="2">NIPPONDENSO</td><td>Type</td><td>W20EX-U / W20EXR-U</td></tr>
-       <tr><td>Gap (mm)</td><td>O.7<!-- sic --> - 0.8</td></tr>
+       <tr><td>Gap (mm)</td><td>0.7 - 0.8</td></tr>
        <tr><td rowSpan="2">NGK</td><td>Type</td><td>BP6EY / BPR6EY</td></tr>
        <tr><td>Gap (mm)</td><td>0.8 - 0.9</td></tr>
      </tbody>
@@ -392,4 +394,4 @@ ED-10 Engine
 | --- | --- | --- | --- |
 | ![IG-P0075-F3-R2C1](../../figures/l201-supplement-b/ig/ig-p0075-f3-r2c1.png) | 09258-00030-000 | Plug set | |
 | ![IG-P0075-F3-R3C1](../../figures/l201-supplement-b/ig/ig-p0075-f3-r3c1.png) | 09991-87604-000 | Tachometer pulse pickup wire | |
-| ![IG-P0075-F3-R4C1](../../figures/l201-supplement-b/ig/ig-p0075-f3-r4c1.png) | 09268-87703-0000 | Plug wrench | |
+| ![IG-P0075-F3-R4C1](../../figures/l201-supplement-b/ig/ig-p0075-f3-r4c1.png) | 09268-87703-000 | Plug wrench | |

@@ -24,7 +24,7 @@ description: "Your Owner's Manual, Your Responsibility for Maintenance, Vehicle 
 
 - If you sell your Perodua, leave this manual in the vehicle. The future owner will also need it.
 
-- The model and the engine types described in this vehicle<!-- sic -->.
+- The model and the engine types described in this manual.
 
   | Model | Description |
   | :---: | :---: |

@@ -68,7 +68,7 @@ The following list describes general WARNINGS:
 - To prevent serious burns, avoid contact with hot metal parts such as the radiator, exhaust manifold, tail pipe, catalytic converter and muffler.
 - Do not smoke while working on a vehicle.
 - To avoid injury, always remove rings, watches, loose hanging jewelry, and loose clothing before beginning to work on a vehicle.
-- Keep hands and other objects clear of the radiator fan blades! The electric cooling fan is <a id="gi-3"></a><a id="git00003-00000"></a>or turning ON of the air conditioner switch in the case of vehicles equipped with an air conditioner. The electric cooling fan is also mounted on the condenser for air conditioner and starts to operate anytime when the air conditioner switch is turned “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
+- Keep hands and other objects clear of the radiator fan blades! The electric cooling fan is mounted on the radiator and can start to operate at any time by an increase in underhood temperature <a id="gi-3"></a><a id="git00003-00000"></a>or turning ON of the air conditioner switch in the case of vehicles equipped with an air conditioner. The electric cooling fan is also mounted on the condenser for air conditioner and starts to operate anytime when the air conditioner switch is turned “ON”. For this reason care should be taken to ensure that the electric cooling fan motor is completely disconnected when working under the hood.
 
 The UNITS used in this manual are shown as the SI UNIT (International System of Units), and alternatively shown in the metric system and pound system.
 
@@ -111,7 +111,7 @@ The chassis number is stamped on the cowl panel in the engine compartment, where
 
 ## Engine Type and Engine Number
 
-The engine type is embossed on the front side of the vehicle <!-- sic -->.
+The engine type is embossed on the front side of the engine.
 
 ![GI00008-99999](../../figures/l200/gi/gi00008-99999.png)
 
@@ -184,7 +184,7 @@ The engine number is stamped on the side of the cylinder block as shown in the i
   </tr>
   <tr>
     <td colspan="2">Wheel nut tightening torque N.m (kgf-m, ft-lb)</td>
-    <td>88 - 11.7 (9 - 12, 65 - 87)</td>
+    <td>88 - 117 (9 - 12, 65 - 87)</td>
   </tr>
   <tr>
     <td colspan="2">Accelerator cable free play mm (inch)</td>
@@ -437,7 +437,7 @@ The engine number is stamped on the side of the cylinder block as shown in the i
   </tr>
   <tr>
     <td rowspan="11">BULB</td>
-    <td colspan="2">Headlights mm <!-- sic --></td>
+    <td colspan="2">Headlights (W)</td>
     <td>60/55</td>
   </tr>
   <tr>
@@ -496,7 +496,7 @@ Type EF-CL engine is a 4-cycle, water cooled, in-line 3 cylinder, SOHC, carburet
 
 ### Cylinder Head
 
-The cylinder head is made of aluminium alloy. The combustion chamber has adopted a polyspherical
+The cylinder head is made of aluminium alloy. The combustion chamber has adopted a polyspherical shape.
 
 ![GI00020-99999](../../figures/l200/gi/gi00020-99999.png)
 

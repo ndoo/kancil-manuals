@@ -307,7 +307,7 @@ The abbreviation codes that appear in this service manual stand for the followin
 
    <a id="em-10"></a>
 
-   ① Remove the spark plugs, using the spark plug wrench.
+   ③ Remove the spark plugs, using the spark plug wrench.
 
    ![EM-P0027-F1](../../figures/l201-supplement-b/em/em-p0027-f1.png)
 
@@ -777,7 +777,7 @@ Exhaust 0.110 mm
    ![EM-P0037-F3](../../figures/l201-supplement-b/em/em-p0037-f3.png)
 
    - Using a dial gauge, measure the inner diameter of the valve rocker arm in two directions, 90° apart from each other.
-   - Using a micrometer, measure the outer diameter of the valve rocker arm attaching position of the camshaft <!-- sic --> in two directions, 90° apart from each other.
+   - Using a micrometer, measure the outer diameter of the valve rocker arm attaching position of the rocker shaft in two directions, 90° apart from each other.
    - Calculate the oil clearance by subtracting the rocker shaft diameter from the rocker arm diameter.
 
      Oil Clearance\
@@ -1301,7 +1301,7 @@ Unit: mm
 <tr><td colspan="2">No. 3</td><td>40.94 - 40.96 mm</td></tr>
 <tr><td colspan="2">No. 4</td><td>29.95 - 29.97 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Thrust clearance</td><td>STD</td><td>0.05 - 0.30 mm</td></tr>
-<tr><td>Minimum limit <!-- sic --></td><td>0.45 mm</td></tr>
+<tr><td>Maximum limit</td><td>0.45 mm</td></tr>
 <tr><td colspan="3">Runout</td><td>0.06 mm</td></tr>
 <tr><td colspan="3">[Bend]</td><td>[0.03 mm]</td></tr>
 <tr><td colspan="2">Uneven wear of camshaft journal</td><td>Maximum limit</td><td>0.04 mm</td></tr>
@@ -1313,11 +1313,11 @@ Unit: mm
 <tr><td>Exhaust</td><td>20° - 45° - 70°</td></tr>
 <tr><td colspan="3">Valve contacting angle</td><td>45°</td></tr>
 <tr><td colspan="2" rowspan="2">Valve seat contacting width</td><td>STD</td><td>1.2 - 1.6 mm</td></tr>
-<tr><td>Minimum limit <!-- sic --></td><td>2.3 mm</td></tr>
+<tr><td>Maximum limit</td><td>2.3 mm</td></tr>
 <tr><td rowspan="11">Valve guide bushes</td><td rowspan="3">Inner diameter</td><td colspan="2">Intake</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Exhaust</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Replacement part</td><td>6.4 - 6.6 mm</td></tr>
-<tr><td>Inner diameter</td><td colspan="2">Replacement part</td><td>12 mm</td></tr>
+<tr><td>Outer diameter</td><td colspan="2">Replacement part</td><td>12 mm</td></tr>
 <tr><td rowspan="2">Overall length</td><td colspan="2">Intake</td><td>Approx. 50 mm</td></tr>
 <tr><td colspan="2">Exhaust</td><td>Approx. 48 mm</td></tr>
 <tr><td rowspan="2">Interference fit</td><td colspan="2">Intake</td><td>0.031 - 0.060 mm</td></tr>
@@ -1352,7 +1352,7 @@ Unit: mm
 <tr><td colspan="2">No. 3</td><td>40.94 - 40.96 mm</td></tr>
 <tr><td colspan="2">No. 4</td><td>29.95 - 29.97 mm</td></tr>
 <tr><td colspan="2" rowspan="2">Thrust clearance</td><td>STD</td><td>0.05 - 0.30 mm</td></tr>
-<tr><td>Minimum limit <!-- sic --></td><td>0.45 mm</td></tr>
+<tr><td>Maximum limit</td><td>0.45 mm</td></tr>
 <tr><td colspan="3">Runout</td><td>0.06 mm</td></tr>
 <tr><td colspan="3">[Bend]</td><td>[0.03 mm]</td></tr>
 <tr><td colspan="2">Uneven wear of camshaft journal</td><td>Maximum limit</td><td>0.04 mm</td></tr>
@@ -1364,11 +1364,11 @@ Unit: mm
 <tr><td>Exhaust</td><td>20° - 45° - 70°</td></tr>
 <tr><td colspan="3">Valve contacting angle</td><td>45°</td></tr>
 <tr><td colspan="2" rowspan="2">Valve seat contacting width</td><td>STD</td><td>1.2 - 1.6 mm</td></tr>
-<tr><td>Minimum limit <!-- sic --></td><td>2.3 mm</td></tr>
+<tr><td>Maximum limit</td><td>2.3 mm</td></tr>
 <tr><td rowspan="11">Valve guide bushes</td><td rowspan="3">Inner diameter</td><td colspan="2">Intake</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Exhaust</td><td>7.000 - 7.020 mm</td></tr>
 <tr><td colspan="2">Replacement part</td><td>6.4 - 6.6 mm</td></tr>
-<tr><td>Inner diameter</td><td colspan="2">Replacement part</td><td>12 mm</td></tr>
+<tr><td>Outer diameter</td><td colspan="2">Replacement part</td><td>12 mm</td></tr>
 <tr><td rowspan="2">Overall length</td><td colspan="2">Intake</td><td>Approx. 50 mm</td></tr>
 <tr><td colspan="2">Exhaust</td><td>Approx. 48 mm</td></tr>
 <tr><td rowspan="2">Interference fit</td><td colspan="2">Intake</td><td>0.031 - 0.060 mm</td></tr>
@@ -1400,7 +1400,7 @@ Unit: mm
 <tr><td colspan="2" rowspan="5">Reference<br />Piston outer diameter</td><td>STD</td><td>66.555 - 66.585 mm</td></tr>
 <tr><td>O/S 0.25</td><td>66.805 - 66.835 mm</td></tr>
 <tr><td>O/S 0.50</td><td>67.055 - 67.085 mm</td></tr>
-<tr><td>O/S 0.75</td><td>67.305 - 67.355<!-- sic --> mm</td></tr>
+<tr><td>O/S 0.75</td><td>67.305 - 67.335 mm</td></tr>
 <tr><td>O/S 1.00</td><td>67.555 - 67.585 mm</td></tr>
 <tr><td colspan="3">NOTE:<br />The boring and/or honing operation should be carried out in accordance with the size of the replacement piston.</td><td></td></tr>
 <tr><td rowspan="4">Piston ring groove-to-piston ring side clearance</td><td rowspan="2">STD</td><td>No. 1</td><td>0.03 - 0.07 mm</td></tr>

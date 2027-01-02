@@ -49,7 +49,7 @@ After the connection has been made, ensure that the lock is engaged positively.
 
 ##### Tester (Volt/Ohmmeter)
 
-For the inspection, use a tester having an internal resistance of more than 10 kW/V<!-- sic -->.
+For the inspection, use a tester having an internal resistance of more than 10 kΩ/V.
 
 ![BE00005-99999](../../figures/l200-l201-supplement/be/be00005-99999.png)
 
@@ -322,7 +322,7 @@ Prevention of clamps being cut or scratched
 
 1. Install the speedometer sensor to subassembly speedometer drive.
 
-   Tightening Torque: 3.0 - 5.0 Nm (0.3-0.5 kgf/m<!-- sic -->)
+   Tightening Torque: 3.0 - 5.0 Nm (0.3-0.5 kgf-m)
 
    ![PBE00034-00000](../../figures/l200-l201-supplement/be/pbe00034-00000.png)
 
@@ -700,7 +700,7 @@ The bulb can be replaced from the engine compartment without a need of removing 
 
 :::note[NOTE]
 
-- When replacing the bulb, disassemble the lamp assembly before taking out the bulb is not advisable<!-- sic -->.
+- When replacing the bulb, disassembling the lamp assembly before taking out the bulb is not advisable.
 
 :::
 
@@ -871,7 +871,7 @@ Reverse the removal procedure to perform the installation.
    ![BE00095-99999](../../figures/l200-l201-supplement/be/be00095-99999.png)
 
 4. Operate the wiper motor and set it to the automatic stop position.
-5. The wiper arm differs in length between the right and the careful<!-- sic --> as to the dimensions, etc.
+5. The wiper arm differs in length between the right and the left sides. Be careful as to the dimensions, etc.
 
    (The wiper arm differs in shape and length between the right and the left sides.)
 
@@ -1105,9 +1105,9 @@ Measure the resistance between the terminals.
 ![BE00112-99999](../../figures/l200-l201-supplement/be/be00112-99999.png)
 
 Specified Value<br />
-L ↔ M1: 2.01 W<!-- sic --><br />
-M1 ↔ M2: 0.83 W<!-- sic --><br />
-M2 ↔ Hi: 0.66 W<!-- sic -->
+L ↔ M1: 2.01 Ω<br />
+M1 ↔ M2: 0.83 Ω<br />
+M2 ↔ Hi: 0.66 Ω
 
 #### Blower Motor
 

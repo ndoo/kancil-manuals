@@ -53,7 +53,7 @@ The purpose of this test is to check the overall performance of the automatic tr
 
 (c) Wait at least one minute before the switching is made from the D range to the R range.
 
-(d) Be sure to turn OFF the air conditioner (if equipped so on<!-- sic -->).
+(d) Be sure to turn OFF the air conditioner (if so equipped).
 
 :::
 

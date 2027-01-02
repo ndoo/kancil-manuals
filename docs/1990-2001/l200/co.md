@@ -42,7 +42,7 @@ description: "Service Specifications, Cooling System Outline, Radiator and Radia
     <tr>
       <td>Radiator cap</td>
       <td>Relief valve opening pressure</td>
-      <td>58.8 - 1.3 kPa<br />(0.6 - 1.05 kgf/cm²)</td>
+      <td>58.8 - 103 kPa<br />(0.6 - 1.05 kgf/cm²)</td>
     </tr>
     <tr>
       <td>Radiator fan motor</td>
@@ -706,7 +706,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
    ![CO00083-99999](../../figures/l200/co/co00083-99999.png)
 
-8. Disconnect<!-- sic --> the reserve tank hose to the radiator.
+8. Connect the reserve tank hose to the radiator.
 9. Connect the radiator hoses and attach new hose bands.
 10. Installation of battery
 
@@ -853,7 +853,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
 
    ![CO00102-99999](../../figures/l200/co/co00102-99999.png)
 
-3. Ensure that no continuity exists when the coolant is below 83°c.
+3. Ensure that no continuity exists when the coolant is below 83°C.
    If continuity exists, replace the radiator thermo-control switch.
 4. Start the engine. Ensure that continuity exists when the coolant temperature rises above 94°C.
    If no continuity exists, replace the radiator thermo-control switch.
@@ -1022,7 +1022,7 @@ Using water or a steam cleaner, remove mud and dirt from the radiator core.
     <tr>
       <td>Radiator cap</td>
       <td>Relief valve opening pressure</td>
-      <td>58.8 - 1.3 kPa<br />(0.6 - 1.05 kgf/cm²)</td>
+      <td>58.8 - 103 kPa<br />(0.6 - 1.05 kgf/cm²)</td>
     </tr>
     <tr>
       <td>Radiator fan motor</td>

@@ -74,7 +74,7 @@ Unit: mm (inch)
 
 | Item | Specifications |
 | --- | --- |
-| Lining dimensions mm (inch) | 158 x 25.0 x 4.0 x (6.22 x 0.98 x 1.46) |
+| Lining dimensions mm (inch) | 158 x 25.0 x 4.0 (6.22 x 0.98 x 0.16) |
 | Lining area cm<sup>2</sup> (inch<sup>2</sup>) | 39.6 x 2 pcs. x 2 wheels |
 | Lining material | Resin molded (Asbestos-free-type) |
 | Drum inner diameter mm (inch) | 165 (6.50) |
@@ -201,7 +201,7 @@ Unit: mm (inch)
 
    ![BR00013-99999](../../figures/l200/br/br00013-99999.png)
 
-   Specified Reserve Travel: 85 mm (2.0 inch) or more
+   Specified Reserve Travel: 50 mm (2.0 inch) or more
 
 <a id="br-7"></a>
 
@@ -278,7 +278,7 @@ Unit: mm (inch)
       | --- | --- |
       | 49 (5, 11) | 0.59(6, 85) |
       | 98 (10, 22) | 2.45 (25, 355) |
-      | 147 (15, 33) | 4.2 (42, 597) |
+      | 147 (15, 33) | 4.12 (42, 597) |
       | 196 (20, 44) | 5.00 (51, 725) |
 
 <a id="br-9"></a>
@@ -1082,15 +1082,11 @@ Inspect the following parts. Replace any parts which exhibit defects.
 ### Removal
 
 1. Jack up the vehicle.<br />
-   (See page GI section)
+   (See the GI section)
 2. Remove the rear wheel from the vehicle.
 
-<!-- sic -->
-
-2. Remove the grease retainer cap, cotter pin, castle nut and plate washer from the rear axle.<br />
+3. Remove the grease retainer cap, cotter pin, castle nut and plate washer from the rear axle.<br />
    (See the RS section)
-
-<!-- sic -->
 
 4. Remove the brake drum, using the following SST.
 
@@ -1205,7 +1201,7 @@ Inspect the following parts. Replace any parts which exhibit defects.
 
    ![BR00126-99999](../../figures/l200/br/br00126-99999.png)
 
-5. Apply liquid gasket and silicone grease [silicone grease: 999-6304-6323-00] to the rear brake backing plate.
+5. Apply liquid gasket and silicone grease [liquid gasket: 999-6304-6323-00] to the rear brake backing plate.
 
    ![BR00127-99999](../../figures/l200/br/br00127-99999.png)
 
@@ -1469,7 +1465,7 @@ Inspect the following parts. Replace any parts which exhibit defects.
     </tr>
     <tr>
       <td colSpan="3">Clearance between brake booster push rod and master cylinder piston (Booster inner negative pressure 500 mmHg (66.6 kPa))</td>
-      <td>0.1 - 0.5 mm<br />(0.0039 - 0.00197)</td>
+      <td>0.1 - 0.5 mm<br />(0.0039 - 0.0197)</td>
       <td>—</td>
       <td>Clearance should be zero when SST for clearance adjustment use is employed.</td>
     </tr>
@@ -1596,7 +1592,7 @@ Inspect the following parts. Replace any parts which exhibit defects.
     <tr>
       <td>Hub &amp; disc rotor x Drive shaft</td>
       <td>176 - 196</td>
-      <td>18.0 - 20.2</td>
+      <td>18.0 - 20.0</td>
       <td>130 - 145</td>
     </tr>
     <tr>

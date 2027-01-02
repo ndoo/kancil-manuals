@@ -1425,7 +1425,7 @@ Ensure that the following warning lamps glow with the engine switch set to the O
 
 #### Defroster
 
-1. When the blower fan switch is ON and the air outlet control lever is moved to the position <!-- sic --> with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
+1. When the blower fan switch is ON and the air outlet control lever is moved to the defroster position with the engine switch turned to the ON position, ensure that the air is directed from the defroster outlet ports.
 
    ![MA00107-99999](../../figures/l200-l201-supplement/ma/ma00107-99999.png)
 

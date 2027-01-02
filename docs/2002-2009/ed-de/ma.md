@@ -60,7 +60,7 @@ This section describes those items of the scheduled maintenance service recommen
   </tbody>
 </table>
 
-\* Replace every 12,000 km when API SAG grade oil is used.
+\* Replace every 12,000 km when API SAG<!-- sic --> grade oil is used.
 
 <a id="ma-4"></a>
 

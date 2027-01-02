@@ -90,7 +90,7 @@ description: "Sectional View, Specifications, Service Instructions, Troubleshoot
   <tr><td>2nd gear bush</td><td>40.0 <sup>-0.040</sup><sub>-0.070</sub><br />(1.575 <sup>-0.0016</sup><sub>-0.0028</sub>)</td><td>39.89<br />(1.571)</td><td></td></tr>
   <tr><td>3rd gear bush</td><td>35.0 <sup>-0.040</sup><sub>-0.080</sub><br />(1.378 <sup>-0.0016</sup><sub>-0.0031</sub>)</td><td>34.89<br />(1.374)</td><td></td></tr>
   <tr><td>5th gear bearing inner race</td><td>25.0 <sup>-0</sup><sub>-0.013</sub><br />(0.984 <sup>-0</sup><sub>-0.0005</sub>)</td><td>24.98<br />(0.984)</td><td></td></tr>
-  <tr><td colspan="2">Plate washer thickness of output shaft (differential unit side)</td><td>2.0 ± 0.05<br />(0.0787 ± 0.020)</td><td>1.85<br />(0.0728)</td><td></td></tr>
+  <tr><td colspan="2">Plate washer thickness of output shaft (differential unit side)</td><td>2.0 ± 0.05<br />(0.0787 ± 0.0020)</td><td>1.85<br />(0.0728)</td><td></td></tr>
   <tr><td rowspan="4">Gear inner diameter</td><td>1st gear</td><td>37.0 <sup>+0.025</sup><sub>-0</sub><br />(1.457 <sup>+0.0010</sup><sub>-0</sub>)</td><td>37.04<br />(1.458)</td><td></td></tr>
   <tr><td>2nd gear</td><td>40.0 <sup>+0.025</sup><sub>-0</sub><br />(1.575 <sup>+0.0010</sup><sub>-0</sub>)</td><td>40.04<br />(1.576)</td><td></td></tr>
   <tr><td>3rd gear</td><td>35.0 <sup>+0.025</sup><sub>-0</sub><br />(1.378 <sup>+0.0010</sup><sub>-0</sub>)</td><td>35.04<br />(1.380)</td><td></td></tr>
@@ -106,7 +106,7 @@ Unit: mm (inch)
 
 <table>
   <tr><th colspan="3">Item</th><th>Specified value</th><th>Allowable value</th><th>Remarks</th></tr>
-  <tr><td rowspan="2">Key height</td><td colspan="2">1st, 2nd</td><td>5.1 ± 0.1<br />(0.201 - 0.0039)</td><td>4.7<br />(0.185)</td><td></td></tr>
+  <tr><td rowspan="2">Key height</td><td colspan="2">1st, 2nd</td><td>5.1 ± 0.1<br />(0.201 ± 0.0039)</td><td>4.7<br />(0.185)</td><td></td></tr>
   <tr><td colspan="2">3rd, 4th, 5th</td><td>5.0 <sup>-0.2</sup><sub>-0.4</sub><br />(0.197 <sup>-0.0079</sup><sub>-0.0158</sub>)</td><td>4.3<br />(0.170)</td><td></td></tr>
   <tr><td rowspan="3">Spring outer diameter</td><td colspan="2">1st, 2nd</td><td>69 ± 1<br />(2.717 ± 0.039)</td><td>67<br />(2.638)</td><td></td></tr>
   <tr><td colspan="2">3rd, 4th</td><td>59.0 ± 1<br />(2.323 ± 0.039)</td><td>57<br />(2.244)</td><td></td></tr>
@@ -156,7 +156,7 @@ Unit: mm (inch)
   <tr><td>Transmission upper case × Transmission lower case (M8 bolt)</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
   <tr><td>Transmission upper case × Transmission lower case (M10 bolt)</td><td>29.4 - 44.1</td><td>3.0 - 4.5</td><td>21.7 - 32.5</td></tr>
   <tr><td>Input and output shaft × Lock nut</td><td>78.4 - 88.2</td><td>8.0 - 9.0</td><td>62.8 - 69.6</td></tr>
-  <tr><td>Backup lamp switch × Transmission case cover</td><td>29.4 - 49.0</td><td>3.0 - 5.0</td><td>21.7 - 32.5</td></tr>
+  <tr><td>Backup lamp switch × Transmission case cover</td><td>29.4 - 49.0</td><td>3.0 - 5.0</td><td>21.7 - 36.2</td></tr>
   <tr><td>Transmission case cover × Transmission case</td><td>14.7 - 21.6</td><td>1.5 - 2.2</td><td>10.8 - 15.9</td></tr>
   <tr><td>Speedometer shaft sleeve lock nut × Transmission case</td><td>6.9 - 9.8</td><td>0.7 - 1.0</td><td>5.1 - 7.2</td></tr>
   <tr><td>Oil filler plug × Transmission case</td><td>29.4 - 49.0</td><td>3.0 - 5.0</td><td>21.7 - 32.5</td></tr>

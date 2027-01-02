@@ -114,7 +114,7 @@ Visually inspect the timing belt pulleys for excessive wear. Replace them if the
 
 Turn the timing belt tensioner. Check to see if the bearing exhibits locking or emits abnormal noise. Also, check the contact surface with the belt for damage.
 
-If any abnormality described above is present, replace the relative<!-- sic --> parts.
+If any abnormality described above is present, replace the related parts.
 
 ![DEM00011-00011](../../figures/ed-de-a/em/dem00011-00011.png)
 
@@ -149,7 +149,7 @@ If necessary, replace the crankshaft timing belt pulley flange.
 ![DEM00014-00014](../../figures/ed-de-a/em/dem00014-00014.png)
 
 1. Install the crankshaft timing belt pulley with its flange attaching side facing toward the cylinder block.
-2. Install the crankshaft timing belt pulley<!-- sic -->.
+2. Install the camshaft timing belt pulley.
 3. Installation of timing belt
 
    :::caution[CAUTION]
@@ -962,7 +962,7 @@ For checking and replacement procedures, refer to the IG section.
    SST: 09504-87501-000
 
 2. Turn the sub gear clockwise until the assembling auxiliary hole of the camshaft driven gear and also the teeth of the sub-gear and driven gear are aligned with each other. Install the sub gear retaining bolt (size: M5, pitch: 0.8 mm).
-3. Install the camshaft rear<!-- sic --> springs, camshaft sub-gear and wave washer. Secure the components, using a shaft snap ring.
+3. Install the camshaft gear spring, camshaft sub-gear and wave washer. Secure the components, using a shaft snap ring.
 
    ![DEM00085-00084](../../figures/ed-de-a/em/dem00085-00084.png)
 
@@ -2619,7 +2619,7 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 
 <table>
 <tbody>
-<tr><td>Timing belt</td><td colspan="3">Belt tension (When the midpoint of the belt at the tension side is pushed 5 mm)</td><td>11.8 - 16.7 N·m</td></tr>
+<tr><td>Timing belt</td><td colspan="3">Belt tension (When the midpoint of the belt at the tension side is pushed 5 mm)</td><td>11.8 - 16.7 N</td></tr>
 <tr><td rowspan="11">Camshaft</td><td rowspan="3">Camshaft journal outer dia.</td><td rowspan="2">(IN)</td><td>No. 1</td><td>25.979 - 25.995 mm</td></tr>
 <tr><td>No. 2, No.3, No. 4</td><td>22.979 - 22.995 mm</td></tr>
 <tr><td>(EX)</td><td>No. 1</td><td>28.979 - 28.995 mm</td></tr>
@@ -2725,7 +2725,7 @@ If the CO/HC concentrations will not conform to the specified values, check the 
 <tr><td>Cylinder block × Rear end plate</td><td>21.0 ± 4.2</td><td>2.1 ± 0.42</td><td></td></tr>
 <tr><td>Cylinder block × Oil pan</td><td>8.0 ± 1.6</td><td>0.8 ± 0.16</td><td></td></tr>
 <tr><td>Cylinder block × Oil pump</td><td>19.0 ± 3.8</td><td>1.95 ± 0.39</td><td></td></tr>
-<tr><td>Oil pump × Oil strainer</td><td>8.0 ± 1.6</td><td>0.8 ± 1.6<!-- sic --></td><td></td></tr>
+<tr><td>Oil pump × Oil strainer</td><td>8.0 ± 1.6</td><td>0.8 ± 0.16</td><td></td></tr>
 <tr><td>Oil pan drain plug</td><td>24.0 ± 4.8</td><td>2.5 ± 0.5</td><td></td></tr>
 <tr><td>Camshaft cap No.1, No. 2</td><td>12.5 ± 2.0</td><td>1.3 ± 0.2</td><td></td></tr>
 <tr><td>Surge tank stay × Cylinder head cover</td><td>9.0 ± 2.7</td><td>0.9 ± 0.27</td><td></td></tr>

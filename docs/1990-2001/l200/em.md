@@ -307,9 +307,9 @@ The abbreviation codes that appear in this service manual stand for the followin
    ![EM00022-99999](../../figures/l200/em/em00022-99999.png)
 
 2. Remove the air filter element.
-3. Visually inspect that <!-- sic --> the air filter element is excessively dirty, damaged or oily.
+3. Visually inspect whether the air filter element is excessively dirty, damaged or oily.
 
-   Replace the oil filter element <!-- sic -->, if necessary.
+   Replace the air filter element, if necessary.
 
    ![EM00023-99999](../../figures/l200/em/em00023-99999.png)
 
@@ -521,7 +521,7 @@ Visually inspect the spark plug for electrode wear, thread or insulator damage. 
       <tr><th colspan="2">Cylinder<br />Crank angle</th><th>1</th><th>2</th><th>3</th></tr>
       </thead>
       <tbody>
-      <tr><td rowspan="2">When No. 1 piston is set at<br />end of compression stroke.</td><td>IN</td><td></td><td>O</td><td></td></tr>
+      <tr><td rowspan="2">When No. 1 piston is set at<br />end of compression stroke. <!-- sic --></td><td>IN</td><td></td><td>O</td><td></td></tr>
       <tr><td>EX</td><td></td><td></td><td>O</td></tr>
       </tbody>
       </table>
@@ -768,7 +768,7 @@ Preparation to be made prior to idle speed adjustment
 
 3. Adjust the throttle adjusting screw so that the engine idle speed may become the specified value.
 
-   Specified Idle Speed: 900 <sup>+100</sup><sub>-500</sub> rpm <!-- sic -->
+   Specified Idle Speed: 900 <sup>+100</sup><sub>-50</sub> rpm
 
 4. Turn OFF the ignition switch.
 5. Remove the tachometer and SST.
@@ -1146,7 +1146,7 @@ Repair any water leakage or oil leakage, if necessary.
 
    <a id="em-29"></a>
 
-   9. Turn the crankshaft 2 turns in the normal direction (clockwise as viewed from the timing belt side) so that the drilled mark of the camshaft timing belt pulley is aligned with the pressed line mark of the timing belt. <!-- sic -->
+   9. Turn the crankshaft 2 turns in the normal direction (clockwise as viewed from the timing belt side) so that the drilled mark of the camshaft timing belt pulley is aligned with the pressed line mark of the timing belt cover.
 
       ![EM00103-99999](../../figures/l200/em/em00103-99999.png)
 
@@ -1169,7 +1169,7 @@ Repair any water leakage or oil leakage, if necessary.
 
        ![EM00105-99999](../../figures/l200/em/em00105-99999.png)
 
-       Specified Pushing Force: 19.6 - 29.4N (2 - 3 kgf-m) <!-- sic --><br />
+       Specified Pushing Force: 19.6 - 29.4N (2 - 3 kgf)<br />
        When belt is deflected 5 mm
 
        If the belt tension does not conform to the specification, after loosening the tensioner attaching bolt, adjust the M6 screw so that the tension of the timing belt may conform to the specified value.
@@ -2402,7 +2402,7 @@ Repair any water leakage or oil leakage, if necessary.
 
 <!-- -->
 
-12. Installation of camshaft <!-- sic -->
+21. Installation of camshaft
     1. Apply engine oil to the camshaft journal section of the cylinder head as well as to the journal section of the camshaft.
     2. Insert the camshaft into the cylinder head.
 
@@ -3193,7 +3193,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
       Thrust Clearance:\
       Specified Value: 0.02 - 0.22 mm\
-      Maximum Limit: 0.030 mm
+      Maximum Limit: 0.30 mm
 
     :::
 
@@ -3311,7 +3311,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
         STD: 0.020 - 0.044 mm<br />
         Maximum Limit: 0.07 mm
 
-        If the oil clearance fails to conform to the specified value, measure the crankshaft main journal diameter and select suitable connecting rod bearings or replace the crankshaft.
+        If the oil clearance fails to conform to the specified value, measure the crankshaft main journal diameter and select suitable main bearings or replace the crankshaft.
 
     14. Remove the plastigage from the crankshaft main journals.
     15. Lift off the crankshaft.
@@ -3451,7 +3451,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
       :::
 
 4. Inspection of pistons
-   Visually inspect the piston ring<!-- sic --> cracks, damage or seizure. Replace the piston, if necessary.
+   Visually inspect the piston for cracks, damage or seizure. Replace the piston, if necessary.
 
    ![EM00352-99999](../../figures/l200/em/em00352-99999.png)
 
@@ -3543,7 +3543,7 @@ Install fender covers to the fenders so that no scratch may be made to the fende
 
       :::note[NOTE]
 
-      - Prior to this operation, remove the spacer 09221-87206-000 in advance.
+      - Prior to this operation, remove the spacer 09221-87207-000 in advance.
 
       :::
 
@@ -3733,7 +3733,7 @@ The table below indicates those sizes corresponding to each selection code No.
 
 | Code | Cylinder bore diameter | Piston outer diameter |
 | :---: | :---: | :---: |
-| 1 | 38.000 - 68.010 | 67.965 - 67.975 |
+| 1 | 68.000 - 68.010 | 67.965 - 67.975 |
 | 2 | 68.011 - 68.020 | 67.976 - 67.985 |
 | 3 | 68.021 - 68.030 | 67.986 - 67.995 |
 
@@ -4234,7 +4234,7 @@ Replace the ring gear if it exhibits defects.
        :::note[NOTE]
 
        - Apply about 5 cm³ engine oil to each bore of the cylinders.
-       - Apply about 1 cm⁴<!-- sic --> of engine oil to each piston ring section.
+       - Apply about 1 cm³ of engine oil to each piston ring section.
 
        :::
 
@@ -4374,7 +4374,7 @@ Replace the ring gear if it exhibits defects.
 
    4. Tighten the oil pan attaching nuts and bolts to the specified torque over two or three stages.<br />
       Tightening Torque: 7.8 ± 1.6 N.m<br />
-      (0.80 ± 0.16 kgf-0m<!-- sic -->)
+      (0.80 ± 0.16 kgf-m)
 
    <a id="em-106"></a>
 
@@ -4404,7 +4404,7 @@ Replace the ring gear if it exhibits defects.
       :::note[NOTE]
 
       - Prevent the crankshaft from turning at the ring gear section, using the following SST.<br />
-        SST: 09201-87701-000
+        SST: 09210-87701-000
 
       :::
 
@@ -4872,12 +4872,12 @@ Replace the ring gear if it exhibits defects.
 <thead>
 <tr><th rowspan="3">Category</th><th rowspan="3">Nominal diameter<br />mm</th><th rowspan="3">Pitch<br />mm</th><th colspan="6">Standard tightening torque</th></tr>
 <tr><th colspan="3">Target value</th><th colspan="3">Tightening range</th></tr>
-<tr><th>N.m</th><th>kgf-m</th><th>fl-lb <!-- sic --></th><th>N.m</th><th>kgf-m</th><th>fl-lb <!-- sic --></th></tr>
+<tr><th>N.m</th><th>kgf-m</th><th>ft-lb</th><th>N.m</th><th>kgf-m</th><th>ft-lb</th></tr>
 </thead>
 <tbody>
 <tr><td rowspan="4">4T<br />(Bolt having a mark of 4 at its head section)<br />Example of part number<br />(91000-40000)</td><td>6</td><td>1.0</td><td>5.4<br />[5.9]</td><td>0.55<br />[0.60]</td><td>4.0<br />[4.3]</td><td>4.3 - 6.5<br />[4.7 - 7.1]</td><td>0.44 - 0.66<br />[0.48 - 0.72]</td><td>3.2 - 4.8<br />[3.5 - 5.2]</td></tr>
 <tr><td>8</td><td>1.25</td><td>12.7<br />[14.2]</td><td>1.30<br />[1.45]</td><td>9.4<br />[10.5]</td><td>10.2 - 15.3<br />[11.4 - 17.1]</td><td>1.04 - 1.56<br />[1.16 - 1.74]</td><td>7.5 - 11.3<br />[8.4 - 12.6]</td></tr>
-<tr><td>10</td><td>1.25</td><td>25.5<br />[28.4]</td><td>2.60<br />[2.90]</td><td>18.8<br />[21.0]</td><td>2.04 - 30.6<br />[22.7 - 34.1]</td><td>2.08 - 3.12<br />[2.32 - 3.48]</td><td>15.0 - 22.6<br />[16.8 - 25.2]</td></tr>
+<tr><td>10</td><td>1.25</td><td>25.5<br />[28.4]</td><td>2.60<br />[2.90]</td><td>18.8<br />[21.0]</td><td>20.4 - 30.6<br />[22.7 - 34.1]</td><td>2.08 - 3.12<br />[2.32 - 3.48]</td><td>15.0 - 22.6<br />[16.8 - 25.2]</td></tr>
 <tr><td>12</td><td>1.25</td><td>47.0<br />[52.9]</td><td>4.80<br />[5.4]</td><td>34.7<br />[39.0]</td><td>37.6 - 56.4<br />[42.3 - 63.5]</td><td>3.84 - 5.76<br />[4.32 - 6.48]</td><td>27.8 - 41.6<br />[31.2 - 46.9]</td></tr>
 <tr><td rowspan="4">5T<br />(Bolt having a mark of 5 at its head section)<br />Example of part number<br />(91000-50000)</td><td>6</td><td>1.0</td><td>6.4<br />[7.4]</td><td>0.65<br />[0.75]</td><td>4.7<br />[5.4]</td><td>5.1 - 7.6<br />[5.9 - 8.8]</td><td>0.52 - 0.78<br />[0.60 - 0.90]</td><td>3.8 - 5.6<br />[4.3 - 6.5]</td></tr>
 <tr><td>8</td><td>1.25</td><td>15.7<br />[17.2]</td><td>1.60<br />[1.75]</td><td>11.6<br />[12.7]</td><td>12.5 - 18.8<br />[13.7 - 20.6]</td><td>1.28 - 1.92<br />[1.40 - 2.10]</td><td>9.3 - 13.9<br />[10.1 - 15.2]</td></tr>
@@ -4893,7 +4893,7 @@ Replace the ring gear if it exhibits defects.
 <tr><td>12</td><td>1.25</td><td>95.1<br />[103]</td><td>9.70<br />[10.50]</td><td>70.1<br />[75.9]</td><td>76.0 - 114<br />[82.3 - 123]</td><td>7.76 - 11.64<br />[8.40 - 12.60]</td><td>56.1 - 84.2<br />[60.7 - 91.1]</td></tr>
 <tr><td rowspan="4">Pipe tapered thread</td><td>PT1/8</td><td>*0.9071</td><td>16.7</td><td>1.70</td><td>12.3</td><td>11.8 - 21.6</td><td>1.20 - 2.20</td><td>8.7 - 15.9</td></tr>
 <tr><td>PT1/4</td><td>*1.3368</td><td>24.5</td><td>2.50</td><td>18.1</td><td>19.6 - 29.4</td><td>2.00 - 3.00</td><td>14.5 - 21.7</td></tr>
-<tr><td>PT38 <!-- sic --></td><td>*1.3368</td><td>29.4</td><td>3.00</td><td>21.7</td><td>24.5 - 34.3</td><td>2.50 - 3.50</td><td>18.1 - 25.3</td></tr>
+<tr><td>PT3/8</td><td>*1.3368</td><td>29.4</td><td>3.00</td><td>21.7</td><td>24.5 - 34.3</td><td>2.50 - 3.50</td><td>18.1 - 25.3</td></tr>
 <tr><td>PT1/2</td><td>*1.8143</td><td>29.4</td><td>3.00</td><td>21.7</td><td>24.5 - 34.3</td><td>2.50 - 3.50</td><td>18.1 - 25.3</td></tr>
 </tbody>
 </table>
@@ -5020,7 +5020,7 @@ The asterisked mark (\*) represents pitch conversion value.
     <tr><td>Timing belt tension</td><td>Force required for causing central part of timing belt at tensioner side to deflect 5 mm</td><td>19.6 - 29.4 N<br />(2 - 3 kgf)</td></tr>
     <tr><td rowspan="5">Camshaft</td><td>Oil clearance<br />No. 1 STD<br />Limit<br />No. 2 STD<br />Limit<br />No. 3 STD<br />Limit<br />No. 4 STD<br />Limit</td><td><br />0.040 - 0.085 mm<br />0.13 mm<br />0.040 - 0.085 mm<br />0.13 mm<br />0.040 - 0.085 mm<br />0.13 mm<br />0.030 - 0.071 mm<br />0.12 mm</td></tr>
     <tr><td>Reference<br />Journal diameter No. 1<br />No. 2<br />No. 3<br />No. 4</td><td><br />42.44 - 42.46 mm<br />41.94 - 41.96 mm<br />40.94 - 40.96 mm<br />29.95 - 29.97 mm</td></tr>
-    <tr><td>Thrust clearance STD<br />Minimum limit</td><td>0.05 - 0.30 mm<br />0.45 mm</td></tr>
+    <tr><td>Thrust clearance STD<br />Maximum limit</td><td>0.05 - 0.30 mm<br />0.45 mm</td></tr>
     <tr><td>Runout<br />[Bend]</td><td>0.06 mm<br />[0.03 mm]</td></tr>
     <tr><td>Uneven wear of camshaft journal<br />Maximum limit</td><td><br />0.04 mm</td></tr>
     <tr><td rowspan="5">Cylinder head</td><td>Flatness Cylinder block side<br />Intake manifold side<br />Exhaust manifold side</td><td>0.1 mm<br />0.1 mm<br />0.1 mm</td></tr>
@@ -5051,7 +5051,7 @@ The asterisked mark (\*) represents pitch conversion value.
     <tr><td>Valve stock thickness<br />Intake STD<br />Maximum limit<br />Exhaust STD<br />Maximum limit</td><td><br />1.0 - 1.4 mm<br />0.9 mm<br />1.3 - 1.7 mm<br />1.1 mm</td></tr>
     <tr><td>Valve stem outer diameter<br />Intake STD<br />Exhaust STD</td><td><br />6.960 - 6.975 mm<br />6.955 - 6.970 mm</td></tr>
     <tr><td>Oil clearance between valve stem and valve guide bush<br />Intake STD<br />Maximum limit<br />Exhaust STD<br />Maximum limit</td><td><br />0.025 - 0.060 mm<br />0.08 mm<br />0.030 - 0.065 mm<br />0.08 mm</td></tr>
-    <tr><td>Overall length<br />Intake STD<br />Exhaust STD<br />Reference<br />Valve stem and<!-- sic --> grinding tolerance</td><td><br />112.34 mm<br />112.64 mm<br /><br />0.2 mm</td></tr>
+    <tr><td>Overall length<br />Intake STD<br />Exhaust STD<br />Reference<br />Valve stem end grinding tolerance</td><td><br />112.34 mm<br />112.64 mm<br /><br />0.2 mm</td></tr>
     <tr><td rowspan="2">Valve spring</td><td>Free length<br />Intake<br />Exhaust</td><td><br />44.3 mm<br />44.3 mm</td></tr>
     <tr><td>Squareness</td><td>1.5 mm</td></tr>
     <tr><td rowspan="2">Valve rocker arm and valve rocker shaft</td><td>Oil clearance between rocker arm and rocker shaft<br />STD<br />Maximum limit</td><td><br />0.012 - 0.050 mm<br />0.08 mm</td></tr>
@@ -5117,7 +5117,7 @@ The asterisked mark (\*) represents pitch conversion value.
 | ![EM00513-00000-R3C1](../../figures/l200/em/em00513-00000-r3c1.png) | 09201-87203-000<br />Valve guide remover & replacer | Removal and installation of valve guide bush |  |
 | ![EM00513-00000-R4C1](../../figures/l200/em/em00513-00000-r4c1.png) | 09201-87704-000<br />Valve stem oil seal remover | Removal of valve stem oil seals |  |
 | ![EM00513-00000-R5C1](../../figures/l200/em/em00513-00000-r5c1.png) | 09202-87002-000<br />Valve cotter remover & attachment | Removal and installation of valves |  |
-| ![EM00513-00000-R6C1](../../figures/l200/em/em00513-00000-r6c1.png) | 09202-87202-000<br />Valve cotter attachment | Removal/installation of valves | This attachment is to be used in combination with 09202-87202-000 |
+| ![EM00513-00000-R6C1](../../figures/l200/em/em00513-00000-r6c1.png) | 09202-87202-000<br />Valve cotter attachment | Removal/installation of valves | This attachment is to be used in combination with 09202-87002-000 |
 | ![EM00513-00000-R7C1](../../figures/l200/em/em00513-00000-r7c1.png) | 09210-87701-001<br />Flywheel holder | Preventing flywheel from turning |  |
 | ![EM00513-00000-R8C1](../../figures/l200/em/em00513-00000-r8c1.png) | 09217-87001-000<br />Piston replacing guide | Installation of piston |  |
 | ![EM00513-00000-R9C1](../../figures/l200/em/em00513-00000-r9c1.png) | 09219-87202-000<br />Engine overhaul stand | This stand is to be used in combination with engine overhaul attachment |  |
@@ -5135,7 +5135,7 @@ The asterisked mark (\*) represents pitch conversion value.
 | ![EM00514-00000-R4C1](../../figures/l200/em/em00514-00000-r4c1.png) | 09268-87703-000<br />Plug wrench | Removal/installation of spark plug |  |
 | ![EM00514-00000-R5C1](../../figures/l200/em/em00514-00000-r5c1.png) | 09278-87201-000<br />Timing belt pulley holding tool | Removal/installation of timing belt pulley |  |
 | ![EM00514-00000-R6C1](../../figures/l200/em/em00514-00000-r6c1.png) | 09286-87201-000<br />Alternator adjusting bar | Adjusting of V belt tension |  |
-| ![EM00514-00000-R7C1](../../figures/l200/em/em00514-00000-r7c1.png) | 09310-87701-001<br />Clutch guide tool | Installation of clutch disc |  |
+| ![EM00514-00000-R7C1](../../figures/l200/em/em00514-00000-r7c1.png) | 09301-87701-001<br />Clutch guide tool | Installation of clutch disc |  |
 | ![EM00514-00000-R8C1](../../figures/l200/em/em00514-00000-r8c1.png) | 09608-87302-000<br />Axle hub & drive pinion bearing tool set | Installation of crankshaft rear oil seal |  |
 | ![EM00514-00000-R9C1](../../figures/l200/em/em00514-00000-r9c1.png) | 09707-87302-000<br />Spring bush remover & replacer | Installation of camshaft oil seal |  |
 | ![EM00514-00000-R10C1](../../figures/l200/em/em00514-00000-r10c1.png) | 09991-87604-000<br />Tachometer pulse pickup wire | Connecting engine tachometer |  |
@@ -5184,13 +5184,12 @@ LIST OF EQUIPMENT AND OTHER TOOLS REQUIRED
 - Square gauge
 - Megger (ohmmeter)
 - Spring scale
-- Connecting rod aligner
 - Thermocouple thermometer
 - Vibrator
 
 #### Consuming Articles
 
-- Plasticgauge
+- Plastigage
 - Blue lead or red lead
 - Dye penetrant
 - Compound (for valve spring)

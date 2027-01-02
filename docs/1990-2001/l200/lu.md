@@ -49,7 +49,7 @@ The oil pump is of a multi-lobe trochoid type, in which the relief valve has bee
     <tr>
       <td>1,000 rpm</td>
       <td>3.8 dm³/min</td>
-      <td>147 kPa<br />(3.8 kgf/cm²)</td>
+      <td>147 kPa<br />(1.5 kgf/cm²)</td>
     </tr>
     <tr>
       <td>4,000 rpm</td>
@@ -476,15 +476,15 @@ Unit: dm³
     </tr>
     <tr>
       <td>Full level</td>
-      <td>2.2 dm³ (2.6 litre)</td>
+      <td>2.2 dm³ (2.2 litre)</td>
     </tr>
     <tr>
       <td>Low level</td>
-      <td>1.4 dm³ (2.6 litre)</td>
+      <td>1.4 dm³ (1.4 litre)</td>
     </tr>
     <tr>
       <td>Oil filter replacement and oil change</td>
-      <td>2.3 dm³ (2.6 litre)</td>
+      <td>2.3 dm³ (2.3 litre)</td>
     </tr>
     <tr>
       <td rowspan="2">Oil pressure</td>
